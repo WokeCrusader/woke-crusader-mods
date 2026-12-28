@@ -33,6 +33,7 @@ if (-not $Pack) {
 } else { $p = $packs | Where-Object { $_.id -eq $Pack }; if (-not $p) { Write-Host "No pack called $Pack." -ForegroundColor Yellow; return } }
 
 $byName = @{}; foreach ($m in $all) { $byName[$m.name] = $m }
+Write-Host 'Checking the mods you already have. This can take a few minutes...'
 $get = @()
 foreach ($n in $p.mods) {
   $m = $byName[$n]

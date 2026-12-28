@@ -17,6 +17,7 @@ fi
 mkdir -p "$mods"; echo "Using mods folder: $mods"
 if command -v sha256sum >/dev/null; then sum() { sha256sum "$1" | cut -d' ' -f1; }; else sum() { shasum -a 256 "$1" | cut -d' ' -f1; }; fi
 list="$(curl -fsSL "$raw/fs25/experiences/$pack.sha256")"
+echo "Checking the mods you already have. This can take a few minutes..."
 new=0; same=0; bad=0
 while read -r hash url; do
   file="${url##*/}"
