@@ -14,34 +14,6 @@ Engines: Thermodyne diesels from 170 to 255 hp, the Cummins diesel and the EN540
 Options: bumpers, plow frame, grille mask and guard, Gar Wood winch, tow rings, extra lamps, side boards, mirrors, gold or chrome bulldog, roof lamps, air horns, and paint for cab, body, wheels and frame.
 
 Private mod.
-Changelog 1.1.1.0:
-- Engine bay rebuilt from photos of a real 1964 B-61: Thermodyne block, head, one-piece valve cover with three caps, exhaust manifold with a runner per cylinder
-- Twin oil filters on the left, starter and air compressor on the right, as on the real trucks
-- Turbo engines (ENDT673, ENDLT673) show their turbo high on the right
-- Real 6-blade fan clear of the radiator on every engine; hoses no longer pass through it
-- Exhaust runs ahead of the firewall and under the cab, no longer through the footwell
-- Engine paint Mack engine green
-- Z opens and closes the hood, X the tailgate (not while the body is tipped)
-- Padded sun visors with brackets, no longer a thin line
-- Passenger seat on the right of the bench
-- Radio: none, in-dash AM or under-dash AM
-- Crusader white and Crusader red paints
-- Empty weight carried by the body alone (23,000 lb on the tires, was lighter)
-- Hood and tailgate keys have their own names, so they work beside our other trucks
-- Fuel pumps reach the tank filler
-- Gear ratios of the Mack 5-speeds and compounds from Mack's ratio sheet
-
-Changelog 1.1.0.1:
-- Tailgate chains with real links
-- Steering wheel spokes black, seat black vinyl, as on the real trucks
-Changelog 1.1.0.0:
-- Mirror heads face the driver, not the side
-- Rear lug tread sits on the tire
-- Cast spoke wheels with rim clamps, nuts and axle flanges
-- Front fender markers are amber
-- Dump body: top rail, tailgate hinges, link chains, latch grips
-Changelog 1.0.0.2:
-- Finds our other mods with and without WC_ in front of their names
 
 ## Specs
 
@@ -92,6 +64,37 @@ You can change them in the game's controls menu.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.1.1.0:
+- Engine bay rebuilt from photos of a real 1964 B-61: Thermodyne block, head, one-piece valve cover with three caps, exhaust manifold with a runner per cylinder
+- Twin oil filters on the left, starter and air compressor on the right, as on the real trucks
+- Turbo engines (ENDT673, ENDLT673) show their turbo high on the right
+- Real 6-blade fan clear of the radiator on every engine; hoses no longer pass through it
+- Exhaust runs ahead of the firewall and under the cab, no longer through the footwell
+- Engine paint Mack engine green
+- Z opens and closes the hood, X the tailgate (not while the body is tipped)
+- Padded sun visors with brackets, no longer a thin line
+- Passenger seat on the right of the bench
+- Radio: none, in-dash AM or under-dash AM
+- Crusader white and Crusader red paints
+- Empty weight carried by the body alone (23,000 lb on the tires, was lighter)
+- Hood and tailgate keys have their own names, so they work beside our other trucks
+- Fuel pumps reach the tank filler
+- Gear ratios of the Mack 5-speeds and compounds from Mack's ratio sheet
+
+Changelog 1.1.0.1:
+- Tailgate chains with real links
+- Steering wheel spokes black, seat black vinyl, as on the real trucks
+Changelog 1.1.0.0:
+- Mirror heads face the driver, not the side
+- Rear lug tread sits on the tire
+- Cast spoke wheels with rim clamps, nuts and axle flanges
+- Front fender markers are amber
+- Dump body: top rail, tailgate hinges, link chains, latch grips
+Changelog 1.0.0.2:
+- Finds our other mods with and without WC_ in front of their names
 
 ## Known issues
 

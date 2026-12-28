@@ -10,46 +10,6 @@ Version 2.1.5.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.m
 
 Peterbilt Models 280 and 350 (1949 to 1953) and 281 and 351 (1954 to 1960), single axle and tandem, as tractors and with bodies. 15 engines, eight main gearboxes with auxiliaries and a third stick, two-speed axle, air brakes and Jake, period and aftermarket options. Hood opens with Z.
 
-Changelog 2.1.5.0:
-- Sun visors: real thickness and shape on every visor; the factory visor follows the curve of the roof
-- Crown hood ornament: finer art-deco crown
-- Log bunks: three load binders you can tighten (tension belts)
-- Flatbed straps: turned so the game draws them
-- Radio tab: under-dash AM radio with cowl antenna
-- Crusader white and Crusader red paints
-- Weights: the truck itself now weighs its listed empty weight on the tires (280/281 11,133 lb, 350/351 13,830 lb); the wheels only add to the number shown
-- Key names carry the mod name (Hood and Tailgate (Peterbilt 280-351)) so no other mod can take the key; still Z and X
-- Shared helper script updated
-
-Changelog 2.1.4.0:
-- Sun visor tab: factory painted and stainless, Fulton-style steel, stainless drop and bow-tie drop visors, on both cabs
-- Unilite cab dash: extra gauges, air valve dials and a dash fan
-- Cummins NTC-350 in Cummins beige
-- Hood on Z under the shared key name of all our trucks (Controls: Hood)
-
-Changelog 2.1.3.3:
-- Bodies now weigh what they should: dump, flatbed, stake, grain and log bodies add their own weight
-- Model 280 and 281: empty weight matches the factory sheet (about 700 kg lighter)
-
-Changelog 2.1.3.2:
-- Works without our other mods (Fuels, Era Pricing, Transmissions, Air Brakes). Each one is used when it is installed, with or without WC_ in front of its name
-
-Changelog 2.1.3.1:
-- Body and Hood louvres tabs are back: the shop tabs now use the game's design tabs and the Backwoods shared slots (the game allows 128 tab kinds for all mods)
-- Body colour tab works (it had the wrong name)
-
-Changelog 2.1.0.0:
-- One shop page per model (280, 281, 350, 351): the body is a tab (tractor, dump, flatbed, stake bed, grain, log bunks)
-- The hood tab shows again; engines that need a longer hood get it automatically
-- Trucks bought as separate body items still load
-
-Changelog 2.0.0.0:
-- New shop items: Peterbilt 280 and 350 (1949 to 1953 front end), and dump and grain bodies on every model
-- New tabs: bumpers, front and rear winch, longhorns, stack tips and shields, sun visor, marker bar, sleeper, headache rack, pyrometer, fender lamps, hitch, body colour
-- 280/350 tabs: fenders, grille, headlamp mounts, cowl ventilators, hood louvres
-- Under-cab exhaust and dual 7 in and 8 in stacks; flat-bar and logging grille guards
-- Trucks bought in the beta load unchanged
-
 ## In the shop
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
@@ -243,6 +203,48 @@ You can change them in the game's controls menu.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 2.1.5.0:
+- Sun visors: real thickness and shape on every visor; the factory visor follows the curve of the roof
+- Crown hood ornament: finer art-deco crown
+- Log bunks: three load binders you can tighten (tension belts)
+- Flatbed straps: turned so the game draws them
+- Radio tab: under-dash AM radio with cowl antenna
+- Crusader white and Crusader red paints
+- Weights: the truck itself now weighs its listed empty weight on the tires (280/281 11,133 lb, 350/351 13,830 lb); the wheels only add to the number shown
+- Key names carry the mod name (Hood and Tailgate (Peterbilt 280-351)) so no other mod can take the key; still Z and X
+- Shared helper script updated
+
+Changelog 2.1.4.0:
+- Sun visor tab: factory painted and stainless, Fulton-style steel, stainless drop and bow-tie drop visors, on both cabs
+- Unilite cab dash: extra gauges, air valve dials and a dash fan
+- Cummins NTC-350 in Cummins beige
+- Hood on Z under the shared key name of all our trucks (Controls: Hood)
+
+Changelog 2.1.3.3:
+- Bodies now weigh what they should: dump, flatbed, stake, grain and log bodies add their own weight
+- Model 280 and 281: empty weight matches the factory sheet (about 700 kg lighter)
+
+Changelog 2.1.3.2:
+- Works without our other mods (Fuels, Era Pricing, Transmissions, Air Brakes). Each one is used when it is installed, with or without WC_ in front of its name
+
+Changelog 2.1.3.1:
+- Body and Hood louvres tabs are back: the shop tabs now use the game's design tabs and the Backwoods shared slots (the game allows 128 tab kinds for all mods)
+- Body colour tab works (it had the wrong name)
+
+Changelog 2.1.0.0:
+- One shop page per model (280, 281, 350, 351): the body is a tab (tractor, dump, flatbed, stake bed, grain, log bunks)
+- The hood tab shows again; engines that need a longer hood get it automatically
+- Trucks bought as separate body items still load
+
+Changelog 2.0.0.0:
+- New shop items: Peterbilt 280 and 350 (1949 to 1953 front end), and dump and grain bodies on every model
+- New tabs: bumpers, front and rear winch, longhorns, stack tips and shields, sun visor, marker bar, sleeper, headache rack, pyrometer, fender lamps, hitch, body colour
+- 280/350 tabs: fenders, grille, headlamp mounts, cowl ventilators, hood louvres
+- Under-cab exhaust and dual 7 in and 8 in stacks; flat-bar and logging grille guards
+- Trucks bought in the beta load unchanged
 
 ## Known issues
 

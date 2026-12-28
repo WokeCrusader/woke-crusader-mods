@@ -14,47 +14,6 @@ Peterbilt conventional trucks with every factory and aftermarket option we could
 - The hood opens with Z. The lift axle, the sliding fifth wheels and the doors move with the front loader controls.
 - Needs no other mod. Uses Backwoods Era Pricing, Transmissions and Air Brakes when they are installed.
 
-
-Changelog 1.2.0.0:
-- New: dashes, seats, doors and cab interiors rebuilt from photos of real trucks; the 379 has the round-gauge dash, the flat panel or the 2006 cluster
-- New: all 44 engine choices are modelled engines with their own fans, filters, turbos and pipes
-- New: CB radio (its own shop tab), passenger seat for a second player, Crusader white and red
-- New: dipsticks, oil, coolant and power steering fillers sit where the real ones are
-- New: Z opens the hood
-- New: step boxes, headlights and stack shields after photos of real trucks
-- Changed: one price rule for all three trucks, the truck's new price of its year in today's money
-- Changed: the 389 weighs 251 kg more
-- Fixed: the 359's bumper mounts reach the bumper
-- Fixed: the steering wheel stands higher and leaves the main gauges free on every dash
-- Fixed: the cab visors looked like a thin line. The outside ones have real depth, a folded edge, end plates and rivets, and the 11 in one is now standard. The ones inside are padded and fold back against the console
-- Fixed: speckled shading in the cabs
-- Fixed: a gas pump reaches the fuel tanks, and the hood key no longer clashes with our other trucks
-
-Changelog 1.1.3.1:
-- Finds our other mods with and without WC_ in front of their names
-
-Changelog 1.1.3.0:
-- Fixed: the info box shows the truck's name instead of the engine's
-- Fixed: the lift axle has its control picture in the help box
-
-Changelog 1.1.2.0:
-- Fixed: exhaust smoke now starts at the end of the pipe with every stack and tip
-- Fixed: stacks behind the cab and the exhaust under the frame have open pipe ends
-- Fixed: gauge needles no longer swing backward partway
-- Fixed: the steering wheel no longer hides the main gauges from the driver's seat
-- Fixed: tool boxes, 359 single and rectangular headlights, 7 in stack shields, billet pedals and the raised cab's sun visors have their brackets
-
-Changelog 1.1.1.0:
-- Fixed: surface pictures on most parts could look wrong after conversion
-
-Changelog 1.1.0.0:
-- New: Peterbilt 379 and 389
-- 359: headlights, marker lamps and front turn signals light up, speedometer and tachometer no longer swapped
-- Fewer hidden wheel entries, faster pictures
-
-Changelog 1.0.0.0:
-- First version
-
 ## In the shop
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
@@ -234,6 +193,48 @@ You can change them in the game's controls menu.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.2.0.0:
+- New: dashes, seats, doors and cab interiors rebuilt from photos of real trucks; the 379 has the round-gauge dash, the flat panel or the 2006 cluster
+- New: all 44 engine choices are modelled engines with their own fans, filters, turbos and pipes
+- New: CB radio (its own shop tab), passenger seat for a second player, Crusader white and red
+- New: dipsticks, oil, coolant and power steering fillers sit where the real ones are
+- New: Z opens the hood
+- New: step boxes, headlights and stack shields after photos of real trucks
+- Changed: one price rule for all three trucks, the truck's new price of its year in today's money
+- Changed: the 389 weighs 251 kg more
+- Fixed: the 359's bumper mounts reach the bumper
+- Fixed: the steering wheel stands higher and leaves the main gauges free on every dash
+- Fixed: the cab visors looked like a thin line. The outside ones have real depth, a folded edge, end plates and rivets, and the 11 in one is now standard. The ones inside are padded and fold back against the console
+- Fixed: speckled shading in the cabs
+- Fixed: a gas pump reaches the fuel tanks, and the hood key no longer clashes with our other trucks
+
+Changelog 1.1.3.1:
+- Finds our other mods with and without WC_ in front of their names
+
+Changelog 1.1.3.0:
+- Fixed: the info box shows the truck's name instead of the engine's
+- Fixed: the lift axle has its control picture in the help box
+
+Changelog 1.1.2.0:
+- Fixed: exhaust smoke now starts at the end of the pipe with every stack and tip
+- Fixed: stacks behind the cab and the exhaust under the frame have open pipe ends
+- Fixed: gauge needles no longer swing backward partway
+- Fixed: the steering wheel no longer hides the main gauges from the driver's seat
+- Fixed: tool boxes, 359 single and rectangular headlights, 7 in stack shields, billet pedals and the raised cab's sun visors have their brackets
+
+Changelog 1.1.1.0:
+- Fixed: surface pictures on most parts could look wrong after conversion
+
+Changelog 1.1.0.0:
+- New: Peterbilt 379 and 389
+- 359: headlights, marker lamps and front turn signals light up, speedometer and tachometer no longer swapped
+- Fewer hidden wheel entries, faster pictures
+
+Changelog 1.0.0.0:
+- First version
 
 ## Known issues
 

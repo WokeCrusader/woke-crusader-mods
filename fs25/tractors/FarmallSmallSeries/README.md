@@ -11,29 +11,6 @@ Version 1.2.0.1, by wokewok & Big Chowboy. Part of: [1950s farm](../../experienc
 McCormick Farmall 200 and 230, built on the Super C chassis. One shop page: the model and the fuel are picked with the engine.
 Built from TractorData dimensions and photos of real tractors. Remodeled together with Backwoods Programming, with the factory and aftermarket options of the time: front ends, wheel centers, weights, seats, hitches, exhaust, air cleaners, gauges, lights, steering and more. Needs no other mod.
 
-Changelog 1.2.0.1:
-- Weight: the tractor presses on the ground with its whole listed weight. Before, the weight of the wheels was missing and the tires had less grip. Duals and other heavy wheels count too, and the shop shows the listed weight
-- Gas pumps reach the tank
-Changelog 1.2.0.0:
-- Driver station and engine rebuilt from photos of real tractors: block, head, manifold, carburetor, governor, distributor, oil filter with its label, hydraulic pump, generator and fan with one belt round all pulleys, smooth clutch housing, wider letters on the hood plate
-- Lamps light up again, work lamp included. The fuel fill point works like on the game's own vehicles. The clutch pedal moves
-- Hand crank start (with the Backwoods pony start mod, optional). The crank is in the front only while it is used
-- Shop option: period tractor radio on the fender, alone or with umbrella
-- Automatic field gears and driver reach by Woke Crusader
-- Driver's feet stand on the platform and the pedals
-- Dipstick, oil filler, oil bath cup and dust bowl are separate parts at their real places. With Backwoods Iron & Oil the bowl fills with dirt. Works without it
-Changelog 1.1.0.2:
-- Weight: the listed weight now includes the wheels. Before, the wheels came on top and the tractor was up to 28 % too heavy.
-Changelog 1.1.0.1:
-- The info box shows the tractor's name once: McCormick Farmall and the model.
-Changelog 1.1.0.0:
-- Driver sits further back with room to the wheel. New rain cap with weight, hinge and clamp.
-- Letters and numbers in satin silver, they turned black in the game.
-- Checked against photos of real tractors again: rolled rims, front wheel centers, letters and numbers, longer muffler, lettering on the tires.
-- Engines run at their real rated speed: 1,800 (230) and 1,650 (200) rpm. Power and road speeds stay.
-Changelog 1.0.0.1:
-- New models, paint and options for all of them. The older 200 shares the page of the 230; 200s in old savegames still load.
-
 ## Specs
 
 | | |
@@ -95,6 +72,31 @@ Rendered from the December 23 build. Small details may have changed since.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.2.0.1:
+- Weight: the tractor presses on the ground with its whole listed weight. Before, the weight of the wheels was missing and the tires had less grip. Duals and other heavy wheels count too, and the shop shows the listed weight
+- Gas pumps reach the tank
+Changelog 1.2.0.0:
+- Driver station and engine rebuilt from photos of real tractors: block, head, manifold, carburetor, governor, distributor, oil filter with its label, hydraulic pump, generator and fan with one belt round all pulleys, smooth clutch housing, wider letters on the hood plate
+- Lamps light up again, work lamp included. The fuel fill point works like on the game's own vehicles. The clutch pedal moves
+- Hand crank start (with the Backwoods pony start mod, optional). The crank is in the front only while it is used
+- Shop option: period tractor radio on the fender, alone or with umbrella
+- Automatic field gears and driver reach by Woke Crusader
+- Driver's feet stand on the platform and the pedals
+- Dipstick, oil filler, oil bath cup and dust bowl are separate parts at their real places. With Backwoods Iron & Oil the bowl fills with dirt. Works without it
+Changelog 1.1.0.2:
+- Weight: the listed weight now includes the wheels. Before, the wheels came on top and the tractor was up to 28 % too heavy.
+Changelog 1.1.0.1:
+- The info box shows the tractor's name once: McCormick Farmall and the model.
+Changelog 1.1.0.0:
+- Driver sits further back with room to the wheel. New rain cap with weight, hinge and clamp.
+- Letters and numbers in satin silver, they turned black in the game.
+- Checked against photos of real tractors again: rolled rims, front wheel centers, letters and numbers, longer muffler, lettering on the tires.
+- Engines run at their real rated speed: 1,800 (230) and 1,650 (200) rpm. Power and road speeds stay.
+Changelog 1.0.0.1:
+- New models, paint and options for all of them. The older 200 shares the page of the 230; 200s in old savegames still load.
 
 ## Known issues
 

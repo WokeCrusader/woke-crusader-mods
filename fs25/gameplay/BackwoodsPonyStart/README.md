@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Gameplay and shop systems](../README.md)
 
-### [Download WC_FS25_BackwoodsPonyStart.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsPonyStart.zip) (0.1 MB)
+### [Download WC_FS25_BackwoodsPonyStart.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsPonyStart.zip) (116 KB)
 
 Version 1.4.0.2, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -27,6 +27,24 @@ Gasoline start diesels (IH TD-6, TD-9, TD-14A; Farmall MD, 400D, 450D):
 
 A gamepad or steering wheel works too: throttle, brake and steering do the same as W, S, A and D.
 Works in multiplayer.
+
+## Keys
+
+| Action | Key |
+| --- | --- |
+| Pony start: start controls on / off | Left Alt + Y |
+| Pony start: compression on / off | Space |
+| Pony start: diesel fuel on / off | R |
+| Pony start: pony gear LOW / HIGH | U |
+| Pony start: look at the oil gauge | Left Alt + O |
+
+You can change them in the game's controls menu.
+
+## Also needs
+
+Nothing else.
+
+## Version history
 
 Changelog 1.4.0.2:
 - The start panel looks like the game's own HUD: same colors, transparency, lettering, key boxes and size setting
@@ -98,22 +116,6 @@ Development builds 0.2:
 - One script for every machine, set up by presets: John Deere one- and two-lever ponies, Caterpillar ponies (rope or electric, LOW/HIGH pony gear), IH and Farmall gasoline start
 - Parts not yet in a model are skipped; levers can swing either way; a part can go back to the tractor's own animation once the diesel runs
 - Warning when another start script is on the same vehicle
-
-## Keys
-
-| Action | Key |
-| --- | --- |
-| Pony start: start controls on / off | Left Alt + Y |
-| Pony start: compression on / off | Space |
-| Pony start: diesel fuel on / off | R |
-| Pony start: pony gear LOW / HIGH | U |
-| Pony start: look at the oil gauge | Left Alt + O |
-
-You can change them in the game's controls menu.
-
-## Also needs
-
-Nothing else.
 
 ## Known issues
 

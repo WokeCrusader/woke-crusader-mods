@@ -21,14 +21,6 @@ Version 1.2.0.0, by wokewok & Big Chowboy. Part of: [1980s farm](../../experienc
 - Optional tachometer and pillar gauges: exhaust temperature, transmission temperature and, with a turbo, boost.
 - Needs no other mod. Transmissions, period prices, gasoline and Iron & Oil repairs are used when their mods are installed.
 
-Changelog
-1.2.0.0: cab, back glass with slider, body lines, two-tone breaks, bright trim, tailgate, visor, mud flaps, hood deflector and factory exhaust remodeled from photographed 1986 trucks; new floor levers; dash with the real bend and set-back gauges; diesel lamps on the dash (wait to start, water in fuel, engine temperature); Welder location tab with six places on every bed; spare tire, license plates, flags, tailgate magnets and window stickers sit where they belong; second fuel tank only with the dual tank option; clearer names on the shop tabs; 15 small portable machines in the Welder tab (Vulcan, Lincoln, Miller, Chicago Electric, Titanium and a Predator generator) that leave the bed free; working snowplow on every truck; engines, frame, axles and wheels remodeled; optional tachometer and pillar gauges; turbo for the 6.9, and the 7.3 also without one; X opens the tailgate, Z the hood; dump bed, service body and steel flatbed rebuilt after real ones; lamps on every bed light, the rear lamps signal, turn arrows and high beam lamp on the dash; wipers sweep.
-1.1.1.0: saved trucks of the earlier Ford 1986 mod with this file name load as the matching new trucks.
-1.1.0.2: new file name, takes the place of the earlier Ford 1986 mod of that name; finds the remodeled M2 under its new name.
-1.1.0.1: fewer collision shapes.
-1.1.0.0: five gooseneck beds, painted welders and tanks, ring gun mount, dipsticks; gun mount moved to the middle of the bed.
-1.0.0.0: first version.
-
 ## In the shop
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
@@ -453,6 +445,16 @@ You can change them in the game's controls menu.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog
+1.2.0.0: cab, back glass with slider, body lines, two-tone breaks, bright trim, tailgate, visor, mud flaps, hood deflector and factory exhaust remodeled from photographed 1986 trucks; new floor levers; dash with the real bend and set-back gauges; diesel lamps on the dash (wait to start, water in fuel, engine temperature); Welder location tab with six places on every bed; spare tire, license plates, flags, tailgate magnets and window stickers sit where they belong; second fuel tank only with the dual tank option; clearer names on the shop tabs; 15 small portable machines in the Welder tab (Vulcan, Lincoln, Miller, Chicago Electric, Titanium and a Predator generator) that leave the bed free; working snowplow on every truck; engines, frame, axles and wheels remodeled; optional tachometer and pillar gauges; turbo for the 6.9, and the 7.3 also without one; X opens the tailgate, Z the hood; dump bed, service body and steel flatbed rebuilt after real ones; lamps on every bed light, the rear lamps signal, turn arrows and high beam lamp on the dash; wipers sweep.
+1.1.1.0: saved trucks of the earlier Ford 1986 mod with this file name load as the matching new trucks.
+1.1.0.2: new file name, takes the place of the earlier Ford 1986 mod of that name; finds the remodeled M2 under its new name.
+1.1.0.1: fewer collision shapes.
+1.1.0.0: five gooseneck beds, painted welders and tanks, ring gun mount, dipsticks; gun mount moved to the middle of the bed.
+1.0.0.0: first version.
 
 ## Known issues
 

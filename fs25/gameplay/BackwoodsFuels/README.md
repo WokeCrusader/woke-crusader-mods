@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Gameplay and shop systems](../README.md)
 
-### [Download WC_FS25_BackwoodsFuels.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsFuels.zip) (0.1 MB)
+### [Download WC_FS25_BackwoodsFuels.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsFuels.zip) (54 KB)
 
 Version 1.0.0.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -16,16 +16,18 @@ Adds three real fuels for vintage engines: Gasoline, Kerosene (tractor fuel) and
 
 Vintage vehicles from Backwoods Programming burn these fuels when this mod is installed. Without it they run on diesel.
 
+## Also needs
+
+Nothing else.
+
+## Version history
+
 Changelog 1.0.0.0:
 - German texts and a new mod icon format
 - An error in another mod's fuel station is no longer hidden from the log
 
 Changelog 0.1.5.1:
 - Finds our other mods with and without WC_ in front of their names
-
-## Also needs
-
-Nothing else.
 
 ## Known issues
 

@@ -19,14 +19,6 @@ Features:
 - Working steering wheel, gear lever, clutch and brake pedals, Touch-O-Matic lever, hand throttle, gauges, lights
 - Paint: John Deere Green with Yellow side panels, Industrial Yellow with black lettering, Crusader schemes, or your own colours
 
-Changelog 1.2.0.0:
-- Whole tractor remodelled from photos of real 330s; options, prices and saved tractors stay
-- New in this version: weight as in the maker's own manual, engine, instruments, lift arms and longer lower hitch arms rebuilt from close-up photos, front wheels turn further on the Row-Crop Utility. Fender radio as an option, driver's feet stand on the foot plates, automatic gearbox works like a driver with a tool in the ground
-- Bodies: Standard and Utility
-- Factory and period options: five exhausts, rear work lamp, second Touch-O-Matic lever, remote couplers, belt pulley, 12-volt alternator, glass bowl pre-cleaner, Float-Ride seat, plate bumper
-- Real openings, painted gauge faces with moving needles, gear lever follows the real shift pattern
-- Works on its own. If the Backwoods Fuels mod is installed the engines burn gasoline
-
 ## Specs
 
 | | |
@@ -72,6 +64,16 @@ Rendered from the December 23 build. Small details may have changed since.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.2.0.0:
+- Whole tractor remodelled from photos of real 330s; options, prices and saved tractors stay
+- New in this version: weight as in the maker's own manual, engine, instruments, lift arms and longer lower hitch arms rebuilt from close-up photos, front wheels turn further on the Row-Crop Utility. Fender radio as an option, driver's feet stand on the foot plates, automatic gearbox works like a driver with a tool in the ground
+- Bodies: Standard and Utility
+- Factory and period options: five exhausts, rear work lamp, second Touch-O-Matic lever, remote couplers, belt pulley, 12-volt alternator, glass bowl pre-cleaner, Float-Ride seat, plate bumper
+- Real openings, painted gauge faces with moving needles, gear lever follows the real shift pattern
+- Works on its own. If the Backwoods Fuels mod is installed the engines burn gasoline
 
 ## Known issues
 

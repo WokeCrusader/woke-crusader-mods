@@ -6,9 +6,15 @@
 
 Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [Everything](../../experiences/all.md).
 
-<img src="img/icon.jpg" width="400" alt="Bolivar, Missouri 1955 (4x)">
+![Bolivar, Missouri 1955 (4x)](img/preview.jpg)
 
 A 4x (4 km) map of Bolivar, Polk County, Missouri with a 1955 feel. Real roads, the Frisco railroad, the courthouse square, two airfields, 16 farms and 1950s farm country between the Pomme de Terre hills. Needs the Fifties pack mods listed as dependencies.
+
+The easiest way to get it with everything it needs is the [1950s farm list](../../experiences/1950s.md).
+
+## More pictures
+
+![Bolivar, Missouri 1955 (4x), the whole map from above](img/overview.jpg)
 
 ## Also needs
 

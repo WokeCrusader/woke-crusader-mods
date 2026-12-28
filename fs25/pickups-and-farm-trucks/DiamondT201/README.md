@@ -10,9 +10,6 @@ Version 1.0.0.2, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.m
 
 Diamond T Model 201 one-ton pickup, 1938 to 1949. Changelog 1.0.0.1:
 - Works without our other mods (Fuels, Era Pricing, Transmissions, Air Brakes). Each one is used when it is installed, with or without WC_ in front of its name
-Changelog 1.0.0.2:
-- Z opens and closes the hood, X the tailgate, like on all our trucks (rebind under Controls)
-- Dipstick, oil filler and every other fluid at its real place on each engine, for Iron & Oil (bwServicePoints.xml)
 
 ## In the shop
 
@@ -79,6 +76,12 @@ You can change them in the game's controls menu.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.0.0.2:
+- Z opens and closes the hood, X the tailgate, like on all our trucks (rebind under Controls)
+- Dipstick, oil filler and every other fluid at its real place on each engine, for Iron & Oil (bwServicePoints.xml)
 
 ## Known issues
 

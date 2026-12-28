@@ -20,27 +20,6 @@ Run your own Appalachian still.
 
 Multiplayer supported.
 
-Changelog 1.0.0.6:
-- Stills, buildings, crates and supplies no longer turn almost black in shade (gloss maps: daylight and metal in the right channels)
-
-Changelog 1.0.0.5:
-- Take a drink moved to Left Alt + M (Left Alt + B belongs to Iron & Oil Mechanic)
-- 13 normal maps at half size where they held no finer detail (about 35 MB less texture memory, zip about 7 MB smaller)
-
-Changelog 1.0.0.4:
-- Finds our other mods with and without WC_ in front of their names
-
-Changelog 1.0.0.3:
-- Added the missing shop name of the pallet of 20 quart crates
-
-Changelog 1.0.0.2:
-- Fixed the still type loading the base Placeable script from the wrong path
-
-Changelog 1.0.0.1:
-- Daily upkeep for the Bootlegger's Barn and Roadhouse
-- Lighter still models (under 250k triangles), static building collisions, plain lantern glass
-- Script and texture format fixes
-
 ## In the shop
 
 | Picture | Name | Price | Capacity | Weight | Size |
@@ -76,6 +55,29 @@ You can change them in the game's controls menu.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.0.0.6:
+- Stills, buildings, crates and supplies no longer turn almost black in shade (gloss maps: daylight and metal in the right channels)
+
+Changelog 1.0.0.5:
+- Take a drink moved to Left Alt + M (Left Alt + B belongs to Iron & Oil Mechanic)
+- 13 normal maps at half size where they held no finer detail (about 35 MB less texture memory, zip about 7 MB smaller)
+
+Changelog 1.0.0.4:
+- Finds our other mods with and without WC_ in front of their names
+
+Changelog 1.0.0.3:
+- Added the missing shop name of the pallet of 20 quart crates
+
+Changelog 1.0.0.2:
+- Fixed the still type loading the base Placeable script from the wrong path
+
+Changelog 1.0.0.1:
+- Daily upkeep for the Bootlegger's Barn and Roadhouse
+- Lighter still models (under 250k triangles), static building collisions, plain lantern glass
+- Script and texture format fixes
 
 ## Known issues
 

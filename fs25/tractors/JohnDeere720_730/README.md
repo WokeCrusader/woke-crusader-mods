@@ -18,31 +18,6 @@ The last of the two-cylinder row-crop tractors in the 50 horsepower class: the J
 - Works on its own. If they are installed it also uses WC_FS25_BackwoodsPonyStart, WC_FS25_BackwoodsFuels and WC_FS25_BackwoodsTransmissions
 
 Backwoods Programming and Woke Crusader. A joint build with the John Deere 70 and 80 of the same pack.
-Changelog 1.3.0.0:
-- Driver's station rebuilt from photos: 730 cowl, dash and lamps, seats, light switch, throttle, fuel caps
-- The V-4 starting engine rebuilt from Deere's parts catalog; its door opens and shuts with the game's own key for the fourth extra function (Z)
-- Real dipsticks with a FULL line: crankcase, starting engine, Powr-Trol. Oil fillers with open necks, air cleaner cup with its oil, glass dust bowl that can fill and be emptied
-- Wheelbases and weights from Deere's operator's manual
-- Lettered number plate, stack flanges, magneto, generator seat, belt pulley brake and many bolts after close-up photos
-- New option: tractor radio with whip antenna
-- Automatic gearbox shifts by the load of the tool, the driver leans toward far levers (shared scripts of the pack)
-- Feet stand beside the brake pedals and step on them to brake; 15.5-38 and 18.4-34 rear tires clear the fenders
-
-Changelog 1.2.0.0:
-- LP-gas tractors rebuilt from photos of a real 1958 720 and a real 1960 730: tank, hood, valves, percent gauge, controls
-- Hi-Crop and Standard front ends, rear wheels and steering rods matched to real ones
-- New from close-up photos: rim clamps, rear hubs, front wheel hubs, generator, headlight glass, hydraulic couplers, brake pedals of the 730
-- Gauges: solid dials with bolder needles, meant to cure the needles that did not show in the game
-- The shift lever follows the slots of the gate from gear to gear
-- The belt pulley turns with the hand clutch, as on the real one
-- Pony motor: spark plug wires stay clear of the closed door
-
-Changelog 1.1.0.0:
-- Engines, rear end, operator's station and hood matched to photos of a real 1958 720 diesel and a real 1960 730
-- Service cards with the real wording, black headlight rims, new lift arms and drawbar
-
-Changelog 1.0.0.0:
-- First version
 
 ## In the shop
 
@@ -115,6 +90,34 @@ You can change them in the game's controls menu.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.3.0.0:
+- Driver's station rebuilt from photos: 730 cowl, dash and lamps, seats, light switch, throttle, fuel caps
+- The V-4 starting engine rebuilt from Deere's parts catalog; its door opens and shuts with the game's own key for the fourth extra function (Z)
+- Real dipsticks with a FULL line: crankcase, starting engine, Powr-Trol. Oil fillers with open necks, air cleaner cup with its oil, glass dust bowl that can fill and be emptied
+- Wheelbases and weights from Deere's operator's manual
+- Lettered number plate, stack flanges, magneto, generator seat, belt pulley brake and many bolts after close-up photos
+- New option: tractor radio with whip antenna
+- Automatic gearbox shifts by the load of the tool, the driver leans toward far levers (shared scripts of the pack)
+- Feet stand beside the brake pedals and step on them to brake; 15.5-38 and 18.4-34 rear tires clear the fenders
+
+Changelog 1.2.0.0:
+- LP-gas tractors rebuilt from photos of a real 1958 720 and a real 1960 730: tank, hood, valves, percent gauge, controls
+- Hi-Crop and Standard front ends, rear wheels and steering rods matched to real ones
+- New from close-up photos: rim clamps, rear hubs, front wheel hubs, generator, headlight glass, hydraulic couplers, brake pedals of the 730
+- Gauges: solid dials with bolder needles, meant to cure the needles that did not show in the game
+- The shift lever follows the slots of the gate from gear to gear
+- The belt pulley turns with the hand clutch, as on the real one
+- Pony motor: spark plug wires stay clear of the closed door
+
+Changelog 1.1.0.0:
+- Engines, rear end, operator's station and hood matched to photos of a real 1958 720 diesel and a real 1960 730
+- Service cards with the real wording, black headlight rims, new lift arms and drawbar
+
+Changelog 1.0.0.0:
+- First version
 
 ## Known issues
 

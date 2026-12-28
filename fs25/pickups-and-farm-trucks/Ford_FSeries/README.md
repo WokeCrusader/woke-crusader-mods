@@ -25,14 +25,6 @@ Remodeled together with Backwoods Programming after Ford drawings and photos: ne
 - Radios, speakers, stickers, steer horns, tension belts and a trailer hitch
 - Needs no other mod. With Backwoods Fuels installed the trucks burn gasoline
 
-Changelog 1.1.0.0:
-- Engines, dash, cab, underside and engine bay remodeled from photos of real trucks
-- Hood on Z and tailgate on X, wipers, turning mile counter
-- New options: larger tires, heavy-duty rear springs (F-100)
-- Five Backwoods gooseneck beds with their own options and 14 portable welders (F-250, F-350, F-350 Stake)
-- Sun visors with real shape: padded board, sewn edge, rod and bracket; the driver's visor is always there, the second one is an option
-- Weights of the F-250 and F-350 from Ford's own 1953 folders
-
 ## In the shop
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
@@ -244,6 +236,16 @@ You can change them in the game's controls menu.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.1.0.0:
+- Engines, dash, cab, underside and engine bay remodeled from photos of real trucks
+- Hood on Z and tailgate on X, wipers, turning mile counter
+- New options: larger tires, heavy-duty rear springs (F-100)
+- Five Backwoods gooseneck beds with their own options and 14 portable welders (F-250, F-350, F-350 Stake)
+- Sun visors with real shape: padded board, sewn edge, rod and bracket; the driver's visor is always there, the second one is an option
+- Weights of the F-250 and F-350 from Ford's own 1953 folders
 
 ## Known issues
 

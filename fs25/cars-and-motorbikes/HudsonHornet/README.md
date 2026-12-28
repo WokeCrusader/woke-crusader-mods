@@ -10,18 +10,6 @@ Version 1.0.3.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.m
 
 1953 Hudson Hornet Club Coupe, modelled from sourced photos and the 1953 factory specifications. Engines: the 308 six with one carburetor, Twin H-Power or the 7-X race package, plus a Cummins 12-valve swap with your choice of two hood bulges. Every factory gearbox and rear axle, the factory overdrive, later swap gearboxes with floor shifters, all twelve 1953 colors, whitewall or blackwall tires, wire or stock wheel covers and the outside mirror.
 
-Changelog 1.0.3.0:
-- Radiator now fitted with every engine, including the Cummins swap.
-- Black inner fenders and wheel-house liners in the engine bay, as on the real car.
-- No pale trim slivers at the windshield posts from the driver's seat.
-- Padded green sun visors on both sides.
-- Crusader white and Crusader red paint added.
-
-Changelog 1.0.2.0:
-- Battery and 308 starter on the left (driver's) side, Cummins oil filter and cooler on the right, as on the real cars.
-- The info box names the car, not the engine.
-- Runs without the Backwoods helper mods (Fuels, Era Pricing, Transmissions); each is used when installed.
-
 ## Specs
 
 | | |
@@ -50,6 +38,20 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.0.3.0:
+- Radiator now fitted with every engine, including the Cummins swap.
+- Black inner fenders and wheel-house liners in the engine bay, as on the real car.
+- No pale trim slivers at the windshield posts from the driver's seat.
+- Padded green sun visors on both sides.
+- Crusader white and Crusader red paint added.
+
+Changelog 1.0.2.0:
+- Battery and 308 starter on the left (driver's) side, Cummins oil filter and cooler on the right, as on the real cars.
+- The info box names the car, not the engine.
+- Runs without the Backwoods helper mods (Fuels, Era Pricing, Transmissions); each is used when installed.
 
 ## Known issues
 

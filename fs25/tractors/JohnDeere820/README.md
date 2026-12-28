@@ -13,25 +13,6 @@ John Deere 820, built 1956 to 1958: the big two-cylinder diesel for wheatland an
 Backwoods Programming and Woke Crusader. A joint build.
 Needs no other mod. With the Backwoods Pony Start, Transmissions and Fuels mods it gets the full pony starting sequence, the creeper gear option and a gasoline tank for the pony motor.
 
-Changelog 1.4.0.1:
-- Weight on the tires corrected to the listed 8,150 lb
-- A gas pump finds the tank
-- Own key names, so another tractor no longer blocks the pony motor and cab window keys
-
-Changelog 1.4.0.0:
-- Engine, front axle, steering linkage, rear end and dash rebuilt from photos of real tractors
-- Dipsticks, oil caps, air cleaner cup and dust bowl are real parts at their real places
-- New steel cab with a door that opens and windows that swing out (Left Alt+C)
-- Radio option, automatic gearbox that picks gears by the load, driver reaches the far levers
-- The front tires clear the steering linkage at full lock
-
-Changelog 1.3.0.0:
-- Matched to photos of real tractors once more: wheels, hubs, fenders, seat, labels, steering linkage
-- The belt pulley follows the hand clutch
-
-Changelog 1.0.0.0:
-- First version
-
 ## Specs
 
 | | |
@@ -82,6 +63,27 @@ You can change them in the game's controls menu.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.4.0.1:
+- Weight on the tires corrected to the listed 8,150 lb
+- A gas pump finds the tank
+- Own key names, so another tractor no longer blocks the pony motor and cab window keys
+
+Changelog 1.4.0.0:
+- Engine, front axle, steering linkage, rear end and dash rebuilt from photos of real tractors
+- Dipsticks, oil caps, air cleaner cup and dust bowl are real parts at their real places
+- New steel cab with a door that opens and windows that swing out (Left Alt+C)
+- Radio option, automatic gearbox that picks gears by the load, driver reaches the far levers
+- The front tires clear the steering linkage at full lock
+
+Changelog 1.3.0.0:
+- Matched to photos of real tractors once more: wheels, hubs, fenders, seat, labels, steering linkage
+- The belt pulley follows the hand clutch
+
+Changelog 1.0.0.0:
+- First version
 
 ## Known issues
 

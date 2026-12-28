@@ -19,14 +19,6 @@ Features:
 - Working steering wheel, gear lever, clutch and brake pedals, Touch-O-Matic lever, hand throttle, gauges, lights
 - Paint: John Deere Green with Yellow side panels, Industrial Yellow with black lettering, Crusader schemes, or your own colours
 
-Changelog 1.2.0.0:
-- Whole tractor remodelled from photos of real 420s; options, prices and saved tractors stay
-- New in this version: weight as in the maker's own manual, engine, instruments, lift arms and longer lower hitch arms rebuilt from close-up photos, front wheels turn further on the Row-Crop Utility. Own Transmission tab with the 4-speed and the 5-speed. Fender radio as an option, driver's feet stand on the foot plates, automatic gearbox works like a driver with a tool in the ground
-- More rear and front tire choices, front weights
-- Factory and period options: LP-gas engine, direction reverser, live power shaft, power steering, five exhausts, rear work lamp, second Touch-O-Matic lever, remote couplers, belt pulley, 12-volt alternator, glass bowl pre-cleaner, black or yellow seat cushions
-- Real openings, painted gauge faces with moving needles, gear lever follows the real shift pattern
-- Works on its own. If the Backwoods Fuels mod is installed the engines burn gasoline, kerosene or LP-gas
-
 ## Specs
 
 | | |
@@ -76,6 +68,16 @@ Rendered from the December 23 build. Small details may have changed since.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.2.0.0:
+- Whole tractor remodelled from photos of real 420s; options, prices and saved tractors stay
+- New in this version: weight as in the maker's own manual, engine, instruments, lift arms and longer lower hitch arms rebuilt from close-up photos, front wheels turn further on the Row-Crop Utility. Own Transmission tab with the 4-speed and the 5-speed. Fender radio as an option, driver's feet stand on the foot plates, automatic gearbox works like a driver with a tool in the ground
+- More rear and front tire choices, front weights
+- Factory and period options: LP-gas engine, direction reverser, live power shaft, power steering, five exhausts, rear work lamp, second Touch-O-Matic lever, remote couplers, belt pulley, 12-volt alternator, glass bowl pre-cleaner, black or yellow seat cushions
+- Real openings, painted gauge faces with moving needles, gear lever follows the real shift pattern
+- Works on its own. If the Backwoods Fuels mod is installed the engines burn gasoline, kerosene or LP-gas
 
 ## Known issues
 

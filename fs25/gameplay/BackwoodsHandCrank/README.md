@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Gameplay and shop systems](../README.md)
 
-### [Download WC_FS25_BackwoodsHandCrank.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsHandCrank.zip) (0.1 MB)
+### [Download WC_FS25_BackwoodsHandCrank.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsHandCrank.zip) (70 KB)
 
 Version 1.1.0.6, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -17,6 +17,20 @@ Start vintage engines the real way: walk up to the hand crank and swing it.
 - Works in multiplayer.
 
 Our vintage tractors (Caterpillar Sixty, Waterloo Boy, Silver King) use it when it is installed. Without it they start with the normal engine key.
+
+## Keys
+
+| Action | Key |
+| --- | --- |
+| Hand crank: switch fuel | Left Alt + K |
+
+You can change them in the game's controls menu.
+
+## Also needs
+
+Nothing else.
+
+## Version history
 
 Changelog 1.1.0.6:
 - German texts complete, shorter prompts
@@ -46,18 +60,6 @@ Changelog 1.1.0.0:
 
 Changelog 1.0.2.0:
 - Fuel switch key moved to Left Alt + K; seat prompt refreshes while the engine starts
-
-## Keys
-
-| Action | Key |
-| --- | --- |
-| Hand crank: switch fuel | Left Alt + K |
-
-You can change them in the game's controls menu.
-
-## Also needs
-
-Nothing else.
 
 ## Known issues
 

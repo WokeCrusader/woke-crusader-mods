@@ -26,6 +26,39 @@ Don't run it together with Backwoods Breakdowns. This mod replaces it.
 
 Console (host or single player): ioTest, ioInfo, ioPreset, ioSet, ioPart, ioTemp, ioRecord, ioHit, ioFast, ioMonths, ioPeak, ioClock, ioRim, ioItem, ioLoad, ioBreak, ioMenu
 
+## In the shop
+
+| Picture | Name | Price |
+| --- | --- | --- |
+| <img src="img/workbench.jpg" width="140" alt=""> | Backwoods Workbench | 2,500 |
+| <img src="img/counter.jpg" width="140" alt=""> | Backwoods Parts Counter | 1,500 |
+| <img src="img/compressor.jpg" width="140" alt=""> | Air compressor | 700 |
+| <img src="img/hoist.jpg" width="140" alt=""> | Engine hoist | 450 |
+| <img src="img/press.jpg" width="140" alt=""> | Shop press | 600 |
+| <img src="img/welder.jpg" width="140" alt=""> | Welder | 900 |
+| <img src="img/tireMachine.jpg" width="140" alt=""> | Tire machine | 2,200 |
+| <img src="img/splitStand.jpg" width="140" alt=""> | Splitting stands | 1,200 |
+| <img src="img/crane.jpg" width="140" alt=""> | Overhead crane | 6,500 |
+| <img src="img/computer.jpg" width="140" alt=""> | Diagnostic computer | 1,800 |
+
+Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+## Keys
+
+| Action | Key |
+| --- | --- |
+| Iron & Oil: look the machine over | Left Alt + V |
+| Iron & Oil: next engine job | Left Alt + H |
+| Iron & Oil: test key, break something | Left Alt + J |
+
+You can change them in the game's controls menu.
+
+## Also needs
+
+Nothing else.
+
+## Version history
+
 Changelog 1.10.1.0:
 - Pictures of the engine for 14 more engines, and service points that match the newest versions of the tractors and trucks
 - Oil fill and dipstick places for the Farmall Cub, Peterbilt 359, 379 and 389 and Old Blue
@@ -141,37 +174,6 @@ Changelog 1.2.0.0:
 Changelog 1.1.0.0:
 - Rotted rims on used Massey Ferguson 65 tractors, with extra weight from the liquid, flat tires and adding air by hand
 - New setting for rotted rims, new console command ioRim
-
-## In the shop
-
-| Picture | Name | Price |
-| --- | --- | --- |
-| <img src="img/workbench.jpg" width="140" alt=""> | Backwoods Workbench | 2,500 |
-| <img src="img/counter.jpg" width="140" alt=""> | Backwoods Parts Counter | 1,500 |
-| <img src="img/compressor.jpg" width="140" alt=""> | Air compressor | 700 |
-| <img src="img/hoist.jpg" width="140" alt=""> | Engine hoist | 450 |
-| <img src="img/press.jpg" width="140" alt=""> | Shop press | 600 |
-| <img src="img/welder.jpg" width="140" alt=""> | Welder | 900 |
-| <img src="img/tireMachine.jpg" width="140" alt=""> | Tire machine | 2,200 |
-| <img src="img/splitStand.jpg" width="140" alt=""> | Splitting stands | 1,200 |
-| <img src="img/crane.jpg" width="140" alt=""> | Overhead crane | 6,500 |
-| <img src="img/computer.jpg" width="140" alt=""> | Diagnostic computer | 1,800 |
-
-Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-## Keys
-
-| Action | Key |
-| --- | --- |
-| Iron & Oil: look the machine over | Left Alt + V |
-| Iron & Oil: next engine job | Left Alt + H |
-| Iron & Oil: test key, break something | Left Alt + J |
-
-You can change them in the game's controls menu.
-
-## Also needs
-
-Nothing else.
 
 ## Known issues
 

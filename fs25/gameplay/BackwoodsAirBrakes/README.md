@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Gameplay and shop systems](../README.md)
 
-### [Download WC_FS25_BackwoodsAirBrakes.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsAirBrakes.zip) (0.0 MB)
+### [Download WC_FS25_BackwoodsAirBrakes.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsAirBrakes.zip) (35 KB)
 
 Version 1.0.0.1, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -22,17 +22,6 @@ Trucks from Backwoods Programming use it when it is installed. They also run wit
 
 Keys: Left Alt + U parking brake, Left Alt + R trailer air, Left Alt + T trailer brakes (hold), Left Alt + Page Up / Page Down engine brake, Left Alt + I pushes the low-air arm back up.
 
-Changelog 1.0.0.1:
-- Fixed: trailer brakes that stayed locked after the air had run low. They now let go by themselves when the pressure is back, and every newly hooked trailer starts with its air open
-- Fixed: a trailer that was locked in an older save lets go after loading, once the truck has air
-- A locked trailer now says why, also while the truck drags it along
-
-Changelog 1.0.0.0:
-- Parking brake is now Left Alt + U and trailer air Left Alt + R. The old keys were also used by the game and by Backwoods Pony Start
-
-Changelog 0.2.0.1:
-- Finds our other mods with and without WC_ in front of their names
-
 ## Keys
 
 | Action | Key |
@@ -49,6 +38,19 @@ You can change them in the game's controls menu.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.0.0.1:
+- Fixed: trailer brakes that stayed locked after the air had run low. They now let go by themselves when the pressure is back, and every newly hooked trailer starts with its air open
+- Fixed: a trailer that was locked in an older save lets go after loading, once the truck has air
+- A locked trailer now says why, also while the truck drags it along
+
+Changelog 1.0.0.0:
+- Parking brake is now Left Alt + U and trailer air Left Alt + R. The old keys were also used by the game and by Backwoods Pony Start
+
+Changelog 0.2.0.1:
+- Finds our other mods with and without WC_ in front of their names
 
 ## Known issues
 

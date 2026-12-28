@@ -11,36 +11,6 @@ Version 1.2.0.1, by wokewok & Big Chowboy. Part of: [1950s farm](../../experienc
 McCormick Farmall hundred series (1954-58): 300, 350, 400 and 450, with the Fast-Hitch.
 Built from TractorData dimensions and camera-solved photos of real tractors. Two shop pages: 400 / 450 and 300 / 350, model and fuel are picked with the engine. Remodeled together with Backwoods Programming. Shop options: front end (dual tricycle, single wheel, adjustable wide front), rear wheel centres, fenders, seat, belt pulley, engines (gas, diesel, LP where offered), Torque Amplifier, paint and trim colours.
 
-Changelog 1.2.0.1:
-- Weight: the tractor presses on the ground with its whole listed weight. Before, the weight of the wheels was missing and the tires had less grip. Duals and other heavy wheels count too, and the shop shows the listed weight
-- Gas pumps reach the tank
-Changelog 1.2.0.0:
-- Driver stations and engines rebuilt from photos of real tractors: gauges, seat, levers, 400/450 gasoline, diesel and LP, 300/350 gasoline and the Continental diesel of the 350 with its own filters, pump and right-side stack
-- Lamps light up again, work lamp included. The fuel fill point works like on the game's own vehicles. The clutch pedal moves
-- Hand crank start for the gasoline and LP engines, 400/450 with their gearbox tab (Backwoods mods, all optional)
-- Shop option: period tractor radio on the fender, alone or with toolbox or umbrella
-- Automatic field gears and driver reach by Woke Crusader
-- Driver's feet stand on the platform and the pedals
-- Dipstick, oil filler, oil bath cup and dust bowl are separate parts at their real places. With Backwoods Iron & Oil the bowl fills with dirt. Works without it
-- Long rounded slots in the fan shroud, corrected frame rails, raised DIESEL letters on the 350
-Changelog 1.1.0.2:
-- Weight: the listed weight now includes the wheels. Before, the wheels came on top and the tractor was up to 28 % too heavy.
-Changelog 1.1.0.1:
-- The info box shows the tractor's name once: McCormick Farmall and the model.
-Changelog 1.1.0.0:
-- Driver sits further back with room to the wheel, measured on photos of a 400 at work. Hands higher on the rim
-- IH diesels start on gasoline, Left Alt+Y switches to diesel and back, no panel (Backwoods Pony Start 1.3.2)
-- Letters, numbers and stack in satin silver, they turned black in the game
-- 300 and 350: rear wheels sit on their axle again, they were 3 inches too far forward
-- 300 and 350: engine runs at 1,750 rpm like the real one. Gear speeds of all four from TractorData, prices of power steering and PTO from IH's price list of 1957
-- Checked against photos of real tractors again: PTO cover, engine block, drawbars, rolled rims, wheel centers, letters, lettering on the tires
-Changelog 1.0.3.2:
-- 300s and 400s in old savegames still load. New ones are picked with the engine on the 350 and 450 pages
-Changelog 1.0.3.1:
-- Wear textures no longer give warnings
-Changelog 1.0.3.0:
-- New models checked against photos of real tractors, new paint, IH diesels start on gasoline when the Backwoods Pony Start mod is in
-
 ## In the shop
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
@@ -127,6 +97,38 @@ Rendered from the December 23 build. Small details may have changed since.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.2.0.1:
+- Weight: the tractor presses on the ground with its whole listed weight. Before, the weight of the wheels was missing and the tires had less grip. Duals and other heavy wheels count too, and the shop shows the listed weight
+- Gas pumps reach the tank
+Changelog 1.2.0.0:
+- Driver stations and engines rebuilt from photos of real tractors: gauges, seat, levers, 400/450 gasoline, diesel and LP, 300/350 gasoline and the Continental diesel of the 350 with its own filters, pump and right-side stack
+- Lamps light up again, work lamp included. The fuel fill point works like on the game's own vehicles. The clutch pedal moves
+- Hand crank start for the gasoline and LP engines, 400/450 with their gearbox tab (Backwoods mods, all optional)
+- Shop option: period tractor radio on the fender, alone or with toolbox or umbrella
+- Automatic field gears and driver reach by Woke Crusader
+- Driver's feet stand on the platform and the pedals
+- Dipstick, oil filler, oil bath cup and dust bowl are separate parts at their real places. With Backwoods Iron & Oil the bowl fills with dirt. Works without it
+- Long rounded slots in the fan shroud, corrected frame rails, raised DIESEL letters on the 350
+Changelog 1.1.0.2:
+- Weight: the listed weight now includes the wheels. Before, the wheels came on top and the tractor was up to 28 % too heavy.
+Changelog 1.1.0.1:
+- The info box shows the tractor's name once: McCormick Farmall and the model.
+Changelog 1.1.0.0:
+- Driver sits further back with room to the wheel, measured on photos of a 400 at work. Hands higher on the rim
+- IH diesels start on gasoline, Left Alt+Y switches to diesel and back, no panel (Backwoods Pony Start 1.3.2)
+- Letters, numbers and stack in satin silver, they turned black in the game
+- 300 and 350: rear wheels sit on their axle again, they were 3 inches too far forward
+- 300 and 350: engine runs at 1,750 rpm like the real one. Gear speeds of all four from TractorData, prices of power steering and PTO from IH's price list of 1957
+- Checked against photos of real tractors again: PTO cover, engine block, drawbars, rolled rims, wheel centers, letters, lettering on the tires
+Changelog 1.0.3.2:
+- 300s and 400s in old savegames still load. New ones are picked with the engine on the 350 and 450 pages
+Changelog 1.0.3.1:
+- Wear textures no longer give warnings
+Changelog 1.0.3.0:
+- New models checked against photos of real tractors, new paint, IH diesels start on gasoline when the Backwoods Pony Start mod is in
 
 ## Known issues
 

@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Gameplay and shop systems](../README.md)
 
-### [Download WC_FS25_BackwoodsTransmissions.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsTransmissions.zip) (0.0 MB)
+### [Download WC_FS25_BackwoodsTransmissions.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsTransmissions.zip) (36 KB)
 
 Version 1.1.0.2, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -22,6 +22,24 @@ Gives gearboxes their own shop tabs on Backwoods Programming vehicles.
 - Works in multiplayer.
 
 Vehicles from Backwoods Programming use it when it is installed. Without it they keep their standard gearbox.
+
+## Keys
+
+| Action | Key |
+| --- | --- |
+| Range / auxiliary: next | ' |
+| Range / auxiliary: back | Left Shift + ' |
+| Third stick: next | Left Alt + ' |
+| Third stick: back | Left Ctrl + ' |
+| 2-speed axle: change | Left Alt + ; |
+
+You can change them in the game's controls menu.
+
+## Also needs
+
+Nothing else.
+
+## Version history
 
 Changelog 1.1.0.2:
 - The gear keys reach neutral from first gear in every auxiliary position, and lead out of reverse again
@@ -45,22 +63,6 @@ Changelog 0.4.1.1:
 
 Changelog 0.4.1.0:
 - Gears can show the names on the real shift pattern, for example 1-2, 3-4 and 5-6 on a John Deere
-
-## Keys
-
-| Action | Key |
-| --- | --- |
-| Range / auxiliary: next | ' |
-| Range / auxiliary: back | Left Shift + ' |
-| Third stick: next | Left Alt + ' |
-| Third stick: back | Left Ctrl + ' |
-| 2-speed axle: change | Left Alt + ; |
-
-You can change them in the game's controls menu.
-
-## Also needs
-
-Nothing else.
 
 ## Known issues
 

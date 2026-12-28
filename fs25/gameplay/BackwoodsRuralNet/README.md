@@ -30,6 +30,21 @@ A smartphone with its own little internet: used machines, parts stores, auctions
 Everything is made up and nothing connects to the real internet.
 
 Console (host or single player): rnTest, rnDay, rnDeliver, rnAd, rnLegend
+
+## Keys
+
+| Action | Key |
+| --- | --- |
+| RuralNet: phone | \ |
+
+You can change them in the game's controls menu.
+
+## Also needs
+
+Nothing else.
+
+## Version history
+
 Changelog 1.1.0.1:
 - Fixed: two players of one farm could pay for the same toolbox. The store now says it is on its way, and a box you no longer need is paid back
 - Fixed: a winner in the sale room who had spent the money meanwhile was shown as the owner. The bidding now starts again without them
@@ -46,18 +61,6 @@ Changelog 1.1.0.0:
 - Fixed: a dead starter was described badly in ads, and the clock ran through the text of an ad
 Changelog 1.0.0.1:
 - Finds our other mods with and without WC_ in front of their names
-
-## Keys
-
-| Action | Key |
-| --- | --- |
-| RuralNet: phone | \ |
-
-You can change them in the game's controls menu.
-
-## Also needs
-
-Nothing else.
 
 ## Known issues
 

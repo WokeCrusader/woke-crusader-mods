@@ -22,58 +22,6 @@ Features:
 - Paint: John Deere Green and Yellow, Industrial Yellow, Crusader schemes, or your own colours
 - Works on its own. If they are installed it also uses FS25_BackwoodsPonyStart, FS25_BackwoodsFuels and FS25_BackwoodsTransmissions
 
-Changelog 1.4.1.1:
-- Diesel: coolant pipe from the pony motor to the block rebuilt from photos
-- Gasoline, all-fuel and LP: lower coolant pipes rebuilt, with sleeve, rubber joint and clamps
-- Weight on the tires corrected, the game leaves the wheels out of it
-- Pony motor key has its own name, so another John Deere can no longer block it (same keys)
-- Fuel fill shapes can be found by gas pumps
-
-Changelog 1.4.1.0:
-- New option: 1950s tractor radio with whip antenna
-- The driver's feet stand on the platform and move to the brake pedals
-- The driver leans toward controls that are out of reach
-- The automatic gearbox picks gears that can pull the load
-
-Changelog 1.4.0.1:
-- Tall exhaust of the gasoline, all-fuel and LP engines raised to the height in the operator's manual
-
-Changelog 1.4.0.0:
-- Pony motor door opens and closes with Z, behind it now the carburetor, the small air cleaner, manifold and exhaust pipe
-- Oil caps of the diesel and the pony motor lift off with their real dipsticks, LOW and FULL marks on both
-- Air cleaner cup and the dust jar of the pre-cleaner are separate parts
-- Hood, nose, dash, steering shaft and wheel measured again from photos taken at several angles
-- Belt pulley side, first gear cover, oil filler, clutch lever, exhaust manifold and water pipes rebuilt
-- Both wide front axles rebuilt, wheels stand where Deere's operator's manual puts them
-- Rear end: Powr-Trol block, axle flanges, power shaft hood and drawbar frame rebuilt
-
-Changelog 1.3.0.0:
-- Gauge needles are wider and always drawn in front of their dials
-- Gear lever follows the slots of the gate instead of cutting across it, and the gears show as 1-2, 3-4 and 5-6
-- Pony motor stays clear of its closed door, a bolt that did not belong there is gone
-- Diesel, gasoline and LP engines, pony motor, flywheel, belt pulley and frame rails rebuilt part by part against photos of real 70s
-- LP: gas converter, hand wheels, filter and pipes in their real places
-- Yellow seat cushions with bare arms, speed-hour meter face and plates as on the real tractor
-- Flywheel, belt pulley and generator pulley turn exactly on their own centre
-- Front tire sizes of the Standard and Hi-Crop from a tire maker's table
-- Oil, fuel and repair points sit where the real ones are, close look at the oil gauge for the pony start mod
-
-Changelog 1.2.0.2:
-- Takes the place of the first John Deere 70, tractors in old saves keep working
-
-Changelog 1.2.0.1:
-- Raised letters on the gear gate, switches and castings are drawn completely
-
-Changelog 1.2.0.0:
-- Whole tractor rebuilt against photo sets of real 70s: hood, dash, seat, engines, fronts, rear end, wheels
-- Gauges, lever plate and switches of each engine, working oil, temperature, amp, fuel and speed gauges
-- Six speeds as three gears and a high/low lever, the gear lever follows the real gate
-- Driver position, brakes, fan and the name in the info box corrected
-
-Changelog 1.1.0.0:
-- New model, more factory and aftermarket options
-- Real openings: wire grille screens with the radiator behind, pre-cleaner with holes, vanes and dust bowl, gear lever slots
-
 ## Specs
 
 | | |
@@ -125,6 +73,60 @@ You can change them in the game's controls menu.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.4.1.1:
+- Diesel: coolant pipe from the pony motor to the block rebuilt from photos
+- Gasoline, all-fuel and LP: lower coolant pipes rebuilt, with sleeve, rubber joint and clamps
+- Weight on the tires corrected, the game leaves the wheels out of it
+- Pony motor key has its own name, so another John Deere can no longer block it (same keys)
+- Fuel fill shapes can be found by gas pumps
+
+Changelog 1.4.1.0:
+- New option: 1950s tractor radio with whip antenna
+- The driver's feet stand on the platform and move to the brake pedals
+- The driver leans toward controls that are out of reach
+- The automatic gearbox picks gears that can pull the load
+
+Changelog 1.4.0.1:
+- Tall exhaust of the gasoline, all-fuel and LP engines raised to the height in the operator's manual
+
+Changelog 1.4.0.0:
+- Pony motor door opens and closes with Z, behind it now the carburetor, the small air cleaner, manifold and exhaust pipe
+- Oil caps of the diesel and the pony motor lift off with their real dipsticks, LOW and FULL marks on both
+- Air cleaner cup and the dust jar of the pre-cleaner are separate parts
+- Hood, nose, dash, steering shaft and wheel measured again from photos taken at several angles
+- Belt pulley side, first gear cover, oil filler, clutch lever, exhaust manifold and water pipes rebuilt
+- Both wide front axles rebuilt, wheels stand where Deere's operator's manual puts them
+- Rear end: Powr-Trol block, axle flanges, power shaft hood and drawbar frame rebuilt
+
+Changelog 1.3.0.0:
+- Gauge needles are wider and always drawn in front of their dials
+- Gear lever follows the slots of the gate instead of cutting across it, and the gears show as 1-2, 3-4 and 5-6
+- Pony motor stays clear of its closed door, a bolt that did not belong there is gone
+- Diesel, gasoline and LP engines, pony motor, flywheel, belt pulley and frame rails rebuilt part by part against photos of real 70s
+- LP: gas converter, hand wheels, filter and pipes in their real places
+- Yellow seat cushions with bare arms, speed-hour meter face and plates as on the real tractor
+- Flywheel, belt pulley and generator pulley turn exactly on their own centre
+- Front tire sizes of the Standard and Hi-Crop from a tire maker's table
+- Oil, fuel and repair points sit where the real ones are, close look at the oil gauge for the pony start mod
+
+Changelog 1.2.0.2:
+- Takes the place of the first John Deere 70, tractors in old saves keep working
+
+Changelog 1.2.0.1:
+- Raised letters on the gear gate, switches and castings are drawn completely
+
+Changelog 1.2.0.0:
+- Whole tractor rebuilt against photo sets of real 70s: hood, dash, seat, engines, fronts, rear end, wheels
+- Gauges, lever plate and switches of each engine, working oil, temperature, amp, fuel and speed gauges
+- Six speeds as three gears and a high/low lever, the gear lever follows the real gate
+- Driver position, brakes, fan and the name in the info box corrected
+
+Changelog 1.1.0.0:
+- New model, more factory and aftermarket options
+- Real openings: wire grille screens with the radiator behind, pre-cleaner with holes, vanes and dust bowl, gear lever slots
 
 ## Known issues
 

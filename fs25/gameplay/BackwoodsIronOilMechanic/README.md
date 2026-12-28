@@ -20,6 +20,20 @@ The hands-on add-on for Iron & Oil. The clock no longer does the work for you, y
 
 Needs Iron & Oil 1.5.0.0 or newer. Jobs without a screen of their own still run on the clock.
 
+## Keys
+
+| Action | Key |
+| --- | --- |
+| Iron & Oil: Work on this by hand | Left Alt + B |
+
+You can change them in the game's controls menu.
+
+## Also needs
+
+Nothing else.
+
+## Version history
+
 Changelog 1.9.1.0:
 - An oil change, a service or a carburetor counts as done as soon as everything is closed up, also when you leave with Esc. Before, the machine stayed locked: no start, no other job
 - Machines that were locked that way in a savegame are free again after loading
@@ -114,18 +128,6 @@ Changelog 1.0.0.1:
 
 Changelog 1.0.0.0:
 - First version
-
-## Keys
-
-| Action | Key |
-| --- | --- |
-| Iron & Oil: Work on this by hand | Left Alt + B |
-
-You can change them in the game's controls menu.
-
-## Also needs
-
-Nothing else.
 
 ## Known issues
 

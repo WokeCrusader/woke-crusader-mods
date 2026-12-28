@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Gameplay and shop systems](../README.md)
 
-### [Download WC_FS25_BackwoodsEraPricing.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsEraPricing.zip) (0.0 MB)
+### [Download WC_FS25_BackwoodsEraPricing.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsEraPricing.zip) (20 KB)
 
 Version 1.0.2.1, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -18,16 +18,19 @@ bpEraLock &lt;on|off&gt; - hide vehicles from the shop on maps set before they w
 bpEraInfo - show the year in use and the priced vehicles
 
 Only vehicles that opt in or are in the mod's own price table are changed. Vehicles you already own keep the price you paid.
+
+## Also needs
+
+Nothing else.
+
+## Version history
+
 Changelog 1.0.2.1:
 - McCormick Farmall M 1.1.0.0 gets its price from the table
 Changelog 1.0.2.0:
 - Central price table: every Woke Crusader and Backwoods vehicle, implement and tool of the 1950s now has a period price, and its options follow
 Changelog 1.0.1.1:
 - Finds our other mods with and without WC_ in front of their names
-
-## Also needs
-
-Nothing else.
 
 ## Known issues
 

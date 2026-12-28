@@ -9,16 +9,6 @@ Version 1.2.0.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.m
 <img src="img/silverKingRowCrop.jpg" width="400" alt="Silver King">
 
 Silver King tractors by Fate-Root-Heath of Plymouth, Ohio. First in the line: the 1949 three-wheel row crop, model 349, with rubber or steel wheels, eight tread widths and highway department paint.
-Changelog 1.2.0.0: Body weight now the tractor's real weight (1,639 kg); driver's feet stand on the pedals and the driver leans to far controls; automatic gearbox no longer shifts into a gear that can't pull the tool; fuel pumps reach the tank; newest shared helper file.
-
-Changelog 1.1.0.1:
-- Works without our other mods (Fuels, Era Pricing, Transmissions, Air Brakes). Each one is used when it is installed, with or without WC_ in front of its name
-
-Changelog 1.1.0.0:
-- Steering fixed
-- Hinged exhaust rain cap that moves with the engine
-- Collar around the exhaust pipe in the hood
-- New rear tire tread, brake pedals, swinging drawbar, choke, ignition key and starter lever move
 
 ## Specs
 
@@ -48,6 +38,19 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.2.0.0: Body weight now the tractor's real weight (1,639 kg); driver's feet stand on the pedals and the driver leans to far controls; automatic gearbox no longer shifts into a gear that can't pull the tool; fuel pumps reach the tank; newest shared helper file.
+
+Changelog 1.1.0.1:
+- Works without our other mods (Fuels, Era Pricing, Transmissions, Air Brakes). Each one is used when it is installed, with or without WC_ in front of its name
+
+Changelog 1.1.0.0:
+- Steering fixed
+- Hinged exhaust rain cap that moves with the engine
+- Collar around the exhaust pipe in the hood
+- New rear tire tread, brake pedals, swinging drawbar, choke, ignition key and starter lever move
 
 ## Known issues
 

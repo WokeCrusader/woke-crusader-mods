@@ -24,14 +24,6 @@ Features:
 - Air stack with a glass dust jar
 - Works on its own. If the Backwoods fuels, transmissions or Iron & Oil mods are installed, it uses them
 
-Changelog 1.2.0.0:
-- Dash, hood nose, wheels, axles, hitch and both sides of the engine measured again from photos of real tractors
-- Engine oil check option, removable oil caps and air cleaner cup, glass dust jar
-- Real weights and widths from the maker's lists
-- New worn-paint and dirt textures
-- The hand clutch lever moves with the clutch; the driver leans to far levers; the automatic gearbox keeps a gear that can pull the tool
-- Takes the place of version 1.0.0.0, saved tractors keep their choices
-
 ## In the shop
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
@@ -87,6 +79,16 @@ Rendered from the December 23 build. Small details may have changed since.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.2.0.0:
+- Dash, hood nose, wheels, axles, hitch and both sides of the engine measured again from photos of real tractors
+- Engine oil check option, removable oil caps and air cleaner cup, glass dust jar
+- Real weights and widths from the maker's lists
+- New worn-paint and dirt textures
+- The hand clutch lever moves with the clutch; the driver leans to far levers; the automatic gearbox keeps a gear that can pull the tool
+- Takes the place of version 1.0.0.0, saved tractors keep their choices
 
 ## Known issues
 

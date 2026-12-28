@@ -9,6 +9,50 @@ Version 1.0.9.2, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.m
 <img src="img/catSixty.jpg" width="400" alt="Caterpillar Sixty">
 
 Caterpillar Sixty crawler, 1919 to 1932: the San Leandro gasoline-kerosene Sixty, the Best Sixty and Logging Cruiser, the Diesel Sixty and the diesel conversions. The Diesel Sixty is its own shop entry, every factory and aftermarket option is in the shop, plus parts marked CUSTOM that never came from the factory. LeTourneau dozer and LaPlant-Choate snowplow level and push, the Hyster winch pulls logs. Starts with the Backwoods hand crank.
+
+## In the shop
+
+| Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| <img src="img/catSixty.jpg" width="140" alt=""> | Caterpillar Sixty | 114,240 | 60 to 70 hp | 6 km/h (4 mph) | 6,000 l | 9,000 kg (19,842 lb) | 4.7 x 2.4 m |
+| <img src="img/catSixtyDiesel.jpg" width="140" alt=""> | Caterpillar Diesel Sixty | 114,240 | 60 to 70 hp | 6 km/h (4 mph) | 6,000 l | 9,000 kg (19,842 lb) | 4.7 x 2.4 m |
+
+Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+## Options in the shop
+
+**Caterpillar Sixty**
+
+- **Tracks:** 20 in shoes, grousers trailing; 20 in shoes, grousers leading; 16 in shoes
+- **Hitch:** Drawbar; Drawbar and 3-point hitch
+- **Winch:** No winch; Hyster winch
+- **Engine:** Sixty, gasoline-kerosene, 3 speeds; Best Sixty, gasoline-kerosene, early 2 speeds; Diesel Sixty (D9900), 1931 to 1932; Cat diesel conversion kit (D7700); Atlas Imperial diesel conversion (Kaiser, 1928)
+- **Transmission:** Three speeds (1.86, 2.51, 3.62 mph); Early Best Sixty, two speeds
+- **Color: frame, tanks, radiator, fenders, dozer:** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
+- **Color: rollers, levers, lettering:** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
+- **Color: engine:** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
+- **Color: castings (case, final drives, sprockets, idlers, rollers):** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
+- **Color: canopy:** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
+- **Finish:** Fresh paint; Worn, working machine
+- **Badge and style:** Caterpillar Sixty; Best Sixty; Best Sixty Logging Cruiser
+- **Fuel tank:** Left side tank; Right side tank; Rear tank
+- **Seat:** Seat right; Seat left
+- **Front idler:** 7-spoke idler; 5-spoke idler (Best)
+- **Operator station:** Open; Canopy; Canopy with rear brace; Wood cab
+- **Starting:** Starting bar in the flywheel; CUSTOM front crank
+- **Front equipment:** None; Curved bumper; LeTourneau angledozer; LaPlant-Choate snowplow
+- **Radiator guard:** None; Mesh guard; Plate guard; Plate guard with side wings
+- **Rear equipment:** Drawbar only; Belt pulley; Hyster winch; CUSTOM 3-point hitch, Category II
+- **Hood sides:** No; Yes
+- **Electric lights:** No; Yes
+- **Spark arrester:** No; Yes
+
+## Also needs
+
+Nothing else.
+
+## Version history
+
 Changelog 1.0.9.2:
 - Weight: the body now carries the full 9,000 kg (Diesel Sixty 11,060 kg), so the tracks press on the ground with the real weight
 - Best Sixty and Logging Cruiser: BEST 60 on the radiator sides again, no Caterpillar plates on the track frames
@@ -96,47 +140,6 @@ Changelog 1.0.1.0:
 - Driver hands and feet on the levers and platform
 - Dozer blade and snowplow lift with the front loader keys
 - Lamp faces glow while the lights are on
-
-## In the shop
-
-| Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| <img src="img/catSixty.jpg" width="140" alt=""> | Caterpillar Sixty | 114,240 | 60 to 70 hp | 6 km/h (4 mph) | 6,000 l | 9,000 kg (19,842 lb) | 4.7 x 2.4 m |
-| <img src="img/catSixtyDiesel.jpg" width="140" alt=""> | Caterpillar Diesel Sixty | 114,240 | 60 to 70 hp | 6 km/h (4 mph) | 6,000 l | 9,000 kg (19,842 lb) | 4.7 x 2.4 m |
-
-Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-## Options in the shop
-
-**Caterpillar Sixty**
-
-- **Tracks:** 20 in shoes, grousers trailing; 20 in shoes, grousers leading; 16 in shoes
-- **Hitch:** Drawbar; Drawbar and 3-point hitch
-- **Winch:** No winch; Hyster winch
-- **Engine:** Sixty, gasoline-kerosene, 3 speeds; Best Sixty, gasoline-kerosene, early 2 speeds; Diesel Sixty (D9900), 1931 to 1932; Cat diesel conversion kit (D7700); Atlas Imperial diesel conversion (Kaiser, 1928)
-- **Transmission:** Three speeds (1.86, 2.51, 3.62 mph); Early Best Sixty, two speeds
-- **Color: frame, tanks, radiator, fenders, dozer:** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
-- **Color: rollers, levers, lettering:** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
-- **Color: engine:** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
-- **Color: castings (case, final drives, sprockets, idlers, rollers):** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
-- **Color: canopy:** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
-- **Finish:** Fresh paint; Worn, working machine
-- **Badge and style:** Caterpillar Sixty; Best Sixty; Best Sixty Logging Cruiser
-- **Fuel tank:** Left side tank; Right side tank; Rear tank
-- **Seat:** Seat right; Seat left
-- **Front idler:** 7-spoke idler; 5-spoke idler (Best)
-- **Operator station:** Open; Canopy; Canopy with rear brace; Wood cab
-- **Starting:** Starting bar in the flywheel; CUSTOM front crank
-- **Front equipment:** None; Curved bumper; LeTourneau angledozer; LaPlant-Choate snowplow
-- **Radiator guard:** None; Mesh guard; Plate guard; Plate guard with side wings
-- **Rear equipment:** Drawbar only; Belt pulley; Hyster winch; CUSTOM 3-point hitch, Category II
-- **Hood sides:** No; Yes
-- **Electric lights:** No; Yes
-- **Spark arrester:** No; Yes
-
-## Also needs
-
-Nothing else.
 
 ## Known issues
 

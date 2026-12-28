@@ -9,58 +9,6 @@ Version 1.0.7.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.m
 <img src="img/waterlooBoyN.jpg" width="400" alt="Waterloo Boy">
 
 Waterloo Boy kerosene tractors, 1917 to 1924: the Model N with automotive steering, and the Model R and early N with chain steering. Factory and aftermarket options, plus parts marked CUSTOM that never came from the factory.
-Changelog 1.0.1.0:
-- Steering works from the keyboard
-- Umbrella pole moved clear of the seat
-- CUSTOM kerosene lantern headlight, and a hanging lantern with either canopy
-- Starts with the Backwoods hand crank
-
-Changelog 1.0.2.0:
-- Steering: slower and heavier, the worm shaft no longer swings out sideways
-- Lanterns rebuilt after a Dietz Buckeye dash lamp and a Dietz No. 2 D-Lite
-- Switches to kerosene by itself once warm (or by hand with K, shown in the key help); the HUD shows the kerosene tank
-
-Changelog 1.0.3.0:
-- Three-way fuel cock works: R turns the gasoline on, R cranks, R shuts the fuel off and the engine runs on for 4 seconds
-- Needs Backwoods Hand Crank 1.1.0.0
-
-Changelog 1.0.4.0:
-- Fan belt rebuilt as a flat 2 inch belt with clear runs, and the belt tightener is bolted to the crankcase
-- Belt, pulleys and fan move with the engine speed
-- Rounder engine castings, less flaking on the fan
-
-Changelog 1.0.4.1:
-- Works without our other mods (Fuels, Era Pricing, Hand Crank). Each one is used when it is installed; without it the game's own system takes over
-
-Changelog 1.0.5.0:
-- Fan belt is plain dark leather, without the colored crosses
-- Edge wear is soft and dark instead of white chips
-- Aged copper, brass and steel
-- Clear oiler glasses with oil in them
-- Water pipes run to flanges on the radiator and the cylinders
-
-Changelog 1.0.5.1:
-- Finds our other mods with and without WC_ in front of their names
-
-Changelog 1.0.6.0:
-- Driver's area rebuilt from photos: shift quadrant, steering stand, coil spring, seat with a full ring of slots, longer floor
-- Crisper castings, crankcase with bearing housing and flange, radiator with cross fins and maker's tag
-- Raised WATERLOO BOY and KEROSENE letters
-- Front bolster reaches the axle pin and has its pull loop
-- CUSTOM Cummins: open stack, cleaner turbo
-- Weights follow the real tractors: Model N 2,804 kg, Model R 2,812 kg on steel wheels
-
-Changelog 1.0.6.1:
-- Crankcase sump with its try cock and drain cock
-- Filler caps and plugs are parts of their own: crankcase, gear case, radiator, fender gear oilers
-- Bennett and Donaldson air cleaners with air inlets and a glass dust jar
-- CUSTOM Cummins: dipstick in its own tube and an oil filler
-
-Changelog 1.0.7.0:
-- Steering shaft runs clear of the manifold, carburetor and air stack, with new knuckles and bearing brackets, for both steering types
-- The full real weight now presses on the ground: Model N 2,804 kg, Model R 2,812 kg
-- Kerosene line moved clear of the steering shaft
-- Newest shared script for our other mods
 
 ## In the shop
 
@@ -127,6 +75,61 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.0.1.0:
+- Steering works from the keyboard
+- Umbrella pole moved clear of the seat
+- CUSTOM kerosene lantern headlight, and a hanging lantern with either canopy
+- Starts with the Backwoods hand crank
+
+Changelog 1.0.2.0:
+- Steering: slower and heavier, the worm shaft no longer swings out sideways
+- Lanterns rebuilt after a Dietz Buckeye dash lamp and a Dietz No. 2 D-Lite
+- Switches to kerosene by itself once warm (or by hand with K, shown in the key help); the HUD shows the kerosene tank
+
+Changelog 1.0.3.0:
+- Three-way fuel cock works: R turns the gasoline on, R cranks, R shuts the fuel off and the engine runs on for 4 seconds
+- Needs Backwoods Hand Crank 1.1.0.0
+
+Changelog 1.0.4.0:
+- Fan belt rebuilt as a flat 2 inch belt with clear runs, and the belt tightener is bolted to the crankcase
+- Belt, pulleys and fan move with the engine speed
+- Rounder engine castings, less flaking on the fan
+
+Changelog 1.0.4.1:
+- Works without our other mods (Fuels, Era Pricing, Hand Crank). Each one is used when it is installed; without it the game's own system takes over
+
+Changelog 1.0.5.0:
+- Fan belt is plain dark leather, without the colored crosses
+- Edge wear is soft and dark instead of white chips
+- Aged copper, brass and steel
+- Clear oiler glasses with oil in them
+- Water pipes run to flanges on the radiator and the cylinders
+
+Changelog 1.0.5.1:
+- Finds our other mods with and without WC_ in front of their names
+
+Changelog 1.0.6.0:
+- Driver's area rebuilt from photos: shift quadrant, steering stand, coil spring, seat with a full ring of slots, longer floor
+- Crisper castings, crankcase with bearing housing and flange, radiator with cross fins and maker's tag
+- Raised WATERLOO BOY and KEROSENE letters
+- Front bolster reaches the axle pin and has its pull loop
+- CUSTOM Cummins: open stack, cleaner turbo
+- Weights follow the real tractors: Model N 2,804 kg, Model R 2,812 kg on steel wheels
+
+Changelog 1.0.6.1:
+- Crankcase sump with its try cock and drain cock
+- Filler caps and plugs are parts of their own: crankcase, gear case, radiator, fender gear oilers
+- Bennett and Donaldson air cleaners with air inlets and a glass dust jar
+- CUSTOM Cummins: dipstick in its own tube and an oil filler
+
+Changelog 1.0.7.0:
+- Steering shaft runs clear of the manifold, carburetor and air stack, with new knuckles and bearing brackets, for both steering types
+- The full real weight now presses on the ground: Model N 2,804 kg, Model R 2,812 kg
+- Kerosene line moved clear of the steering shaft
+- Newest shared script for our other mods
 
 ## Known issues
 

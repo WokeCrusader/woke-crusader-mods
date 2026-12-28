@@ -18,13 +18,6 @@ Three period repair shops and three scrap yards, from the post-war Quonset hut t
 - Store options: lean-to, false front, wall colours, pole lights at the yards.
 
 Private release.
-Changelog 1.0.1.0:
-- Concrete door aprons at the '50s and '60s-70s shops
-- Glass gets a flat normal map (shader set that consoles also have)
-Changelog 1.0.0.2:
-- Release text in the mod list, parts discount described as it works (repair and repaint)
-Changelog 1.0.0.1:
-- Finds our other mods with and without WC_ in front of their names
 
 ## In the shop
 
@@ -56,6 +49,16 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.0.1.0:
+- Concrete door aprons at the '50s and '60s-70s shops
+- Glass gets a flat normal map (shader set that consoles also have)
+Changelog 1.0.0.2:
+- Release text in the mod list, parts discount described as it works (repair and repaint)
+Changelog 1.0.0.1:
+- Finds our other mods with and without WC_ in front of their names
 
 ## Known issues
 

@@ -10,55 +10,6 @@ Version 1.0.1.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.m
 
 Hudson 3/4-ton Cab Pickup, 1946 to 1947, the 1940 pickups and panel deliveries, the 1941 and 1942 Big Boy and half-ton, the 1941 All-Purpose Delivery, the 1940 to 1942 Utility Coupes, the 1948 step-down pickup prototype, a step-down pickup with the 1951, 1952 or 1953 Hornet front that Hudson never built, and a custom 3/4 and one ton built on a fabricated chassis with a 12-valve Cummins. The engine swaps, the custom chassis and the later gearboxes are not factory equipment.
 
-Changelog 1.0.1.0:
-- Every cab has padded sun visors
-- Push bumper and grille guard clear the front apron, side-mount spares clear the front tires at full lock
-- A second player can ride along (not in the All-Purpose Delivery, which has one stool)
-- X opens the tailgate, trunk lid or rear door, Z the hood
-- Step-down pickups: working wipers, radio with cowl antenna on its own tab
-- Two new paint colors, Crusader white and Crusader red
-- Weights: the body carries the whole weight of the truck now, wheels included. Some gross weights of 1940 and 1941 come from the Hudson handbook
-- Fuel pumps can reach the tank, and the keys for hood and tailgate no longer clash with our other trucks
-
-Changelog 1.0.0.8:
-- Finds our other mods with and without WC_ in front of their names
-
-Changelog 1.0.0.7:
-- Step-down pickups, Hudson engine: starter, battery, oil filter, oil filler and dipstick are on the left, the fuel pump on the right, radiator cap in the middle
-- Step-down pickups, Cummins: starter, oil filter and oil cooler are on the right, and the radiator is there
-- The info box shows the name of the truck
-
-Changelog 1.0.0.6:
-- Eleven trucks reshaped after photos of real ones: cab, hood, front and rear fenders and all four grilles
-- Headlamps sit in the fenders, with a reflector behind clear glass
-- New mirror, brighter chrome
-
-Changelog 1.0.0.5:
-- The trucks need no other mod. Fuels, Era Pricing and Transmissions are used when they are installed
-
-Changelog 1.0.0.4:
-- Custom truck: the 4x4 chassis now drives the front wheels too
-- Running boards and bed sides have proper collision, so cargo stays in the bed
-- Utility Coupes weigh what the real ones did
-- Wheels tab names the right tire size, 6.00-16, on the half-tons, the small 1940 panel, the 1941 delivery and the coupes
-
-Changelog 1.0.0.3:
-- Both step-down pickups: the insides of the roof, doors and body panels are drawn, inside-out trim faces outward, shading on doors and hood sits where it belongs, whitewalls show.
-- Step-down pickups: new door panels, window mouldings, vent window dividers, pillar and roof rail trim, and a smooth corner between hood, fender and windshield.
-
-Changelog 1.0.0.2:
-- Chrome shows clean reflections on hub caps, trim rings, grilles, bumpers and hood trim
-- 1941 front: new domed nose emblem, and a center strip that runs down to it
-- Driver and seat sit lower, so the hat stays under the roof
-- Dark marks on fenders and hoods are gone, wheel wells are black inside
-- Engine names no longer repeat the brand
-
-Changelog 1.0.0.1:
-- Paint and seat trim choices now reach every painted part
-
-Changelog 1.0.0.0:
-- First version
-
 ## In the shop
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
@@ -365,6 +316,57 @@ You can change them in the game's controls menu.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.0.1.0:
+- Every cab has padded sun visors
+- Push bumper and grille guard clear the front apron, side-mount spares clear the front tires at full lock
+- A second player can ride along (not in the All-Purpose Delivery, which has one stool)
+- X opens the tailgate, trunk lid or rear door, Z the hood
+- Step-down pickups: working wipers, radio with cowl antenna on its own tab
+- Two new paint colors, Crusader white and Crusader red
+- Weights: the body carries the whole weight of the truck now, wheels included. Some gross weights of 1940 and 1941 come from the Hudson handbook
+- Fuel pumps can reach the tank, and the keys for hood and tailgate no longer clash with our other trucks
+
+Changelog 1.0.0.8:
+- Finds our other mods with and without WC_ in front of their names
+
+Changelog 1.0.0.7:
+- Step-down pickups, Hudson engine: starter, battery, oil filter, oil filler and dipstick are on the left, the fuel pump on the right, radiator cap in the middle
+- Step-down pickups, Cummins: starter, oil filter and oil cooler are on the right, and the radiator is there
+- The info box shows the name of the truck
+
+Changelog 1.0.0.6:
+- Eleven trucks reshaped after photos of real ones: cab, hood, front and rear fenders and all four grilles
+- Headlamps sit in the fenders, with a reflector behind clear glass
+- New mirror, brighter chrome
+
+Changelog 1.0.0.5:
+- The trucks need no other mod. Fuels, Era Pricing and Transmissions are used when they are installed
+
+Changelog 1.0.0.4:
+- Custom truck: the 4x4 chassis now drives the front wheels too
+- Running boards and bed sides have proper collision, so cargo stays in the bed
+- Utility Coupes weigh what the real ones did
+- Wheels tab names the right tire size, 6.00-16, on the half-tons, the small 1940 panel, the 1941 delivery and the coupes
+
+Changelog 1.0.0.3:
+- Both step-down pickups: the insides of the roof, doors and body panels are drawn, inside-out trim faces outward, shading on doors and hood sits where it belongs, whitewalls show.
+- Step-down pickups: new door panels, window mouldings, vent window dividers, pillar and roof rail trim, and a smooth corner between hood, fender and windshield.
+
+Changelog 1.0.0.2:
+- Chrome shows clean reflections on hub caps, trim rings, grilles, bumpers and hood trim
+- 1941 front: new domed nose emblem, and a center strip that runs down to it
+- Driver and seat sit lower, so the hat stays under the roof
+- Dark marks on fenders and hoods are gone, wheel wells are black inside
+- Engine names no longer repeat the brand
+
+Changelog 1.0.0.1:
+- Paint and seat trim choices now reach every painted part
+
+Changelog 1.0.0.0:
+- First version
 
 ## Known issues
 

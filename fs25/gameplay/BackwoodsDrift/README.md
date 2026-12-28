@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Gameplay and shop systems](../README.md)
 
-### [Download WC_FS25_BackwoodsDrift.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsDrift.zip) (0.2 MB)
+### [Download WC_FS25_BackwoodsDrift.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsDrift.zip) (158 KB)
 
 Version 1.1.0.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -17,13 +17,6 @@ Drift mode for everything with an engine and front wheels that steer, from a car
 - Score with combos, best score per machine, tandem bonus in multiplayer.
 - Works on its own. All keys can be changed in the controls menu.
 
-Changelog 1.1.0.0
-- New: settings page, display, smoke and dust, black marks, tire squeal, burnouts, score, tire wear, camera
-- Drift mode is saved with the machine
-- Hired workers and parked machines keep their full grip
-- Reverse gear no longer counts as a drift
-- Fixed machines with front wheels that don't steer, and machines that bend in the middle
-
 ## Keys
 
 | Action | Key |
@@ -37,6 +30,15 @@ You can change them in the game's controls menu.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.1.0.0
+- New: settings page, display, smoke and dust, black marks, tire squeal, burnouts, score, tire wear, camera
+- Drift mode is saved with the machine
+- Hired workers and parked machines keep their full grip
+- Reverse gear no longer counts as a drift
+- Fixed machines with front wheels that don't steer, and machines that bend in the middle
 
 ## Known issues
 

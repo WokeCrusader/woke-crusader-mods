@@ -38,7 +38,7 @@ Each list has one command that downloads everything in it, and a plain list of a
 | <a href="farm-buildings/README.md"><img src="farm-buildings/FarmhouseSunFoursquare/img/farmhouseSunFoursquare.jpg" width="140" alt=""></a> | [**Farm buildings**](farm-buildings/README.md) | 32 |
 | <a href="mills-and-markets/README.md"><img src="mills-and-markets/AuctionBarn/img/auctionBarn50x100.jpg" width="140" alt=""></a> | [**Mills, markets and production**](mills-and-markets/README.md) | 7 |
 | <a href="supplies/README.md"><img src="supplies/FarmSupplies/img/seedCornPioneer.jpg" width="140" alt=""></a> | [**Seed, feed and supplies**](supplies/README.md) | 1 |
-| <a href="maps-and-towns/README.md"><img src="maps-and-towns/Bolivar1955/img/icon.jpg" width="140" alt=""></a> | [**Maps, towns and people**](maps-and-towns/README.md) | 12 |
+| <a href="maps-and-towns/README.md"><img src="maps-and-towns/Bolivar1955/img/preview.jpg" width="140" alt=""></a> | [**Maps, towns and people**](maps-and-towns/README.md) | 12 |
 | <a href="planes-and-military/README.md"><img src="planes-and-military/Armory/img/fs50Armory.jpg" width="140" alt=""></a> | [**Planes, tanks and armory**](planes-and-military/README.md) | 5 |
 | <a href="gameplay/README.md"><img src="gameplay/BackwoodsIronOilMechanic/img/icon.jpg" width="140" alt=""></a> | [**Gameplay and shop systems**](gameplay/README.md) | 11 |
 

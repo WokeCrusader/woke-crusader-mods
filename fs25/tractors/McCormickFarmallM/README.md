@@ -11,11 +11,6 @@ Version 1.1.1.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.m
 McCormick Farmall M, built 1939 to 1954: M, MD, Super M, Super MD, Super M-TA and Super MD-TA in one shop page, on gasoline, distillate, kerosene, LP-gas and diesel. Narrow, single and wide front ends, high-clearance, duals, steel wheels, Fast Hitch, power steering and more. The Torque Amplifier shifts under load.
 
 Backwoods Programming.
-Changelog 1.1.1.0:
-- Weight: the full weight of the tractor now presses on the ground, about 18 percent more than before. Heavier wheels, duals and the high-clearance count too.
-- Driver's station: steering wheel lower and further forward, with the post, lamps, switch panel, gear lever and seat, measured again on four real tractors.
-- Fuel: a gas pump finds the tank.
-- Links to our other mods updated.
 
 ## Specs
 
@@ -57,6 +52,14 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.1.1.0:
+- Weight: the full weight of the tractor now presses on the ground, about 18 percent more than before. Heavier wheels, duals and the high-clearance count too.
+- Driver's station: steering wheel lower and further forward, with the post, lamps, switch panel, gear lever and seat, measured again on four real tractors.
+- Fuel: a gas pump finds the tank.
+- Links to our other mods updated.
 
 ## Known issues
 

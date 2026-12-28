@@ -27,38 +27,6 @@ Remodeled together with Backwoods Programming. New bodies from Chevrolet photos 
 
 Gooseneck beds: Backwoods Ranch Flat, Oak Deck, Skirted, Hauler and Tradesman on the Body tab (half-tons: Ranch Flat and Oak Deck), with a ball under a lid that opens when a gooseneck trailer is hooked up, racks, tool boxes, sides, lamps, rear hitches and their own color.
 
-Changelog 1.3.0.1:
-- The hood, tailgate and door keys have their own names in this mod, so they work beside our other trucks. If you changed these keys, set them again
-- Script for our helper mods updated
-
-Changelog 1.3.0.0:
-- Welders for the bed: 11 small plug-in machines with a generator, 3 small engine welders and the big truck welders, each at seven places on the bed
-- Z opens the hood and X the tailgate, in the truck and on foot beside it (it was Left Alt + 3 and 4)
-- Dash, gauges, floor, pedals and firewall rebuilt from measurements of real cabs
-- The windshield wipers work
-- Wheel and grille colors carry the names of the real paint, with the factory wheel colors added
-- Engine bays rebuilt from photos of real trucks
-- New sun visors, padded boards on rods inside and shaped steel outside
-- The Cameo weighs what the real one did
-- Info box shows the truck's name
-
-Changelog 1.2.0.0:
-- Bodies, bumpers, cabs, engine bays and undersides matched to photos of real trucks
-- Gauge needles are visible and read right
-- Tail, turn, backup, fog, spot and parking lamps light up
-- Bed floor no longer cut by the frame
-
-Changelog 1.1.2.0:
-- Trucks from saves with the first version keep their engine, and their gearbox with WC_FS25_BackwoodsTransmissions
-
-Changelog 1.1.1.1:
-- Carburetor, manifolds, oil filter and dipstick sit where Chevrolet put them
-- Gooseneck beds, and a fix so that the trucks with all beds load
-
-Changelog 1.0.1.0:
-- New bodies, chassis, engines and paint, Cummins swap, factory accessories
-- New models: Cameo Carrier and 3200 long box
-
 ## In the shop
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
@@ -330,6 +298,40 @@ You can change them in the game's controls menu.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.3.0.1:
+- The hood, tailgate and door keys have their own names in this mod, so they work beside our other trucks. If you changed these keys, set them again
+- Script for our helper mods updated
+
+Changelog 1.3.0.0:
+- Welders for the bed: 11 small plug-in machines with a generator, 3 small engine welders and the big truck welders, each at seven places on the bed
+- Z opens the hood and X the tailgate, in the truck and on foot beside it (it was Left Alt + 3 and 4)
+- Dash, gauges, floor, pedals and firewall rebuilt from measurements of real cabs
+- The windshield wipers work
+- Wheel and grille colors carry the names of the real paint, with the factory wheel colors added
+- Engine bays rebuilt from photos of real trucks
+- New sun visors, padded boards on rods inside and shaped steel outside
+- The Cameo weighs what the real one did
+- Info box shows the truck's name
+
+Changelog 1.2.0.0:
+- Bodies, bumpers, cabs, engine bays and undersides matched to photos of real trucks
+- Gauge needles are visible and read right
+- Tail, turn, backup, fog, spot and parking lamps light up
+- Bed floor no longer cut by the frame
+
+Changelog 1.1.2.0:
+- Trucks from saves with the first version keep their engine, and their gearbox with WC_FS25_BackwoodsTransmissions
+
+Changelog 1.1.1.1:
+- Carburetor, manifolds, oil filter and dipstick sit where Chevrolet put them
+- Gooseneck beds, and a fix so that the trucks with all beds load
+
+Changelog 1.0.1.0:
+- New bodies, chassis, engines and paint, Cummins swap, factory accessories
+- New models: Cameo Carrier and 3200 long box
 
 ## Known issues
 

@@ -9,17 +9,6 @@ Version 1.0.2.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.m
 <img src="img/masseyFerguson65HighArch.jpg" width="400" alt="Massey Ferguson 65">
 
 Massey Ferguson 65 tractors built in Detroit from 1958 to 1964: High-Arch, Standard and Utility, and Orchard, with gasoline, LP-gas and Perkins diesel engines, three transmissions and the factory options. The Massey Ferguson 38 and 99 loaders come with it.
-Changelog 1.0.2.0:
-- Weight as in the factory manual with every tire and front end, fuel no longer counted twice
-- Dash, driver's place, gearbox, hydraulic lift, gas engine, front axle, fenders and rear wheels rebuilt from photos and the factory manual
-- New: fender radio, two more paint colors, dipsticks and a pre-cleaner glass for the Iron and Oil mod
-- Automatic shifting that keeps a pulling gear in field work, and a driver who reaches every lever (scripts by wokewok)
-
-Changelog 1.0.1.0:
-- Works without our other mods (Fuels, Transmissions, Era Pricing). Each one is used when it is installed; without it the game's own system takes over
-
-Changelog 1.0.0.0:
-- First version
 
 ## In the shop
 
@@ -120,6 +109,20 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.0.2.0:
+- Weight as in the factory manual with every tire and front end, fuel no longer counted twice
+- Dash, driver's place, gearbox, hydraulic lift, gas engine, front axle, fenders and rear wheels rebuilt from photos and the factory manual
+- New: fender radio, two more paint colors, dipsticks and a pre-cleaner glass for the Iron and Oil mod
+- Automatic shifting that keeps a pulling gear in field work, and a driver who reaches every lever (scripts by wokewok)
+
+Changelog 1.0.1.0:
+- Works without our other mods (Fuels, Transmissions, Era Pricing). Each one is used when it is installed; without it the game's own system takes over
+
+Changelog 1.0.0.0:
+- First version
 
 ## Known issues
 

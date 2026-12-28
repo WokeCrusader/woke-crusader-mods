@@ -14,54 +14,6 @@ Kenworth conventional trucks: W900A, W900B / W900L, W900S and T800, with every f
 - Z opens the hood, X the tailgate of the dump and grain bodies, Y the grain tarp.
 - Needs no other mod. Uses Backwoods Era Pricing, Transmissions and Air Brakes when they are installed.
 
-
-Changelog 1.2.0.1:
-- Cab visors rebuilt from photos: curved shells with a rolled front lip and closed ends, marker lights in the 13 and 14 inch drop visors, padded sun visors inside
-- The hood and tailgate keys have names of their own, so another mod can't switch them off
-- Gas pumps reach the fuel tank
-
-Changelog 1.2.0.0:
-- All sixteen engines rebuilt from photos and manuals; dipsticks and fillers of the Cummins 855, N14 and Cat 3406E sit where photos of real trucks show them
-- New molded dash (2006 on) as an option; the flat dash rebuilt from photos; radio with cassette in the overhead shelf, CB radio or no radio as options
-- A second player can ride in the passenger seat
-- X opens the tailgate of the dump and grain bodies, Z the hood
-- Power steering reservoir, washer bottle and the T800's coolant tank under the hood
-- New cab steps, clearance lamps, tail lamps and brackets; wheelbases named in inches
-- Crusader white and Crusader red added to the paint list
-- Fewer triangles than before although the detail went up
-
-Changelog 1.1.0.0:
-- Compared with photos of real trucks and corrected: air intake elbows, air cleaners, grilles, headlights, turn signals, steps
-- Bumpers have real openings, aftermarket stacks have perforated heat shields, the W900L has its winged name plate
-- T800 and W900S: painted hood edge around a bolted grille plate, larger grille opening, larger headlights further out
-- W900A dash after Kenworth's own brochure photo: valves, star knobs, heater, cab fan
-- Concrete mixer: smoother drum with bolted hatches, set right behind the cab
-- Gauge needles are bold and white, and no longer swing backwards halfway up the dial
-- W900A: mirror glass sits in its housing; no paint showing inside beside the front pillars
-- The 22 inch and 24.5 inch optional fuel tanks sit against the frame
-- The info box shows the truck's name instead of the engine's
-
-Changelog 1.0.5.0:
-- Dipsticks and oil fillers sit where the real engines have them
-- Hood and frame length no longer multiply the hidden wheel list (at most 128 entries per tab)
-
-Changelog 1.0.4.0:
-- The mixer drum turns about its own axis
-
-Changelog 1.0.3.0:
-- Shop tabs share the game's limited number of tab types with the other Backwoods mods
-
-Changelog 1.0.2.0:
-- Every engine option has its own 3D engine with exhaust and intake pipes
-- Four new stripe layouts, each model with its own shop color
-- New steel fan, placed behind the radiator
-
-Changelog 1.0.1.0:
-- Lighter distance models from 12 m on
-
-Changelog 1.0.0.0:
-- First version
-
 ## In the shop
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
@@ -245,6 +197,55 @@ You can change them in the game's controls menu.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.2.0.1:
+- Cab visors rebuilt from photos: curved shells with a rolled front lip and closed ends, marker lights in the 13 and 14 inch drop visors, padded sun visors inside
+- The hood and tailgate keys have names of their own, so another mod can't switch them off
+- Gas pumps reach the fuel tank
+
+Changelog 1.2.0.0:
+- All sixteen engines rebuilt from photos and manuals; dipsticks and fillers of the Cummins 855, N14 and Cat 3406E sit where photos of real trucks show them
+- New molded dash (2006 on) as an option; the flat dash rebuilt from photos; radio with cassette in the overhead shelf, CB radio or no radio as options
+- A second player can ride in the passenger seat
+- X opens the tailgate of the dump and grain bodies, Z the hood
+- Power steering reservoir, washer bottle and the T800's coolant tank under the hood
+- New cab steps, clearance lamps, tail lamps and brackets; wheelbases named in inches
+- Crusader white and Crusader red added to the paint list
+- Fewer triangles than before although the detail went up
+
+Changelog 1.1.0.0:
+- Compared with photos of real trucks and corrected: air intake elbows, air cleaners, grilles, headlights, turn signals, steps
+- Bumpers have real openings, aftermarket stacks have perforated heat shields, the W900L has its winged name plate
+- T800 and W900S: painted hood edge around a bolted grille plate, larger grille opening, larger headlights further out
+- W900A dash after Kenworth's own brochure photo: valves, star knobs, heater, cab fan
+- Concrete mixer: smoother drum with bolted hatches, set right behind the cab
+- Gauge needles are bold and white, and no longer swing backwards halfway up the dial
+- W900A: mirror glass sits in its housing; no paint showing inside beside the front pillars
+- The 22 inch and 24.5 inch optional fuel tanks sit against the frame
+- The info box shows the truck's name instead of the engine's
+
+Changelog 1.0.5.0:
+- Dipsticks and oil fillers sit where the real engines have them
+- Hood and frame length no longer multiply the hidden wheel list (at most 128 entries per tab)
+
+Changelog 1.0.4.0:
+- The mixer drum turns about its own axis
+
+Changelog 1.0.3.0:
+- Shop tabs share the game's limited number of tab types with the other Backwoods mods
+
+Changelog 1.0.2.0:
+- Every engine option has its own 3D engine with exhaust and intake pipes
+- Four new stripe layouts, each model with its own shop color
+- New steel fan, placed behind the radiator
+
+Changelog 1.0.1.0:
+- Lighter distance models from 12 m on
+
+Changelog 1.0.0.0:
+- First version
 
 ## Known issues
 

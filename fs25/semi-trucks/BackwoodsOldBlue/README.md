@@ -18,59 +18,6 @@ Old Blue: a heavy oilfield Peterbilt 359 with a Caterpillar 3408 V8, a driven fr
 
 - Exterior and interior each come worn or restored.
 
-Changelog 1.4.0.0:
-- New: the Caterpillar 3408 is modelled part by part: turbos, filters, pumps, pipes and fan
-- New: cab, dash, seats, doors and sleeper rebuilt from photos of real trucks
-- New: CB radio (its own shop tab), passenger seat for a second player, Crusader white and red
-- New: dipstick, oil, coolant and power steering fillers sit where the real ones are
-- New: Z opens the hood from the cab and on foot, with the ram hooked up it stays shut
-- Changed: the reefer's cooling unit pulls down and burns fuel by the maker's figures
-- Changed: truck and reefer press on the ground with their full weight, wheels included
-- Fixed: the cab visors have real depth, a folded edge, end plates and rivets
-- Fixed: the ammeter can be read from the driver's seat
-- Fixed: a gas pump reaches the fuel tanks
-
-Changelog 1.3.2.2:
-- Fixed: the winch works with a trailer hooked up. The cable runs over the trailer and pulls the load up behind it
-- Fixed: the reel keys also work while the trailer is selected
-- Fixed: a parked trailer on the winch hook rolls free while you reel it in
-- Fixed: the reefer's rear doors, cooling unit switch and unit doors can be used on foot
-
-Changelog 1.3.2.1:
-- Finds our other mods with and without WC_ in front of their names
-
-Changelog 1.3.2.0:
-- Fixed: the ten cargo straps in the reefer can be used
-- Fixed: the info box shows the truck's name instead of the engine's
-- Fixed: the lift axle and front ram have their control picture in the help box
-
-Changelog 1.3.1.0:
-- Fixed: oil, fuel, water, air, speed and RPM needles no longer swing backward partway
-- Fixed: the steering wheel no longer hides the speedometer and tachometer from the driver's seat
-- Fixed: the chrome grille guard is now bolted to the bumper instead of floating in front of it
-- Fixed: exhaust smoke starts in the middle of the opening on miter cut and curved tips
-
-Changelog 1.3.0.0:
-- New: the reefer's axles slide on their rails to shift weight between truck and trailer
-- Fixed: surface pictures on most parts could look wrong after conversion
-
-Changelog 1.2.0.0:
-- New: working recovery winch. Take the hook at the winch or at the tail roller, hook it onto a vehicle, and reel in from the cab. Can be left off in the shop
-
-Changelog 1.1.0.0:
-- New: 53 ft reefer to match, with a working cooling unit, doors, landing gear and tension belts
-
-Changelog 1.0.3.0:
-- Front ram: fixed an error in the log
-- Pictures load faster and use less memory
-
-Changelog 1.0.2.0:
-- Shop tabs use the game's own tab slots
-
-Changelog 1.0.1.0:
-- Worn finish and restored finish, picked separately for the outside, the inside and the ram
-- Fixed the hole pattern of the exhaust heat shields
-
 ## In the shop
 
 | Picture | Name | Price | Power | Top speed | Needs a tractor of | Working width | Capacity | Weight | Size |
@@ -135,6 +82,61 @@ You can change them in the game's controls menu.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.4.0.0:
+- New: the Caterpillar 3408 is modelled part by part: turbos, filters, pumps, pipes and fan
+- New: cab, dash, seats, doors and sleeper rebuilt from photos of real trucks
+- New: CB radio (its own shop tab), passenger seat for a second player, Crusader white and red
+- New: dipstick, oil, coolant and power steering fillers sit where the real ones are
+- New: Z opens the hood from the cab and on foot, with the ram hooked up it stays shut
+- Changed: the reefer's cooling unit pulls down and burns fuel by the maker's figures
+- Changed: truck and reefer press on the ground with their full weight, wheels included
+- Fixed: the cab visors have real depth, a folded edge, end plates and rivets
+- Fixed: the ammeter can be read from the driver's seat
+- Fixed: a gas pump reaches the fuel tanks
+
+Changelog 1.3.2.2:
+- Fixed: the winch works with a trailer hooked up. The cable runs over the trailer and pulls the load up behind it
+- Fixed: the reel keys also work while the trailer is selected
+- Fixed: a parked trailer on the winch hook rolls free while you reel it in
+- Fixed: the reefer's rear doors, cooling unit switch and unit doors can be used on foot
+
+Changelog 1.3.2.1:
+- Finds our other mods with and without WC_ in front of their names
+
+Changelog 1.3.2.0:
+- Fixed: the ten cargo straps in the reefer can be used
+- Fixed: the info box shows the truck's name instead of the engine's
+- Fixed: the lift axle and front ram have their control picture in the help box
+
+Changelog 1.3.1.0:
+- Fixed: oil, fuel, water, air, speed and RPM needles no longer swing backward partway
+- Fixed: the steering wheel no longer hides the speedometer and tachometer from the driver's seat
+- Fixed: the chrome grille guard is now bolted to the bumper instead of floating in front of it
+- Fixed: exhaust smoke starts in the middle of the opening on miter cut and curved tips
+
+Changelog 1.3.0.0:
+- New: the reefer's axles slide on their rails to shift weight between truck and trailer
+- Fixed: surface pictures on most parts could look wrong after conversion
+
+Changelog 1.2.0.0:
+- New: working recovery winch. Take the hook at the winch or at the tail roller, hook it onto a vehicle, and reel in from the cab. Can be left off in the shop
+
+Changelog 1.1.0.0:
+- New: 53 ft reefer to match, with a working cooling unit, doors, landing gear and tension belts
+
+Changelog 1.0.3.0:
+- Front ram: fixed an error in the log
+- Pictures load faster and use less memory
+
+Changelog 1.0.2.0:
+- Shop tabs use the game's own tab slots
+
+Changelog 1.0.1.0:
+- Worn finish and restored finish, picked separately for the outside, the inside and the ram
+- Fixed the hole pattern of the exhaust heat shields
 
 ## Known issues
 

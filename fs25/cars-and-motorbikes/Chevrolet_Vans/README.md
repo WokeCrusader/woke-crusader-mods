@@ -22,33 +22,6 @@ Chevrolet Task Force single-unit bodies on the 114 in half-ton chassis, part of 
 
 Remodeled together with Backwoods Programming. New bodies from Chevrolet photos and drawings, transmission and axle ratio on their own tabs, NAPCO 4x4, Cummins 12-valve swap, and the factory accessories. Needs no other mod. With WC_FS25_BackwoodsTransmissions installed the transmission and axle tabs appear; without it each engine has its standard gearbox.
 
-Changelog 1.3.0.1:
-- The hood, tailgate and door keys have their own names in this mod, so they work beside our other trucks. If you changed these keys, set them again
-- Script for our helper mods updated
-
-Changelog 1.3.0.0:
-- Z opens the hood and X the tailgate, in the truck and on foot beside it (it was Left Alt + 3 and 4)
-- Dash, gauges, floor, pedals and firewall rebuilt from measurements of real cabs
-- The windshield wipers work
-- Wheel and grille colors carry the names of the real paint, with the factory wheel colors added
-- Engine bays rebuilt from photos of real trucks
-- New sun visors, padded boards on rods inside and shaped steel outside
-- Info box shows the truck's name
-
-Changelog 1.2.0.0:
-- Bodies, bumpers, cabs, engine bays and undersides matched to photos of real trucks
-- Gauge needles are visible and read right
-- Tail, turn, backup, fog, spot and parking lamps light up
-
-Changelog 1.1.2.0:
-- Trucks from saves with the first version keep their engine, and their gearbox with WC_FS25_BackwoodsTransmissions
-
-Changelog 1.1.1.1:
-- Carburetor, manifolds, oil filter and dipstick sit where Chevrolet put them
-
-Changelog 1.0.1.0:
-- New bodies, chassis, engines and paint, Cummins swap, factory accessories
-
 ## In the shop
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
@@ -169,6 +142,35 @@ You can change them in the game's controls menu.
 ## Also needs
 
 Nothing else.
+
+## Version history
+
+Changelog 1.3.0.1:
+- The hood, tailgate and door keys have their own names in this mod, so they work beside our other trucks. If you changed these keys, set them again
+- Script for our helper mods updated
+
+Changelog 1.3.0.0:
+- Z opens the hood and X the tailgate, in the truck and on foot beside it (it was Left Alt + 3 and 4)
+- Dash, gauges, floor, pedals and firewall rebuilt from measurements of real cabs
+- The windshield wipers work
+- Wheel and grille colors carry the names of the real paint, with the factory wheel colors added
+- Engine bays rebuilt from photos of real trucks
+- New sun visors, padded boards on rods inside and shaped steel outside
+- Info box shows the truck's name
+
+Changelog 1.2.0.0:
+- Bodies, bumpers, cabs, engine bays and undersides matched to photos of real trucks
+- Gauge needles are visible and read right
+- Tail, turn, backup, fog, spot and parking lamps light up
+
+Changelog 1.1.2.0:
+- Trucks from saves with the first version keep their engine, and their gearbox with WC_FS25_BackwoodsTransmissions
+
+Changelog 1.1.1.1:
+- Carburetor, manifolds, oil filter and dipstick sit where Chevrolet put them
+
+Changelog 1.0.1.0:
+- New bodies, chassis, engines and paint, Cummins swap, factory accessories
 
 ## Known issues
 
