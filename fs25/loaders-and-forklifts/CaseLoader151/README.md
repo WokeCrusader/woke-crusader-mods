@@ -1,0 +1,62 @@
+# Case No. 151 Loader (+2 more)
+
+[Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
+
+### [Download WC_FS25_CaseLoader151.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CaseLoader151.zip) (4.8 MB)
+
+Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+
+![J.I. Case Case No. 151 Loader, front left](img/caseLoader151_front_left.jpg)
+
+Channel-arm loader pivoted low by the rear axle, with the hoop over the nose, for the Case SC and Case 400 (1950s). One single-acting ram each side, trip bucket. Needs the loader brackets on the tractor (shop option).
+
+In this mod: Case No. 151 Loader, Case 48 in Loader Bucket, Case Loader Manure Fork.
+
+## In the shop
+
+| Picture | Name | Price | Capacity | Weight | Size |
+| --- | --- | --- | --- | --- | --- |
+| <img src="img/caseLoader151.jpg" width="140" alt=""> | J.I. Case Case No. 151 Loader | 4,000 |  | 390 kg (860 lb) | 3.55 x 1.55 m |
+| <img src="img/caseLoaderBucket.jpg" width="140" alt=""> | J.I. Case Case 48 in Loader Bucket | 950 | 260 l | 95 kg (209 lb) | 0.95 x 1.26 m |
+| <img src="img/caseLoaderFork.jpg" width="140" alt=""> | J.I. Case Case Loader Manure Fork | 780 | 450 l | 75 kg (165 lb) | 1.15 x 1.3 m |
+
+Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+## More pictures
+
+![J.I. Case Case No. 151 Loader, rear right](img/caseLoader151_rear_right.jpg)
+
+![J.I. Case Case 48 in Loader Bucket, front left](img/caseLoaderBucket_front_left.jpg)
+
+![J.I. Case Case 48 in Loader Bucket, rear right](img/caseLoaderBucket_rear_right.jpg)
+
+![J.I. Case Case Loader Manure Fork, front left](img/caseLoaderFork_front_left.jpg)
+
+![J.I. Case Case Loader Manure Fork, rear right](img/caseLoaderFork_rear_right.jpg)
+
+Rendered from the December 23 build. Small details may have changed since.
+
+## Options in the shop
+
+**J.I. Case Case No. 151 Loader**
+
+- **Main color:** Flambeau Red; Desert Sunset; Cream; Industrial Yellow; Black; Crusader White
+- **Paint scheme:** Own colours (colour menu); Factory to 1955: Flambeau Red; Factory 1955 on: Desert Sunset; Crusader White
+
+## Also needs
+
+Nothing else.
+
+## Known issues
+
+None that we know of. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
+
+## Model files (i3d)
+
+The zip holds the open i3d files. Unzip a copy outside your mods folder and open the `.i3d` in GIANTS Editor 10 ([free from GIANTS](https://gdn.giants-software.com)). Keep the folders together, so it finds its textures.
+
+## Install
+
+Put `WC_FS25_CaseLoader151.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
+
+Checksum (SHA-256): `82710b13a3cc3e67c626a631e1e8348febf3a92d17b963776b954d4d2be3a5ef`

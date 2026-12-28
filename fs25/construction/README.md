@@ -1,0 +1,21 @@
+# Construction and earthmoving
+
+[Woke Crusader Mods](../../README.md) / [Farming Simulator 25](../README.md)
+
+13 mods. Click a name for pictures, specs and options.
+
+| | Mod | At a glance | By | Download |
+| --- | --- | --- | --- | --- |
+| <a href="BucyrusErie22B/README.md"><img src="BucyrusErie22B/img/be22bHoe.jpg" width="160" alt=""></a> | [Bucyrus-Erie 22-B Crawler Excavator (1950s)](BucyrusErie22B/README.md) | 5 shop items | wokewok | [17 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BucyrusErie22B.zip) |
+| <a href="Case320/README.md"><img src="Case320/img/case320.jpg" width="160" alt=""></a> | [Case 320 Backhoe Loader (1957)](Case320/README.md) | 38 hp, 380 l | wokewok | [3.9 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Case320.zip) |
+| <a href="CatNo10Scraper/README.md"><img src="CatNo10Scraper/img/catNo10.jpg" width="160" alt=""></a> | [Caterpillar No. 10 Scraper](CatNo10Scraper/README.md) | 110 hp, 6,900 l | wokewok | [1.4 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CatNo10Scraper.zip) |
+| <a href="CaterpillarNo12/README.md"><img src="CaterpillarNo12/img/catNo12.jpg" width="160" alt=""></a> | [Caterpillar No. 12 Motor Grader (1947-59)](CaterpillarNo12/README.md) | 100 hp, 1,500 l | wokewok | [4.5 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CaterpillarNo12.zip) |
+| <a href="CatNo20Scraper/README.md"><img src="CatNo20Scraper/img/catNo20.jpg" width="160" alt=""></a> | [Caterpillar No. 20 Scraper](CatNo20Scraper/README.md) | 210 hp, 16,800 l | wokewok | [1.4 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CatNo20Scraper.zip) |
+| <a href="CatNo40Scraper/README.md"><img src="CatNo40Scraper/img/catNo40.jpg" width="160" alt=""></a> | [Caterpillar No. 40 Scraper](CatNo40Scraper/README.md) | 45 hp, 2,700 l | wokewok | [1.5 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CatNo40Scraper.zip) |
+| <a href="CaterpillarNo6/README.md"><img src="CaterpillarNo6/img/catNo6.jpg" width="160" alt=""></a> | [Caterpillar No. 6 Shovel - Traxcavator (1953-55)](CaterpillarNo6/README.md) | 66 to 80 hp, 1,530 l | wokewok | [8.1 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CaterpillarNo6.zip) |
+| <a href="CatNo60Scraper/README.md"><img src="CatNo60Scraper/img/catNo60.jpg" width="160" alt=""></a> | [Caterpillar No. 60 Scraper](CatNo60Scraper/README.md) | 70 hp, 6,100 l | wokewok | [1.6 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CatNo60Scraper.zip) |
+| <a href="CatNo70Scraper/README.md"><img src="CatNo70Scraper/img/catNo70.jpg" width="160" alt=""></a> | [Caterpillar No. 70 Scraper](CatNo70Scraper/README.md) | 85 hp, 8,400 l | wokewok | [1.6 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CatNo70Scraper.zip) |
+| <a href="CatNo80Scraper/README.md"><img src="CatNo80Scraper/img/catNo80.jpg" width="160" alt=""></a> | [Caterpillar No. 80 Scraper](CatNo80Scraper/README.md) | 120 hp, 11,900 l | wokewok | [1.6 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CatNo80Scraper.zip) |
+| <a href="Earth/README.md"><img src="Earth/img/icon.jpg" width="160" alt=""></a> | [Earth (dug soil fill type)](Earth/README.md) |  | wokewok | [1.9 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Earth.zip) |
+| <a href="EuclidR15/README.md"><img src="EuclidR15/img/euclidR15.jpg" width="160" alt=""></a> | [Euclid 15-ton Rear Dump (1950s)](EuclidR15/README.md) | 170 to 184 hp, 9,200 l | wokewok | [5.8 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_EuclidR15.zip) |
+| <a href="GalionT5G/README.md"><img src="GalionT5G/img/galionT5G.jpg" width="160" alt=""></a> | [Galion T5G Tandem Roller (1950s)](GalionT5G/README.md) | 48 hp, 2,600 l | wokewok | [2.9 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_GalionT5G.zip) |

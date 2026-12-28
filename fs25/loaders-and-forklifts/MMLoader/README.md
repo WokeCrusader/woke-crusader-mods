@@ -1,0 +1,62 @@
+# Minneapolis-Moline Hydraulic Loader (+2 more)
+
+[Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
+
+### [Download WC_FS25_MMLoader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_MMLoader.zip) (5.3 MB)
+
+Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+
+![Minneapolis-Moline Hydraulic Loader, front left](img/mmLoader_front_left.jpg)
+
+Pipe-arm loader on a plate tower over the rear axle, for the Minneapolis-Moline ZB and UB (1950s). One single-acting ram each side, trip bucket. Needs the loader brackets on the tractor (shop option).
+
+In this mod: Minneapolis-Moline Hydraulic Loader, Minneapolis-Moline 54 in Loader Bucket, Minneapolis-Moline Loader Manure Fork.
+
+## In the shop
+
+| Picture | Name | Price | Capacity | Weight | Size |
+| --- | --- | --- | --- | --- | --- |
+| <img src="img/mmLoader.jpg" width="140" alt=""> | Minneapolis-Moline Hydraulic Loader | 4,000 |  | 390 kg (860 lb) | 3.55 x 1.55 m |
+| <img src="img/mmLoaderBucket.jpg" width="140" alt=""> | Minneapolis-Moline 54 in Loader Bucket | 950 | 290 l | 95 kg (209 lb) | 0.95 x 1.41 m |
+| <img src="img/mmLoaderFork.jpg" width="140" alt=""> | Minneapolis-Moline Loader Manure Fork | 780 | 450 l | 75 kg (165 lb) | 1.15 x 1.45 m |
+
+Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+## More pictures
+
+![Minneapolis-Moline Hydraulic Loader, rear right](img/mmLoader_rear_right.jpg)
+
+![Minneapolis-Moline 54 in Loader Bucket, front left](img/mmLoaderBucket_front_left.jpg)
+
+![Minneapolis-Moline 54 in Loader Bucket, rear right](img/mmLoaderBucket_rear_right.jpg)
+
+![Minneapolis-Moline Loader Manure Fork, front left](img/mmLoaderFork_front_left.jpg)
+
+![Minneapolis-Moline Loader Manure Fork, rear right](img/mmLoaderFork_rear_right.jpg)
+
+Rendered from the December 23 build. Small details may have changed since.
+
+## Options in the shop
+
+**Minneapolis-Moline Hydraulic Loader**
+
+- **Main color:** Prairie Gold; MM Red; MM Ivory; MM Brown (trim); Black; Crusader White
+- **Paint scheme:** Own colours (colour menu); Factory: Prairie Gold; Crusader White
+
+## Also needs
+
+Nothing else.
+
+## Known issues
+
+None that we know of. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
+
+## Model files (i3d)
+
+The zip holds the open i3d files. Unzip a copy outside your mods folder and open the `.i3d` in GIANTS Editor 10 ([free from GIANTS](https://gdn.giants-software.com)). Keep the folders together, so it finds its textures.
+
+## Install
+
+Put `WC_FS25_MMLoader.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
+
+Checksum (SHA-256): `9b39e9294431363f5c882a04ebd214c6cd01c9537331b6a93eb79409345efb10`

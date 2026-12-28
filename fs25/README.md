@@ -1,0 +1,59 @@
+# Farming Simulator 25
+
+[Woke Crusader Mods](../README.md)
+
+The **Woke Crusader Mod Pack** by wokewok and Big Chowboy: 402 mods of old American farm machines, buildings and the 1955 Bolivar, Missouri map. **This is a beta.** Expect rough edges, back up your savegames, and [tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues) what breaks.
+
+## Recommended lists
+
+| Experience | What you get | Mods | Size |
+| --- | --- | --- | --- |
+| [**1950s farm**](experiences/1950s.md) | The full 1950s Missouri farm on the Bolivar map, with only the machines of that time. | 398 | 7.9 GB |
+| [**1980s farm**](experiences/1980s.md) | A 1980s farm: the newer trucks, plus the older machines that were still at work then. Any map. | 394 | 9.7 GB |
+| [**Everything**](experiences/all.md) | Every mod on this site. | 402 | 10.1 GB |
+
+Each list has one command that downloads everything in it, and a plain list of all the links.
+
+## Browse by category
+
+| | Category | Mods |
+| --- | --- | --- |
+| <a href="tractors/README.md"><img src="tractors/FarmallHundredSeries/img/farmall450.jpg" width="140" alt=""></a> | [**Tractors**](tractors/README.md) | 54 |
+| <a href="crawlers/README.md"><img src="crawlers/CaterpillarD4/img/catD4.jpg" width="140" alt=""></a> | [**Crawler tractors**](crawlers/README.md) | 18 |
+| <a href="pickups-and-farm-trucks/README.md"><img src="pickups-and-farm-trucks/Ford_FSeries/img/fordF100.jpg" width="140" alt=""></a> | [**Pickups and farm trucks**](pickups-and-farm-trucks/README.md) | 32 |
+| <a href="semi-trucks/README.md"><img src="semi-trucks/MackB61ST/img/mackB61ST.jpg" width="140" alt=""></a> | [**Semi trucks**](semi-trucks/README.md) | 19 |
+| <a href="cars-and-motorbikes/README.md"><img src="cars-and-motorbikes/Chevrolet_Vans/img/chevy55Suburban.jpg" width="140" alt=""></a> | [**Cars, vans and motorbikes**](cars-and-motorbikes/README.md) | 25 |
+| <a href="trailers/README.md"><img src="trailers/FlatbedTrailer/img/fs50Flatbed.jpg" width="140" alt=""></a> | [**Trailers and wagons**](trailers/README.md) | 27 |
+| <a href="plows-and-tillage/README.md"><img src="plows-and-tillage/JDKBADisc/img/jdKBA10.jpg" width="140" alt=""></a> | [**Plows and tillage**](plows-and-tillage/README.md) | 34 |
+| <a href="planting/README.md"><img src="planting/OntarioDrill/img/ontarioDrill14x7.jpg" width="140" alt=""></a> | [**Planting and seeding**](planting/README.md) | 9 |
+| <a href="spraying-and-spreading/README.md"><img src="spraying-and-spreading/IHSpreader100/img/ihSpreader100.jpg" width="140" alt=""></a> | [**Spraying and spreading**](spraying-and-spreading/README.md) | 10 |
+| <a href="hay-and-forage/README.md"><img src="hay-and-forage/BaleWrapper/img/tfbw_lizardWrapper5.jpg" width="140" alt=""></a> | [**Hay, straw and forage**](hay-and-forage/README.md) | 22 |
+| <a href="grain-and-cotton-harvest/README.md"><img src="grain-and-cotton-harvest/MH90Combine/img/mh90Combine.jpg" width="140" alt=""></a> | [**Grain, corn and cotton harvest**](grain-and-cotton-harvest/README.md) | 16 |
+| <a href="beets-potatoes-and-vegetables/README.md"><img src="beets-potatoes-and-vegetables/IdahoHarvesters/img/idahoHarvester.jpg" width="140" alt=""></a> | [**Beets, potatoes, vegetables, cane and fruit**](beets-potatoes-and-vegetables/README.md) | 18 |
+| <a href="loaders-and-forklifts/README.md"><img src="loaders-and-forklifts/SuperSixLoaders/img/ssLoaderChamp.jpg" width="140" alt=""></a> | [**Loaders and forklifts**](loaders-and-forklifts/README.md) | 16 |
+| <a href="construction/README.md"><img src="construction/BucyrusErie22B/img/be22bHoe.jpg" width="140" alt=""></a> | [**Construction and earthmoving**](construction/README.md) | 13 |
+| <a href="snow/README.md"><img src="snow/DanuserBlade7/img/tfs_danuserBlade7.jpg" width="140" alt=""></a> | [**Snow**](snow/README.md) | 1 |
+| <a href="forestry/README.md"><img src="forestry/AsplundhChipper/img/tffAsplundhChipper9.jpg" width="140" alt=""></a> | [**Forestry**](forestry/README.md) | 9 |
+| <a href="hand-tools-and-mowers/README.md"><img src="hand-tools-and-mowers/DietzLanterns/img/fs50DietzD2Red.jpg" width="140" alt=""></a> | [**Hand tools and lawn mowers**](hand-tools-and-mowers/README.md) | 12 |
+| <a href="farm-buildings/README.md"><img src="farm-buildings/FarmhouseSunFoursquare/img/farmhouseSunFoursquare.jpg" width="140" alt=""></a> | [**Farm buildings**](farm-buildings/README.md) | 32 |
+| <a href="mills-and-markets/README.md"><img src="mills-and-markets/AuctionBarn/img/auctionBarn50x100.jpg" width="140" alt=""></a> | [**Mills, markets and production**](mills-and-markets/README.md) | 7 |
+| <a href="supplies/README.md"><img src="supplies/FarmSupplies/img/seedCornPioneer.jpg" width="140" alt=""></a> | [**Seed, feed and supplies**](supplies/README.md) | 1 |
+| <a href="maps-and-towns/README.md"><img src="maps-and-towns/Bolivar1955/img/icon.jpg" width="140" alt=""></a> | [**Maps, towns and people**](maps-and-towns/README.md) | 11 |
+| <a href="planes-and-military/README.md"><img src="planes-and-military/Armory/img/fs50Armory.jpg" width="140" alt=""></a> | [**Planes, tanks and armory**](planes-and-military/README.md) | 5 |
+| <a href="gameplay/README.md"><img src="gameplay/BackwoodsIronOilMechanic/img/icon.jpg" width="140" alt=""></a> | [**Gameplay and shop systems**](gameplay/README.md) | 11 |
+
+## Install
+
+**A whole list:** open it above and run its command. On Windows you can also download [get.bat](get.bat) (the download button at the top right of that page), double-click it and pick a list.
+
+**Single mods:** download the zip from its page and put it in your mods folder without unzipping it. On Windows that is `Documents\My Games\FarmingSimulator2025\mods`. If the page says "Also needs", get those mods too.
+
+**With friends:** everyone needs the same files, so run the command again before you join.
+
+## Credits
+
+- **wokewok** made 351 mods
+- **Big Chowboy** made 29 mods
+- **Together** they made 22 mods
+
+Do whatever you want with these mods: [LICENSE](../LICENSE). A few things belong to others: [NOTICE](../NOTICE.md).
