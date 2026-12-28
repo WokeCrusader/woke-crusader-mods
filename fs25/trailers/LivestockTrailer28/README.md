@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_LivestockTrailer28.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_LivestockTrailer28.zip) (9.2 MB)
+### [Download WC_FS25_LivestockTrailer28.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_LivestockTrailer28.zip) (9.3 MB)
 
 Version 0.2.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -20,8 +20,6 @@ Woke Crusader
 | Size | 8.53 x 2.45 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -59,4 +57,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_LivestockTrailer28.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `3b08057988e719646532c3ccac9242752a222e11bb3cbc1808176e855842b941`
+Checksum (SHA-256): `049c3bc4f8754625915ea312d83f6704818e30b5fcb45d1d77b08a51a3afa28c`

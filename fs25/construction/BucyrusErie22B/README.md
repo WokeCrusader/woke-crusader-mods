@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Construction and earthmoving](../README.md)
 
-### [Download WC_FS25_BucyrusErie22B.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-4/WC_FS25_BucyrusErie22B.zip) (17 MB)
+### [Download WC_FS25_BucyrusErie22B.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_BucyrusErie22B.zip) (17 MB)
 
-Version 0.4.3.8, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.4.3.10, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Bucyrus-Erie 22-B Hoe (3/4 yd), front left](img/be22bHoe_big.jpg)
 
@@ -77,4 +77,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_BucyrusErie22B.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `d1d2f90b5360a9e9d408bd0179273ed4e7871a2f66f392a76953774ac13bd125`
+Checksum (SHA-256): `b40a51468513f41ac22188319697ff4309a9255ee591c75251b755edc1318952`

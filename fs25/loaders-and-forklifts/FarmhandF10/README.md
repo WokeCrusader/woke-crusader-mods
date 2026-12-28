@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_FarmhandF10.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FarmhandF10.zip) (6.0 MB)
+### [Download WC_FS25_FarmhandF10.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_FarmhandF10.zip) (6.2 MB)
 
 Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -12,17 +12,17 @@ Heavy rear-post loader for the Oliver Super 77/88, Case SC/400 and M-M ZB/UB (19
 
 In this mod: Farmhand F-10 Loader, Farmhand 7 ft Trip Bucket, Farmhand Push-off Hay Fork.
 
+Woke Crusader
+
 ## In the shop
 
 | Picture | Name | Price | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- |
 | <a href="img/farmhandF10_big.jpg"><img src="img/farmhandF10_small.jpg" width="140" alt=""></a> | Farmhand F-10 Loader | 4,800 |  | 560 kg (1,235 lb) | 4.9 x 2.6 m |
 | <a href="img/farmhandBucket_big.jpg"><img src="img/farmhandBucket_small.jpg" width="140" alt=""></a> | Farmhand 7 ft Trip Bucket | 1,100 | 677 l | 210 kg (463 lb) | 1.1 x 2.23 m |
-| <a href="img/farmhandHayFork_big.jpg"><img src="img/farmhandHayFork_small.jpg" width="140" alt=""></a> | Farmhand Push-off Hay Fork | 900 | 6,000 l | 260 kg (573 lb) | 2 x 2.54 m |
+| <a href="img/farmhandHayFork_big.jpg"><img src="img/farmhandHayFork_small.jpg" width="140" alt=""></a> | Farmhand Push-off Hay Fork | 900 | 6,000 l | 300 kg (661 lb) | 2 x 2.54 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -59,4 +59,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FarmhandF10.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `2d0627c4b52178e9528e70732a90aa765059f35a855e75e2dcd412ae4460f0b5`
+Checksum (SHA-256): `37bf8b5215f178904da0c24d80b1a0b40c132ab020580ae2a5a059b0d708c52a`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Construction and earthmoving](../README.md)
 
-### [Download WC_FS25_EuclidR15.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_EuclidR15.zip) (5.8 MB)
+### [Download WC_FS25_EuclidR15.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_EuclidR15.zip) (8.3 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.3.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Euclid 15-ton Rear Dump (R-15), front left](img/euclidR15_big.jpg)
 
@@ -28,8 +28,6 @@ Options: GM 6-71, Cummins or Rolls-Royce engine, standard or quarry body, Euclid
 | Size | 7.1 x 2.75 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -59,4 +57,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_EuclidR15.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `511718974f91cb0700f57cd1d4ca06604f08faf032204dbd78b4bcfd2a8349a5`
+Checksum (SHA-256): `64b09eba727ff9e595faeccbd15b57fe36ee856b8529873db8c93c6e13273bfe`

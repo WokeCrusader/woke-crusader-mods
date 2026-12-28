@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_White3022.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_White3022.zip) (16 MB)
+### [Download WC_FS25_White3022.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_White3022.zip) (16 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![White 3000 Super Power tilt-cab tractor, 3022 (1955), front left](img/whiteW3022_big.jpg)
 
@@ -20,8 +20,6 @@ Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 | Size | 4.74 x 2.4 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -84,4 +82,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_White3022.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `79df5000570392b4c6558295f8552b06786fbb1580e677b92580f6b5731eae4b`
+Checksum (SHA-256): `ca88d01136842d7ee59b74af05c675f64a96549759ec423049f8ec8288adaf4d`

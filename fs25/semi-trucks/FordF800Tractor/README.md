@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_FordF800Tractor.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FordF800Tractor.zip) (14 MB)
+### [Download WC_FS25_FordF800Tractor.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_FordF800Tractor.zip) (14 MB)
 
-Version 0.2.0.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford F-800 Big Job tractor (1953-56), front left](img/fordF800_big.jpg)
 
@@ -20,8 +20,6 @@ Version 0.2.0.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 | Size | 5.11 x 2.4 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -83,4 +81,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FordF800Tractor.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `9802034f3f980a09ba4edbed0d44f2b59974f159c7b1f2c9ee80902424cd57dc`
+Checksum (SHA-256): `6173e7e8c6cca6b7b61b8a19a6f8b5f53975328ed392a73a894dd094f187c2cd`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_Hyster40.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Hyster40.zip) (3.7 MB)
+### [Download WC_FS25_Hyster40.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_Hyster40.zip) (3.6 MB)
 
-Version 0.9.3.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.9.4.10, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Hyster 40 pneumatic-tyre lift truck (late 1940s-50s), front left](img/hyster40_big.jpg)
 
@@ -21,8 +21,6 @@ Version 0.9.3.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 | Size | 3.2 x 1.1 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -54,4 +52,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Hyster40.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `b10ed4f46d359378130874cabaab88d183191fdd3faecac9856c01b1517015e5`
+Checksum (SHA-256): `e0666ddd4b1b05edeea5dbb53c672561076fb4e4434ec7a708414323b643d990`

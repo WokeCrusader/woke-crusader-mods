@@ -1,5 +1,37 @@
 # Changelog
 
+## fs25-beta-5, 2026-12-28
+
+Newer builds that passed their tests: Ford, Mack and White trucks, trailers, Cat wheel tractors, the 22-B, the Euclid R15, the yard machines and three loaders.
+
+- Updated: [Bucyrus-Erie 22-B Crawler Excavator (1950s)](fs25/construction/BucyrusErie22B/README.md) 0.4.3.10
+- Updated: [Case No. 151 Loader (+2 more)](fs25/loaders-and-forklifts/CaseLoader151/README.md) 0.1.0.0
+- Updated: [Caterpillar DW10 Wheel Tractor (1947-54)](fs25/tractors/CaterpillarDW10/README.md) 0.1.1.0
+- Updated: [Caterpillar DW20 Wheel Tractor (1951-55)](fs25/tractors/CaterpillarDW20/README.md) 0.1.1.0
+- Updated: [Clark Carloader (1952)](fs25/loaders-and-forklifts/ClarkCarloader/README.md) 0.9.4.10
+- Updated: [Euclid 15-ton Rear Dump (1950s)](fs25/construction/EuclidR15/README.md) 0.1.3.2
+- Updated: [Farmhand F-10 Loader (+2 more)](fs25/loaders-and-forklifts/FarmhandF10/README.md) 0.1.0.0
+- Updated: [Ford F-800 Big Job grain truck (1953-56)](fs25/pickups-and-farm-trucks/FordF800Grain/README.md) 0.1.1.0
+- Updated: [Ford F-800 Big Job stake and platform truck (1953-56)](fs25/pickups-and-farm-trucks/FordF800Platform/README.md) 0.1.1.0
+- Updated: [Ford F-800 Big Job lime and fertilizer spreader (1953-56)](fs25/pickups-and-farm-trucks/FordF800Spreader/README.md) 0.1.1.0
+- Updated: [Ford F-800 Big Job tractor (1953-56)](fs25/semi-trucks/FordF800Tractor/README.md) 0.2.1.0
+- Updated: [Ford T-800 Big Job tandem tractor (1954-56)](fs25/semi-trucks/FordT800Tractor/README.md) 0.2.1.0
+- Updated: [24 ft End-Dump Grain Trailer](fs25/trailers/GrainTrailer24/README.md) 0.2.0.0
+- Updated: [28 ft End-Dump Grain Trailer](fs25/trailers/GrainTrailer28/README.md) 0.2.0.0
+- Updated: [Hough HA Payloader (1947-55) (+1 more)](fs25/loaders-and-forklifts/HoughPayloader/README.md) 0.9.4.10
+- Updated: [Hyster 40 pneumatic-tyre lift truck (late 1940s-50s)](fs25/loaders-and-forklifts/Hyster40/README.md) 0.9.4.10
+- Updated: [28 ft Livestock Trailer](fs25/trailers/LivestockTrailer28/README.md) 0.2.0.0
+- Updated: [32 ft Possum-Belly Livestock Trailer](fs25/trailers/LivestockTrailer32/README.md) 0.2.0.0
+- Updated: [Minneapolis-Moline Hydraulic Loader (+2 more)](fs25/loaders-and-forklifts/MMLoader/README.md) 0.1.0.0
+- Updated: [Mack B-61 tractor (1953-66)](fs25/semi-trucks/MackB61/README.md) 0.1.1.1
+- Updated: [Mack B-61ST tandem tractor (1953-66)](fs25/semi-trucks/MackB61ST/README.md) 0.1.1.1
+- Updated: [Melroe M-60 self-propelled loader (1958) (+1 more)](fs25/loaders-and-forklifts/MelroeM60/README.md) 0.9.4.10
+- Updated: [Oliver Hydraulic Loader (+2 more)](fs25/loaders-and-forklifts/OliverLoader/README.md) 0.1.0.0
+- Updated: [Towmotor LT-40 (late 1940s)](fs25/loaders-and-forklifts/TowmotorLT40/README.md) 0.9.4.10
+- Updated: [White 3000 Super Power tilt-cab tractor, 3022 (1955)](fs25/semi-trucks/White3022/README.md) 0.1.1.1
+- Updated: [White 3000 Super Power tilt-cab tandem tractor, 3022-TD (1955)](fs25/semi-trucks/White3022TD/README.md) 0.1.1.1
+- Updated: [Loader pallet fork (+3 more)](fs25/loaders-and-forklifts/YardLoaderTools/README.md) 0.9.4.10
+
 ## fs25-beta-4, 2026-12-28
 
 Newer builds that passed their tests, the Bucyrus-Erie 22-B with better falling dirt among them.

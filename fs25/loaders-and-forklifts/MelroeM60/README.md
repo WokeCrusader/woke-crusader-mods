@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_MelroeM60.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_MelroeM60.zip) (3.2 MB)
+### [Download WC_FS25_MelroeM60.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_MelroeM60.zip) (3.4 MB)
 
-Version 0.9.3.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.9.4.10, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Melroe M-60 self-propelled loader (1958), front left](img/melroeM60_big.jpg)
 
@@ -14,12 +14,10 @@ In this mod: Melroe M-60 self-propelled loader (1958), Melroe M-60 44 in bucket.
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/melroeM60_big.jpg"><img src="img/melroeM60_small.jpg" width="140" alt=""></a> | Melroe M-60 self-propelled loader (1958) | 2,450 | 9 to 13 hp | 10 km/h (6 mph) | 23 l | 680 kg (1,499 lb) | 2 x 1.2 m |
+| <a href="img/melroeM60_big.jpg"><img src="img/melroeM60_small.jpg" width="140" alt=""></a> | Melroe M-60 self-propelled loader (1958) | 2,450 | 9 to 13 hp | 10 km/h (6 mph) | 23 l | 900 kg (1,984 lb) | 2 x 1.2 m |
 | <a href="img/yhMelroeBucket_big.jpg"><img src="img/yhMelroeBucket_small.jpg" width="140" alt=""></a> | Melroe M-60 44 in bucket | 520 |  |  | 3,000 l | 120 kg (265 lb) | 0.7 x 1.15 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -50,7 +48,7 @@ Nothing else.
 
 ## Known issues
 
-None that we know of. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
+With the arm fully up and a heavy load of lime or dirt, it can tip onto its nose when you let off the gas. Keep the arm low while driving. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
 
 ## Model files (i3d)
 
@@ -60,4 +58,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MelroeM60.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `7d8dd1812d9eb6d49fb5afcafe6ce328934a72ee30aeb0918922bec78773eed5`
+Checksum (SHA-256): `e25c753d80514fe0603a2e6102b812258413e0f71e831ba8cfe5c0bdeee9f984`

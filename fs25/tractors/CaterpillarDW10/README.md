@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_CaterpillarDW10.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CaterpillarDW10.zip) (4.1 MB)
+### [Download WC_FS25_CaterpillarDW10.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_CaterpillarDW10.zip) (4.2 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Caterpillar DW10 Wheel Tractor, front left](img/catDW10_big.jpg)
 
@@ -68,4 +68,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_CaterpillarDW10.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `b21eb634a8e3dd576d18dcd9b18b7c4d4c905dc603cfcbbd4392644c4107918b`
+Checksum (SHA-256): `865d626995b1c4eeeb5bb8c3fda7db46c671be0aa30c46551b897e7d8d58e6f3`

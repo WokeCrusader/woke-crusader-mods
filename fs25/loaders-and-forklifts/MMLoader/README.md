@@ -2,15 +2,17 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_MMLoader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_MMLoader.zip) (5.3 MB)
+### [Download WC_FS25_MMLoader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_MMLoader.zip) (5.0 MB)
 
 Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Minneapolis-Moline Hydraulic Loader, front left](img/mmLoader_big.jpg)
 
-Pipe-arm loader on a plate tower over the rear axle, for the Minneapolis-Moline ZB and UB (1950s). One single-acting ram each side, trip bucket. Needs the loader brackets on the tractor (shop option).
+Box-arm loader on posts ahead of the rear axle, for the Minneapolis-Moline ZB and UB (1950s). One single-acting ram each side, trip bucket. Needs the loader brackets on the tractor (shop option).
 
 In this mod: Minneapolis-Moline Hydraulic Loader, Minneapolis-Moline 54 in Loader Bucket, Minneapolis-Moline Loader Manure Fork.
+
+Woke Crusader
 
 ## In the shop
 
@@ -21,8 +23,6 @@ In this mod: Minneapolis-Moline Hydraulic Loader, Minneapolis-Moline 54 in Loade
 | <a href="img/mmLoaderFork_big.jpg"><img src="img/mmLoaderFork_small.jpg" width="140" alt=""></a> | Minneapolis-Moline Loader Manure Fork | 780 | 450 l | 75 kg (165 lb) | 1.15 x 1.45 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -59,4 +59,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MMLoader.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `9b39e9294431363f5c882a04ebd214c6cd01c9537331b6a93eb79409345efb10`
+Checksum (SHA-256): `5f36ed8ea4f747d2d95451809242c410d9487d9d4b6595983f77c78991b5f3e9`

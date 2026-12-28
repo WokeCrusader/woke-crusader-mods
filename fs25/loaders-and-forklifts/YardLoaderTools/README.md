@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_YardLoaderTools.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_YardLoaderTools.zip) (4.8 MB)
+### [Download WC_FS25_YardLoaderTools.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_YardLoaderTools.zip) (5.2 MB)
 
-Version 0.9.3.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.9.4.10, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Loader pallet fork, front left](img/yhPalletFork_big.jpg)
 
@@ -20,8 +20,6 @@ In this mod: Loader pallet fork, Loader hay and bale fork, Loader manure fork (L
 | <a href="img/yhCraneBoom_big.jpg"><img src="img/yhCraneBoom_small.jpg" width="140" alt=""></a> | Loader crane boom with bag hooks | 420 |  | 150 kg (331 lb) | 1.9 x 1 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -62,4 +60,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_YardLoaderTools.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `b3fc302a65169d88e0bbf97aae4d95a6fdc2f08b055ac73d0981e52a5fa41dab`
+Checksum (SHA-256): `675dfe93761fe96f2abe6102e95105de310ee2ff725ac15821909d48f85d8f92`
