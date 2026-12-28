@@ -2839,13 +2839,13 @@
   {
    "name": "WC_FS25_BucyrusErie22B",
    "title": "Bucyrus-Erie 22-B Crawler Excavator (1950s)",
-   "version": "0.4.0.2",
+   "version": "0.4.3.8",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_BucyrusErie22B.zip",
-   "size": 17079596,
-   "sha256": "e657d9d102c51277ed3330bc51874417e7bd0ac4775e3cf9532bfddb35e3aa6a",
+   "size": 17366908,
+   "sha256": "d1d2f90b5360a9e9d408bd0179273ed4e7871a2f66f392a76953774ac13bd125",
    "needs": [
     "WC_FS25_Earth"
    ],
@@ -2853,10 +2853,10 @@
    "was": [
     "FS25_BucyrusErie22B"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BucyrusErie22B.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-4/WC_FS25_BucyrusErie22B.zip",
    "category": "construction",
    "page": "fs25/construction/BucyrusErie22B",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-4",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",

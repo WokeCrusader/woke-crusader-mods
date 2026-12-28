@@ -1,5 +1,11 @@
 # Changelog
 
+## fs25-beta-4, 2026-12-28
+
+Newer builds that passed their tests, the Bucyrus-Erie 22-B with better falling dirt among them.
+
+- Updated: [Bucyrus-Erie 22-B Crawler Excavator (1950s)](fs25/construction/BucyrusErie22B/README.md) 0.4.3.8
+
 ## fs25-beta-3, 2026-12-28
 
 Cat No. 6 with better falling dirt, a readable Bible, and small fixes.

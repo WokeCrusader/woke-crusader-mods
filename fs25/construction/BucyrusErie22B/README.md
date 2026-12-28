@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Construction and earthmoving](../README.md)
 
-### [Download WC_FS25_BucyrusErie22B.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BucyrusErie22B.zip) (17 MB)
+### [Download WC_FS25_BucyrusErie22B.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-4/WC_FS25_BucyrusErie22B.zip) (17 MB)
 
-Version 0.4.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.4.3.8, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Bucyrus-Erie 22-B Hoe (3/4 yd), front left](img/be22bHoe_big.jpg)
 
@@ -29,8 +29,6 @@ Options: Bucyrus-Erie factory cream / maroon / green, grey boom, Army olive drab
 | <a href="img/be22bDrag_big.jpg"><img src="img/be22bDrag_small.jpg" width="140" alt=""></a> | Bucyrus-Erie 22-B Dragline (3/4 yd) | 42,500 | 101 hp | 3 km/h (2 mph) | 575 l | 20,220 kg (44,577 lb) | 16 x 2.9 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -69,7 +67,7 @@ The pictures show our newest build. The download can be a little older until tha
 
 ## Known issues
 
-Dirt doesn't fall cleanly from the bucket. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
+None that we know of. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
 
 ## Model files (i3d)
 
@@ -79,4 +77,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_BucyrusErie22B.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `e657d9d102c51277ed3330bc51874417e7bd0ac4775e3cf9532bfddb35e3aa6a`
+Checksum (SHA-256): `d1d2f90b5360a9e9d408bd0179273ed4e7871a2f66f392a76953774ac13bd125`
