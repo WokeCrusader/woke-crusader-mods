@@ -126,7 +126,7 @@ Changelog 1.0.0.0:
 
 ## Known issues
 
-The MF 38 and MF 99 front loaders very likely do not pick up or unload material yet. A fixed version follows. The tractor itself works. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
+Loader pickup with the MF 38 and MF 99 is being rechecked. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
 
 ## Model files (i3d)
 
