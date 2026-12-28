@@ -2070,8 +2070,8 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_BaleWrapper.zip",
-   "size": 10720258,
-   "sha256": "83005848596cae632ee02b9b54aefcaf56dd70c669b337abc1e819b1592c051b",
+   "size": 10724802,
+   "sha256": "4af6811537cc138e1d273b3aadbb5691c5a784cd4f8d0591c6a011c0a50a2a7c",
    "needs": [],
    "note": "",
    "was": [
@@ -16299,6 +16299,34 @@
      "Price": "900"
     }
    }
+  },
+  {
+   "name": "WC_FS25_Wardrobe",
+   "title": "1950s Wardrobe",
+   "version": "1.0.0.0",
+   "home": "Mid-50s",
+   "carries": false,
+   "by": "wokewok",
+   "file": "WC_FS25_Wardrobe.zip",
+   "size": 6849288,
+   "sha256": "7f16539e4e10ecd52ca81c1048fbc3b6932bd781545e99732371f189eebea300",
+   "needs": [],
+   "note": "",
+   "was": [
+    "FS25_50sWardrobe",
+    "WC_FS25_50sWardrobe"
+   ],
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Wardrobe.zip",
+   "category": "maps-and-towns",
+   "page": "fs25/maps-and-towns/Wardrobe",
+   "release": "fs25-beta-1",
+   "updated": "2026-12-28",
+   "experiences": [
+    "1950s",
+    "all"
+   ],
+   "i3d": "open",
+   "specs": {}
   },
   {
    "name": "WC_FS25_WaterWagon",

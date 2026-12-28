@@ -4,7 +4,7 @@
 
 Every mod on this site.
 
-402 mods, 10.1 GB.
+403 mods, 10.1 GB.
 
 ## Get them all
 
@@ -24,7 +24,7 @@ curl -fsSL https://raw.githubusercontent.com/WokeCrusader/woke-crusader-mods/mai
 
 If it doesn't find your mods folder on Linux or macOS, add the folder at the end, in quotes.
 
-**Just the links:** [all 402 URLs as plain text](all-urls.txt)
+**Just the links:** [all 403 URLs as plain text](all-urls.txt)
 
 ## Tractors
 
@@ -469,6 +469,7 @@ If it doesn't find your mods folder on Linux or macOS, add the folder at the end
 - [1950s Bolivar Townsfolk](../maps-and-towns/BolivarFolk/README.md)
 - [1950s Municipal Airport](../maps-and-towns/Airport/README.md)
 - [1950s Plain Settlements & Crossroads (Bolivar)](../maps-and-towns/BolivarAmish/README.md)
+- [1950s Wardrobe](../maps-and-towns/Wardrobe/README.md)
 - [Bolivar, Missouri 1955 (4x)](../maps-and-towns/Bolivar1955/README.md)
 - [Frisco High Line railroad (1950s)](../maps-and-towns/FriscoHighLine/README.md)
 - [Holy Bible (KJV)](../maps-and-towns/Bible/README.md)

@@ -35,9 +35,9 @@ Rendered from the December 23 build. Small details may have changed since.
 
 ## Options in the shop
 
-- **Main color:** Lizard Red (invented); Lizard Green (invented); IH Red (repaint); John Deere Green (repaint); Persian Orange (repaint); Ford Gray (repaint); New Holland Red (repaint); MH Red (repaint); Ferguson Light Gray (repaint); Aluminium
+- **Main color:** Lizard Red (invented); Lizard Green (invented); IH Red (repaint); John Deere Green (repaint); Persian Orange (repaint); Ford Gray (repaint); New Holland Red (repaint); MH Red (repaint); Ferguson Light Gray (repaint); Aluminium; Crusader white; Crusader red
 - **Trim colour (shaft shields, lettering):** Lizard Cream (invented); Lizard Yellow (invented); Wheel Red (trim); Aluminium; Black
-- **Paint scheme:** Lizard factory (INVENTED, period style): implement red, cream trim; Lizard export (INVENTED, period style): green, yellow trim; Own colours (uses the colour menus)
+- **Paint scheme:** Lizard factory (INVENTED, period style): implement red, cream trim; Lizard export (INVENTED, period style): green, yellow trim; Own colours (uses the colour menus); Crusader
 
 ## Also needs
 
@@ -55,4 +55,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_BaleWrapper.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `83005848596cae632ee02b9b54aefcaf56dd70c669b337abc1e819b1592c051b`
+Checksum (SHA-256): `4af6811537cc138e1d273b3aadbb5691c5a784cd4f8d0591c6a011c0a50a2a7c`
