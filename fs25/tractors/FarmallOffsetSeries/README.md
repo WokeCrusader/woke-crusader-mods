@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_FarmallOffsetSeries.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FarmallOffsetSeries.zip) (140 MB)
+### [Download WC_FS25_FarmallOffsetSeries.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_FarmallOffsetSeries.zip) (140 MB)
 
 Version 1.3.0.1, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -73,6 +73,7 @@ Rendered from the December 23 build. Small details may have changed since.
 - **Belt pulley:** None; 8 in belt pulley
 - **Paint scheme:** Own colours (use the colour pickers); Factory 1947-58: all Harvester Red; Factory 1950: Demonstrator White, red wheels; Factory 1960 industrial: Federal Yellow; Harvester Red, aged cream grille (as found today); Crusader: IH White, Harvester Red crosses; Crusader: Harvester Red, IH White crosses; Crusader: IH White, black crosses, red wheels; Crusader, own colours (pickers), red crosses
 - **Lights:** Head lamps and rear lamp; No lights
+- **Radio:** None; Radio
 
 ## Also needs
 
@@ -122,4 +123,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_FarmallOffsetSeries.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `a2e1263107c020b07d57fb6aeccc0e65a7c49b6a96b0687411d37769a3403a2d`
+Checksum (SHA-256): `0ca461a1e625b9cc67043728f41d0d73978710a2afb66a0f18c7eb663afb986c`

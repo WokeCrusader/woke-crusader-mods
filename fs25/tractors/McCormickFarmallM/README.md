@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_McCormickFarmallM.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_McCormickFarmallM.zip) (131 MB)
+### [Download WC_FS25_McCormickFarmallM.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_McCormickFarmallM.zip) (131 MB)
 
 Version 1.1.1.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -30,7 +30,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Front end and tires:** 29 choices
 - **Hitch:** Swinging drawbar; Fast Hitch, two sockets
 - **Model and fuel:** 19 choices
-- **Paint:** Farmall red; Faded red; White; Industrial yellow; Black; Cream; Red oxide primer; Crusader white; Crusader red
+- **Paint:** Farmall red; Faded red; White; Industrial yellow; Black; Cream; Red oxide primer; Crusader (white and red); Crusader red
 - **Rims:** Silver; Farmall red; White; Cream; Black; Industrial yellow
 - **Exhaust:** Muffler with rain cap; Muffler, open pipe; Straight pipe; Stainless muffler with rain cap
 - **Fenders:** None; Shell fenders
@@ -48,6 +48,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Steering:** Manual; Behlen power steering (not with LP-gas)
 - **Hand crank:** None; Hand crank in place
 - **Transmission:** Factory 5-speed; M&W nine-speed (not with the Torque Amplifier)
+- **Radio:** None; Radio
 
 ## Also needs
 
@@ -73,4 +74,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_McCormickFarmallM.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `6b204dfd89f025d6417d9410d3deacb12ee4b5f1dda12452de1fb625a1f81f65`
+Checksum (SHA-256): `44461e78929e6560ad781efd497ef0b02fadf21323b38359c12f80eb386fb5b3`

@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Maps, towns and people](../README.md)
 
-### [Download WC_FS25_Bible.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Bible.zip) (5.8 MB)
+### [Download WC_FS25_Bible.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-3/WC_FS25_Bible.zip) (5.8 MB)
 
 Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -40,7 +40,7 @@ Nothing else.
 
 ## Known issues
 
-The pages show faint numbers, and seen from outside the carried book sits at the forearm instead of in the hand. A fixed version follows. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
+Seen from outside, the carried Bible sits at the forearm instead of in the hand. A fixed version follows. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
 
 ## Model files (i3d)
 
@@ -50,4 +50,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Bible.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `f1363a904dac51f15866037f6cb173bae74dabef21217ee5a667000d72481ad6`
+Checksum (SHA-256): `2f703574e7499253b32193f8049aa900f8381afc437b7f12e55c40d17d5288b0`

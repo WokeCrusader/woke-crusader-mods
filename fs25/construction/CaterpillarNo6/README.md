@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Construction and earthmoving](../README.md)
 
-### [Download WC_FS25_CaterpillarNo6.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CaterpillarNo6.zip) (8.1 MB)
+### [Download WC_FS25_CaterpillarNo6.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-3/WC_FS25_CaterpillarNo6.zip) (8.1 MB)
 
 Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -64,7 +64,7 @@ You can change them in the game's controls menu.
 
 ## Known issues
 
-Dirt doesn't fall cleanly from the bucket. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
+None that we know of. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
 
 ## Model files (i3d)
 
@@ -74,4 +74,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_CaterpillarNo6.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `b82d29330969c68ec0653c089a63e35f3104d74cde12f79d0ebadf7c3c6e2642`
+Checksum (SHA-256): `14e69e9251ce5f58e37b7716e40a67111337ef64fac26f42d363ff7b4d107571`

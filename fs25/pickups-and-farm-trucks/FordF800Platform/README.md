@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_FordF800Platform.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FordF800Platform.zip) (13 MB)
+### [Download WC_FS25_FordF800Platform.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_FordF800Platform.zip) (14 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford F-800 Big Job stake and platform truck (1953-56), front left](img/fordF800Platform_big.jpg)
 
@@ -67,7 +67,6 @@ The pictures show our newest build. The download can be a little older until tha
 | Truck: driver door | Left Alt + 1 |
 | Truck: passenger door | Left Alt + 2 |
 | Truck: hood | Left Alt + 3 |
-| Truck: raise / lower plow | Left Alt + 4 |
 
 You can change them in the game's controls menu.
 
@@ -87,4 +86,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FordF800Platform.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `ab52f8c17003b130cce275d80ee7d679dc302a2b03047162c7f47ff0194135f9`
+Checksum (SHA-256): `f4a83be332e75220c0efff2ccfba023418dc615cfc7ba88620e9ad89d9100c84`

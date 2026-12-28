@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_AllisChalmersG.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AllisChalmersG.zip) (14 MB)
+### [Download WC_FS25_AllisChalmersG.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_AllisChalmersG.zip) (14 MB)
 
 Version 1.0.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -61,7 +61,7 @@ Nothing else.
 
 ## Known issues
 
-The driver's knees don't sit quite right. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
+None that we know of. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
 
 ## Model files (i3d)
 
@@ -71,4 +71,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_AllisChalmersG.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `04f722865a91ffc23daaecd49396787d13de6acc596075493829e9cdbc4aa54b`
+Checksum (SHA-256): `9788b9b4493e0ff5dd468d8f6ec9b7c7052fc8dc730976628c7d1dba91b3c447`

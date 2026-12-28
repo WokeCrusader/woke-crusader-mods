@@ -8,9 +8,9 @@ The **Woke Crusader Mod Pack** by wokewok and Big Chowboy: 403 mods of old Ameri
 
 | Experience | What you get | Mods | Size |
 | --- | --- | --- | --- |
-| [**1950s farm**](experiences/1950s.md) | The full 1950s Missouri farm on the Bolivar map, with only the machines of that time. | 399 | 7.9 GB |
-| [**1980s farm**](experiences/1980s.md) | A 1980s farm: the newer trucks, plus the older machines that were still at work then. Any map. | 394 | 9.7 GB |
-| [**Everything**](experiences/all.md) | Every mod on this site. | 403 | 10.1 GB |
+| [**1950s farm**](experiences/1950s.md) | The full 1950s Missouri farm on the Bolivar map, with only the machines of that time. | 399 | 8.0 GB |
+| [**1980s farm**](experiences/1980s.md) | A 1980s farm: the newer trucks, plus the older machines that were still at work then. Any map. | 394 | 9.8 GB |
+| [**Everything**](experiences/all.md) | Every mod on this site. | 403 | 10.2 GB |
 
 Each list has one command that downloads everything in it, and a plain list of all the links.
 

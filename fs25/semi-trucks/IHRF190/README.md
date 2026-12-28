@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_IHRF190.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHRF190.zip) (14 MB)
+### [Download WC_FS25_IHRF190.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_IHRF190.zip) (14 MB)
 
-Version 0.2.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![International Harvester RF-190 tandem tractor (1953-55), front left](img/ihRF190_big.jpg)
 
@@ -84,4 +84,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_IHRF190.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `1a1487e2d88730d7129df56c313482ddce2838227655d7b628b776da9a9eb8cd`
+Checksum (SHA-256): `c3fa3b7eb79feb649acf485ef294c3587c9d2cb8d77382d6d87a5617c9607411`

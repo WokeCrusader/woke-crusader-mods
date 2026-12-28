@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_FordF800Spreader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FordF800Spreader.zip) (12 MB)
+### [Download WC_FS25_FordF800Spreader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_FordF800Spreader.zip) (13 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford F-800 Big Job lime and fertilizer spreader (1953-56), front left](img/fordF800Spreader_big.jpg)
 
@@ -63,7 +63,6 @@ The pictures show our newest build. The download can be a little older until tha
 | Truck: driver door | Left Alt + 1 |
 | Truck: passenger door | Left Alt + 2 |
 | Truck: hood | Left Alt + 3 |
-| Truck: raise / lower plow | Left Alt + 4 |
 
 You can change them in the game's controls menu.
 
@@ -83,4 +82,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FordF800Spreader.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `8b14885c3178e4c9fb3859f51a87eb8222978c3c96053133a81a99a1d8be57b7`
+Checksum (SHA-256): `9649e58ee109208d5cdd504b778a40d2f8d01874adaa45ef21828d8dbcbcf878`

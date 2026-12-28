@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_IHLogTruck.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHLogTruck.zip) (11 MB)
+### [Download WC_FS25_IHLogTruck.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_IHLogTruck.zip) (11 MB)
 
-Version 0.2.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![International Harvester R-160 Log Truck, front left](img/ihLogTruck_big.jpg)
 
@@ -84,4 +84,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_IHLogTruck.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `ec9215bf5fe98f7ce91538e93e5408db719dd708ea35d4bcac6762c7d6b25efc`
+Checksum (SHA-256): `92a1a77d0c28f30c02afb29546bf7a09ce15e61b89e0eea1018f76851a1556a7`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_Kenworth523.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Kenworth523.zip) (15 MB)
+### [Download WC_FS25_Kenworth523.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_Kenworth523.zip) (15 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Kenworth 523 tandem tractor (1955), front left](img/kenworth523_big.jpg)
 
@@ -83,4 +83,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Kenworth523.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `664183ef16a19a5bfce0288a18be9a0a5526ca2d96663605f13f75ab72d603b2`
+Checksum (SHA-256): `dc7bd76f84ab16a4bc2685507958c3752bb3cbbdeee07ff13f4aa237d85a9522`

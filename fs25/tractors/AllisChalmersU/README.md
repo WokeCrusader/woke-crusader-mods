@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_AllisChalmersU.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AllisChalmersU.zip) (4.8 MB)
+### [Download WC_FS25_AllisChalmersU.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_AllisChalmersU.zip) (4.7 MB)
 
 Version 1.0.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -61,7 +61,7 @@ Nothing else.
 
 ## Known issues
 
-The driver's shin touches the tractor. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
+None that we know of. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
 
 ## Model files (i3d)
 
@@ -71,4 +71,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_AllisChalmersU.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `410d73e96ac58ed6b8da4f0c773e7584f1d462c612a23417f6ccf9e155f1c4c8`
+Checksum (SHA-256): `9b5abcf36dc476cad47fa0964a4e5d0d22f9f926eb74d0aaa7e2b7a3f154d6d2`
