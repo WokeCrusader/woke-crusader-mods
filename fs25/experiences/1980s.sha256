@@ -40,10 +40,10 @@ b4840ef67bb3b0ff10aa2ec8027ce32239f48c3588b29d4fe4ee2215607a3e14 https://github.
 5300e657d517ac5be9c2222db304c64015a77db20f2bb2dcc98d9c0d873e831d https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsHandCrank.zip
 402da6db03d21e7b4557407dd1d998be67342c4e6b95db9bf1e60806b9e82c3b https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsIronOil.zip
 7d98e785a005ef16d5b9e62c1a23a226b14aa41a828d0390abfd420176ce7d4b https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsIronOilMechanic.zip
-2ba36d875c70a404b8a4e816882e88bb4ee746e9edc54633edf877fabdeceeed https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsKenworth.zip
+c8c0597579648f67ff4369b3a6653b7d964b7efa6af36d36f0d2425b753209c3 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-6/WC_FS25_BackwoodsKenworth.zip
 312eaa9314970a97a96eb0f104da6a075dabee82c8b426c588b590b1711b4f15 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsMoonshine.zip
-213c4e16bfadbf9df858ee1e1163f8c90fbe964b48960d618778108e077ec289 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsOldBlue.zip
-f0e4f8c41e2669e09883f47bc35ce62e7dce185bc34c239b3cfb248a28a09a70 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsPeterbilt359_379_389.zip
+d4ac892659298c68bf2ce66b188acdebeaf1ceead2f17d3e96bf2110535b5a91 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-7/WC_FS25_BackwoodsOldBlue.zip
+782cb5fac6178014f25ba3a289151e501dcd3fcc26969c639c54f8e8f6e27d8e https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-7/WC_FS25_BackwoodsPeterbilt359_379_389.zip
 b3cee59208afecc0035b14b47e4bd3855ed80164fd6c87d9f3ffd14e4f1247d6 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsPonyStart.zip
 63b748814363a2681d0761d8e188298eaa91ef5e813b0cc99ff22fc4e28bd0cd https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsRuralNet.zip
 cff4cec11c6b2dee6bcc8586a557a5b5e52e619b65de7d2c75f5a735d1eb130b https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsTransmissions.zip
@@ -110,7 +110,7 @@ fd188cf02abda9be9ea662c1ddfe798f793a702d1c4d0c86b85b1fbe1de0c8d4 https://github.
 552cd3764c1bdbf7991176530c2ad3559b9cafafbc5f71db645ba3b7f67fc977 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_DearbornLoader.zip
 b9844ae6d72ed230cdad6b4860f23763412ba257ac7ee0b165568237dbd54ec0 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_DearbornMower.zip
 a30b6d1e5b2341a83df75b6ee9d39a891da1537b61277df65c71d2befb5a7752 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_DearbornPlow.zip
-cd8b7707ec3a1a4af43246c6ed4027f508721364b84f4a77897ed808af736a17 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_DiamondT201.zip
+7abf0f47fac72fc40ccc87ec1ee5cb8188f426bc634bb7f16995e80057411a8a https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-6/WC_FS25_DiamondT201.zip
 00f6856320ee7bac6bdf7fdbc29bdd9a85e777b8e2138b17d8295f098db74c40 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_DiamondT921.zip
 292ece77c44028ce609d316094ed97e76e514646ecc6bc086ceab00839ef2b00 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_DiamondT921D.zip
 301be6978d82a9310d795c75b1678657727b36ad57a36082332b99a3b86a623f https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_DietzLanterns.zip
@@ -203,7 +203,7 @@ c18b9326f8e092d231c99402c59c244afd089b0958220b04829bb72f93ee073a https://github.
 5f829e79c1bc26a382944e42a0503a16c23f3975820380f380d348727cab124a https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_HorseBarn.zip
 2da6622e19c96b08bfca6d72d4f9423c48c8d9352c41a9ee19b7c74290afe618 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_HoughPayloader.zip
 0d2ed0f8d9517a70869fc0f50112663a85247c10296fef71418340b12607681a https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_HowardRotavator.zip
-e03b36c280f12eedabb473979fec910ada5cb4c194ec2193cdccb4f8fc7247e0 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_HudsonHornet.zip
+d7f01306ed1c18905eaae003ecf331b8d6cbfe458447b96551b19c7912a35e70 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-7/WC_FS25_HudsonHornet.zip
 ddd650c66e382215c0fd6758527cab5b318ed9362f32f34ae62128ca412bbc3d https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_HudsonTrucks.zip
 e0666ddd4b1b05edeea5dbb53c672561076fb4e4434ec7a708414323b643d990 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_Hyster40.zip
 303e540d82d5da6076b260abed75949ec573d431443988e391cf9dd8bd417a1a https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IH141Combine.zip
@@ -307,7 +307,7 @@ bcfcf4ae70e8d01a35512d9690d858a1dcd428bf04a1e29e3ba093b9af430fd5 https://github.
 a97c1f19d92695623d6411fbc59232064f63985b82a102e5763d27884b47fc86 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_MaDeuce.zip
 b5fcfb5b9117f6e4101d25d909f6071252cc2f9fb0ff928ecf677cf5d6b19eac https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_MachineBarn.zip
 e0f718abf68ef27f144398e569b6c2ed182d391ebe087914a755e8eea969140a https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_MackB61.zip
-1721a62dd781e415b77ed5fecd8a1dcf0fbde7f1304acf45adc5d92faf8c8fc9 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_MackB61Dump.zip
+1ffbb0e42920e1841a1bc345890af7bdeaebcbbef87511cc7d994d5f88b2245b https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-7/WC_FS25_MackB61Dump.zip
 f84df0cc7a39b20cc1a8c94af2a93848e05513161993acbce35317e7315039e9 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_MackB61ST.zip
 c1f70853b756730bb3b748f9545bc60935845b42088f499b74fb1c3edff619b9 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_MallChainsaws.zip
 0ecb2817b86a07fabc14dd81d5f37e29fb0e636ce7b9f513d57d1ece2cdc8e1e https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_ManureSlab.zip
@@ -344,7 +344,7 @@ cae26b69febf9695761751eaf789cb0f37c1093262d94ad95fe2b8b19ad4802f https://github.
 3ef29fb26ba688b80a5b90f230ed84d06ed6391e2267ee7e7312b50bc8487bb2 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_OntarioSowerM36.zip
 126b2fc818073206a9ccbfecf3a691ccf268b10be2377124cf2593485c650539 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_PeaHarvester.zip
 a956dc20fd2962d558fe951a180ee7f246797cdd40bfd221dc008af1daac35b1 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_Peterbilt281.zip
-4e5d618873693fe9eeefb603ac4d691c2ac873bc4e7a29969f26720d3e3c1016 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Peterbilt351.zip
+7040407232362cb3b56a8a93a1c08c43d43bb7c75352ca6ca9816caf2dbad0a5 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-6/WC_FS25_Peterbilt351.zip
 e12f75d8b56c290ea64b75cd3fa1cee8938adcbabd9ccf615d2007090e2c538b https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_Peterbilt351Tandem.zip
 2bdca886ede8c2785a28f7bc232165d1caad8abb6958144ff183270db728ff05 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_PickupBoxTrailer.zip
 48fee88d9795b7e8d67b1e409de709a82bcc148b0ecbe5801c27625c16793a0e https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_PlanetJr.zip

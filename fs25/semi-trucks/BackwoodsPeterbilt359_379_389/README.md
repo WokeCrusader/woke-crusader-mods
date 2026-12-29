@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_BackwoodsPeterbilt359_379_389.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsPeterbilt359_379_389.zip) (536 MB)
+### [Download WC_FS25_BackwoodsPeterbilt359_379_389.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-7/WC_FS25_BackwoodsPeterbilt359_379_389.zip) (536 MB)
 
 Version 1.2.0.0, by Big Chowboy. Part of: [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -248,4 +248,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_BackwoodsPeterbilt359_379_389.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `f0e4f8c41e2669e09883f47bc35ce62e7dce185bc34c239b3cfb248a28a09a70`
+Checksum (SHA-256): `782cb5fac6178014f25ba3a289151e501dcd3fcc26969c639c54f8e8f6e27d8e`

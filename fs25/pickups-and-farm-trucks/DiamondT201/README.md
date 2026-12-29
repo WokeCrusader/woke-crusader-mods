@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_DiamondT201.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_DiamondT201.zip) (21 MB)
+### [Download WC_FS25_DiamondT201.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-6/WC_FS25_DiamondT201.zip) (21 MB)
 
 Version 1.0.0.2, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -29,7 +29,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Engine:** Hercules QXLD3; Hercules QXB-3 (prewar); Cummins 6BT 12-valve, exhaust under the bed; Cummins 6BT 12-valve, stack; Power Stroke 7.3, stack; LS3 V8 in the bed, collectors; LS3 V8 in the bed, zoomies; Power Stroke 7.3, exhaust under the bed
 - **Transmission:** Warner T-9 4-speed; NV4500 5-speed; ZF S6-650 6-speed; 4L80E 4-speed automatic
 - **Auxiliary transmission:** None; Spicer 5831 3-speed, twin stick
-- **Body color:** Red; Black; Dark blue; Light blue; Dark green; Light green; Tan; Cream
+- **Body color:** Red; Black; Dark blue; Light blue; Dark green; Light green; Tan; Cream; Crusader; Crusader red
 - **Fender color:** Red; Black; Dark blue; Light blue; Dark green; Light green; Tan; Cream
 - **Belt color:** Red; Black; Dark blue; Light blue; Dark green; Light green; Tan; Cream
 - **Body:** Express pickup; Flatbed
@@ -47,6 +47,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Wheel style:** Cast spoke, full covers; Cast spoke, hubcaps; Budd disc, full covers; Budd disc, hubcaps
 - **Bed:** Steel floor; Steel floor, oak racks; Oak floor; Oak floor, oak racks
 - **Running boards:** Standard; Diamond plate
+- **Radio:** None; Radio
 
 **Diamond T Model 201 Rat Rod**
 
@@ -55,7 +56,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Engine:** Hercules QXLD3; Hercules QXB-3 (prewar); Cummins 6BT 12-valve, exhaust under the bed; Cummins 6BT 12-valve, stack; Power Stroke 7.3, stack; LS3 V8 in the bed, collectors; LS3 V8 in the bed, zoomies; Power Stroke 7.3, exhaust under the bed
 - **Transmission:** Warner T-9 4-speed; NV4500 5-speed; ZF S6-650 6-speed; 4L80E 4-speed automatic
 - **Auxiliary transmission:** None; Spicer 5831 3-speed, twin stick
-- **Body color:** Red; Black; Dark blue; Light blue; Dark green; Light green; Tan; Cream
+- **Body color:** Red; Black; Dark blue; Light blue; Dark green; Light green; Tan; Cream; Crusader; Crusader red
 - **Fender color:** Red; Black; Dark blue; Light blue; Dark green; Light green; Tan; Cream
 - **Belt color:** Red; Black; Dark blue; Light blue; Dark green; Light green; Tan; Cream
 - **Roof:** Standard roof; Roof panels removed; Glass roof panels
@@ -63,6 +64,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Trim:** Standard; Deluxe
 - **Heater:** No heater; Cab heater
 - **Mirrors:** Standard; King Bee
+- **Radio:** None; Radio
 
 ## Keys
 
@@ -95,4 +97,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_DiamondT201.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `cd8b7707ec3a1a4af43246c6ed4027f508721364b84f4a77897ed808af736a17`
+Checksum (SHA-256): `7abf0f47fac72fc40ccc87ec1ee5cb8188f426bc634bb7f16995e80057411a8a`

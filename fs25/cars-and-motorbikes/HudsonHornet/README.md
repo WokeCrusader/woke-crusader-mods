@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_HudsonHornet.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_HudsonHornet.zip) (40 MB)
+### [Download WC_FS25_HudsonHornet.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-7/WC_FS25_HudsonHornet.zip) (40 MB)
 
 Version 1.0.3.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -30,10 +30,11 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Transmission:** Hudson 3-speed, 1953 ratios; Hudson 3-speed, 1951-52 ratios; GM Hydra-Matic 4-speed automatic; GM Dual-Range Hydra-Matic; Borg-Warner automatic (1954); Close-ratio severe-usage 3-speed; Borg-Warner T-10 4-speed; NV4500 5-speed; 47RH 4-speed automatic
 - **Overdrive:** None; Hudson factory overdrive; Add-on overdrive splitter
 - **Rear axle:** 4.09 (standard); 4.55 (with overdrive); 3.07 (with Hydra-Matic); 4.10; 4.27; 3.54; 3.31; 3.58
-- **Paint (1953 Hudson colors):** Honey Cream (N-135); Ebony Black (K-5); Broadway Blue (B-96); Texas Tan (H-27); Southern Blue (J-97); Toro Red (M-64); Pearl Gray (G-128); Blue Grass Green (P-136); Surf Green (Q-133); Meadow Green (S-132); Robins Egg Green (CC-134); Seal Gray (RR-137); Crusader white; Crusader red
+- **Paint (1953 Hudson colors):** Honey Cream (N-135); Ebony Black (K-5); Broadway Blue (B-96); Texas Tan (H-27); Southern Blue (J-97); Toro Red (M-64); Pearl Gray (G-128); Blue Grass Green (P-136); Surf Green (Q-133); Meadow Green (S-132); Robins Egg Green (CC-134); Seal Gray (RR-137); Crusader (white and red); Crusader red
 - **Wheel covers:** Wire wheel covers; 1953 Hudson wheel covers
 - **Outside mirror:** None; Outside rear view mirror
 - **Swap hood (12-valve only):** Low bulge, 65 mm, low-mount turbo; Tall bulge, 120 mm, turbo in the stock Dodge spot
+- **Radio:** None; Radio
 
 ## Also needs
 
@@ -65,4 +66,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_HudsonHornet.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `e03b36c280f12eedabb473979fec910ada5cb4c194ec2193cdccb4f8fc7247e0`
+Checksum (SHA-256): `d7f01306ed1c18905eaae003ecf331b8d6cbfe458447b96551b19c7912a35e70`

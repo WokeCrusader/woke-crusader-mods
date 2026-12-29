@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_BackwoodsOldBlue.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsOldBlue.zip) (94 MB)
+### [Download WC_FS25_BackwoodsOldBlue.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-7/WC_FS25_BackwoodsOldBlue.zip) (94 MB)
 
 Version 1.4.0.0, by Big Chowboy. Part of: [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -67,7 +67,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Inside:** Logistics, two rows of E-track; Field workshop in the front, load space behind; Bare walls
 - **Storage under the floor:** Tool box and pallet rack; Two spare tires on a rack; None
 - **Condition:** Original, worn; Restored
-- **Box paint:** 21 choices
+- **Box paint:** 22 choices
 - **Stripes:** 21 choices
 - **Steel wheels:** 21 choices
 
@@ -150,4 +150,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_BackwoodsOldBlue.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `213c4e16bfadbf9df858ee1e1163f8c90fbe964b48960d618778108e077ec289`
+Checksum (SHA-256): `d4ac892659298c68bf2ce66b188acdebeaf1ceead2f17d3e96bf2110535b5a91`

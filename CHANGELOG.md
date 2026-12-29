@@ -1,5 +1,22 @@
 # Changelog
 
+## fs25-beta-7, 2026-12-28
+
+More of Big Chowboy's trucks in newer builds that passed their tests.
+
+- Updated: [Old Blue 1979 Peterbilt 359](fs25/semi-trucks/BackwoodsOldBlue/README.md) 1.4.0.0
+- Updated: [Peterbilt 359 379 389 Pack](fs25/semi-trucks/BackwoodsPeterbilt359_379_389/README.md) 1.2.0.0
+- Updated: [Hudson Hornet 1953](fs25/cars-and-motorbikes/HudsonHornet/README.md) 1.0.3.0
+- Updated: [Mack B-61 Dump](fs25/semi-trucks/MackB61Dump/README.md) 1.1.1.1
+
+## fs25-beta-6, 2026-12-28
+
+Newer builds of Big Chowboy's trucks that passed their tests.
+
+- Updated: [Kenworth W900 T800 Pack](fs25/semi-trucks/BackwoodsKenworth/README.md) 1.2.0.1
+- Updated: [Diamond T 201](fs25/pickups-and-farm-trucks/DiamondT201/README.md) 1.0.0.2
+- Updated: [Peterbilt 280 / 281 / 350 / 351](fs25/semi-trucks/Peterbilt351/README.md) 2.1.5.0
+
 ## fs25-beta-5, 2026-12-28
 
 Newer builds that passed their tests: Ford, Mack and White trucks, trailers, Cat wheel tractors, the 22-B, the Euclid R15, the yard machines and three loaders.
@@ -42,7 +59,6 @@ Newer builds that passed their tests, the Bucyrus-Erie 22-B with better falling 
 
 Cat No. 6 with better falling dirt, a readable Bible, and small fixes.
 
-- Updated: [Holy Bible (KJV)](fs25/maps-and-towns/Bible/README.md) 0.1.0.0
 - Updated: [Bolivar, Missouri 1955 (4x)](fs25/maps-and-towns/Bolivar1955/README.md) 0.1.0.0
 - Updated: [Caterpillar No. 6 Shovel - Traxcavator (1953-55)](fs25/construction/CaterpillarNo6/README.md) 0.1.1.0
 
