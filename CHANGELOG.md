@@ -1,5 +1,20 @@
 # Changelog
 
+## fs25-beta-11, 2026-12-29
+
+The small John Deeres shift right on the road and in the field, two Farmall mods get red raised lettering, and the crop dusters are updated.
+
+- Updated: [1950s Crop Dusters](fs25/planes-and-military/CropDusters/README.md) 0.1.0.0
+- Updated: [McCormick Farmall Hundred Series (1954-58)](fs25/tractors/FarmallHundredSeries/README.md) 1.2.0.5
+- Updated: [McCormick Farmall 100 And 130 (1954-58)](fs25/tractors/FarmallOffsetSeries/README.md) 1.3.0.3
+- Updated: [John Deere 320 Standard (1956-58)](fs25/tractors/JohnDeere320/README.md) 1.2.1.4
+- Updated: [John Deere 330 Standard (1958-60)](fs25/tractors/JohnDeere330/README.md) 1.2.1.4
+- Updated: [John Deere 40 Standard (1953-55)](fs25/tractors/JohnDeere40/README.md) 1.2.1.4
+- Updated: [John Deere 420 Standard (1956-58)](fs25/tractors/JohnDeere420/README.md) 1.2.1.4
+- Updated: [John Deere 420W Row-Crop Utility (1956-58)](fs25/tractors/JohnDeere420W/README.md) 1.2.1.4
+- Updated: [John Deere 430 Standard (1958-60)](fs25/tractors/JohnDeere430/README.md) 1.2.1.4
+- Updated: [John Deere 430W Row-Crop Utility (1958-60)](fs25/tractors/JohnDeere430W/README.md) 1.2.1.4
+
 ## fs25-beta-10, 2026-12-29
 
 The B-26 Invader bomber is new, the bed loads show on three more trucks, and tractors, Cats, loaders and planes get newer builds that passed their tests.

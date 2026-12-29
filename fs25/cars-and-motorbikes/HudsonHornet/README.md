@@ -23,8 +23,6 @@ Version 1.0.3.4, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.m
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## Options in the shop
 
 - **Tires:** 7.10-15, wide whitewall; 7.10-15, blackwall

@@ -18,7 +18,7 @@ Each list has one command that downloads everything in it, and a plain list of a
 
 | | Category | Mods |
 | --- | --- | --- |
-| <a href="tractors/README.md"><img src="tractors/AllisChalmersWD/img/allisChalmersWD_small.jpg" width="140" alt=""></a> | [**Tractors**](tractors/README.md) | 54 |
+| <a href="tractors/README.md"><img src="tractors/FarmallHundredSeries/img/farmall450_small.jpg" width="140" alt=""></a> | [**Tractors**](tractors/README.md) | 54 |
 | <a href="crawlers/README.md"><img src="crawlers/CaterpillarD4/img/catD4_small.jpg" width="140" alt=""></a> | [**Crawler tractors**](crawlers/README.md) | 18 |
 | <a href="pickups-and-farm-trucks/README.md"><img src="pickups-and-farm-trucks/IH_Pickups/img/ihPickup_small.jpg" width="140" alt=""></a> | [**Pickups and farm trucks**](pickups-and-farm-trucks/README.md) | 32 |
 | <a href="semi-trucks/README.md"><img src="semi-trucks/BackwoodsOldBlue/img/oldblue_small.jpg" width="140" alt=""></a> | [**Semi trucks**](semi-trucks/README.md) | 19 |

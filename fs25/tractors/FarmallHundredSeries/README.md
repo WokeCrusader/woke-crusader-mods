@@ -2,11 +2,11 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_FarmallHundredSeries.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_FarmallHundredSeries.zip) (221 MB)
+### [Download WC_FS25_FarmallHundredSeries.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-11/WC_FS25_FarmallHundredSeries.zip) (221 MB)
 
-Version 1.2.0.4, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.2.0.5, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-![McCormick Farmall Farmall 400 / 450, front left](img/farmall450_front_left.jpg)
+![McCormick Farmall Farmall 400 / 450, front left](img/farmall450_big.jpg)
 
 McCormick Farmall hundred series (1954-58): 300, 350, 400 and 450, with the Fast-Hitch.
 Built from TractorData dimensions and camera-solved photos of real tractors. Two shop pages: 400 / 450 and 300 / 350, model and fuel are picked with the engine. Remodeled together with Backwoods Programming. Shop options: front end (dual tricycle, single wheel, adjustable wide front), rear wheel centres, fenders, seat, belt pulley, engines (gas, diesel, LP where offered), Torque Amplifier, paint and trim colours.
@@ -15,28 +15,18 @@ Built from TractorData dimensions and camera-solved photos of real tractors. Two
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/farmall450.jpg"><img src="img/farmall450.jpg" width="140" alt=""></a> | McCormick Farmall Farmall 400 / 450 | 9,800 | 44 to 57 hp | 26 km/h (16 mph) | 81 l | 2,858 kg (6,301 lb) | 3.65 x 2.3 m |
-| <a href="img/farmall350.jpg"><img src="img/farmall350.jpg" width="140" alt=""></a> | McCormick Farmall Farmall 300 / 350 | 7,600 | 40 to 41 hp | 26 km/h (16 mph) | 64 l | 2,418 kg (5,331 lb) | 3.65 x 2.3 m |
+| <a href="img/farmall450_big.jpg"><img src="img/farmall450_small.jpg" width="140" alt=""></a> | McCormick Farmall Farmall 400 / 450 | 9,800 | 44 to 57 hp | 26 km/h (16 mph) | 81 l | 2,858 kg (6,301 lb) | 3.65 x 2.3 m |
+| <a href="img/farmall350_big.jpg"><img src="img/farmall350_small.jpg" width="140" alt=""></a> | McCormick Farmall Farmall 300 / 350 | 7,600 | 40 to 41 hp | 26 km/h (16 mph) | 64 l | 2,418 kg (5,331 lb) | 3.65 x 2.3 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ## More pictures
 
-![McCormick Farmall Farmall 400 / 450, rear right](img/farmall450_rear_right.jpg)
+![McCormick Farmall Farmall 400 / 450, rear right](img/farmall450_rear_big.jpg)
 
-![McCormick Farmall Farmall 400, front left](img/farmall400_front_left.jpg)
+![McCormick Farmall Farmall 300 / 350, front left](img/farmall350_big.jpg)
 
-![McCormick Farmall Farmall 400, rear right](img/farmall400_rear_right.jpg)
-
-![McCormick Farmall Farmall 300 / 350, front left](img/farmall350_front_left.jpg)
-
-![McCormick Farmall Farmall 300 / 350, rear right](img/farmall350_rear_right.jpg)
-
-![McCormick Farmall Farmall 300, front left](img/farmall300_front_left.jpg)
-
-![McCormick Farmall Farmall 300, rear right](img/farmall300_rear_right.jpg)
-
-Rendered from the December 23 build. Small details may have changed since.
+![McCormick Farmall Farmall 300 / 350, rear right](img/farmall350_rear_big.jpg)
 
 ## Options in the shop
 
@@ -142,4 +132,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_FarmallHundredSeries.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `668c995d3435afaa7f1df1e3c76b69191416d9e392053842f418ae7128567be0`
+Checksum (SHA-256): `63052e5aebf37913e9adfe6a746097cbea3807f094d881e1db7317f5593b9f32`

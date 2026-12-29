@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Planes, tanks and armory](../README.md)
 
-### [Download WC_FS25_CropDusters.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CropDusters.zip) (17 MB)
+### [Download WC_FS25_CropDusters.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-11/WC_FS25_CropDusters.zip) (18 MB)
 
 Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -80,6 +80,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 | Crop duster: descend (alternate) | Left Alt + V |
 | Crop duster: wheel brakes | Space |
 | Crop duster: spray-pass height hold | Left Alt + H |
+| Crop duster: look around (hold) | MOUSE\_BUTTON\_RIGHT |
 
 You can change them in the game's controls menu.
 
@@ -99,4 +100,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_CropDusters.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `a41b4d5f83b5e60015c47a0669c32741cfdea6381ffaee6efe14dc3963060105`
+Checksum (SHA-256): `67ec4ed1684418baee342c1480c17d2764c9a86b6680af506a1cd12f05c58a30`
