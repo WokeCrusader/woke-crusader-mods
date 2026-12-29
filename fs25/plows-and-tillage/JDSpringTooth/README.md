@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_JDSpringTooth.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JDSpringTooth.zip) (2.4 MB)
+### [Download WC_FS25_JDSpringTooth.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_JDSpringTooth.zip) (2.4 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere John Deere Lever Spring-Tooth Harrow, 8 ft (2 sections), front left](img/jdSpringTooth2_big.jpg)
 
@@ -21,8 +21,6 @@ In this mod: John Deere Lever Spring-Tooth Harrow, 8 ft (2 sections), John Deere
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Johndeere John Deere Lever Spring-Tooth Harrow, 8 ft (2 sections), rear right](img/jdSpringTooth2_rear_big.jpg)
@@ -35,6 +33,7 @@ The pictures show our newest build. The download can be a little older until tha
 
 **Johndeere John Deere Lever Spring-Tooth Harrow, 8 ft (2 sections)**
 
+- **Paint scheme:** Own colors (color menus); Crusader
 - **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
 
 ## Also needs
@@ -53,4 +52,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_JDSpringTooth.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `8e7c360a5ab3b312f40f8a76451160820b47842fe303857067a62adb32b3ce3a`
+Checksum (SHA-256): `4f783535da8f407e11794d3bcdfaa9f7310a996f52ec19b2657f1627bc7fcb5f`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_FordF800Log.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FordF800Log.zip) (12 MB)
+### [Download WC_FS25_FordF800Log.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_FordF800Log.zip) (13 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford F-800 Big Job log truck (1953-56), front left](img/fordF800Log_big.jpg)
 
@@ -20,8 +20,6 @@ Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 | Size | 7.05 x 2.4 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -84,4 +82,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FordF800Log.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `7e61f58a7a5eb4f1e0dd9376ca4692a67898807b1e9e0d632879795baca09a3d`
+Checksum (SHA-256): `52a8e63381155fb35ac6540a7a275a21819f2f066e43f7294e872aee860dcec5`

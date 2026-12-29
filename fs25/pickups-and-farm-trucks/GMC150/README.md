@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_GMC150.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_GMC150.zip) (9.6 MB)
+### [Download WC_FS25_GMC150.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_GMC150.zip) (9.6 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![GMC Blue Chip 150 3/4 ton (1955-57), front left](img/gmc150_big.jpg)
 
@@ -78,4 +78,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_GMC150.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `88f9a0b326020404c27b2bbfb24c245214142fcb8f56a5afd1b3077ce137d3e6`
+Checksum (SHA-256): `e9f47822f1611b8f9aaa9b24b1c9e8908f4e36927792f3a13d29e99e50b11387`

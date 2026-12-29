@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Gameplay and shop systems](../README.md)
 
-### [Download WC_FS25_BackwoodsTransmissions.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsTransmissions.zip) (36 KB)
+### [Download WC_FS25_BackwoodsTransmissions.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_BackwoodsTransmissions.zip) (36 KB)
 
-Version 1.1.0.2, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.1.0.3, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 <img src="img/icon.jpg" width="400" alt="Backwoods Transmissions">
 
@@ -41,6 +41,10 @@ Nothing else.
 
 ## Version history
 
+Changelog 1.1.0.3:
+- The second and third stick now move when their gearbox shifts
+- A stick waits 0.2 seconds, so the driver's hand is on it before it moves
+
 Changelog 1.1.0.2:
 - The gear keys reach neutral from first gear in every auxiliary position, and lead out of reverse again
 
@@ -76,4 +80,4 @@ This mod has no model of its own.
 
 Put `WC_FS25_BackwoodsTransmissions.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `cff4cec11c6b2dee6bcc8586a557a5b5e52e619b65de7d2c75f5a735d1eb130b`
+Checksum (SHA-256): `16e3344447b900bccfee61e9740f99816bcfb7a47a2246dc3a6feed2a08adfb3`

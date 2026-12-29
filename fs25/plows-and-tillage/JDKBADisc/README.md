@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_JDKBADisc.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JDKBADisc.zip) (15 MB)
+### [Download WC_FS25_JDKBADisc.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_JDKBADisc.zip) (18 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere KBA 10 ft Tandem Disk Harrow, front left](img/jdKBA10_big.jpg)
 
@@ -26,8 +26,6 @@ In this mod: KBA 10 ft Tandem Disk Harrow, KBA 10 ft Tandem Disk Harrow with Whe
 | <a href="img/jdKBA9W_big.jpg"><img src="img/jdKBA9W_small.jpg" width="140" alt=""></a> | Johndeere KBA 9 ft Tandem Disk Harrow with Wheel Carrier | 2,700 | 32 hp | 2.9 m (9.5 ft) | 662 kg (1,459 lb) | 3.45 x 3.05 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -61,6 +59,7 @@ The pictures show our newest build. The download can be a little older until tha
 - **Scrapers:** Spring-loaded scrapers; No scrapers
 - **Gang frame weights:** None; Cast gang frame weights
 - **Gang angling:** Rope-latch angling (back up to straighten); Remote hydraulic cylinder adapter
+- **Paint scheme:** Own colors (color menus); Crusader
 - **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
 
 **Johndeere KBA 10 ft Tandem Disk Harrow with Wheel Carrier**
@@ -68,6 +67,7 @@ The pictures show our newest build. The download can be a little older until tha
 - **Disk blades:** 18 in solid disks; 18 in cutout disks on the front gangs
 - **Scrapers:** Spring-loaded scrapers; No scrapers
 - **Gang frame weights:** None; Cast gang frame weights
+- **Paint scheme:** Own colors (color menus); Crusader
 - **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
 - **Rim color:** John Deere Yellow; John Deere Green; Crusader Red; Crusader White; Black
 
@@ -77,6 +77,7 @@ The pictures show our newest build. The download can be a little older until tha
 - **Scrapers:** Spring-loaded scrapers; No scrapers
 - **Gang frame weights:** None; Cast gang frame weights
 - **Gang angling:** Rope-latch angling (back up to straighten); Remote hydraulic cylinder adapter
+- **Paint scheme:** Own colors (color menus); Crusader
 - **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
 
 **Johndeere KBA 7 ft Tandem Disk Harrow with Wheel Carrier**
@@ -84,6 +85,7 @@ The pictures show our newest build. The download can be a little older until tha
 - **Disk blades:** 16 in solid disks; 16 in cutout disks on the front gangs
 - **Scrapers:** Spring-loaded scrapers; No scrapers
 - **Gang frame weights:** None; Cast gang frame weights
+- **Paint scheme:** Own colors (color menus); Crusader
 - **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
 - **Rim color:** John Deere Yellow; John Deere Green; Crusader Red; Crusader White; Black
 
@@ -103,4 +105,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_JDKBADisc.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `178eff559327eac765ffb986abe4fefe8a2bcd2e345f4cc1467d8db78a82069f`
+Checksum (SHA-256): `02f14c558606d399c7b5c6f78e277099ed896f224eaa4fc6733d500b2a65c6ca`

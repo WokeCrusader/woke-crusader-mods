@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Planting and seeding](../README.md)
 
-### [Download WC_FS25_JD290Planter.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JD290Planter.zip) (3.5 MB)
+### [Download WC_FS25_JD290Planter.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_JD290Planter.zip) (4.9 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere No. 290 Corn Planter, 2 rows x 40 in, front left](img/jd290r40_big.jpg)
 
@@ -20,8 +20,6 @@ In this mod: No. 290 Corn Planter, 2 rows x 40 in, No. 290 Corn Planter, 2 rows 
 | <a href="img/jd290r42_big.jpg"><img src="img/jd290r42_small.jpg" width="140" alt=""></a> | Johndeere No. 290 Corn Planter, 2 rows x 42 in | 3,400 | 20 hp | 2.134 m (7.0 ft) | 62 l | 312 kg (688 lb) | 2.86 x 2.47 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -39,6 +37,7 @@ The pictures show our newest build. The download can be a little older until tha
 - **Wheels:** Carrying wheels: 6.00-16 tires, 4-bolt pressed steel; Carrying wheels: 6.00-16 tires, spoke centres (early)
 - **Check-row attachment:** Check-row attachment (wire reel, check heads, forks); None (drill planting / hill drop)
 - **Press wheels:** None (carrying wheels only); Rear press wheels (open spoke, one per row)
+- **Paint scheme:** Own colors (color menus); Crusader
 - **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
 - **Rim color:** John Deere Yellow; John Deere Green; Crusader Red; Crusader White; Black
 
@@ -58,4 +57,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_JD290Planter.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `5892c8b6d450b3ebbec7044041c71b5a5c6f7ad6bee78ebd254e9fc87b2df21b`
+Checksum (SHA-256): `16709db217bf0607149ff035f9f84201e049eb6f0e3b32c15bdfd98a752d6121`

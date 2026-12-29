@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_GMC350.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_GMC350.zip) (11 MB)
+### [Download WC_FS25_GMC350.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_GMC350.zip) (11 MB)
 
-Version 0.1.2.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.2.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![GMC 350 Grain Truck (1955-57), front left](img/gmc350_big.jpg)
 
@@ -21,8 +21,6 @@ Version 0.1.2.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![GMC 350 Grain Truck (1955-57), rear right](img/gmc350_rear_big.jpg)
@@ -31,7 +29,7 @@ The pictures show our newest build. The download can be a little older until tha
 
 - **Body:** 12 ft grain box, 24 in sides (4800 l); 12 ft grain box + 12 in sideboards (7200 l); 12 ft stake body; 12 ft platform with headboard; 12 ft bare flatbed; 24 in sides; sideboards; none
 - **Trailer:** grain box; none
-- **Engine:** 248 GMC six, 1955 (130 hp; Models and Features 1955 p16); 270 GMC six, 1956-57 (270B, 140 hp; 1956 Models and Features p4); 288 V8, Pontiac-built, 1955 (155 hp); 316 V8, Pontiac-built, 1956-57 (180 hp)
+- **Engine:** 248 GMC six, 1955 (130 hp); 270 GMC six, 1956-57 (270B, 140 hp); 288 V8, Pontiac-built, 1955 (155 hp); 316 V8, Pontiac-built, 1956-57 (180 hp)
 - **Straps:** platform; none
 - **Main color:** Delta Green (1); Aspen Green (3); Marlin Blue (10); Placid Blue (11); Aqua Blue (2); Seminole Brown (5); Omaha Orange (7); Chrome Yellow (8); Flame Red (9); Harmony Gray (13); Ebony Black (4); Dover White (12); Panama Cream (6); Prime (14-17, factory primer)
 - **Rim color:** Delta Green (1); Aspen Green (3); Marlin Blue (10); Placid Blue (11); Aqua Blue (2); Seminole Brown (5); Omaha Orange (7); Chrome Yellow (8); Flame Red (9); Harmony Gray (13); Ebony Black (4); Dover White (12); Panama Cream (6); Prime (14-17, factory primer)
@@ -81,4 +79,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_GMC350.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `25e55930b3e5d1c15b8d564a35628abd2eb707d66b1c50dc7863a9d1390c4b8d`
+Checksum (SHA-256): `e2ed312746a6ec24359e04694859d5c0de361692c9fbe14168cb5410ca323382`

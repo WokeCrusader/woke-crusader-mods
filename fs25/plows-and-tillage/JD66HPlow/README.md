@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_JD66HPlow.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JD66HPlow.zip) (3.4 MB)
+### [Download WC_FS25_JD66HPlow.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_JD66HPlow.zip) (6.0 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere No. 66H | 5 x 16 in (prototype), front left](img/jd66H_big.jpg)
 
@@ -18,11 +18,9 @@ Drawn hydraulic plow with 5 moldboards. Raise or lower the frame with the implem
 | Needs a tractor of | 70 hp |
 | Working width | 2.032 m (6.7 ft) |
 | Weight | 845 kg (1,863 lb) |
-| Size | 5.68 x 2.819 m |
+| Size | 6.01 x 2.272 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -32,6 +30,7 @@ The pictures show our newest build. The download can be a little older until tha
 
 - **Wheels:** Rubber tires; Steel wheels
 - **Rolling coulters:** 15 in rolling coulters; None (plain bottoms)
+- **Paint scheme:** Own colors (color menus); Crusader
 - **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
 - **Rim color:** John Deere Yellow; John Deere Green; Crusader Red; Crusader White; Black
 
@@ -51,4 +50,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_JD66HPlow.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `c9e35a7bb60fa837d375e1ac18d344ab913a6998c56e83fddf3413e72ad551fd`
+Checksum (SHA-256): `4d1d059089f679720df12b2e5c1741516fbe086c112b253dfcd0a7356fa60d90`

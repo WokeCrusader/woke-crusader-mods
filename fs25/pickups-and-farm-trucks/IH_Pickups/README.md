@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_IH_Pickups.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IH_Pickups.zip) (15 MB)
+### [Download WC_FS25_IH_Pickups.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_IH_Pickups.zip) (15 MB)
 
-Version 0.2.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![International Harvester L / R / S Pickup (1950-57), front left](img/ihPickup_big.jpg)
 
@@ -93,4 +93,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_IH_Pickups.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `4a85746ba004404c6b03062611aba60bd80b54a2b2f9579fa0044603e7cabe1f`
+Checksum (SHA-256): `a954784fc1bd2c42cc00f684a390f9f655713048395e28d40b520e50e3d236b6`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_JDSubsoiler15.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JDSubsoiler15.zip) (2.2 MB)
+### [Download WC_FS25_JDSubsoiler15.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_JDSubsoiler15.zip) (2.2 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere John Deere No. 15 Subsoiler, front left](img/jdSubsoiler15_big.jpg)
 
@@ -22,8 +22,6 @@ Single-shank pull subsoiler for the drawbar, with mole. V trips the clutch lift 
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Johndeere John Deere No. 15 Subsoiler, rear right](img/jdSubsoiler15_rear_big.jpg)
@@ -32,6 +30,7 @@ The pictures show our newest build. The download can be a little older until tha
 
 - **Wheels:** Steel wheels; Rubber tires
 - **Mole:** With mole; Without mole
+- **Paint scheme:** Own colors (color menus); Crusader
 - **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
 - **Rim color:** John Deere Yellow; John Deere Green; Crusader Red; Crusader White; Black
 
@@ -51,4 +50,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_JDSubsoiler15.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `4d87d7e47d56931dc77872787771cb443101ced9bb5c623edfd67c7ea8463cac`
+Checksum (SHA-256): `37923c6c45a76dd3fd190a502771caba1057cbbf4dc6548a5ca6d623de3abf7f`

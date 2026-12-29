@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_JDLandLeveler.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JDLandLeveler.zip) (3.1 MB)
+### [Download WC_FS25_JDLandLeveler.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_JDLandLeveler.zip) (3.7 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere John Deere 6 ft Land Leveler, front left](img/jdLandLeveler6_big.jpg)
 
@@ -21,8 +21,6 @@ In this mod: John Deere 6 ft Land Leveler, John Deere 8 ft Land Leveler.
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Johndeere John Deere 6 ft Land Leveler, rear right](img/jdLandLeveler6_rear_big.jpg)
@@ -35,6 +33,7 @@ The pictures show our newest build. The download can be a little older until tha
 
 **Johndeere John Deere 6 ft Land Leveler**
 
+- **Paint scheme:** Own colors (color menus); Crusader
 - **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
 - **Rim color:** John Deere Yellow; John Deere Green; Crusader Red; Crusader White; Black
 
@@ -54,4 +53,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_JDLandLeveler.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `77765b540abede69ec9fc5544e759cf3e50cd66c4a2ed4ecc6203b25ec4a63ff`
+Checksum (SHA-256): `bd93cc111d679d63441cf557446bb18d46c4be79b2df46ec95ad396acc1dcf0d`

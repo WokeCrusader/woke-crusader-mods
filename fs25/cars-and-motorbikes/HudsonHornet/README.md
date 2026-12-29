@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_HudsonHornet.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_HudsonHornet.zip) (22 MB)
+### [Download WC_FS25_HudsonHornet.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_HudsonHornet.zip) (22 MB)
 
-Version 1.0.3.4, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.0.3.6, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Hudson Hornet Club Coupe 1953, front left](img/hudsonHornet_big.jpg)
 
@@ -22,6 +22,10 @@ Version 1.0.3.4, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.m
 | Size | 5.29 x 1.96 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+## More pictures
+
+![Hudson Hornet Club Coupe 1953, rear right](img/hudsonHornet_rear_big.jpg)
 
 ## Options in the shop
 
@@ -66,4 +70,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_HudsonHornet.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `8a09b16aae0fd583e49d4f58f1c25829b9f3898e17dba17be41eed0608561100`
+Checksum (SHA-256): `8ab46746713c2ff12ecf79c75ee2b7088644e796e4f54c19bf354f4bd7c2e9e6`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_StockTrailerGN16.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_StockTrailerGN16.zip) (3.8 MB)
+### [Download WC_FS25_StockTrailerGN16.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_StockTrailerGN16.zip) (3.8 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Cornbelt Trailer Works 16 ft gooseneck stock trailer, front left](img/gn16_big.jpg)
 
@@ -53,4 +53,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_StockTrailerGN16.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `c36d5b7f5ff49caa6c60ede5a1b8c87333a7aa47b2e21c07ac79049f555738cf`
+Checksum (SHA-256): `f8b7827d03eae0900e90be4259fab7807e2c961becf40e1d2771ee110439cddb`

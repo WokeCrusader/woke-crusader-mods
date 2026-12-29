@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Planting and seeding](../README.md)
 
-### [Download WC_FS25_JD694Planter.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JD694Planter.zip) (2.4 MB)
+### [Download WC_FS25_JD694Planter.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_JD694Planter.zip) (2.9 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere No. 694 Corn Planter, 6 x 40 in (prototype), front left](img/jd694_big.jpg)
 
@@ -23,8 +23,6 @@ Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Johndeere No. 694 Corn Planter, 6 x 40 in (prototype), rear right](img/jd694_rear_big.jpg)
@@ -34,6 +32,7 @@ The pictures show our newest build. The download can be a little older until tha
 - **Fertilizer attachment:** With fertilizer attachment (one can per row); Without fertilizer attachment
 - **Wheels:** Carrying wheels: 6.00-16 tires, 4-bolt pressed steel; Carrying wheels: 6.00-16 tires, spoke centres (early)
 - **Press wheels:** None (carrying wheels only); Rear press wheels (open spoke, one per row)
+- **Paint scheme:** Own colors (color menus); Crusader
 - **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
 - **Rim color:** John Deere Yellow; John Deere Green; Crusader Red; Crusader White; Black
 
@@ -53,4 +52,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_JD694Planter.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `6e45c622c05ebd92dcec77b10cfaf4549104447fdaeda87b4b85d4fb30535a5d`
+Checksum (SHA-256): `3a50605679a4a30590e4e399507be5bee0be55343b95a9457d3f6d8ce19f9b24`

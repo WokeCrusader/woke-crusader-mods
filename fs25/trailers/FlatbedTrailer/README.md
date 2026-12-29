@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_FlatbedTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FlatbedTrailer.zip) (12 MB)
+### [Download WC_FS25_FlatbedTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_FlatbedTrailer.zip) (12 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Prairie Trailer Co. Flatbed Semi-Trailer (1950s), front left](img/fs50Flatbed_big.jpg)
 
@@ -59,4 +59,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FlatbedTrailer.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `888f07a25a3f1013781bc9a1d40d241a0e0d313580b723f050ee1c4972919b9d`
+Checksum (SHA-256): `927b59a25408614c755e2f61f7336f7eaf3b777f80dc47e2c971cc16094ed115`

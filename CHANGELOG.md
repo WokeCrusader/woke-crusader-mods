@@ -1,5 +1,47 @@
 # Changelog
 
+## fs25-beta-12, 2026-12-29
+
+Straps hold the load on more trucks and trailers, both gear sticks move, and the John Deere implements, Hudson Hornet, Waterloo Boy and Farmall 200/230 look better.
+
+- Updated: [Backwoods Transmissions](fs25/gameplay/BackwoodsTransmissions/README.md) 1.1.0.3
+- Updated: [Diamond T 201](fs25/pickups-and-farm-trucks/DiamondT201/README.md) 1.0.0.3
+- Updated: [McCormick Farmall 200 And 230 (1954-58)](fs25/tractors/FarmallSmallSeries/README.md) 1.2.0.3
+- Updated: [Flatbed Semi-Trailer (1950s)](fs25/trailers/FlatbedTrailer/README.md) 0.1.0.1
+- Updated: [Ford F-800 Big Job log truck (1953-56)](fs25/pickups-and-farm-trucks/FordF800Log/README.md) 0.1.1.0
+- Updated: [Ford F-800 Big Job snowplow and sander (1953-56)](fs25/pickups-and-farm-trucks/FordF800Plow/README.md) 0.1.1.0
+- Updated: [GMC Blue Chip 100 1/2 ton (1955-57)](fs25/pickups-and-farm-trucks/GMC100/README.md) 0.1.1.1
+- Updated: [GMC Blue Chip 150 3/4 ton (1955-57)](fs25/pickups-and-farm-trucks/GMC150/README.md) 0.1.1.1
+- Updated: [GMC Blue Chip 250 1 ton (1955-57)](fs25/pickups-and-farm-trucks/GMC250/README.md) 0.1.1.1
+- Updated: [GMC 350 Grain Truck (1955-57)](fs25/pickups-and-farm-trucks/GMC350/README.md) 0.1.2.4
+- Updated: [GMC 350 Stake / Platform Truck (1955-57)](fs25/pickups-and-farm-trucks/GMC350Stake/README.md) 0.1.2.4
+- Updated: [Hudson Hornet 1953](fs25/cars-and-motorbikes/HudsonHornet/README.md) 1.0.3.6
+- Updated: [International R-160 Grain Truck](fs25/pickups-and-farm-trucks/IHGrainTruck/README.md) 0.2.1.2
+- Updated: [International R-160 Log Truck](fs25/pickups-and-farm-trucks/IHLogTruck/README.md) 0.2.1.2
+- Updated: [International R-160 Stake / Platform Truck](fs25/pickups-and-farm-trucks/IHStakeTruck/README.md) 0.2.1.2
+- Updated: [International L / R / S Pickups (1950-57)](fs25/pickups-and-farm-trucks/IH_Pickups/README.md) 0.2.1.1
+- Updated: [John Deere No. 290 Corn Planter, 2 rows](fs25/planting/JD290Planter/README.md) 0.1.0.6
+- Updated: [John Deere No. 490 Corn Planter, 4 rows](fs25/planting/JD490Planter/README.md) 0.1.0.6
+- Updated: [John Deere No. 494 Corn Planter, 4 x 40 in (prototype)](fs25/planting/JD494Planter/README.md) 0.1.0.6
+- Updated: [John Deere No. 555H / 4 x 16 in (prototype)](fs25/plows-and-tillage/JD555HPlow/README.md) 0.1.0.6
+- Updated: [John Deere No. 66H / 5 x 16 in (prototype)](fs25/plows-and-tillage/JD66HPlow/README.md) 0.1.0.6
+- Updated: [John Deere No. 694 Corn Planter, 6 x 40 in (prototype)](fs25/planting/JD694Planter/README.md) 0.1.0.6
+- Updated: [John Deere 2-Row Drive-In Cultivator (40 in rows) (+1 more)](fs25/plows-and-tillage/JDCultivator/README.md) 0.1.0.6
+- Updated: [John Deere KBA 10 ft Tandem Disk Harrow (+7 more)](fs25/plows-and-tillage/JDKBADisc/README.md) 0.1.0.6
+- Updated: [John Deere 6 ft Land Leveler (+1 more)](fs25/plows-and-tillage/JDLandLeveler/README.md) 0.1.0.6
+- Updated: [John Deere No. 44 Plow (2 bottom)](fs25/plows-and-tillage/JDPlow44/README.md) 0.1.0.6
+- Updated: [John Deere No. 7 Rotary Hoe](fs25/plows-and-tillage/JDRotaryHoe7/README.md) 0.1.0.6
+- Updated: [John Deere Steel Lever Spike-Tooth Harrow, 15 ft (3 sections) (+1 more)](fs25/plows-and-tillage/JDSpikeTooth/README.md) 0.1.0.6
+- Updated: [John Deere Lever Spring-Tooth Harrow, 8 ft (2 sections) (+1 more)](fs25/plows-and-tillage/JDSpringTooth/README.md) 0.1.0.6
+- Updated: [John Deere No. 15 Subsoiler](fs25/plows-and-tillage/JDSubsoiler15/README.md) 0.1.0.6
+- Updated: [Lowboy Semi-Trailer 25 Ton (1950s)](fs25/trailers/LowboyTrailer/README.md) 0.1.0.1
+- Updated: [Pole Log Trailer (1950s)](fs25/trailers/PoleTrailer/README.md) 0.1.0.1
+- Updated: [12 ft bumper-pull stock trailer](fs25/trailers/StockTrailerBP12/README.md) 0.1.0.1
+- Updated: [16 ft gooseneck stock trailer](fs25/trailers/StockTrailerGN16/README.md) 0.1.0.1
+- Updated: [Waterloo Boy](fs25/tractors/WaterlooBoy/README.md) 1.0.7.0
+- Updated: [Willys CJ-3B Universal Jeep (1953-58)](fs25/pickups-and-farm-trucks/WillysCJ3B/README.md) 0.1.2.1
+- Updated: [Willys Jeep Truck 4x4 Pickup (1955)](fs25/pickups-and-farm-trucks/WillysJeepTruck/README.md) 0.1.2.1
+
 ## fs25-beta-11, 2026-12-29
 
 The small John Deeres shift right on the road and in the field, two Farmall mods get red raised lettering, and the crop dusters are updated.
