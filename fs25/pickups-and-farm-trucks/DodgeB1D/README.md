@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_DodgeB1D.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_DodgeB1D.zip) (8.5 MB)
+### [Download WC_FS25_DodgeB1D.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_DodgeB1D.zip) (8.5 MB)
 
-Version 0.2.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Dodge B-Series Pickup 1-ton dually (B-1-D), front left](img/dodgeD_big.jpg)
 
@@ -78,4 +78,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_DodgeB1D.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `14951084a7c06930ee1710bee79ae3b591b4bc961f5c5bcc051023ddfb96853c`
+Checksum (SHA-256): `e76291354cc3bc431f64b93400c23a27d1e888bcd478c86c773acbaaf7301966`

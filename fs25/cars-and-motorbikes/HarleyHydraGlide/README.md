@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_HarleyHydraGlide.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_HarleyHydraGlide.zip) (7.6 MB)
+### [Download WC_FS25_HarleyHydraGlide.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_HarleyHydraGlide.zip) (7.8 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Harley-Davidson Hydra-Glide FL (1949-54), front left](img/hdHydraGlide_big.jpg)
 
@@ -21,8 +21,6 @@ Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Harley-Davidson Hydra-Glide FL (1949-54), rear right](img/hdHydraGlide_rear_big.jpg)
@@ -38,7 +36,7 @@ The pictures show our newest build. The download can be a little older until tha
 - **Tank emblem:** 1947-50 bar emblem; 1951-54 script emblem; 1955-56 round emblem
 - **Seat:** Solo saddle; Solo saddle with fringe; Buddy seat (two-up)
 - **Saddlebags:** None; Plain leather saddlebags; Studded saddlebags with fringe
-- **Paint scheme:** 34 choices
+- **Paint scheme:** 35 choices
 - **Windshield:** None; King-size windshield
 - **Crash bars:** None; Chrome crash bars
 - **Spotlamps:** None; Spotlamps on the fork
@@ -62,4 +60,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_HarleyHydraGlide.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `3a88e9b56118b1aac9c1719b400f3836bbcb2e02bd7c99f110360bc366a1e731`
+Checksum (SHA-256): `4d2b485e638da6b764264648dc703dd901a465a902aa70938ecca6ded85073b6`

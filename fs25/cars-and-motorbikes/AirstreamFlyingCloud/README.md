@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_AirstreamFlyingCloud.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AirstreamFlyingCloud.zip) (6.8 MB)
+### [Download WC_FS25_AirstreamFlyingCloud.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_AirstreamFlyingCloud.zip) (6.2 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Airstream Flying Cloud 22 (1955), front left](img/fs50AirstreamFlyingCloud_big.jpg)
 
@@ -17,11 +17,9 @@ Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 | Price | 33,000 |
 | Needs a tractor of | 40 hp |
 | Weight | 1,170 kg (2,579 lb) |
-| Size | 6.76 x 2.15 m |
+| Size | 6.85 x 2.16 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -65,4 +63,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_AirstreamFlyingCloud.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `4d40f8c657f22dd04c69a4bc7f7381ad2d35a2dc555b77dae82cc26f502dc06f`
+Checksum (SHA-256): `0aa7d17cecda0339ba56497c371aff6ac82232bc26e0c2cd089cc0a36697f305`

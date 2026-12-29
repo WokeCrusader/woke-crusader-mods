@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Grain, corn and cotton harvest](../README.md)
 
-### [Download WC_FS25_GleanerModelA.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_GleanerModelA.zip) (9.1 MB)
+### [Download WC_FS25_GleanerModelA.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_GleanerModelA.zip) (9.3 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Gleaner Baldwin Model A Self-Propelled Combine, front left](img/gleanerA_big.jpg)
 
@@ -25,8 +25,6 @@ galvanized, Allis-Chalmers Persian Orange No. 2 or your own colours; lamps on or
 | <a href="img/gleanerPlatform8_big.jpg"><img src="img/gleanerPlatform8_small.jpg" width="140" alt=""></a> | Gleaner A Grain Platform 8 1/2 ft | 1,150 |  |  | 2.59 m (8.5 ft) |  | 430 kg (948 lb) | 2.05 x 2.99 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -80,4 +78,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_GleanerModelA.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `c195392d4773877c52ae11e97b7f73d647ea1e4f7cdcf3a007f767bb689782c1`
+Checksum (SHA-256): `89238065f2ad73ae9ca65641fb3182983fe4d87132ceb28ba7c3bcfe781918d5`

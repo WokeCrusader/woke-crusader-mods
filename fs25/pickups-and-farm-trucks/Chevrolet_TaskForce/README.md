@@ -2,11 +2,11 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_Chevrolet_TaskForce.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Chevrolet_TaskForce.zip) (316 MB)
+### [Download WC_FS25_Chevrolet_TaskForce.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_Chevrolet_TaskForce.zip) (316 MB)
 
-Version 1.3.0.1, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.3.0.2, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-![Chevrolet 3100 1/2 ton (1955-57), front left](img/chevy3100_front_left.jpg)
+![Chevrolet 3100 1/2 ton (1955-57), front left](img/chevy3100_big.jpg)
 
 Chevrolet Task Force pickups, 1955 Second Series to 1957, part of the Woke Crusader Mod Pack.
 
@@ -31,27 +31,33 @@ Gooseneck beds: Backwoods Ranch Flat, Oak Deck, Skirted, Hauler and Tradesman on
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/chevy3100.jpg"><img src="img/chevy3100.jpg" width="140" alt=""></a> | Chevrolet 3100 1/2 ton (1955-57) | 17,500 | 123 to 215 hp | 100 km/h (62 mph) | 68 l | 1,305 kg (2,877 lb) | 4.72 x 1.95 m |
-| <a href="img/chevyCameo.jpg"><img src="img/chevyCameo.jpg" width="140" alt=""></a> | Chevrolet 3124 Cameo Carrier (1955-57) | 21,000 | 123 to 215 hp | 100 km/h (62 mph) | 68 l | 1,362 kg (3,003 lb) | 4.72 x 1.95 m |
-| <a href="img/chevy3200.jpg"><img src="img/chevy3200.jpg" width="140" alt=""></a> | Chevrolet 3200 1/2 ton long box (1955-57) | 17,900 | 123 to 215 hp | 90 km/h (56 mph) | 68 l | 1,345 kg (2,965 lb) | 5.2 x 1.95 m |
-| <a href="img/chevy3600.jpg"><img src="img/chevy3600.jpg" width="140" alt=""></a> | Chevrolet 3600 3/4 ton (1955-57) | 19,800 | 123 to 215 hp | 90 km/h (56 mph) | 68 l | 1,520 kg (3,351 lb) | 5.2 x 1.95 m |
-| <a href="img/chevy3800.jpg"><img src="img/chevy3800.jpg" width="140" alt=""></a> | Chevrolet 3800 1 ton (1955-57) | 22,400 | 123 to 215 hp | 90 km/h (56 mph) | 68 l | 1,960 kg (4,321 lb) | 5.8 x 1.95 m |
+| <a href="img/chevy3100_big.jpg"><img src="img/chevy3100_small.jpg" width="140" alt=""></a> | Chevrolet 3100 1/2 ton (1955-57) | 17,500 | 123 to 215 hp | 100 km/h (62 mph) | 68 l | 1,305 kg (2,877 lb) | 4.72 x 1.95 m |
+| <a href="img/chevyCameo_big.jpg"><img src="img/chevyCameo_small.jpg" width="140" alt=""></a> | Chevrolet 3124 Cameo Carrier (1955-57) | 21,000 | 123 to 215 hp | 100 km/h (62 mph) | 68 l | 1,362 kg (3,003 lb) | 4.72 x 1.95 m |
+| <a href="img/chevy3200_big.jpg"><img src="img/chevy3200_small.jpg" width="140" alt=""></a> | Chevrolet 3200 1/2 ton long box (1955-57) | 17,900 | 123 to 215 hp | 90 km/h (56 mph) | 68 l | 1,345 kg (2,965 lb) | 5.2 x 1.95 m |
+| <a href="img/chevy3600_big.jpg"><img src="img/chevy3600_small.jpg" width="140" alt=""></a> | Chevrolet 3600 3/4 ton (1955-57) | 19,800 | 123 to 215 hp | 90 km/h (56 mph) | 68 l | 1,520 kg (3,351 lb) | 5.2 x 1.95 m |
+| <a href="img/chevy3800_big.jpg"><img src="img/chevy3800_small.jpg" width="140" alt=""></a> | Chevrolet 3800 1 ton (1955-57) | 22,400 | 123 to 215 hp | 90 km/h (56 mph) | 68 l | 1,960 kg (4,321 lb) | 5.8 x 1.95 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ## More pictures
 
-![Chevrolet 3100 1/2 ton (1955-57), rear right](img/chevy3100_rear_right.jpg)
+![Chevrolet 3100 1/2 ton (1955-57), rear right](img/chevy3100_rear_big.jpg)
 
-![Chevrolet 3600 3/4 ton (1955-57), front left](img/chevy3600_front_left.jpg)
+![Chevrolet 3124 Cameo Carrier (1955-57), front left](img/chevyCameo_big.jpg)
 
-![Chevrolet 3600 3/4 ton (1955-57), rear right](img/chevy3600_rear_right.jpg)
+![Chevrolet 3124 Cameo Carrier (1955-57), rear right](img/chevyCameo_rear_big.jpg)
 
-![Chevrolet 3800 1 ton (1955-57), front left](img/chevy3800_front_left.jpg)
+![Chevrolet 3200 1/2 ton long box (1955-57), front left](img/chevy3200_big.jpg)
 
-![Chevrolet 3800 1 ton (1955-57), rear right](img/chevy3800_rear_right.jpg)
+![Chevrolet 3200 1/2 ton long box (1955-57), rear right](img/chevy3200_rear_big.jpg)
 
-Rendered from the December 23 build. Small details may have changed since.
+![Chevrolet 3600 3/4 ton (1955-57), front left](img/chevy3600_big.jpg)
+
+![Chevrolet 3600 3/4 ton (1955-57), rear right](img/chevy3600_rear_big.jpg)
+
+![Chevrolet 3800 1 ton (1955-57), front left](img/chevy3800_big.jpg)
+
+![Chevrolet 3800 1 ton (1955-57), rear right](img/chevy3800_rear_big.jpg)
 
 ## Options in the shop
 
@@ -345,4 +351,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_Chevrolet_TaskForce.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `15f3b8e14a8f1bd01f8c8298a888d25394a7618dff40bbe72aba5138925fd83a`
+Checksum (SHA-256): `675c82b9cc213911d46a7714434b0c60e110c6989f1f663ee6cb96647730c5ca`

@@ -22,7 +22,7 @@ Each list has one command that downloads everything in it, and a plain list of a
 | <a href="crawlers/README.md"><img src="crawlers/CatSixty/img/catSixty_small.jpg" width="140" alt=""></a> | [**Crawler tractors**](crawlers/README.md) | 18 |
 | <a href="pickups-and-farm-trucks/README.md"><img src="pickups-and-farm-trucks/HudsonTrucks/img/hudson_factory_small.jpg" width="140" alt=""></a> | [**Pickups and farm trucks**](pickups-and-farm-trucks/README.md) | 32 |
 | <a href="semi-trucks/README.md"><img src="semi-trucks/BackwoodsKenworth/img/w900b_small.jpg" width="140" alt=""></a> | [**Semi trucks**](semi-trucks/README.md) | 19 |
-| <a href="cars-and-motorbikes/README.md"><img src="cars-and-motorbikes/HudsonHornet/img/hudsonHornet_small.jpg" width="140" alt=""></a> | [**Cars, vans and motorbikes**](cars-and-motorbikes/README.md) | 25 |
+| <a href="cars-and-motorbikes/README.md"><img src="cars-and-motorbikes/Chevrolet_Vans/img/chevy55Suburban_small.jpg" width="140" alt=""></a> | [**Cars, vans and motorbikes**](cars-and-motorbikes/README.md) | 25 |
 | <a href="trailers/README.md"><img src="trailers/FlatbedTrailer/img/fs50Flatbed_small.jpg" width="140" alt=""></a> | [**Trailers and wagons**](trailers/README.md) | 27 |
 | <a href="plows-and-tillage/README.md"><img src="plows-and-tillage/JDKBADisc/img/jdKBA10_small.jpg" width="140" alt=""></a> | [**Plows and tillage**](plows-and-tillage/README.md) | 34 |
 | <a href="planting/README.md"><img src="planting/JDFBGrainDrill/img/jdFB12x7_small.jpg" width="140" alt=""></a> | [**Planting and seeding**](planting/README.md) | 9 |

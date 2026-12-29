@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_DearbornLoader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_DearbornLoader.zip) (5.4 MB)
+### [Download WC_FS25_DearbornLoader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_DearbornLoader.zip) (5.4 MB)
 
-Version 0.1.0.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford Dearborn 19-61 Heavy Duty Loader, front left](img/dearbornLoader_big.jpg)
 
@@ -63,4 +63,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_DearbornLoader.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `ead360b9954fb896c3aa7aede3ad3ff569fc36decfe4b06e787eb924c4772b0a`
+Checksum (SHA-256): `b5280bf461dfbefc833a5b4c52ff152e1347e8ccc750c3eb8ad8feaf26c456e1`

@@ -2,11 +2,11 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_Chevrolet_6400Grain.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Chevrolet_6400Grain.zip) (155 MB)
+### [Download WC_FS25_Chevrolet_6400Grain.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_Chevrolet_6400Grain.zip) (155 MB)
 
-Version 1.3.0.1, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.3.0.3, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-![Chevrolet 6400 Grain Truck (1955-57), front left](img/chevy6400_front_left.jpg)
+![Chevrolet 6400 Grain Truck (1955-57), front left](img/chevy6400_big.jpg)
 
 Chevrolet Task Force 6400 series 2-ton grain truck, part of the Woke Crusader Mod Pack.
 
@@ -33,28 +33,18 @@ Gooseneck beds: Backwoods Ranch Flat, Oak Deck, Skirted, Hauler and Tradesman fo
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/chevy6400.jpg"><img src="img/chevy6400.jpg" width="140" alt=""></a> | Chevrolet 6400 Grain Truck (1955-57) | 21,000 | 123 to 215 hp | 80 km/h (50 mph) | 7,200 l | 2,790 kg (6,151 lb) | 6.27 x 2.3 m |
-| <a href="img/chevy6400Stake.jpg"><img src="img/chevy6400Stake.jpg" width="140" alt=""></a> | Chevrolet 6400 Stake / Platform Truck (1955-57) | 19,500 | 123 to 215 hp | 80 km/h (50 mph) | 79 l | 2,060 kg (4,542 lb) | 6.27 x 2.3 m |
+| <a href="img/chevy6400_big.jpg"><img src="img/chevy6400_small.jpg" width="140" alt=""></a> | Chevrolet 6400 Grain Truck (1955-57) | 21,000 | 123 to 215 hp | 80 km/h (50 mph) | 7,200 l | 2,790 kg (6,151 lb) | 6.27 x 2.3 m |
+| <a href="img/chevy6400Stake_big.jpg"><img src="img/chevy6400Stake_small.jpg" width="140" alt=""></a> | Chevrolet 6400 Stake / Platform Truck (1955-57) | 19,500 | 123 to 215 hp | 80 km/h (50 mph) | 79 l | 2,060 kg (4,542 lb) | 6.27 x 2.3 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ## More pictures
 
-![Chevrolet 6400 Grain Truck (1955-57), rear right](img/chevy6400_rear_right.jpg)
+![Chevrolet 6400 Grain Truck (1955-57), rear right](img/chevy6400_rear_big.jpg)
 
-![Chevrolet 6400 Grain Truck (1955-57), left side](img/chevy6400_left.jpg)
+![Chevrolet 6400 Stake / Platform Truck (1955-57), front left](img/chevy6400Stake_big.jpg)
 
-![Chevrolet 6400 Grain Truck (1955-57), driver's place](img/chevy6400_dash.jpg)
-
-![Chevrolet 6400 Stake / Platform Truck (1955-57), front left](img/chevy6400Stake_front_left.jpg)
-
-![Chevrolet 6400 Stake / Platform Truck (1955-57), rear right](img/chevy6400Stake_rear_right.jpg)
-
-![Chevrolet 6400 Stake / Platform Truck (1955-57), left side](img/chevy6400Stake_left.jpg)
-
-![Chevrolet 6400 Stake / Platform Truck (1955-57), driver's place](img/chevy6400Stake_dash.jpg)
-
-Rendered from the December 23 build. Small details may have changed since.
+![Chevrolet 6400 Stake / Platform Truck (1955-57), rear right](img/chevy6400Stake_rear_big.jpg)
 
 ## Options in the shop
 
@@ -204,4 +194,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_Chevrolet_6400Grain.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `ae3bd76e667cb1755172a812451e1e322f7fcc0a0f11c12847358ca6008321bb`
+Checksum (SHA-256): `2c5c059026c37c17e91a4c91a0fbe71ad19dc1d62992eb93721043d43177ff16`

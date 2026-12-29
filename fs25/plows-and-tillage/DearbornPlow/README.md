@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_DearbornPlow.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_DearbornPlow.zip) (4.6 MB)
+### [Download WC_FS25_DearbornPlow.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_DearbornPlow.zip) (4.6 MB)
 
-Version 0.1.0.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford Dearborn 10-158 2-Bottom Plow, front left](img/dearbornPlow_big.jpg)
 
@@ -47,4 +47,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_DearbornPlow.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `c8337558b3eba09d751a15bcb1ed8f04c169195d262f7782a0346dea9734e147`
+Checksum (SHA-256): `e6a4ece7cca6e4f2af8f71b2a837b43c5351caa3324bbeafc7cc7de8bc30c567`

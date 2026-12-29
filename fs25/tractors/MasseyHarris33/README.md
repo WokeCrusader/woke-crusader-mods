@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_MasseyHarris33.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_MasseyHarris33.zip) (8.5 MB)
+### [Download WC_FS25_MasseyHarris33.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_MasseyHarris33.zip) (8.4 MB)
 
 Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -21,8 +21,6 @@ Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Massey-Harris 33, rear right](img/masseyHarris33_rear_big.jpg)
@@ -35,7 +33,7 @@ The pictures show our newest build. The download can be a little older until tha
 - **Fenders:** None; Rear fenders
 - **Seat:** Pan seat; Cushion seat
 - **Belt pulley:** None; 13.5 in belt pulley (970 rpm)
-- **Paint scheme:** Factory: Massey-Harris Red (M-1017), Straw Yellow wheels (M-1020); Own colours (use the colour pickers); Industrial: Industrial Yellow (M-1023), red wheels; Crusader: white and red; Crusader: Massey-Harris Red with white crosses; Crusader: white with black crosses; Crusader, own colours
+- **Paint scheme:** Factory: Massey-Harris Red (M-1017), Straw Yellow wheels (M-1020); Own colours (use the colour pickers); Industrial: Industrial Yellow (M-1023), red wheels; Crusader: white and red; Crusader: Massey-Harris Red with white crosses; Crusader: white with black crosses; Crusader, own colours with white crosses
 - **Rear wheel weights:** None; One 145 lb weight per wheel; Two 145 lb weights per wheel
 - **Radio:** None; 6 V tractor radio (add-on)
 - **Front end:** Tricycle, dual 5.50-16 front; Tricycle, single front wheel; Adjustable wide front axle
@@ -58,4 +56,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MasseyHarris33.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `c838103ebab8f9da554883e7bebb76808f089f1ce2e09d2b069ac3a6834294b1`
+Checksum (SHA-256): `78a24c3c8dad0ebb908cd67fdfbf572ca01751c9b264059a995bf88c6e2f6781`

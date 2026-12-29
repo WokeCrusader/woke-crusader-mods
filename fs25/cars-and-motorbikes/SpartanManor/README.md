@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_SpartanManor.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_SpartanManor.zip) (6.9 MB)
+### [Download WC_FS25_SpartanManor.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_SpartanManor.zip) (6.3 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Spartan Manor 33 (1955), front left](img/fs50SpartanManor_big.jpg)
 
@@ -17,11 +17,9 @@ Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 | Price | 55,000 |
 | Needs a tractor of | 60 hp |
 | Weight | 2,449 kg (5,399 lb) |
-| Size | 11.25 x 2.54 m |
+| Size | 11.24 x 2.54 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -64,4 +62,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_SpartanManor.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `9568ee30b1d8fbd4eae9b73464d23b8a5b8aeb8c19db7b7302b805aaabd097c0`
+Checksum (SHA-256): `2e65a9dcee21ed9856a3b579d6018ad07db94b5b3bcaa6e2ca3b89c7dd867922`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_VWType2Panel.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_VWType2Panel.zip) (10 MB)
+### [Download WC_FS25_VWType2Panel.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_VWType2Panel.zip) (10 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Volkswagen Type 2 Panel Van (T1 split, 1950s), front left](img/vwType2Panel_big.jpg)
 
@@ -73,4 +73,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_VWType2Panel.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `2ab291f6500b1e5c4fa06559b60fdf55a8dc0cd55f864b60919c9a6b83eb7008`
+Checksum (SHA-256): `b582ec4385159b08a6e96ae29738ed62d2bf7fc24313f7d2515a3d38f24bea40`

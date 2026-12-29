@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_SuperSixLoaders.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_SuperSixLoaders.zip) (12 MB)
+### [Download WC_FS25_SuperSixLoaders.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_SuperSixLoaders.zip) (12 MB)
 
 Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -24,8 +24,6 @@ In this mod: Super Six Champ Loader, Super Six Champ Dirt Bucket (44 in, trip), 
 | <a href="img/ssForkChief_big.jpg"><img src="img/ssForkChief_small.jpg" width="140" alt=""></a> | Super Six Chief Manure Fork (44 in) | 590 | 490 l | 68 kg (150 lb) | 1.15 x 1.2 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -74,4 +72,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_SuperSixLoaders.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `4d6bd392a3433265c216241e401094b867daa0db17ccddf31727d8f825bc19f2`
+Checksum (SHA-256): `b0f00ce404240f97618e27a64729b238fadefdcd19e1ace1c57d279dcb7a4b88`

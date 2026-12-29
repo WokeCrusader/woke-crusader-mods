@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Grain, corn and cotton harvest](../README.md)
 
-### [Download WC_FS25_MHClipperCombine.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_MHClipperCombine.zip) (5.5 MB)
+### [Download WC_FS25_MHClipperCombine.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_MHClipperCombine.zip) (5.5 MB)
 
 Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -21,8 +21,6 @@ Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Massey-Harris Clipper, rear right](img/mhClipper_rear_big.jpg)
@@ -30,6 +28,7 @@ The pictures show our newest build. The download can be a little older until tha
 ## Options in the shop
 
 - **Grain handling:** Bagger platform with cleaner (factory); Grain tank with swinging unloading spout
+- **Paint scheme:** Own colours (use the colour pickers); Crusader: white and red
 - **Main color:** Massey-Harris Red (M-1017); Massey-Harris Red, sun-faded; Industrial Yellow (M-1023); Crusader white
 - **Rim color:** Massey-Harris Red (M-1017); Straw Yellow (M-1020)
 
@@ -49,4 +48,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MHClipperCombine.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `dce707838181fe8144e377e528cdab9e221b2c11fc9f1783c1c4c87512fec14c`
+Checksum (SHA-256): `2298d2eaa7b5fc59697840472389e5a8d524f8c5f7078c7eba021f106367e7a1`

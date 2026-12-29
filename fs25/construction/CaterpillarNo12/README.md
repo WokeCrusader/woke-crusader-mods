@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Construction and earthmoving](../README.md)
 
-### [Download WC_FS25_CaterpillarNo12.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CaterpillarNo12.zip) (4.6 MB)
+### [Download WC_FS25_CaterpillarNo12.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_CaterpillarNo12.zip) (4.6 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Caterpillar No. 12 Motor Grader, front left](img/catNo12_big.jpg)
 
@@ -45,7 +45,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Main color:** Hi-Way Yellow; Faded Hi-Way Yellow; Caterpillar Yellow (fresh); Wartime gray; Olive drab (Army); Red oxide primer; White; Black
 - **Front tyres:** 9.00-24 front, 13.00-24 tandem; 13.00-24 oversize front, 13.00-24 tandem
 - **Operator station:** Enclosed steel cab; Open platform with canopy
-- **Lighting:** No lights; Lighting set: 2 cab lamps, rear lamp, generator
+- **Lighting:** No lights; Lighting set: 2 cab lamps, rear work lamp, generator
 - **Scarifier:** 11-tooth V scarifier; None
 - **Crusader accent colour:** Crusader red; Hi-Way Yellow; Black; White
 - **Paint scheme:** Caterpillar Hi-Way Yellow, black lettering (factory 1931 on); U.S. Army Olive Drab (military contract); Crusader (white with red crosses); Crusader, own colours (Main colour sets the white); Own colours (Main colour picker sets the paint)
@@ -74,4 +74,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_CaterpillarNo12.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `157e36b2392a936ee2999eaff868d9eeb64f7ee3f5a4737f2d8160429c35b46f`
+Checksum (SHA-256): `d2645af9f9116fad08e4a268419054052ed394f336e98fb9640c089e869dce3d`

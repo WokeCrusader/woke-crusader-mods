@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Forestry](../README.md)
 
-### [Download WC_FS25_PrenticeLoader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_PrenticeLoader.zip) (3.6 MB)
+### [Download WC_FS25_PrenticeLoader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_PrenticeLoader.zip) (3.9 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Prentice Hydraulic Loader, front left](img/tffPrenticeLoader_big.jpg)
 
@@ -20,17 +20,15 @@ Prentice Hydraulic Loader (Heikkinen Machine Co., Prentice WI, 1959): self-conta
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Prentice Hydraulic Loader, rear right](img/tffPrenticeLoader_rear_big.jpg)
 
 ## Options in the shop
 
-- **Main color:** Prentice yellow (unverified: 1959 photo is black and white); Asplundh grey (light machine in the 1955-58 ads; exact factory colour unverified); Lowther red (unverified: ads are black and white); Forest green; Highway yellow; Utility orange; IH Red (repaint); John Deere Green (repaint); Persian Orange (repaint); Ford Gray (repaint); Aluminium; Black; White
+- **Main color:** 15 choices
 - **Wheel and trim colour:** Black; Asplundh grey (light machine in the 1955-58 ads; exact factory colour unverified); Wheel red; Lowther red (unverified: ads are black and white); Prentice yellow (unverified: 1959 photo is black and white); White; Aluminium; Forest green
-- **Paint scheme:** Prentice (colour unverified: the 1959 photo is black and white); Own colours (uses the colour menus)
+- **Paint scheme:** Prentice (colour unverified: the 1959 photo is black and white); Own colours (uses the colour menus); Crusader
 
 ## Also needs
 
@@ -48,4 +46,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_PrenticeLoader.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `35160ecf7c35ca1b02785daed53ec80eb0693542a5f21f31eaf1f6725194a53c`
+Checksum (SHA-256): `4d83fee740f76fe1ad70d7c463afe336262249307748c1de964f6d831081e258`

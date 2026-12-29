@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_FarmWagons.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FarmWagons.zip) (9.2 MB)
+### [Download WC_FS25_FarmWagons.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_FarmWagons.zip) (9.2 MB)
 
 Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -28,8 +28,6 @@ Hitches to any drawbar, including the Allis-Chalmers Model C PTO drawbar; a rear
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Farm Flat Rack Wagon 7 x 14 ft, rear right](img/farmFlatWagon14_rear_big.jpg)
@@ -52,6 +50,7 @@ The pictures show our newest build. The download can be a little older until tha
 
 - **Main color:** Implement Red (dealer gear); International Harvester Red (repaint); John Deere Green (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Oliver Meadow Green (repaint); Minneapolis-Moline Prairie Gold (repaint); Case Flambeau Red (repaint); Crusader White; Black
 - **Rim color:** Implement Red (dealer gear); Crusader White; John Deere Yellow; Black
+- **Paint scheme:** Own colors (color menus); Crusader
 
 **Stake-Side Rack Wagon 7 x 14 ft**
 
@@ -82,4 +81,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FarmWagons.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `f1583ccb993027fdba84b4003b8bc7a18b09edb0dbd624f26bfedac58ac015e1`
+Checksum (SHA-256): `48675dcfd77a4a11274153ea52e240c26118d80e712b70fbbc3512118fc0329b`

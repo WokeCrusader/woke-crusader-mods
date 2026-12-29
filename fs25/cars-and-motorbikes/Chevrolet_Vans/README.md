@@ -2,11 +2,11 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_Chevrolet_Vans.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Chevrolet_Vans.zip) (92 MB)
+### [Download WC_FS25_Chevrolet_Vans.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_Chevrolet_Vans.zip) (92 MB)
 
-Version 1.3.0.1, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.3.0.2, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-![Chevrolet 3100 Suburban Carryall (1955-57), front left](img/chevy55Suburban_front_left.jpg)
+![Chevrolet 3100 Suburban Carryall (1955-57), front left](img/chevy55Suburban_big.jpg)
 
 Chevrolet Task Force single-unit bodies on the 114 in half-ton chassis, part of the Woke Crusader Mod Pack.
 
@@ -26,28 +26,18 @@ Remodeled together with Backwoods Programming. New bodies from Chevrolet photos 
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/chevy55Suburban.jpg"><img src="img/chevy55Suburban.jpg" width="140" alt=""></a> | Chevrolet 3100 Suburban Carryall (1955-57) | 25,200 | 123 to 215 hp | 100 km/h (62 mph) | 64 l | 1,540 kg (3,395 lb) | 5.03 x 1.95 m |
-| <a href="img/chevy55Panel.jpg"><img src="img/chevy55Panel.jpg" width="140" alt=""></a> | Chevrolet 3100 Panel Delivery 3105 (1955-57) | 21,400 | 123 to 215 hp | 100 km/h (62 mph) | 64 l | 1,415 kg (3,120 lb) | 5.03 x 1.95 m |
+| <a href="img/chevy55Suburban_big.jpg"><img src="img/chevy55Suburban_small.jpg" width="140" alt=""></a> | Chevrolet 3100 Suburban Carryall (1955-57) | 25,200 | 123 to 215 hp | 100 km/h (62 mph) | 64 l | 1,540 kg (3,395 lb) | 5.03 x 1.95 m |
+| <a href="img/chevy55Panel_big.jpg"><img src="img/chevy55Panel_small.jpg" width="140" alt=""></a> | Chevrolet 3100 Panel Delivery 3105 (1955-57) | 21,400 | 123 to 215 hp | 100 km/h (62 mph) | 64 l | 1,415 kg (3,120 lb) | 5.03 x 1.95 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ## More pictures
 
-![Chevrolet 3100 Suburban Carryall (1955-57), rear right](img/chevy55Suburban_rear_right.jpg)
+![Chevrolet 3100 Suburban Carryall (1955-57), rear right](img/chevy55Suburban_rear_big.jpg)
 
-![Chevrolet 3100 Suburban Carryall (1955-57), left side](img/chevy55Suburban_left.jpg)
+![Chevrolet 3100 Panel Delivery 3105 (1955-57), front left](img/chevy55Panel_big.jpg)
 
-![Chevrolet 3100 Suburban Carryall (1955-57), driver's place](img/chevy55Suburban_dash.jpg)
-
-![Chevrolet 3100 Panel Delivery 3105 (1955-57), front left](img/chevy55Panel_front_left.jpg)
-
-![Chevrolet 3100 Panel Delivery 3105 (1955-57), rear right](img/chevy55Panel_rear_right.jpg)
-
-![Chevrolet 3100 Panel Delivery 3105 (1955-57), left side](img/chevy55Panel_left.jpg)
-
-![Chevrolet 3100 Panel Delivery 3105 (1955-57), driver's place](img/chevy55Panel_dash.jpg)
-
-Rendered from the December 23 build. Small details may have changed since.
+![Chevrolet 3100 Panel Delivery 3105 (1955-57), rear right](img/chevy55Panel_rear_big.jpg)
 
 ## Options in the shop
 
@@ -184,4 +174,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_Chevrolet_Vans.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `ea778c0bbac0707a71811d55e04fe81d1b66bb81003a2dd4257aa3744f8a4237`
+Checksum (SHA-256): `c925ae838ac59166c6258bbcf12318766b81e0c1fa51dbaadb1f207a9160b351`

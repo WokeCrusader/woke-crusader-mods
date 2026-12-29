@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_JohnDeere720_730.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JohnDeere720_730.zip) (346 MB)
+### [Download WC_FS25_JohnDeere720_730.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_JohnDeere720_730.zip) (346 MB)
 
-Version 1.3.0.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.3.0.1, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere 720, front left](img/johnDeere720_big.jpg)
 
@@ -23,8 +23,8 @@ Backwoods Programming and Woke Crusader. A joint build with the John Deere 70 an
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/johnDeere720_big.jpg"><img src="img/johnDeere720_small.jpg" width="140" alt=""></a> | Johndeere 720 | 17,830 | 44 to 58 hp | 18 km/h (11 mph) | 125 l | 2,659 kg (5,862 lb) | 3.5 x 2.2 m |
-| <a href="img/johnDeere730_big.jpg"><img src="img/johnDeere730_small.jpg" width="140" alt=""></a> | Johndeere 730 | 17,830 | 44 to 58 hp | 18 km/h (11 mph) | 125 l | 2,659 kg (5,862 lb) | 3.5 x 2.2 m |
+| <a href="img/johnDeere720_big.jpg"><img src="img/johnDeere720_small.jpg" width="140" alt=""></a> | Johndeere 720 | 17,830 | 44 to 58 hp | 18 km/h (11 mph) | 125 l | 2,967 kg (6,541 lb) | 3.5 x 2.2 m |
+| <a href="img/johnDeere730_big.jpg"><img src="img/johnDeere730_small.jpg" width="140" alt=""></a> | Johndeere 730 | 17,830 | 44 to 58 hp | 18 km/h (11 mph) | 125 l | 2,967 kg (6,541 lb) | 3.5 x 2.2 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
@@ -139,4 +139,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_JohnDeere720_730.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `2ad434d74fbf2416052b7d969ff9d5078915d8ad3fbc6be3b05aa506132ed7ee`
+Checksum (SHA-256): `ee1604f4e3313289fbc1e0980e37aa81973323eb30267aea21293fbb9b512188`

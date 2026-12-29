@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_Plymouth55Wagon.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Plymouth55Wagon.zip) (5.7 MB)
+### [Download WC_FS25_Plymouth55Wagon.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_Plymouth55Wagon.zip) (5.7 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Plymouth Suburban 4-door wagon (1955), front left](img/plymouth55Wagon_big.jpg)
 
@@ -20,8 +20,6 @@ Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 | Size | 5.19 x 1.9 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -44,7 +42,7 @@ The pictures show our newest build. The download can be a little older until tha
 - **Sticker, rear left:** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Sticker, rear right:** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
-- **Paint scheme (1955 Plymouth colours, Crusader, own colours):** 32 choices
+- **Paint scheme (1955 Plymouth colours, Crusader, own colours):** 33 choices
 
 ## Keys
 
@@ -73,4 +71,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Plymouth55Wagon.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `b06c9afbd2fa294a009eff67f2c10f0ab840e5b67ef1661f6d730618ccedaef6`
+Checksum (SHA-256): `6533ed98922d5d0b329438cdbdc5fec3c89c9f68982034934be46994fb026b5b`

@@ -1,5 +1,82 @@
 # Changelog
 
+## fs25-beta-13, 2026-12-29
+
+Loads stay in the Dodge beds, tow trailers turn behind the truck again, the log loader lifts logs, dug dirt falls down instead of up, and the Chevrolets, Ford cars, Plymouth and Silver King wear their Crusader marks. A color you picked earlier on a Ford 8N or NAA, a Dearborn implement or a forestry machine now shows if it stayed hidden before. The gearing choice of the Cushman Eagle and the Harley Servi-Car moved to the Transmission menu; a bike bought with the old choice goes back to standard gearing.
+
+- Updated: [Airstream Flying Cloud 22 (1955)](fs25/cars-and-motorbikes/AirstreamFlyingCloud/README.md) 0.1.0.4
+- Updated: [Asplundh Chipper](fs25/forestry/AsplundhChipper/README.md) 0.1.0.1
+- Updated: [Boat trailer with 17 ft runabout (1950s)](fs25/cars-and-motorbikes/BoatTrailer/README.md) 0.1.0.4
+- Updated: [Car hauler / equipment trailer (1950s)](fs25/trailers/CarHauler/README.md) 0.1.0.4
+- Updated: [Case 320 Backhoe Loader (1957)](fs25/construction/Case320/README.md) 0.3.4.10
+- Updated: [Caterpillar Sixty](fs25/crawlers/CatSixty/README.md) 1.0.9.5
+- Updated: [Caterpillar DW10 Wheel Tractor (1947-54)](fs25/tractors/CaterpillarDW10/README.md) 0.1.1.1
+- Updated: [Caterpillar DW20 Wheel Tractor (1951-55)](fs25/tractors/CaterpillarDW20/README.md) 0.1.1.1
+- Updated: [Caterpillar No. 12 Motor Grader (1947-59)](fs25/construction/CaterpillarNo12/README.md) 0.1.1.1
+- Updated: [Caterpillar No. 6 Shovel - Traxcavator (1953-55)](fs25/construction/CaterpillarNo6/README.md) 0.1.1.0
+- Updated: [Chevrolet 150 / 210 / Bel Air 4-door sedan (1955)](fs25/cars-and-motorbikes/Chevrolet55Sedan/README.md) 0.1.1.1
+- Updated: [Chevrolet 210 taxicab (1955)](fs25/cars-and-motorbikes/Chevrolet55Taxi/README.md) 0.1.1.1
+- Updated: [Chevrolet 210 Townsman 4-door wagon (1955)](fs25/cars-and-motorbikes/Chevrolet55Wagon/README.md) 0.1.1.1
+- Updated: [Chevrolet 6400 Grain Truck (1955-57)](fs25/pickups-and-farm-trucks/Chevrolet_6400Grain/README.md) 1.3.0.3
+- Updated: [Chevrolet Task Force Trucks (1955-57)](fs25/pickups-and-farm-trucks/Chevrolet_TaskForce/README.md) 1.3.0.2
+- Updated: [Chevrolet Suburban Carryall And Panel Delivery (1955-57)](fs25/cars-and-motorbikes/Chevrolet_Vans/README.md) 1.3.0.2
+- Updated: [Cushman Eagle (1950s)](fs25/cars-and-motorbikes/CushmanEagle/README.md) 0.1.1.1
+- Updated: [Cushman Truckster 780 (1950s)](fs25/cars-and-motorbikes/CushmanTruckster/README.md) 0.1.1.1
+- Updated: [Dearborn 19-5 Rear Blade (6 ft)](fs25/plows-and-tillage/DearbornBlade/README.md) 0.1.0.4
+- Updated: [Dearborn 13-2 Two-Row Spring-Shank Cultivator](fs25/plows-and-tillage/DearbornCultivator/README.md) 0.1.0.4
+- Updated: [Dearborn 11-61 Tandem Disc Harrow (7 ft)](fs25/plows-and-tillage/DearbornDisc/README.md) 0.1.0.4
+- Updated: [Dearborn 19-61 Heavy Duty Loader (+2 more)](fs25/loaders-and-forklifts/DearbornLoader/README.md) 0.1.0.4
+- Updated: [Dearborn 14-16 Rear Sickle Mower](fs25/hay-and-forage/DearbornMower/README.md) 0.1.0.4
+- Updated: [Dearborn 10-158 2-Bottom Plow](fs25/plows-and-tillage/DearbornPlow/README.md) 0.1.0.4
+- Updated: [Dodge B-Series Pickup 1/2-ton (B-1-B)](fs25/pickups-and-farm-trucks/DodgeB1B/README.md) 0.2.1.1
+- Updated: [Dodge B-Series Pickup 3/4-ton (B-1-C)](fs25/pickups-and-farm-trucks/DodgeB1C/README.md) 0.2.1.1
+- Updated: [Dodge B-Series Pickup 1-ton dually (B-1-D)](fs25/pickups-and-farm-trucks/DodgeB1D/README.md) 0.2.1.1
+- Updated: [Dodge B-Series 1-ton 9-ft Stake (B-1-D, D-126)](fs25/pickups-and-farm-trucks/DodgeB1DStake/README.md) 0.2.1.1
+- Updated: [Dodge C-3 1/2 ton (108 in)](fs25/pickups-and-farm-trucks/DodgeC3_HalfTon108/README.md) 0.1.1.2
+- Updated: [Dodge C-3 1/2 ton (116 in)](fs25/pickups-and-farm-trucks/DodgeC3_HalfTon116/README.md) 0.1.1.2
+- Updated: [Dodge C-3 1 ton (126 in)](fs25/pickups-and-farm-trucks/DodgeC3_OneTon/README.md) 0.1.1.2
+- Updated: [Dodge C-3 3/4 ton (116 in)](fs25/pickups-and-farm-trucks/DodgeC3_ThreeQuarterTon/README.md) 0.1.1.2
+- Updated: [1950s Farm Wagons: flat, stake-side, hay basket and wooden box](fs25/trailers/FarmWagons/README.md) 0.1.0.0
+- Updated: [Ferguson TO-30](fs25/tractors/FergusonTO30/README.md) 0.1.1.0
+- Updated: [Ferguson TO-35](fs25/tractors/FergusonTO35/README.md) 0.1.1.0
+- Updated: [Flatbed Semi-Trailer (1950s)](fs25/trailers/FlatbedTrailer/README.md) 0.1.0.2
+- Updated: [Ford Tudor sedan - Deluxe / Custom (1949-51)](fs25/cars-and-motorbikes/Ford49Tudor/README.md) 0.1.1.1
+- Updated: [Ford Fordor sedan - Mainline / Customline / Fairlane (1955)](fs25/cars-and-motorbikes/Ford55Sedan/README.md) 0.1.1.1
+- Updated: [Ford Country Sedan 4-door station wagon (1955)](fs25/cars-and-motorbikes/Ford55Wagon/README.md) 0.1.1.1
+- Updated: [Ford 8N](fs25/tractors/Ford8N/README.md) 0.1.1.2
+- Updated: [Ford NAA Golden Jubilee](fs25/tractors/FordNAA/README.md) 0.1.1.2
+- Updated: [Heil 5,000 gal petroleum transport](fs25/trailers/FuelTankTrailer/README.md) 0.1.0.0
+- Updated: [Galion T5G Tandem Roller (1950s)](fs25/construction/GalionT5G/README.md) 0.3.2.1
+- Updated: [Gleaner Baldwin Model A Two-Row Corn Head (40 in rows)](fs25/grain-and-cotton-harvest/GleanerCornHead2R/README.md) 0.1.0.0
+- Updated: [Gleaner Baldwin Model A Combine (1951-63)](fs25/grain-and-cotton-harvest/GleanerModelA/README.md) 0.1.0.1
+- Updated: [Harley-Davidson Hydra-Glide FL (1949-54)](fs25/cars-and-motorbikes/HarleyHydraGlide/README.md) 0.1.1.1
+- Updated: [Harley-Davidson Servi-Car GE (1950s)](fs25/cars-and-motorbikes/HarleyServiCar/README.md) 0.1.1.1
+- Updated: [Indian Chief Roadmaster (1950-53)](fs25/cars-and-motorbikes/IndianChief/README.md) 0.1.1.1
+- Updated: [John Deere 720/730](fs25/tractors/JohnDeere720_730/README.md) 1.3.0.1
+- Updated: [Lowboy Semi-Trailer 25 Ton (1950s)](fs25/trailers/LowboyTrailer/README.md) 0.1.0.2
+- Updated: [Lowther Tree Planter (Standard)](fs25/forestry/LowtherTreePlanter/README.md) 0.1.0.1
+- Updated: [Massey-Harris 90 Special Self-Propelled Combine (+3 more)](fs25/grain-and-cotton-harvest/MH90Combine/README.md) 0.1.1.0
+- Updated: [Massey-Harris Clipper](fs25/grain-and-cotton-harvest/MHClipperCombine/README.md) 0.1.1.0
+- Updated: [Massey-Harris 33](fs25/tractors/MasseyHarris33/README.md) 0.1.1.0
+- Updated: [Massey-Harris 44 Special](fs25/tractors/MasseyHarris44/README.md) 0.1.1.0
+- Updated: [Massey-Harris Pony](fs25/tractors/MasseyHarrisPony/README.md) 0.1.1.0
+- Updated: [Heil insulated milk transport](fs25/trailers/MilkTankTrailer/README.md) 0.1.0.0
+- Updated: [Pickup-box trailer (Chevrolet 3100 box)](fs25/trailers/PickupBoxTrailer/README.md) 0.1.0.4
+- Updated: [Plymouth Plaza / Savoy / Belvedere 4-door sedan (1955)](fs25/cars-and-motorbikes/Plymouth55Sedan/README.md) 0.1.1.1
+- Updated: [Plymouth Suburban 4-door wagon (1955)](fs25/cars-and-motorbikes/Plymouth55Wagon/README.md) 0.1.1.1
+- Updated: [Pole Log Trailer (1950s)](fs25/trailers/PoleTrailer/README.md) 0.1.0.2
+- Updated: [Prentice Hydraulic Loader](fs25/forestry/PrenticeLoader/README.md) 0.1.0.1
+- Updated: [Shasta 1500 (1955)](fs25/cars-and-motorbikes/Shasta1500/README.md) 0.1.0.4
+- Updated: [Fruehauf semi-trailer with Gar Wood side-dump body](fs25/trailers/SideDumpTrailer/README.md) 0.1.0.0
+- Updated: [Silver King](fs25/tractors/SilverKing/README.md) 1.2.0.0
+- Updated: [Spartan Manor 33 (1955)](fs25/cars-and-motorbikes/SpartanManor/README.md) 0.1.0.4
+- Updated: [12 ft bumper-pull stock trailer](fs25/trailers/StockTrailerBP12/README.md) 0.1.0.2
+- Updated: [16 ft gooseneck stock trailer](fs25/trailers/StockTrailerGN16/README.md) 0.1.0.2
+- Updated: [Super Six Champ Loader (+5 more)](fs25/loaders-and-forklifts/SuperSixLoaders/README.md) 0.1.1.0
+- Updated: [Teardrop trailer (homebuilt, 1950s)](fs25/cars-and-motorbikes/TeardropTrailer/README.md) 0.1.0.4
+- Updated: [Volkswagen Type 2 Kombi (T1 split, 1950s)](fs25/cars-and-motorbikes/VWType2Kombi/README.md) 0.1.1.0
+- Updated: [Volkswagen Type 2 Panel Van (T1 split, 1950s)](fs25/cars-and-motorbikes/VWType2Panel/README.md) 0.1.1.0
+
 ## fs25-beta-12, 2026-12-29
 
 Straps hold the load on more trucks and trailers, both gear sticks move, and the John Deere implements, Hudson Hornet, Waterloo Boy and Farmall 200/230 look better.

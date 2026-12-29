@@ -2,11 +2,11 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_SilverKing.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_SilverKing.zip) (18 MB)
+### [Download WC_FS25_SilverKing.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_SilverKing.zip) (18 MB)
 
 Version 1.2.0.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-<img src="img/silverKingRowCrop.jpg" width="400" alt="Silver King">
+![Silver King 349 Row Crop (1949), front left](img/silverKingRowCrop_big.jpg)
 
 Silver King tractors by Fate-Root-Heath of Plymouth, Ohio. First in the line: the 1949 three-wheel row crop, model 349, with rubber or steel wheels, eight tread widths and highway department paint.
 
@@ -23,17 +23,22 @@ Silver King tractors by Fate-Root-Heath of Plymouth, Ohio. First in the line: th
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
+## More pictures
+
+![Silver King 349 Row Crop (1949), rear right](img/silverKingRowCrop_rear_big.jpg)
+
 ## Options in the shop
 
 - **Wheels:** 16 choices
 - **Drawbar and PTO:** Drawbar with 540 rpm PTO; Drawbar only
 - **Engine:** Continental F-162, factory gears; Continental F-162, highway gears
-- **Paint:** Silver King silver; Ohio highway yellow; Highway orange
+- **Paint:** Silver King silver; Ohio highway yellow; Highway orange; Crusader; Crusader red
 - **Wheel color:** Red; Blue
 - **Fenders and lights:** Fenders and headlights; Fenders, no lights; No fenders, no lights
 - **Belt pulley:** Yes; No
 - **Rear ballast:** None; Cast iron, 260 lb per wheel; Cast iron and liquid, 665 lb per wheel
 - **Front ballast:** None; Cast iron, 124 lb; Cast iron and liquid, 238 lb
+- **Radio:** None; Radio
 
 ## Also needs
 
@@ -64,4 +69,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_SilverKing.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `3e967f6038a5e6ce8f2d1537f101afd872c59944034338bcc47f8defd48448bb`
+Checksum (SHA-256): `9ad7e2305f13f40616b8f858f8bedb58bb04a91925ed777c00f6d8bc0f9818b7`

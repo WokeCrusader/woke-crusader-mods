@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_Ford49Tudor.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Ford49Tudor.zip) (7.4 MB)
+### [Download WC_FS25_Ford49Tudor.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_Ford49Tudor.zip) (7.5 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford Tudor sedan - Deluxe / Custom (1949-51), front left](img/ford49Tudor_big.jpg)
 
@@ -20,8 +20,6 @@ Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 | Size | 5 x 1.82 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -44,7 +42,7 @@ The pictures show our newest build. The download can be a little older until tha
 - **Sticker, rear left:** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Sticker, rear right:** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
-- **Paint scheme (factory colours, Crusader, own colours):** 28 choices
+- **Paint scheme (factory colours, Crusader, own colours):** 29 choices
 - **Model year front end:** 1949: single grille bar with centre spinner, round parking lamps; 1950: grille bar with centre spinner, rectangular parking lamps (ASSUMED shape); 1951: grille bar with twin spinners
 
 ## Keys
@@ -74,4 +72,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Ford49Tudor.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `9ef3fa6e3d6cceedd15ef9771bd5d451cd945833337e2f852f262dc15f5b16d4`
+Checksum (SHA-256): `375a5c6fccc35ad9b2f203e64b7e251ff4bd3807a7a01334242b2acd96c4eee9`

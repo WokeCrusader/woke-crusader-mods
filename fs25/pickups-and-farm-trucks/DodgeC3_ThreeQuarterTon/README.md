@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_DodgeC3_ThreeQuarterTon.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_DodgeC3_ThreeQuarterTon.zip) (7.3 MB)
+### [Download WC_FS25_DodgeC3_ThreeQuarterTon.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_DodgeC3_ThreeQuarterTon.zip) (7.3 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Dodge C-3 3/4 ton (116 in), front left](img/dodgeC_three116_big.jpg)
 
@@ -77,4 +77,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_DodgeC3_ThreeQuarterTon.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `d29a19aeb70b76394049dc9755f23f280468c7982c0405809fde8ad506d929ed`
+Checksum (SHA-256): `998581a88bf52d42fc3284e0fb7dc3a1da8ba0a5e953946d077c28261da1f659`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_TeardropTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_TeardropTrailer.zip) (3.1 MB)
+### [Download WC_FS25_TeardropTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_TeardropTrailer.zip) (3.1 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Teardrop trailer (homebuilt, 1950s), front left](img/fs50Teardrop_big.jpg)
 
@@ -20,8 +20,6 @@ Homebuilt teardrop: double bed in the cabin, rear galley under the hatch; doors,
 | Size | 3.13 x 1.75 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -65,4 +63,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_TeardropTrailer.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `1719e057138f0f39a3e264e4866246f1f032504b65610ff3c9c9ee17f621c407`
+Checksum (SHA-256): `267040334881af7f956a092c5bfd40f2a2d08270814592e70018c537ac87aa37`

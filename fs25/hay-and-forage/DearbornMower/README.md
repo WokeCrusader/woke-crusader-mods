@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Hay, straw and forage](../README.md)
 
-### [Download WC_FS25_DearbornMower.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_DearbornMower.zip) (2.1 MB)
+### [Download WC_FS25_DearbornMower.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_DearbornMower.zip) (2.1 MB)
 
-Version 0.1.0.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford Dearborn 14-16 Rear Sickle Mower, front left](img/dearbornMower_big.jpg)
 
@@ -46,4 +46,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_DearbornMower.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `95fe195ebefe667320dbf030bf16a31e2c3a1632d58f7495de8ae34768ccc052`
+Checksum (SHA-256): `8de092151dd56450a18cc394ae0d4d9b224bcc40ca7ae70a54377236a0009efa`

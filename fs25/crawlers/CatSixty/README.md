@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Crawler tractors](../README.md)
 
-### [Download WC_FS25_CatSixty.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CatSixty.zip) (44 MB)
+### [Download WC_FS25_CatSixty.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_CatSixty.zip) (30 MB)
 
-Version 1.0.9.2, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.0.9.5, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Caterpillar Sixty, front left](img/catSixty_big.jpg)
 
@@ -44,7 +44,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Finish:** Fresh paint; Worn, working machine
 - **Badge and style:** Caterpillar Sixty; Best Sixty; Best Sixty Logging Cruiser
 - **Fuel tank:** Left side tank; Right side tank; Rear tank
-- **Seat:** Seat right; Seat left
+- **Seat:** Seat right (not with right tank); Seat left (not with left tank)
 - **Front idler:** 7-spoke idler; 5-spoke idler (Best)
 - **Operator station:** Open; Canopy; Canopy with rear brace; Wood cab
 - **Starting:** Starting bar in the flywheel; CUSTOM front crank
@@ -60,6 +60,11 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 Nothing else.
 
 ## Version history
+
+Changelog 1.0.9.3:
+- Diesel Sixty: exhaust manifold rebuilt as on the museum tractor, a cast log above the ports with four curved branches
+- Diesel Sixty: starting engine sits higher, as on the museum tractor; bolted ledge along the right side of the block
+- Brake pedals: toothed ratchet quadrants beside the pedals
 
 Changelog 1.0.9.2:
 - Weight: the body now carries the full 9,000 kg (Diesel Sixty 11,060 kg), so the tracks press on the ground with the real weight
@@ -161,4 +166,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_CatSixty.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `40d04184aa5794ba20c4afebfc31c02cd458da2e9a0b968c22202c5c71ac475f`
+Checksum (SHA-256): `43dc3eab095fc29fc4e818896c73dd1d1eaff63457bbdef99ecdc77f377c6b02`

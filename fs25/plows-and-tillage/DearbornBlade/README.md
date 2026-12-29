@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_DearbornBlade.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_DearbornBlade.zip) (1.3 MB)
+### [Download WC_FS25_DearbornBlade.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_DearbornBlade.zip) (1.3 MB)
 
-Version 0.1.0.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford Dearborn 19-5 Rear Blade (6 ft), front left](img/dearbornBlade_big.jpg)
 
@@ -47,4 +47,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_DearbornBlade.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `2478d3b56e1e6bf110bf4369c5791d7d2d213357b1533e333003feb4767a1d28`
+Checksum (SHA-256): `09371f048bb7bc0eaf09a21b988aec280b0601768dd4799664b4f5ad1af24977`

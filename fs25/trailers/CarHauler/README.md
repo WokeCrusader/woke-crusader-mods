@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_CarHauler.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CarHauler.zip) (6.6 MB)
+### [Download WC_FS25_CarHauler.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_CarHauler.zip) (6.5 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Prairie Trailer Co. Car hauler / equipment trailer (1950s), front left](img/fs50CarHauler_big.jpg)
 
@@ -17,11 +17,9 @@ Tandem car / equipment trailer: fold-down ramps (Left Alt+7 while hitched), 4 te
 | Price | 5,950 |
 | Needs a tractor of | 40 hp |
 | Weight | 680 kg (1,499 lb) |
-| Size | 6.38 x 2.53 m |
+| Size | 6.37 x 2.53 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -32,7 +30,7 @@ The pictures show our newest build. The download can be a little older until tha
 - **Fender / tongue box colour:** 21 choices
 - **Rim color:** 21 choices
 - **Crusader cross colour:** Crusader red; Navy blue; Black; Gold
-- **Paint scheme:** Own colours (use the pickers); Crusader: white, red crosses, stripe and sword; Crusader: India Ivory, red crosses, stripe and sword; Crusader, own colours (cross colour picker)
+- **Paint scheme:** Own colours (use the pickers); Crusader: white, red crosses, stripe and sword; Crusader: India Ivory, red crosses, stripe and sword; Crusader, own colours (cross colour picker); Crusader: white crosses over your own colors
 - **Wheel covers:** Hub caps (truck wheels) (factory); Chrome dog-dish caps; Full chrome moon discs
 - **Tyres:** Blackwall 7.00-15; Whitewall 7.00-15
 - **Bumper sticker:** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
@@ -63,4 +61,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_CarHauler.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `c38cdc499aeb882045f86dd52c7bf87dada3fa05c65c50678e17e973ee415e20`
+Checksum (SHA-256): `10ac529294df73c9dd196afd534386ef471dc4348ec1e7290135e8a3e62d409a`

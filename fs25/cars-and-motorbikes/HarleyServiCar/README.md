@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_HarleyServiCar.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_HarleyServiCar.zip) (7.4 MB)
+### [Download WC_FS25_HarleyServiCar.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_HarleyServiCar.zip) (7.6 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Harley-Davidson Servi-Car GE (1950s), front left](img/hdServiCar_big.jpg)
 
@@ -14,6 +14,7 @@ Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 | --- | --- |
 | Price | 1,350 |
 | Power | 22 hp |
+| Engine | 45 cu in side-valve (22 hp) |
 | Top speed | 95 km/h (59 mph) |
 | Capacity | 13 l |
 | Weight | 480 kg (1,058 lb) |
@@ -21,15 +22,13 @@ Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Harley-Davidson Servi-Car GE (1950s), rear right](img/hdServiCar_rear_big.jpg)
 
 ## Options in the shop
 
-- **Engine:** 45 cu in side-valve (22 hp); 45 cu in, low gearing for towing
+- **Transmission:** 3-speed with reverse; 3-speed with reverse, low gearing for towing
 - **Main color:** 24 choices
 - **Tank colour (custom two-tone):** 24 choices
 - **Leather colour:** Black; Saddle tan; Oxblood; White
@@ -62,4 +61,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_HarleyServiCar.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `8bce3244501ebab9d08e37de267c8f84ea59da5db050156abe087aff5a793b85`
+Checksum (SHA-256): `8a470a3fe094a0fbf10cb8d093ee50bcd3cbe0b8982630499d4652207c286c9a`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_PickupBoxTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_PickupBoxTrailer.zip) (2.7 MB)
+### [Download WC_FS25_PickupBoxTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_PickupBoxTrailer.zip) (2.7 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Prairie Trailer Co. Pickup-box trailer (Chevrolet 3100 box), front left](img/fs50PickupBoxTrailer_big.jpg)
 
@@ -18,11 +18,9 @@ Utility trailer from a Chevrolet pickup box: tilting box for small bulk loads, t
 | Needs a tractor of | 20 hp |
 | Capacity | 1,100 l |
 | Weight | 318 kg (701 lb) |
-| Size | 3.46 x 1.99 m |
+| Size | 3.45 x 1.99 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -30,7 +28,7 @@ The pictures show our newest build. The download can be a little older until tha
 
 ## Options in the shop
 
-- **Box colour:** 22 choices
+- **Box colour:** 23 choices
 - **Rim color:** 22 choices
 - **Crusader cross colour:** Crusader red; Navy blue; Black; Gold
 - **Paint scheme:** Own colours (use the pickers); Crusader: white, red crosses, stripe and sword; Crusader: India Ivory, red crosses, stripe and sword; Crusader, own colours (cross colour picker)
@@ -64,4 +62,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_PickupBoxTrailer.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `2bdca886ede8c2785a28f7bc232165d1caad8abb6958144ff183270db728ff05`
+Checksum (SHA-256): `f39f2c7f622c169acbf73126e38e6bb9b597ead092f1829eefb0afa1527cc7fb`

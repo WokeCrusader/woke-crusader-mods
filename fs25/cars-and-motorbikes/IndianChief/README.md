@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_IndianChief.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IndianChief.zip) (7.8 MB)
+### [Download WC_FS25_IndianChief.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_IndianChief.zip) (7.9 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Indian Chief Roadmaster (1950-53), front left](img/indianChief_big.jpg)
 
@@ -21,8 +21,6 @@ Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Indian Chief Roadmaster (1950-53), rear right](img/indianChief_rear_big.jpg)
@@ -35,7 +33,7 @@ The pictures show our newest build. The download can be a little older until tha
 - **Leather colour:** Black; Saddle tan; Oxblood; White
 - **Crusader accent colour:** Crusader red; Black; Royal blue; Gold
 - **Rim color:** Indian Red; Deluxe Black; Seafoam Blue; Prairie Green; Sunshine Yellow; Pimpernel Scarlet; Medium Blue; Green; Light Green; Yellow; Cream; White
-- **Paint scheme:** 19 choices
+- **Paint scheme:** 20 choices
 - **Seat:** Solo saddle; Solo saddle with fringe; Buddy seat (two-up)
 - **Saddlebags:** None; Plain leather saddlebags; Studded saddlebags with fringe
 - **Windshield:** None; Windshield
@@ -62,4 +60,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_IndianChief.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `f3840742acae9c11cca14d8c55a635f057368e3f863eb719e43cb840ab899a09`
+Checksum (SHA-256): `123d1c8415360330bf52e7d4d29d12580e47381fbbbc1101e54827883c6f9a3e`

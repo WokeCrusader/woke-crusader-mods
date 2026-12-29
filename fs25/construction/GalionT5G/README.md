@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Construction and earthmoving](../README.md)
 
-### [Download WC_FS25_GalionT5G.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_GalionT5G.zip) (2.9 MB)
+### [Download WC_FS25_GalionT5G.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_GalionT5G.zip) (3.0 MB)
 
-Version 0.3.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.3.2.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Galion T5G Tandem Roller (5-8 ton), front left](img/galionT5G_big.jpg)
 
@@ -29,8 +29,6 @@ Options: work lamps, canvas sun canopy (khaki or white), Army olive drab with re
 | Size | 4.6 x 1.8 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -61,4 +59,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_GalionT5G.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `76a20686e187c94d6c26acbb0eccbf56bbb991d0c947c5de8f0be53c4863a83d`
+Checksum (SHA-256): `7ed494612ad5268536e794ecedb9137295bddcb07e468ff24dff2ca0aefee545`

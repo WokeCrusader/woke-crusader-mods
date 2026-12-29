@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Forestry](../README.md)
 
-### [Download WC_FS25_LowtherTreePlanter.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_LowtherTreePlanter.zip) (2.1 MB)
+### [Download WC_FS25_LowtherTreePlanter.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_LowtherTreePlanter.zip) (2.1 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Lowther Tree Planter (Standard), front left](img/tffLowtherTreePlanter_big.jpg)
 
@@ -22,17 +22,15 @@ Lowther Tree Planter, Standard trailer model (Harry A. Lowther Co., 1947-56): 28
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Lowther Tree Planter (Standard), rear right](img/tffLowtherTreePlanter_rear_big.jpg)
 
 ## Options in the shop
 
-- **Main color:** Lowther red (unverified: ads are black and white); Asplundh grey (light machine in the 1955-58 ads; exact factory colour unverified); Prentice yellow (unverified: 1959 photo is black and white); Forest green; Highway yellow; Utility orange; IH Red (repaint); John Deere Green (repaint); Persian Orange (repaint); Ford Gray (repaint); Aluminium; Black; White
+- **Main color:** 15 choices
 - **Wheel and trim colour:** Lowther red (unverified: ads are black and white); Asplundh grey (light machine in the 1955-58 ads; exact factory colour unverified); Wheel red; Prentice yellow (unverified: 1959 photo is black and white); Black; White; Aluminium; Forest green
-- **Paint scheme:** Lowther (colour unverified: the ads are black and white); Own colours (uses the colour menus)
+- **Paint scheme:** Lowther (colour unverified: the ads are black and white); Own colours (uses the colour menus); Crusader
 
 ## Also needs
 
@@ -50,4 +48,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_LowtherTreePlanter.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `f51b8959015275a352ff23c4a5c210b75c009b150d378091f83e6b6051fd11fe`
+Checksum (SHA-256): `3c3254a5ceab516466a2a308f1130a0f00807f500adcd1f8511f107791346dbe`

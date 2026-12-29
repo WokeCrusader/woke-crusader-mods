@@ -1,14 +1,14 @@
-# Shasta 1500 (1958)
+# Shasta 1500 (1955)
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_Shasta1500.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Shasta1500.zip) (4.6 MB)
+### [Download WC_FS25_Shasta1500.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_Shasta1500.zip) (4.9 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-![Shasta 1500 (1958), front left](img/fs50Shasta1500_big.jpg)
+![Shasta 1500 (1955), front left](img/fs50Shasta1500_big.jpg)
 
-1958 canned-ham trailer in two-tone enamel: dinette, galley, bed and upper bunk; door, lights and jack work
+1955 canned-ham trailer in two-tone enamel: dinette, galley, bed and upper bunk; door, lights and jack work
 
 ## Specs
 
@@ -17,15 +17,13 @@ Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 | Price | 12,950 |
 | Needs a tractor of | 30 hp |
 | Weight | 671 kg (1,479 lb) |
-| Size | 4.94 x 2.12 m |
+| Size | 4.72 x 2.1 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
-![Shasta 1500 (1958), rear right](img/fs50Shasta1500_rear_big.jpg)
+![Shasta 1500 (1955), rear right](img/fs50Shasta1500_rear_big.jpg)
 
 ## Options in the shop
 
@@ -65,4 +63,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Shasta1500.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `e7cfb10a169ac6be59efedf6dabd6a82b3380445cc1b0fb5e2b97f5b9c76acfe`
+Checksum (SHA-256): `46ece685d02deb348c3b40b2239f18394d6a385edd985914f50bb9134ed1b92c`
