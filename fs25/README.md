@@ -12,7 +12,7 @@ The **Woke Crusader Mod Pack** by wokewok and Big Chowboy: 404 mods of old Ameri
 | [**1980s farm**](experiences/1980s.md) | A 1980s farm: the newer trucks, plus the older machines that were still at work then. Any map. | 395 | 9.9 GB |
 | [**Everything**](experiences/all.md) | Every mod on this site. | 404 | 10.3 GB |
 
-Each list has one command that downloads everything in it, and a plain list of all the links.
+Each list has a short way to download everything in it, and a plain list of all the links.
 
 ## Browse by category
 
@@ -44,11 +44,13 @@ Each list has one command that downloads everything in it, and a plain list of a
 
 ## Install
 
-**A whole list:** open it above and run its command. On Windows you can also download [get.bat](get.bat) (the download button at the top right of that page), double-click it and pick a list.
+**A whole list:** open it above and follow its steps. On Windows you download [get.ps1](get.ps1), a small script you can read first, right-click it, choose **Run with PowerShell** and pick a list.
 
 **Single mods:** download the zip from its page and put it in your mods folder without unzipping it. On Windows that is `Documents\My Games\FarmingSimulator2025\mods`. If the page says "Also needs", get those mods too.
 
-**With friends:** everyone needs the same files, so run the command again before you join.
+**By hand:** the changed zips of every update are together under [Releases](https://github.com/WokeCrusader/woke-crusader-mods/releases). Put them in your mods folder over the old ones.
+
+**With friends:** everyone needs the same files, so update again before you join.
 
 ## Credits
 

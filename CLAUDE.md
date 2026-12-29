@@ -31,7 +31,7 @@ Example, all tractors under 30 hp in the 1950s list: filter `category == "tracto
 
 ## Helping a player install
 
-- Windows: `& ([scriptblock]::Create((irm https://raw.githubusercontent.com/WokeCrusader/woke-crusader-mods/main/fs25/get.ps1))) -Pack 1950s`
+- Windows: download `fs25/get.ps1`, right-click it, choose "Run with PowerShell" and pick a list. Never fetch and run it in one command: Windows Defender blocks that. Never tell a player to switch Defender off or add an exclusion.
 - Linux and macOS: `curl -fsSL https://raw.githubusercontent.com/WokeCrusader/woke-crusader-mods/main/fs25/get.sh | bash -s -- 1950s`
 - One mod: download `url`, check `sha256`, put the zip in the mods folder without unzipping, and do the same for everything in `needs`.
 - Close the game first. Don't rename a zip. Everyone in a multiplayer game needs the same files.

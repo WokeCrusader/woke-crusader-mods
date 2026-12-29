@@ -8,13 +8,15 @@ Every mod on this site.
 
 ## Get them all
 
-Close the game first. Run the same command again any time to update: it only downloads what is missing or changed.
+Close the game first. Do the same again any time to update: it only downloads what is missing or changed.
 
-**Windows** (PowerShell):
+**Windows:**
 
-```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/WokeCrusader/woke-crusader-mods/main/fs25/get.ps1))) -Pack all
-```
+1. Open [get.ps1](../get.ps1) and press the download button at the top right of that page. It is a plain text file, so you can read what it does first.
+2. Right-click the file in your Downloads folder and choose **Run with PowerShell**.
+3. Type the number of **Everything** and press Enter.
+
+Keep the file for the next update.
 
 **Linux and macOS** (bash):
 

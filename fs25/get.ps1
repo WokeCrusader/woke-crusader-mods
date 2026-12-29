@@ -1,8 +1,13 @@
 # Woke Crusader Mod Pack for Farming Simulator 25: download only the mods that are missing or changed.
 # Finds your mods folder the way FS25 does: Documents\My Games\FarmingSimulator2025\mods, or the custom
 # mods folder if one is switched on in the game settings (gameSettings.xml, modsDirectoryOverride).
+# How to run it: right-click this file, choose "Run with PowerShell", then type the number of a list.
+# It only downloads mod zips from the Woke Crusader releases on GitHub, checks each one's checksum, and moves old copies of
+# our own mods to a folder called mods_retired_wc. It changes nothing else. Keep the file and run it again for every update.
 param([string]$Pack, [string]$ModsRoot, [string]$Base = 'https://raw.githubusercontent.com/WokeCrusader/woke-crusader-mods/main/fs25/data')   # -ModsRoot and -Base are for testing only
 $ErrorActionPreference = 'Stop'
+
+function Get-Mods {
 $ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
 if (-not $ModsRoot -and (Get-Process FarmingSimulator2025* -EA 0)) { Write-Host 'Close Farming Simulator 25 first, then run this again.' -ForegroundColor Yellow; return }
@@ -71,3 +76,7 @@ foreach ($w in $new.Keys) {
 }
 if ($bad) { Write-Host "$done downloaded, $($bad.Count) failed: $($bad -join ', '). Run this again to retry." -ForegroundColor Yellow; return }
 Write-Host "Done. $done downloaded. You have everything in: $($p.title)." -ForegroundColor Green
+}
+
+try { Get-Mods } catch { Write-Host "Something went wrong: $($_.Exception.Message)" -ForegroundColor Red }
+if (-not $Pack) { Read-Host 'Press Enter to close this window' | Out-Null }
