@@ -2,11 +2,11 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_JohnDeere320.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JohnDeere320.zip) (74 MB)
+### [Download WC_FS25_JohnDeere320.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-9/WC_FS25_JohnDeere320.zip) (74 MB)
 
-Version 1.2.0.0, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.2.1.0, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-![Johndeere 320 Standard, front left](img/johnDeere320_front_left.jpg)
+![Johndeere 320 Standard, front left](img/johnDeere320_big.jpg)
 
 John Deere 320 Standard (320S), 1956-58. Part of the Woke Crusader Mod Pack.
 
@@ -35,13 +35,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ## More pictures
 
-![Johndeere 320 Standard, rear right](img/johnDeere320_rear_right.jpg)
-
-![Johndeere 320 Standard, left side](img/johnDeere320_left.jpg)
-
-![Johndeere 320 Standard, driver's place](img/johnDeere320_dash.jpg)
-
-Rendered from the December 23 build. Small details may have changed since.
+![Johndeere 320 Standard, rear right](img/johnDeere320_rear_big.jpg)
 
 ## Options in the shop
 
@@ -87,4 +81,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_JohnDeere320.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `4e5614d96d793fc6867bc62b034c28f602f7540b17b5afe684cd358ba9867692`
+Checksum (SHA-256): `5e7acfa355c3b74ca63a2ed1ec93cdf818ce863833a802bf61286020069299a8`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_FoxForageBox.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FoxForageBox.zip) (5.1 MB)
+### [Download WC_FS25_FoxForageBox.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_FoxForageBox.zip) (5.3 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Fox Self-Unloading Forage Box 14 ft (FOX unloader), front left](img/foxForageBox14_big.jpg)
 
@@ -21,8 +21,6 @@ In this mod: Self-Unloading Forage Box 14 ft (FOX unloader), Self-Unloading Fora
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Fox Self-Unloading Forage Box 14 ft (FOX unloader), rear right](img/foxForageBox14_rear_big.jpg)
@@ -35,9 +33,9 @@ The pictures show our newest build. The download can be a little older until tha
 
 **Fox Self-Unloading Forage Box 14 ft (FOX unloader)**
 
-- **Main color:** 26 choices
+- **Main color:** 28 choices
 - **Wheel and trim colour:** 18 choices
-- **Paint scheme:** Fox factory: red steel and wheels, natural fir box; Own colours (uses the colour menus)
+- **Paint scheme:** Fox factory: red steel and wheels, natural fir box; Own colours (uses the colour menus); Crusader
 
 ## Also needs
 
@@ -55,4 +53,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FoxForageBox.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `17449a043626215fc78eea363d189891e256b07fc26559f92d5d7bfcc35b045f`
+Checksum (SHA-256): `a430f61e6d6994dc673da7ddb066b48dce5706f4e5ef3ba9dfa4a3c024f28599`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_IHSubsoilerFH.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHSubsoilerFH.zip) (1.5 MB)
+### [Download WC_FS25_IHSubsoilerFH.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHSubsoilerFH.zip) (1.5 MB)
 
-Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.12, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![McCormick Fast-Hitch Subsoiler, front left](img/ihSubsoilerFH_big.jpg)
 
@@ -22,8 +22,6 @@ Subsoiler: loosens hardpan below plow depth. Fixes plow pan; one shank on a 40 i
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![McCormick Fast-Hitch Subsoiler, rear right](img/ihSubsoilerFH_rear_big.jpg)
@@ -31,8 +29,8 @@ The pictures show our newest build. The download can be a little older until tha
 ## Options in the shop
 
 - **Point:** Chisel point; Chisel point with mole-drain bullet
-- **Paint scheme:** Own colours (colour menus); Factory 1937-57: all Harvester Red; Factory 1958-60: IH Red No. 201; McCormick-Deering Gray, Harvester Red wheels (pre-1937 style); 1950 white demonstrator style: IH White No. 901, red wheels; IH 2150 Red (1961 on, restorer red)
-- **Main color:** Harvester Red (IH No. 50); IH Red No. 201 (1958); IH 2150 Red (1961 on); IH White No. 901; McCormick-Deering Gray; John Deere Green (repaint); Persian Orange (repaint); Ford Gray (repaint); Black
+- **Paint scheme:** Own colours (colour menus); Factory 1937-57: all Harvester Red; Factory 1958-60: IH Red No. 201; McCormick-Deering Gray, Harvester Red wheels (pre-1937 style); 1950 white demonstrator style: IH White No. 901, red wheels; IH 2150 Red (1961 on, restorer red); Crusader
+- **Main color:** Harvester Red (IH No. 50); IH Red No. 201 (1958); IH 2150 Red (1961 on); IH White No. 901; McCormick-Deering Gray; John Deere Green (repaint); Persian Orange (repaint); Ford Gray (repaint); Black; Crusader white; Crusader red
 
 ## Also needs
 
@@ -50,4 +48,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_IHSubsoilerFH.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `ed3ce97113774ecf7bae068db20b0e1a83fce6a909d408d79c2a7061625357e7`
+Checksum (SHA-256): `17f87ac1b5269111ef712b02d5ab221e6ce8c725c4b3f0a689498c32c51aa604`

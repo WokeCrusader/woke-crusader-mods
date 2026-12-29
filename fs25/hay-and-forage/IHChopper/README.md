@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Hay, straw and forage](../README.md)
 
-### [Download WC_FS25_IHChopper.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHChopper.zip) (9.4 MB)
+### [Download WC_FS25_IHChopper.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHChopper.zip) (9.4 MB)
 
-Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.12, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![McCormick 20-C Field Harvester (hay pickup), front left](img/ihChopper20C_hay_big.jpg)
 
@@ -21,8 +21,6 @@ In this mod: 20-C Field Harvester (hay pickup), 20-C Field Harvester (row-crop u
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![McCormick 20-C Field Harvester (hay pickup), rear right](img/ihChopper20C_hay_rear_big.jpg)
@@ -35,8 +33,8 @@ The pictures show our newest build. The download can be a little older until tha
 
 **McCormick 20-C Field Harvester (hay pickup)**
 
-- **Paint scheme:** Own colours (colour menus); Factory 1937-57: all Harvester Red; Factory 1958-60: IH Red No. 201; McCormick-Deering Gray, Harvester Red wheels (pre-1937 style); 1950 white demonstrator style: IH White No. 901, red wheels; IH 2150 Red (1961 on, restorer red)
-- **Main color:** Harvester Red (IH No. 50); IH Red No. 201 (1958); IH 2150 Red (1961 on); IH White No. 901; McCormick-Deering Gray; John Deere Green (repaint); Persian Orange (repaint); Ford Gray (repaint); Black
+- **Paint scheme:** Own colours (colour menus); Factory 1937-57: all Harvester Red; Factory 1958-60: IH Red No. 201; McCormick-Deering Gray, Harvester Red wheels (pre-1937 style); 1950 white demonstrator style: IH White No. 901, red wheels; IH 2150 Red (1961 on, restorer red); Crusader
+- **Main color:** Harvester Red (IH No. 50); IH Red No. 201 (1958); IH 2150 Red (1961 on); IH White No. 901; McCormick-Deering Gray; John Deere Green (repaint); Persian Orange (repaint); Ford Gray (repaint); Black; Crusader white; Crusader red
 - **Rim color:** IH White No. 901; Harvester Red (IH No. 50); IH Red No. 201 (1958); IH 2150 Red (1961 on); McCormick-Deering Gray; John Deere Green (repaint); Persian Orange (repaint); Ford Gray (repaint); Black
 
 ## Also needs
@@ -55,4 +53,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_IHChopper.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `a15562759b900665bb1ca8b7d00488cafaeb93d420ed5d39ec825c660a552bea`
+Checksum (SHA-256): `4c0b0109e9c6200545b4c9bbdc1e57a7a6094ac4bc469724044cf13bff4dcff7`

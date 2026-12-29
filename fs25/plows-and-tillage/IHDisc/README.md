@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_IHDisc.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHDisc.zip) (13 MB)
+### [Download WC_FS25_IHDisc.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHDisc.zip) (11 MB)
 
-Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.12, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![McCormick No. 35-A Tandem Disk Harrow 8 ft, front left](img/ihDisc35A_8_big.jpg)
 
@@ -19,8 +19,6 @@ In this mod: No. 35-A Tandem Disk Harrow 8 ft, No. 35-A Tandem Disk Harrow 10-1/
 | <a href="img/ihDisc35A_12_big.jpg"><img src="img/ihDisc35A_12_small.jpg" width="140" alt=""></a> | McCormick No. 35-A Tandem Disk Harrow 12-1/2 ft | 1,850 | 50 hp | 3.916 m (12.8 ft) | 880 kg (1,940 lb) | 3.85 x 4.09 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -38,8 +36,8 @@ The pictures show our newest build. The download can be a little older until tha
 
 **McCormick No. 35-A Tandem Disk Harrow 8 ft**
 
-- **Paint scheme:** Own colours (colour menus); Factory 1937-57: all Harvester Red; Factory 1958-60: IH Red No. 201; McCormick-Deering Gray, Harvester Red wheels (pre-1937 style); 1950 white demonstrator style: IH White No. 901, red wheels; IH 2150 Red (1961 on, restorer red)
-- **Main color:** Harvester Red (IH No. 50); IH Red No. 201 (1958); IH 2150 Red (1961 on); IH White No. 901; McCormick-Deering Gray; John Deere Green (repaint); Persian Orange (repaint); Ford Gray (repaint); Black
+- **Paint scheme:** Own colours (colour menus); Factory 1937-57: all Harvester Red; Factory 1958-60: IH Red No. 201; McCormick-Deering Gray, Harvester Red wheels (pre-1937 style); 1950 white demonstrator style: IH White No. 901, red wheels; IH 2150 Red (1961 on, restorer red); Crusader
+- **Main color:** Harvester Red (IH No. 50); IH Red No. 201 (1958); IH 2150 Red (1961 on); IH White No. 901; McCormick-Deering Gray; John Deere Green (repaint); Persian Orange (repaint); Ford Gray (repaint); Black; Crusader white; Crusader red
 - **Rim color:** Harvester Red (IH No. 50); IH Red No. 201 (1958); IH 2150 Red (1961 on); IH White No. 901; McCormick-Deering Gray; John Deere Green (repaint); Persian Orange (repaint); Ford Gray (repaint); Black
 
 ## Also needs
@@ -58,4 +56,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_IHDisc.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `719e38e29785cd3fcd28837560c22760fa8058156d3beb8a65f84586c0774d2e`
+Checksum (SHA-256): `24a8aac1a1fb763311284eeaeb0671a60783161a6e00776c135a051f7c3d5b71`

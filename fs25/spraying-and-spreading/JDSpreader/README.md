@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Spraying and spreading](../README.md)
 
-### [Download WC_FS25_JDSpreader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JDSpreader.zip) (5.8 MB)
+### [Download WC_FS25_JDSpreader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_JDSpreader.zip) (6.3 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere Model L Spreader (75 bu), front left](img/jdSpreaderL_big.jpg)
 
@@ -21,8 +21,6 @@ In this mod: Model L Spreader (75 bu), Model R Spreader (95 bu).
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Johndeere Model L Spreader (75 bu), rear right](img/jdSpreaderL_rear_big.jpg)
@@ -37,6 +35,7 @@ The pictures show our newest build. The download can be a little older until tha
 
 - **Wheels:** Rubber tires (7.50-20, spoke wheels); Steel wheels (34 x 5 in)
 - **Box boards:** John Deere Green painted boards with decals (factory); Natural fir replacement boards
+- **Paint scheme:** Own colors (color menus); Crusader
 - **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
 - **Rim color:** John Deere Yellow; John Deere Green; Crusader Red; Crusader White; Black
 
@@ -56,4 +55,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_JDSpreader.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `50bb8245ca25a780e695376e7514236ad814ae1e5b7e09732afd939287fbabae`
+Checksum (SHA-256): `5f41e38d842d08e439a5913d3d06a8987bc23c44b51fc0f40e6d654f5bdd15b2`

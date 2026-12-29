@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_JD45Loader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JD45Loader.zip) (4.0 MB)
+### [Download WC_FS25_JD45Loader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_JD45Loader.zip) (5.0 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere John Deere 60 in Loader Bucket, front left](img/jd45Bucket_big.jpg)
 
@@ -23,8 +23,6 @@ In this mod: John Deere No. 45 Loader, John Deere 60 in Loader Bucket, John Deer
 | <a href="img/jd45PalletFork_big.jpg"><img src="img/jd45PalletFork_small.jpg" width="140" alt=""></a> | Johndeere John Deere Loader Pallet Fork | 420 |  | 95 kg (209 lb) | 1.25 x 1.24 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -50,11 +48,13 @@ The pictures show our newest build. The download can be a little older until tha
 
 **Johndeere John Deere 60 in Loader Bucket**
 
+- **Paint scheme:** Own colors (color menus); Crusader
 - **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
 
 **Johndeere John Deere No. 45 Loader**
 
 - **Bucket control:** Rope trip (standard); Hydraulic bucket cylinders
+- **Paint scheme:** Own colors (color menus); Crusader
 - **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
 
 ## Also needs
@@ -73,4 +73,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_JD45Loader.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `6ce9653121ba761b63f263dad8bc2d01e1e65c59a34cdaf3855edffc9263a61e`
+Checksum (SHA-256): `3021934ca9708bfc8d267e8560586ea0f3f7d2398f0bc331d07139bb1363a59b`

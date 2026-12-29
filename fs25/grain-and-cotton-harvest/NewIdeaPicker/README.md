@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Grain, corn and cotton harvest](../README.md)
 
-### [Download WC_FS25_NewIdeaPicker.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_NewIdeaPicker.zip) (5.9 MB)
+### [Download WC_FS25_NewIdeaPicker.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_NewIdeaPicker.zip) (5.4 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![New Idea No. 7 One-Row Corn Picker, front left](img/newIdeaPicker7_big.jpg)
 
@@ -16,12 +16,10 @@ In this mod: New Idea No. 7 One-Row Corn Picker, New Idea No. 6 Two-Row Corn Pic
 
 | Picture | Name | Price | Needs a tractor of | Working width | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/newIdeaPicker7_big.jpg"><img src="img/newIdeaPicker7_small.jpg" width="140" alt=""></a> | New Idea No. 7 One-Row Corn Picker | 3,400 | 25 hp | 1.016 m (3.3 ft) | 400 l | 1,180 kg (2,601 lb) | 6.52 x 2.13 m |
-| <a href="img/newIdeaPicker6_big.jpg"><img src="img/newIdeaPicker6_small.jpg" width="140" alt=""></a> | New Idea No. 6 Two-Row Corn Picker | 5,200 | 35 hp | 2.032 m (6.7 ft) | 600 l | 1,650 kg (3,638 lb) | 6.52 x 3.14 m |
+| <a href="img/newIdeaPicker7_big.jpg"><img src="img/newIdeaPicker7_small.jpg" width="140" alt=""></a> | New Idea No. 7 One-Row Corn Picker | 3,400 | 25 hp | 1.016 m (3.3 ft) | 400 l | 1,180 kg (2,601 lb) | 7.39 x 2.13 m |
+| <a href="img/newIdeaPicker6_big.jpg"><img src="img/newIdeaPicker6_small.jpg" width="140" alt=""></a> | New Idea No. 6 Two-Row Corn Picker | 5,200 | 35 hp | 2.032 m (6.7 ft) | 600 l | 1,650 kg (3,638 lb) | 7.39 x 3.14 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -35,9 +33,9 @@ The pictures show our newest build. The download can be a little older until tha
 
 **New Idea No. 7 One-Row Corn Picker**
 
-- **Main color:** 26 choices
+- **Main color:** 28 choices
 - **Wheel and trim colour:** 18 choices
-- **Paint scheme:** New Idea factory: green, orange hitch and wheels, aluminium points; Own colours (uses the colour menus)
+- **Paint scheme:** New Idea factory: green, orange hitch and wheels, aluminium points; Own colours (uses the colour menus); Crusader
 
 ## Also needs
 
@@ -55,4 +53,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_NewIdeaPicker.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `6442e79a72d43e982db628ea704f704a47cba6beed40653b14d3905e806f7cce`
+Checksum (SHA-256): `9458f3e5dde466bff03e779805bc19d829125417694704541ef49b34deb50fd0`

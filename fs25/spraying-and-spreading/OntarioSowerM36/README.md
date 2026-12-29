@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Spraying and spreading](../README.md)
 
-### [Download WC_FS25_OntarioSowerM36.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_OntarioSowerM36.zip) (2.5 MB)
+### [Download WC_FS25_OntarioSowerM36.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_OntarioSowerM36.zip) (2.3 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ontario Model 36 Fertilizer Sower 8x8, front left](img/ontarioSowerM36_8x8_big.jpg)
 
@@ -21,8 +21,6 @@ In this mod: Ontario Model 36 Fertilizer Sower 8x8, Ontario Model 36 Fertilizer 
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Ontario Model 36 Fertilizer Sower 8x8, rear right](img/ontarioSowerM36_8x8_rear_big.jpg)
@@ -35,8 +33,8 @@ The pictures show our newest build. The download can be a little older until tha
 
 **Ontario Model 36 Fertilizer Sower 8x8**
 
-- **Main color:** 26 choices
-- **Paint scheme:** Ontario factory: Ontario Red; Own colours (uses the colour menus)
+- **Main color:** 28 choices
+- **Paint scheme:** Ontario factory: Ontario Red; Own colours (uses the colour menus); Crusader
 
 ## Also needs
 
@@ -54,4 +52,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_OntarioSowerM36.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `3ef29fb26ba688b80a5b90f230ed84d06ed6391e2267ee7e7312b50bc8487bb2`
+Checksum (SHA-256): `46f883efd9f7ecfcfd954dc4626d1fc1883ae8b92233115ea90df612ce7fc5ff`

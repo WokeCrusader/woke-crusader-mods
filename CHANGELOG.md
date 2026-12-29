@@ -1,11 +1,103 @@
 # Changelog
 
+## fs25-beta-9, 2026-12-29
+
+The small John Deeres shift up again with a plow in the ground.
+
+- Updated: [John Deere 320 Standard (1956-58)](fs25/tractors/JohnDeere320/README.md) 1.2.1.0
+- Updated: [John Deere 330 Standard (1958-60)](fs25/tractors/JohnDeere330/README.md) 1.2.1.0
+- Updated: [John Deere 40 Standard (1953-55)](fs25/tractors/JohnDeere40/README.md) 1.2.1.0
+- Updated: [John Deere 420 Standard (1956-58)](fs25/tractors/JohnDeere420/README.md) 1.2.1.0
+- Updated: [John Deere 420W Row-Crop Utility (1956-58)](fs25/tractors/JohnDeere420W/README.md) 1.2.1.0
+- Updated: [John Deere 430 Standard (1958-60)](fs25/tractors/JohnDeere430/README.md) 1.2.1.0
+- Updated: [John Deere 430W Row-Crop Utility (1958-60)](fs25/tractors/JohnDeere430W/README.md) 1.2.1.0
+
+## fs25-beta-8, 2026-12-28
+
+Newer builds of the McCormick, Allis-Chalmers, Dearborn, John Deere and Shortline implements that passed their tests.
+
+- Updated: [Allis-Chalmers 445 Loader (+2 more)](fs25/loaders-and-forklifts/AC445Loader/README.md) 0.1.0.0
+- Updated: [Allis-Chalmers All-Crop Harvester 60](fs25/grain-and-cotton-harvest/ACAllCrop60/README.md) 0.1.0.0
+- Updated: [Allis-Chalmers Buzz Saw (26 in)](fs25/forestry/ACBuzzSaw/README.md) 0.1.0.0
+- Updated: [Allis-Chalmers C-2 Row Cultivator](fs25/plows-and-tillage/ACCultivator/README.md) 0.1.0.0
+- Updated: [Allis-Chalmers No. 9 6 ft Tandem Disc Harrow](fs25/plows-and-tillage/ACDiscHarrow/README.md) 0.1.0.0
+- Updated: [Allis-Chalmers 60 in. Rear Grader Blade](fs25/plows-and-tillage/ACGrader/README.md) 0.1.0.0
+- Updated: [Allis-Chalmers No. 6 Mower (6 ft)](fs25/hay-and-forage/ACMower/README.md) 0.1.0.0
+- Updated: [Allis-Chalmers No. 803 2-Row Front-Mounted Planter](fs25/planting/ACPlanter/README.md) 0.1.0.0
+- Updated: [Allis-Chalmers Rear-Mounted Drill Planter (2-row)](fs25/planting/ACPlanter2Row/README.md) 0.1.0.0
+- Updated: [Allis-Chalmers Mounted Plow (1 bottom)](fs25/plows-and-tillage/ACPlow/README.md) 0.1.0.0
+- Updated: [Allis-Chalmers Side-Delivery Rake (PTO)](fs25/hay-and-forage/ACRake/README.md) 0.1.0.0
+- Updated: [Allis-Chalmers Model 10 Roto-Baler](fs25/hay-and-forage/ACRotoBaler/README.md) 0.1.0.0
+- Updated: [Allis-Chalmers 110 Front-Unload Manure Spreader (PTO)](fs25/spraying-and-spreading/ACSpreader/README.md) 0.1.0.0
+- Updated: [Allis-Chalmers 8 ft Lever Spring-Tooth Harrow](fs25/plows-and-tillage/ACSpringToothHarrow/README.md) 0.1.0.0
+- Updated: [Allis-Chalmers 22 x 36 All-Steel Thresher](fs25/grain-and-cotton-harvest/ACThresher/README.md) 0.1.0.0
+- Updated: [Allis-Chalmers Rubber-Tired Farm Wagon with Flare Box](fs25/trailers/ACWagon/README.md) 0.1.0.0
+- Updated: [Ann Arbor Stationary Hay Press (display)](fs25/farm-buildings/AnnArborPress/README.md) 0.1.0.5
+- Updated: [Hay Rack with Bale Loader](fs25/hay-and-forage/BaleRack16/README.md) 0.1.0.5
+- Updated: [Black Hawk Corn Sheller (display)](fs25/farm-buildings/BlackHawkSheller/README.md) 0.1.0.5
+- Updated: [Brillion Cultipacker](fs25/plows-and-tillage/BrillionPacker/README.md) 0.1.0.5
+- Updated: [Bush Hog Model 12 (5 ft)](fs25/plows-and-tillage/BushHog12/README.md) 0.1.0.5
+- Updated: [McCormick Cotton Trailer (16 ft wooden, 4-wheel gear)](fs25/grain-and-cotton-harvest/CottonTrailer/README.md) 0.1.0.12
+- Updated: [Dearborn 19-5 Rear Blade (6 ft)](fs25/plows-and-tillage/DearbornBlade/README.md) 0.1.0.1
+- Updated: [Dearborn 13-2 Two-Row Spring-Shank Cultivator](fs25/plows-and-tillage/DearbornCultivator/README.md) 0.1.0.1
+- Updated: [Dearborn 11-61 Tandem Disc Harrow (7 ft)](fs25/plows-and-tillage/DearbornDisc/README.md) 0.1.0.1
+- Updated: [Dearborn 19-61 Heavy Duty Loader (+2 more)](fs25/loaders-and-forklifts/DearbornLoader/README.md) 0.1.0.1
+- Updated: [Dearborn 14-16 Rear Sickle Mower](fs25/hay-and-forage/DearbornMower/README.md) 0.1.0.1
+- Updated: [Dearborn 10-158 2-Bottom Plow](fs25/plows-and-tillage/DearbornPlow/README.md) 0.1.0.1
+- Updated: [Mixer-Feeder Wagon](fs25/hay-and-forage/FeedWagon/README.md) 0.1.0.5
+- Updated: [Self-Unloading Forage Box 14 ft (FOX unloader) (+1 more)](fs25/trailers/FoxForageBox/README.md) 0.1.0.5
+- Updated: [FOX Forage Master 54B (PTO) (+1 more)](fs25/hay-and-forage/FoxForageMaster/README.md) 0.1.0.5
+- Updated: [Friend NT 200 Tractor Trailer Sprayer (+2 more)](fs25/spraying-and-spreading/FriendSprayers/README.md) 0.1.0.5
+- Updated: [Graham-Hoeme Chisel Plow Model E 6 ft (+1 more)](fs25/plows-and-tillage/GrahamHoemeChisel/README.md) 0.1.0.5
+- Updated: [Hammer Mill Feed Station](fs25/mills-and-markets/HammerMillStation/README.md) 0.1.0.5
+- Updated: [Hay Loader with Hay Rack](fs25/trailers/HayLoaderRack/README.md) 0.1.0.5
+- Updated: [Honey Wagon](fs25/spraying-and-spreading/HoneyWagon/README.md) 0.1.0.5
+- Updated: [Howard Rotavator](fs25/plows-and-tillage/HowardRotavator/README.md) 0.1.0.5
+- Updated: [McCormick No. 141 Self-Propelled Harvester-Thresher (+4 more)](fs25/grain-and-cotton-harvest/IH141Combine/README.md) 0.1.0.12
+- Updated: [McCormick No. 46 Hay Baler](fs25/hay-and-forage/IHBaler46/README.md) 0.1.0.12
+- Updated: [McCormick No. 200 Fast-Hitch Blade (8 ft)](fs25/plows-and-tillage/IHBladeFH/README.md) 0.1.0.12
+- Updated: [McCormick 20-C Field Harvester (hay pickup) (+1 more)](fs25/hay-and-forage/IHChopper/README.md) 0.1.0.12
+- Updated: [McCormick No. 64 Harvester-Thresher (6 ft, PTO)](fs25/grain-and-cotton-harvest/IHCombine64/README.md) 0.1.0.12
+- Updated: [McCormick No. 14-P Corn Picker (1-row, pull-type)](fs25/grain-and-cotton-harvest/IHCornPicker14P/README.md) 0.1.0.12
+- Updated: [McCormick Fast-Hitch Tool-Bar Cultivator](fs25/plows-and-tillage/IHCultivatorFH/README.md) 0.1.0.12
+- Updated: [McCormick No. 35-A Tandem Disk Harrow 8 ft (+2 more)](fs25/plows-and-tillage/IHDisc/README.md) 0.1.0.12
+- Updated: [McCormick IH Frame Weights, long (pair) (+1 more)](fs25/loaders-and-forklifts/IHFrameWeights/README.md) 0.1.0.12
+- Updated: [McCormick Cylinder-Rake Hay Loader](fs25/trailers/IHHayLoader/README.md) 0.1.0.12
+- Updated: [McCormick No. 33-A Power Loader (+2 more)](fs25/loaders-and-forklifts/IHLoader33A/README.md) 0.1.0.12
+- Updated: [McCormick Fast-Hitch Mower](fs25/hay-and-forage/IHMowerFH/README.md) 0.1.0.12
+- Updated: [McCormick No. 251 Fast-Hitch Planter](fs25/planting/IHPlanter251FH/README.md) 0.1.0.12
+- Updated: [McCormick No. 211 Fast-Hitch Plow (+1 more)](fs25/plows-and-tillage/IHPlow/README.md) 0.1.0.12
+- Updated: [McCormick No. 100 Manure Spreader](fs25/spraying-and-spreading/IHSpreader100/README.md) 0.1.0.12
+- Updated: [McCormick 34U-F3 Fast-Hitch Spring-Tooth Harrow](fs25/plows-and-tillage/IHSpringToothFH/README.md) 0.1.0.12
+- Updated: [McCormick Fast-Hitch Subsoiler](fs25/plows-and-tillage/IHSubsoilerFH/README.md) 0.1.0.12
+- Updated: [McCormick All-Purpose Farm Truck, All-Steel Grain Box (+1 more)](fs25/trailers/IHWagon/README.md) 0.1.0.12
+- Updated: [McCormick No. 120 Windrower](fs25/hay-and-forage/IHWindrower120/README.md) 0.1.0.12
+- Updated: [John Deere No. 45 Loader (+4 more)](fs25/loaders-and-forklifts/JD45Loader/README.md) 0.1.0.2
+- Updated: [John Deere Model FB 12x7 Grain Drill (+5 more)](fs25/planting/JDFBGrainDrill/README.md) 0.1.0.2
+- Updated: [John Deere Model L Spreader (75 bu) (+1 more)](fs25/spraying-and-spreading/JDSpreader/README.md) 0.1.0.2
+- Updated: [Krause One-Way Disc Plow](fs25/plows-and-tillage/KrauseOneWay/README.md) 0.1.0.5
+- Updated: [McCormick One-Row Cotton Picker (Farmall 400/450)](fs25/grain-and-cotton-harvest/McCormickCottonPicker/README.md) 0.1.0.12
+- Updated: [Pasture Drag](fs25/plows-and-tillage/MeadowDrag/README.md) 0.1.0.5
+- Updated: [Milk-Can Trailer, 16 cans (+1 more)](fs25/trailers/MilkCanTrailer/README.md) 0.1.0.5
+- Updated: [New Holland Super 77 P.T.O. Baler (+1 more)](fs25/hay-and-forage/NHSuper77Baler/README.md) 0.1.0.5
+- Updated: [New Idea Side-Delivery Rake](fs25/hay-and-forage/NISideRake/README.md) 0.1.0.5
+- Updated: [New Idea No. 10-A Manure Spreader](fs25/spraying-and-spreading/NISpreader10A/README.md) 0.1.0.5
+- Updated: [New Idea No. 7 One-Row Corn Picker (+1 more)](fs25/grain-and-cotton-harvest/NewIdeaPicker/README.md) 0.1.0.5
+- Updated: [Ontario 14x7 Tractor Grain Drill (+3 more)](fs25/planting/OntarioDrill/README.md) 0.1.0.5
+- Updated: [Ontario Style H Lime Sower](fs25/spraying-and-spreading/OntarioLimeSower/README.md) 0.1.0.5
+- Updated: [Ontario Model 36 Fertilizer Sower](fs25/spraying-and-spreading/OntarioSowerM36/README.md) 0.1.0.5
+- Updated: [Portable Elevator](fs25/trailers/PortableElevator/README.md) 0.1.0.5
+- Updated: [Stone Boat](fs25/trailers/StoneBoat/README.md) 0.1.0.5
+- Updated: [Vicon-Lely Acrobat Rake-Tedder](fs25/hay-and-forage/ViconRakeTedder/README.md) 0.1.0.5
+- Updated: [Water Wagon](fs25/trailers/WaterWagon/README.md) 0.1.0.5
+
 ## fs25-beta-7, 2026-12-28
 
-More of Big Chowboy's trucks in newer builds that passed their tests.
+More of Big Chowboy's trucks in newer builds that passed their tests, and the Bible now sits in the hand.
 
 - Updated: [Old Blue 1979 Peterbilt 359](fs25/semi-trucks/BackwoodsOldBlue/README.md) 1.4.0.0
 - Updated: [Peterbilt 359 379 389 Pack](fs25/semi-trucks/BackwoodsPeterbilt359_379_389/README.md) 1.2.0.0
+- Updated: [Holy Bible (KJV)](fs25/maps-and-towns/Bible/README.md) 0.1.0.0
 - Updated: [Hudson Hornet 1953](fs25/cars-and-motorbikes/HudsonHornet/README.md) 1.0.3.0
 - Updated: [Mack B-61 Dump](fs25/semi-trucks/MackB61Dump/README.md) 1.1.1.1
 
@@ -59,6 +151,7 @@ Newer builds that passed their tests, the Bucyrus-Erie 22-B with better falling 
 
 Cat No. 6 with better falling dirt, a readable Bible, and small fixes.
 
+- Updated: [Holy Bible (KJV)](fs25/maps-and-towns/Bible/README.md) 0.1.0.0
 - Updated: [Bolivar, Missouri 1955 (4x)](fs25/maps-and-towns/Bolivar1955/README.md) 0.1.0.0
 - Updated: [Caterpillar No. 6 Shovel - Traxcavator (1953-55)](fs25/construction/CaterpillarNo6/README.md) 0.1.1.0
 

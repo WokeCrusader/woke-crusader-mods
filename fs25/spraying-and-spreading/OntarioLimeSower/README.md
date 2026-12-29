@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Spraying and spreading](../README.md)
 
-### [Download WC_FS25_OntarioLimeSower.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_OntarioLimeSower.zip) (2.4 MB)
+### [Download WC_FS25_OntarioLimeSower.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_OntarioLimeSower.zip) (2.2 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ontario Style H Lime Sower 9x6, front left](img/ontarioLimeSower_9x6_big.jpg)
 
@@ -22,8 +22,6 @@ In this mod: Ontario Style H Lime Sower 9x6, Ontario Style H Lime Sower 12x6, On
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Ontario Style H Lime Sower 9x6, rear right](img/ontarioLimeSower_9x6_rear_big.jpg)
@@ -40,8 +38,8 @@ The pictures show our newest build. The download can be a little older until tha
 
 **Ontario Style H Lime Sower 9x6**
 
-- **Main color:** 26 choices
-- **Paint scheme:** Ontario factory: Ontario Red; Own colours (uses the colour menus)
+- **Main color:** 28 choices
+- **Paint scheme:** Ontario factory: Ontario Red; Own colours (uses the colour menus); Crusader
 
 ## Also needs
 
@@ -59,4 +57,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_OntarioLimeSower.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `64c86e83e4b0baf96beb75f3e2dc3750e8b34d1d539a6c90bb14e68e9175f080`
+Checksum (SHA-256): `27c655f75c83d00d9eb8cbd638993864fc3ffb85143db441127f8f2399f6f080`

@@ -6,7 +6,7 @@
 
 Version 1.1.0.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-<img src="img/fs50M2Rack.jpg" width="400" alt="Browning .50 Cal M2 Remodeled">
+![M2 gun rack bench (remodeled), front left](img/fs50M2Rack_big.jpg)
 
 The Browning .50 cal M2HB from the 1950s US Warbirds pack with a new model, on its armory bench with six guns to pick up and fire. It works beside the warbirds pack or without it, and fits the truck mounts in the pack's trucks.
 
@@ -21,11 +21,17 @@ The Browning .50 cal M2HB from the 1950s US Warbirds pack with a new model, on i
 
 | Picture | Name | Price |
 | --- | --- | --- |
-| <a href="img/fs50M2Rack.jpg"><img src="img/fs50M2Rack.jpg" width="140" alt=""></a> | M2 gun rack bench (remodeled) | 900 |
-| <a href="img/bwStandM3.jpg"><img src="img/bwStandM3.jpg" width="140" alt=""></a> | M3 Tripod With .50 Cal M2 | 450 |
-| <a href="img/bwStandM63.jpg"><img src="img/bwStandM63.jpg" width="140" alt=""></a> | M63 Mount With .50 Cal M2 | 600 |
+| <a href="img/fs50M2Rack_big.jpg"><img src="img/fs50M2Rack_small.jpg" width="140" alt=""></a> | M2 gun rack bench (remodeled) | 900 |
+| <a href="img/bwStandM3_big.jpg"><img src="img/bwStandM3_small.jpg" width="140" alt=""></a> | M3 Tripod With .50 Cal M2 | 450 |
+| <a href="img/bwStandM63_big.jpg"><img src="img/bwStandM63_small.jpg" width="140" alt=""></a> | M63 Mount With .50 Cal M2 | 600 |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+## More pictures
+
+![M3 Tripod With .50 Cal M2, front left](img/bwStandM3_big.jpg)
+
+![M63 Mount With .50 Cal M2, front left](img/bwStandM63_big.jpg)
 
 ## Keys
 

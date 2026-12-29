@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_IHLoader33A.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHLoader33A.zip) (4.9 MB)
+### [Download WC_FS25_IHLoader33A.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHLoader33A.zip) (5.9 MB)
 
-Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.12, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![McCormick No. 33-A Power Loader, front left](img/ihLoader33A_big.jpg)
 
@@ -17,12 +17,10 @@ In this mod: McCormick No. 33-A Power Loader, McCormick 40 in Loader Bucket, McC
 | Picture | Name | Price | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- |
 | <a href="img/ihLoader33A_big.jpg"><img src="img/ihLoader33A_small.jpg" width="140" alt=""></a> | McCormick No. 33-A Power Loader | 4,200 |  | 390 kg (860 lb) | 3.55 x 1.55 m |
-| <a href="img/ihBucket33A_big.jpg"><img src="img/ihBucket33A_small.jpg" width="140" alt=""></a> | McCormick 40 in Loader Bucket | 950 | 220 l | 95 kg (209 lb) | 0.95 x 1.06 m |
-| <a href="img/ihManureFork33_big.jpg"><img src="img/ihManureFork33_small.jpg" width="140" alt=""></a> | McCormick Loader Manure Fork | 780 | 450 l | 75 kg (165 lb) | 1.15 x 1.1 m |
+| <a href="img/ihBucket33A_big.jpg"><img src="img/ihBucket33A_small.jpg" width="140" alt=""></a> | McCormick 40 in Loader Bucket | 950 | 220 l | 95 kg (209 lb) | 0.9 x 1.14 m |
+| <a href="img/ihManureFork33_big.jpg"><img src="img/ihManureFork33_small.jpg" width="140" alt=""></a> | McCormick Loader Manure Fork | 780 | 450 l | 85 kg (187 lb) | 1.16 x 1.14 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -40,8 +38,8 @@ The pictures show our newest build. The download can be a little older until tha
 
 **McCormick No. 33-A Power Loader**
 
-- **Main color:** Harvester Red (IH No. 50); IH Red No. 201 (1958); IH 2150 Red (1961 on); IH White No. 901; McCormick-Deering Gray; John Deere Green (repaint); Persian Orange (repaint); Ford Gray (repaint); Black
-- **Paint scheme:** Own colours (colour menus); Factory 1937-57: all Harvester Red; Factory 1958-60: IH Red No. 201; McCormick-Deering Gray, Harvester Red wheels (pre-1937 style); 1950 white demonstrator style: IH White No. 901, red wheels; IH 2150 Red (1961 on, restorer red)
+- **Main color:** Harvester Red (IH No. 50); IH Red No. 201 (1958); IH 2150 Red (1961 on); IH White No. 901; McCormick-Deering Gray; John Deere Green (repaint); Persian Orange (repaint); Ford Gray (repaint); Black; Crusader white; Crusader red
+- **Paint scheme:** Own colours (colour menus); Factory 1937-57: all Harvester Red; Factory 1958-60: IH Red No. 201; McCormick-Deering Gray, Harvester Red wheels (pre-1937 style); 1950 white demonstrator style: IH White No. 901, red wheels; IH 2150 Red (1961 on, restorer red); Crusader
 
 ## Also needs
 
@@ -59,4 +57,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_IHLoader33A.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `0a7b52e2d6b90cf5f3c90e02a728200d0f1cbb4ac62cc3bfb738c6a8fd9bcf14`
+Checksum (SHA-256): `a89e2263a060e5212d27f21c16ba020033a3cbadf740a83aa4b059aecf97aaae`

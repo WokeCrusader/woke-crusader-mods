@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_BrillionPacker.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BrillionPacker.zip) (2.3 MB)
+### [Download WC_FS25_BrillionPacker.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_BrillionPacker.zip) (2.9 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Brillion Cultipacker 8 ft, front left](img/brillionPacker8_big.jpg)
 
@@ -21,8 +21,6 @@ In this mod: Brillion Cultipacker 8 ft, Brillion Cultipacker 10 ft.
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Brillion Cultipacker 8 ft, rear right](img/brillionPacker8_rear_big.jpg)
@@ -35,8 +33,8 @@ The pictures show our newest build. The download can be a little older until tha
 
 **Brillion Cultipacker 8 ft**
 
-- **Main color:** 26 choices
-- **Paint scheme:** Brillion: red frame, natural cast rings; Own colours (uses the colour menus)
+- **Main color:** 28 choices
+- **Paint scheme:** Brillion: red frame, natural cast rings; Own colours (uses the colour menus); Crusader
 
 ## Also needs
 
@@ -54,4 +52,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_BrillionPacker.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `25c9f730dc9f604b5cd6e9881eddbd5495e57f6cde77661478d7639f20b46f6c`
+Checksum (SHA-256): `c64806bbc5ea1f44605bdf2d807684f16933e8854ed3d1aa7675a55ba12f3add`

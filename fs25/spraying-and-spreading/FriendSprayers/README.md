@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Spraying and spreading](../README.md)
 
-### [Download WC_FS25_FriendSprayers.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FriendSprayers.zip) (4.1 MB)
+### [Download WC_FS25_FriendSprayers.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_FriendSprayers.zip) (4.2 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Friend NT 200 Tractor Trailer Sprayer, front left](img/friendSprayerNT200_big.jpg)
 
@@ -21,8 +21,6 @@ In this mod: Friend NT 200 Tractor Trailer Sprayer, Friend FT 300 Tractor Traile
 | <a href="img/friendSprayerATB500_big.jpg"><img src="img/friendSprayerATB500_small.jpg" width="140" alt=""></a> | Friend ATB 500 Tractor Trailer Sprayer | 4,400 | 25 hp | 1,892 l | 1,089 kg (2,401 lb) | 3.65 x 1.78 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -43,9 +41,9 @@ The pictures show our newest build. The download can be a little older until tha
 - **Weed boom:** 12 nozzles (14 ft); 16 nozzles (18.7 ft); 20 nozzles (23.3 ft)
 - **Body:** Open type; Streamlined
 - **Tank:** Wood (cypress); Steel
-- **Main color:** 26 choices
+- **Main color:** 28 choices
 - **Wheel and trim colour:** 18 choices
-- **Paint scheme:** Friend factory: Friend Red, red wheels; Own colours (uses the colour menus)
+- **Paint scheme:** Friend factory: Friend Red, red wheels; Own colours (uses the colour menus); Crusader
 
 ## Also needs
 
@@ -63,4 +61,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FriendSprayers.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `670faeff6753ce925c24ab08c235c924ea5380f3957dc0695fa409cc3c9da890`
+Checksum (SHA-256): `2ddbedf85edb1c06cbb19b26261d8d966bd66a72ad5d098f10988c17b2fe95f1`

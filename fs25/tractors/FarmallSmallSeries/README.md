@@ -6,7 +6,7 @@
 
 Version 1.2.0.1, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-![McCormick Farmall Farmall 200 / 230, front left](img/farmall230_front_left.jpg)
+![McCormick Farmall Farmall 200 / 230, front left](img/farmall230_big.jpg)
 
 McCormick Farmall 200 and 230, built on the Super C chassis. One shop page: the model and the fuel are picked with the engine.
 Built from TractorData dimensions and photos of real tractors. Remodeled together with Backwoods Programming, with the factory and aftermarket options of the time: front ends, wheel centers, weights, seats, hitches, exhaust, air cleaners, gauges, lights, steering and more. Needs no other mod.
@@ -26,21 +26,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ## More pictures
 
-![McCormick Farmall Farmall 200 / 230, rear right](img/farmall230_rear_right.jpg)
-
-![McCormick Farmall Farmall 200 / 230, left side](img/farmall230_left.jpg)
-
-![McCormick Farmall Farmall 200 / 230, driver's place](img/farmall230_dash.jpg)
-
-![McCormick Farmall Farmall 200, front left](img/farmall200_front_left.jpg)
-
-![McCormick Farmall Farmall 200, rear right](img/farmall200_rear_right.jpg)
-
-![McCormick Farmall Farmall 200, left side](img/farmall200_left.jpg)
-
-![McCormick Farmall Farmall 200, driver's place](img/farmall200_dash.jpg)
-
-Rendered from the December 23 build. Small details may have changed since.
+![McCormick Farmall Farmall 200 / 230, rear right](img/farmall230_rear_big.jpg)
 
 ## Options in the shop
 

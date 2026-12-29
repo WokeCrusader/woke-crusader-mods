@@ -6,7 +6,7 @@
 
 | | Mod | At a glance | By | Download |
 | --- | --- | --- | --- | --- |
-| <a href="ACBuzzSaw/README.md"><img src="ACBuzzSaw/img/acBuzzSaw_small.jpg" width="160" alt=""></a> | [Allis-Chalmers Buzz Saw (26 in)](ACBuzzSaw/README.md) | 12 hp | wokewok | [5.6 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_ACBuzzSaw.zip) |
+| <a href="ACBuzzSaw/README.md"><img src="ACBuzzSaw/img/acBuzzSaw_small.jpg" width="160" alt=""></a> | [Allis-Chalmers Buzz Saw (26 in)](ACBuzzSaw/README.md) | 12 hp | wokewok | [5.5 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_ACBuzzSaw.zip) |
 | <a href="AsplundhChipper/README.md"><img src="AsplundhChipper/img/tffAsplundhChipper9_small.jpg" width="160" alt=""></a> | [Asplundh Chipper](AsplundhChipper/README.md) | 10 hp, 300 l | wokewok | [12 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AsplundhChipper.zip) |
 | <a href="HomeliteChainsaws/README.md"><img src="HomeliteChainsaws/img/fs50Homelite520_20_small.jpg" width="160" alt=""></a> | [Homelite 5-20 (20 in bar) (+1 more)](HomeliteChainsaws/README.md) |  | wokewok | [4.4 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_HomeliteChainsaws.zip) |
 | <a href="LoggingSulky/README.md"><img src="LoggingSulky/img/fs50LoggingSulky_small.jpg" width="160" alt=""></a> | [Logging Sulky (arch)](LoggingSulky/README.md) | 20 hp, 211 kg | wokewok | [3.8 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_LoggingSulky.zip) |

@@ -8,18 +8,18 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_AC445Loader.zip",
-   "size": 1719698,
-   "sha256": "3891fc284d57323c84c7507e21387cef71b3f69621005c7f1471ded585e1ed35",
+   "size": 1885334,
+   "sha256": "f79a815af42c0ea56e011a758080bc911a9eb65716e47390db2592a947c328a4",
    "needs": [],
    "note": "",
    "was": [
     "FS25_AllisChalmersImplements",
     "WC_FS25_AllisChalmersImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AC445Loader.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_AC445Loader.zip",
    "category": "loaders-and-forklifts",
    "page": "fs25/loaders-and-forklifts/AC445Loader",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -55,18 +55,18 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_ACAllCrop60.zip",
-   "size": 6218749,
-   "sha256": "1c4ddd0b47e3f218eb3fc5fe43369faef7059a1cfc79e368654c9eff29455aad",
+   "size": 6209372,
+   "sha256": "6505c5557720027195ff385a1d658c4e1cdf61fd5c329bb807fd4284eff1666b",
    "needs": [],
    "note": "",
    "was": [
     "FS25_AllisChalmersImplements",
     "WC_FS25_AllisChalmersImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_ACAllCrop60.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_ACAllCrop60.zip",
    "category": "grain-and-cotton-harvest",
    "page": "fs25/grain-and-cotton-harvest/ACAllCrop60",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -81,7 +81,7 @@
      "Working width": "1.52 m (5.0 ft)",
      "Capacity": "640 l",
      "Weight": "1,100 kg (2,425 lb)",
-     "Size": "5.5 x 3 m"
+     "Size": "4.45 x 3.3 m"
     }
    }
   },
@@ -93,18 +93,18 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_ACBuzzSaw.zip",
-   "size": 5550595,
-   "sha256": "72f95eafeb2a820d2005413019f0b05abf58e73d7a605cdb95d243bbfae51dd5",
+   "size": 5481768,
+   "sha256": "0f2817d031dfefad5fa62da9cfbe355e8a6de31bb7c19d2433f216cb6fa65246",
    "needs": [],
    "note": "",
    "was": [
     "FS25_AllisChalmersImplements",
     "WC_FS25_AllisChalmersImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_ACBuzzSaw.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_ACBuzzSaw.zip",
    "category": "forestry",
    "page": "fs25/forestry/ACBuzzSaw",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -130,18 +130,18 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_ACCultivator.zip",
-   "size": 6135168,
-   "sha256": "1560a1c88257059cdcadf011c805a2b76489db4329ad7a189b36da4875dbb086",
+   "size": 6125746,
+   "sha256": "31cf99c3980885c5215d3c44ee5f6db32b6d76270fe8c7b369d48759198e861f",
    "needs": [],
    "note": "",
    "was": [
     "FS25_AllisChalmersImplements",
     "WC_FS25_AllisChalmersImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_ACCultivator.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_ACCultivator.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/ACCultivator",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -167,18 +167,18 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_ACDiscHarrow.zip",
-   "size": 7684207,
-   "sha256": "fad00bd31de62282ac5a42b417ae11b530a4e55511163dd910ccd58f8f9b65c9",
+   "size": 7585485,
+   "sha256": "c154d588c320a60b5335884c4fdcfbdd9b32f1d76c2174289d9a8dd82e95c357",
    "needs": [],
    "note": "",
    "was": [
     "FS25_AllisChalmersImplements",
     "WC_FS25_AllisChalmersImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_ACDiscHarrow.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_ACDiscHarrow.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/ACDiscHarrow",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -204,18 +204,18 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_ACGrader.zip",
-   "size": 5247153,
-   "sha256": "7dad151ed10e4bf7a1d861f514674e592c0a4059a5fa9e72a3e23a2ee2ac3d9c",
+   "size": 5175119,
+   "sha256": "7b6bead95eade3818c97c7bb6b7f5a5923d5be4df13d791b4f56c5d1dc935e85",
    "needs": [],
    "note": "",
    "was": [
     "FS25_AllisChalmersImplements",
     "WC_FS25_AllisChalmersImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_ACGrader.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_ACGrader.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/ACGrader",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -242,18 +242,18 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_ACMower.zip",
-   "size": 1847581,
-   "sha256": "0a52b9b22c2e8781f73a3db473f12c1e886fd7e8f25190dce952b16c3083d05a",
+   "size": 5575314,
+   "sha256": "7697c01e868168e6617601b838544be0e22e9801deb4752eaaa695f8a50be752",
    "needs": [],
    "note": "",
    "was": [
     "FS25_AllisChalmersImplements",
     "WC_FS25_AllisChalmersImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_ACMower.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_ACMower.zip",
    "category": "hay-and-forage",
    "page": "fs25/hay-and-forage/ACMower",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -279,18 +279,18 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_ACPlanter.zip",
-   "size": 5669367,
-   "sha256": "a537ecc0f8b74c700780d1e19b4d08e674fc1abf44c97b4ceba402b9cd19005e",
+   "size": 6133598,
+   "sha256": "7a89b125921039241ba3450023c5f1bb09248f6cf6a6f94166054f87fd5268e9",
    "needs": [],
    "note": "",
    "was": [
     "FS25_AllisChalmersImplements",
     "WC_FS25_AllisChalmersImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_ACPlanter.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_ACPlanter.zip",
    "category": "planting",
    "page": "fs25/planting/ACPlanter",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -317,18 +317,18 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_ACPlanter2Row.zip",
-   "size": 2127167,
-   "sha256": "36f555531992f256795d2c5fbfe1ba4612a142e4bc4fd96733a4937b0eb7d3ca",
+   "size": 5425612,
+   "sha256": "8831c8cb01bf2dc655373ce3a0626f06fdce863bf7eddb014689d0df38ea2dc1",
    "needs": [],
    "note": "",
    "was": [
     "FS25_AllisChalmersImplements",
     "WC_FS25_AllisChalmersImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_ACPlanter2Row.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_ACPlanter2Row.zip",
    "category": "planting",
    "page": "fs25/planting/ACPlanter2Row",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -355,18 +355,18 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_ACPlow.zip",
-   "size": 5043665,
-   "sha256": "2e6391ac7ef20efb2df68dde869a2bc5c3f434596c5c4a9abec851984777f66d",
+   "size": 6355773,
+   "sha256": "65baf459794f0c04763a1b84b037d1177a37c64753531d7806bf7318b875ccbb",
    "needs": [],
    "note": "",
    "was": [
     "FS25_AllisChalmersImplements",
     "WC_FS25_AllisChalmersImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_ACPlow.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_ACPlow.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/ACPlow",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -392,18 +392,18 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_ACRake.zip",
-   "size": 5904382,
-   "sha256": "309c2c7f75b6a24ca46e750d771cec38422266bf9e9f4baf0961396b7308967a",
+   "size": 5880843,
+   "sha256": "e0c064009ecba4b3344cb668ae6ebb575040e830cd836e6d158e5691e5889021",
    "needs": [],
    "note": "",
    "was": [
     "FS25_AllisChalmersImplements",
     "WC_FS25_AllisChalmersImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_ACRake.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_ACRake.zip",
    "category": "hay-and-forage",
    "page": "fs25/hay-and-forage/ACRake",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -429,18 +429,18 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_ACRotoBaler.zip",
-   "size": 7232188,
-   "sha256": "01a389c859fa863bcdcb4c4b6fa99de031127666f26ef6337c56118a66b4895f",
+   "size": 7804261,
+   "sha256": "871c5fb1ce5659ca0599dcc2f74d7d56508cb57cace7513e4ab7a16615dec4bc",
    "needs": [],
    "note": "",
    "was": [
     "FS25_AllisChalmersImplements",
     "WC_FS25_AllisChalmersImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_ACRotoBaler.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_ACRotoBaler.zip",
    "category": "hay-and-forage",
    "page": "fs25/hay-and-forage/ACRotoBaler",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -461,24 +461,24 @@
   },
   {
    "name": "WC_FS25_ACSpreader",
-   "title": "Allis-Chalmers No. 70 Manure Spreader (PTO)",
+   "title": "Allis-Chalmers 110 Front-Unload Manure Spreader (PTO)",
    "version": "0.1.0.0",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_ACSpreader.zip",
-   "size": 6073083,
-   "sha256": "941307c33fb04edd5bb99f39dcd8a13704754046ae6645893f0df62fa35e008a",
+   "size": 5852933,
+   "sha256": "e3626b9df7c266f903de16cdbc0131e2a321b121fba82e38ca7d9564b388e9d5",
    "needs": [],
    "note": "",
    "was": [
     "FS25_AllisChalmersImplements",
     "WC_FS25_AllisChalmersImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_ACSpreader.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_ACSpreader.zip",
    "category": "spraying-and-spreading",
    "page": "fs25/spraying-and-spreading/ACSpreader",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -487,13 +487,13 @@
    ],
    "i3d": "open",
    "specs": {
-    "Allis-Chalmers No. 70 Manure Spreader (PTO)": {
+    "Allis-Chalmers 110 Front-Unload Manure Spreader (PTO)": {
      "Price": "1,150",
      "Needs a tractor of": "18 hp",
      "Working width": "2.032 m (6.7 ft)",
-     "Capacity": "2,000 l",
+     "Capacity": "2,700 l",
      "Weight": "700 kg (1,543 lb)",
-     "Size": "4.73 x 1.74 m"
+     "Size": "4.88 x 1.74 m"
     }
    }
   },
@@ -505,18 +505,18 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_ACSpringToothHarrow.zip",
-   "size": 2480094,
-   "sha256": "21312a348c4680c2ee23b58f279a37104269908f7c95604fb29997479785ec59",
+   "size": 2456160,
+   "sha256": "be07fde2ce8226b3153e6917c30c7c3d3af8d6f402cea4fa3267606b0240d2e0",
    "needs": [],
    "note": "",
    "was": [
     "FS25_AllisChalmersImplements",
     "WC_FS25_AllisChalmersImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_ACSpringToothHarrow.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_ACSpringToothHarrow.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/ACSpringToothHarrow",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -542,18 +542,18 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_ACThresher.zip",
-   "size": 7522809,
-   "sha256": "10e99c48a194ec288d8047e3b6ae95e2b2f69bfa74e3301c402a3c55193f696c",
+   "size": 7435727,
+   "sha256": "e07c5fc8ec1df5d3e7d6bd2bf3cc41ae4c962853498ef95c2074c0204f08e8f5",
    "needs": [],
    "note": "",
    "was": [
     "FS25_AllisChalmersImplements",
     "WC_FS25_AllisChalmersImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_ACThresher.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_ACThresher.zip",
    "category": "grain-and-cotton-harvest",
    "page": "fs25/grain-and-cotton-harvest/ACThresher",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -568,7 +568,7 @@
      "Working width": "1 m (3.3 ft)",
      "Capacity": "1,400 l",
      "Weight": "2,300 kg (5,071 lb)",
-     "Size": "8.8 x 3.2 m"
+     "Size": "9 x 3.2 m"
     }
    }
   },
@@ -580,18 +580,18 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_ACWagon.zip",
-   "size": 5677008,
-   "sha256": "77953129cc09df94807894066b0fdd530be8c0697fee5aac1c9ea8b1fdf4d671",
+   "size": 5652576,
+   "sha256": "589a055568f453716fd1c9bf91b6f5264497868620a5f68e7309587f3b3df11a",
    "needs": [],
    "note": "",
    "was": [
     "FS25_AllisChalmersImplements",
     "WC_FS25_AllisChalmersImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_ACWagon.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_ACWagon.zip",
    "category": "trailers",
    "page": "fs25/trailers/ACWagon",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -1209,23 +1209,23 @@
   {
    "name": "WC_FS25_AnnArborPress",
    "title": "Ann Arbor Stationary Hay Press (display)",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_AnnArborPress.zip",
-   "size": 2304243,
-   "sha256": "1f31aa5ee2f04166f35550a73ed8a6497395f252ea3a137b9d1430eea2c41a4f",
+   "size": 2336580,
+   "sha256": "24f3ccd642ee549614621cc5fdadfdbce60767a5d6ba9e337587dc39d7321696",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AnnArborPress.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_AnnArborPress.zip",
    "category": "farm-buildings",
    "page": "fs25/farm-buildings/AnnArborPress",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -2029,23 +2029,23 @@
   {
    "name": "WC_FS25_BaleRack16",
    "title": "Hay Rack with Bale Loader",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_BaleRack16.zip",
-   "size": 1987261,
-   "sha256": "525c7a14e9bb15d6cc27ba92d2b3ba14fd70ff6f00c065adb7b6d893930308ec",
+   "size": 2988269,
+   "sha256": "7c70164fd26cd4bd937c97e0f5dcbfb287b8f598600deb21616b867920216bc5",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BaleRack16.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_BaleRack16.zip",
    "category": "hay-and-forage",
    "page": "fs25/hay-and-forage/BaleRack16",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -2217,18 +2217,18 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_Bible.zip",
-   "size": 5791408,
-   "sha256": "2f703574e7499253b32193f8049aa900f8381afc437b7f12e55c40d17d5288b0",
+   "size": 5793526,
+   "sha256": "28299cf9fac1e14a82ff5a45ff1867eba225d0307954369653d32828beeba08f",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sBible",
     "WC_FS25_50sBible"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-3/WC_FS25_Bible.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-7/WC_FS25_Bible.zip",
    "category": "maps-and-towns",
    "page": "fs25/maps-and-towns/Bible",
-   "release": "fs25-beta-3",
+   "release": "fs25-beta-7",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -2243,23 +2243,23 @@
   {
    "name": "WC_FS25_BlackHawkSheller",
    "title": "Black Hawk Corn Sheller (display)",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_BlackHawkSheller.zip",
-   "size": 1966379,
-   "sha256": "95b13a15a3dada23cbde516498fb65c0f8d6409e46cd69ac08d65c6ecda2f9c9",
+   "size": 2298315,
+   "sha256": "6b0294f8f8764ab8adb6bc903f750b293e75591b90af9b81ffd5d65665f6639f",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BlackHawkSheller.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_BlackHawkSheller.zip",
    "category": "farm-buildings",
    "page": "fs25/farm-buildings/BlackHawkSheller",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -2795,23 +2795,23 @@
   {
    "name": "WC_FS25_BrillionPacker",
    "title": "Brillion Cultipacker",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_BrillionPacker.zip",
-   "size": 2324146,
-   "sha256": "25c9f730dc9f604b5cd6e9881eddbd5495e57f6cde77661478d7639f20b46f6c",
+   "size": 2915406,
+   "sha256": "c64806bbc5ea1f44605bdf2d807684f16933e8854ed3d1aa7675a55ba12f3add",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BrillionPacker.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_BrillionPacker.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/BrillionPacker",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -2987,23 +2987,23 @@
   {
    "name": "WC_FS25_BushHog12",
    "title": "Bush Hog Model 12 (5 ft)",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_BushHog12.zip",
-   "size": 943971,
-   "sha256": "158c9d0bdca7cbfe65d0a12ac832abe0908622c1a32234383e1cf72a16170564",
+   "size": 863297,
+   "sha256": "c8078d3ba9c663595828f6cdc8ea3c8da155d5d95f93a5e804b4bafb62b2f5ed",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BushHog12.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_BushHog12.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/BushHog12",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -4603,23 +4603,23 @@
   {
    "name": "WC_FS25_CottonTrailer",
    "title": "McCormick Cotton Trailer (16 ft wooden, 4-wheel gear)",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_CottonTrailer.zip",
-   "size": 2940809,
-   "sha256": "ed9a796f940c273d48bc7aeb5b5abc3bef8acaf3f831b850fdc4ad3a960f356b",
+   "size": 3213169,
+   "sha256": "b8d0a8c4d77dfe1e5aa3805083c8ccf0046f2857efe7ba6c67073ff242c974c8",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CottonTrailer.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_CottonTrailer.zip",
    "category": "grain-and-cotton-harvest",
    "page": "fs25/grain-and-cotton-harvest/CottonTrailer",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -4850,23 +4850,23 @@
   {
    "name": "WC_FS25_DearbornBlade",
    "title": "Dearborn 19-5 Rear Blade (6 ft)",
-   "version": "0.1.0.0",
+   "version": "0.1.0.1",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_DearbornBlade.zip",
-   "size": 1306577,
-   "sha256": "fd188cf02abda9be9ea662c1ddfe798f793a702d1c4d0c86b85b1fbe1de0c8d4",
+   "size": 1335222,
+   "sha256": "2478d3b56e1e6bf110bf4369c5791d7d2d213357b1533e333003feb4767a1d28",
    "needs": [],
    "note": "",
    "was": [
     "FS25_DearbornImplements",
     "WC_FS25_DearbornImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_DearbornBlade.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_DearbornBlade.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/DearbornBlade",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -4888,23 +4888,23 @@
   {
    "name": "WC_FS25_DearbornCultivator",
    "title": "Dearborn 13-2 Two-Row Spring-Shank Cultivator",
-   "version": "0.1.0.0",
+   "version": "0.1.0.1",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_DearbornCultivator.zip",
-   "size": 2503161,
-   "sha256": "0ebcce316f2425e3dc156b3a4d34a51fd47cb8e92db4c614b70be006b2d4f419",
+   "size": 2511653,
+   "sha256": "a7241b39e78ce831925f52908c7593493e85a3187a858a02500557aa35deec16",
    "needs": [],
    "note": "",
    "was": [
     "FS25_DearbornImplements",
     "WC_FS25_DearbornImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_DearbornCultivator.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_DearbornCultivator.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/DearbornCultivator",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -4925,23 +4925,23 @@
   {
    "name": "WC_FS25_DearbornDisc",
    "title": "Dearborn 11-61 Tandem Disc Harrow (7 ft)",
-   "version": "0.1.0.0",
+   "version": "0.1.0.1",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_DearbornDisc.zip",
-   "size": 3160949,
-   "sha256": "0a1315a6d57465f29f1ec7838a7ddfc0ac767b5bedb7f5f88e3bdf3b1fa654ca",
+   "size": 3403260,
+   "sha256": "5ee505d7c182779130e433ac95857ab6788e071ecf9bcc0c616f14b4243906ab",
    "needs": [],
    "note": "",
    "was": [
     "FS25_DearbornImplements",
     "WC_FS25_DearbornImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_DearbornDisc.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_DearbornDisc.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/DearbornDisc",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -4962,23 +4962,23 @@
   {
    "name": "WC_FS25_DearbornLoader",
    "title": "Dearborn 19-61 Heavy Duty Loader (+2 more)",
-   "version": "0.1.0.0",
+   "version": "0.1.0.1",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_DearbornLoader.zip",
-   "size": 5170169,
-   "sha256": "552cd3764c1bdbf7991176530c2ad3559b9cafafbc5f71db645ba3b7f67fc977",
+   "size": 5416319,
+   "sha256": "ead360b9954fb896c3aa7aede3ad3ff569fc36decfe4b06e787eb924c4772b0a",
    "needs": [],
    "note": "",
    "was": [
     "FS25_DearbornImplements",
     "WC_FS25_DearbornImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_DearbornLoader.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_DearbornLoader.zip",
    "category": "loaders-and-forklifts",
    "page": "fs25/loaders-and-forklifts/DearbornLoader",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -4994,7 +4994,7 @@
     },
     "Ford Dearborn 52 in Trip Bucket": {
      "Price": "650",
-     "Capacity": "180 l",
+     "Capacity": "330 l",
      "Weight": "95 kg (209 lb)",
      "Size": "0.7 x 1.36 m"
     },
@@ -5009,23 +5009,23 @@
   {
    "name": "WC_FS25_DearbornMower",
    "title": "Dearborn 14-16 Rear Sickle Mower",
-   "version": "0.1.0.0",
+   "version": "0.1.0.1",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_DearbornMower.zip",
-   "size": 2013820,
-   "sha256": "b9844ae6d72ed230cdad6b4860f23763412ba257ac7ee0b165568237dbd54ec0",
+   "size": 2054054,
+   "sha256": "95fe195ebefe667320dbf030bf16a31e2c3a1632d58f7495de8ae34768ccc052",
    "needs": [],
    "note": "",
    "was": [
     "FS25_DearbornImplements",
     "WC_FS25_DearbornImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_DearbornMower.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_DearbornMower.zip",
    "category": "hay-and-forage",
    "page": "fs25/hay-and-forage/DearbornMower",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -5046,23 +5046,23 @@
   {
    "name": "WC_FS25_DearbornPlow",
    "title": "Dearborn 10-158 2-Bottom Plow",
-   "version": "0.1.0.0",
+   "version": "0.1.0.1",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_DearbornPlow.zip",
-   "size": 3245351,
-   "sha256": "a30b6d1e5b2341a83df75b6ee9d39a891da1537b61277df65c71d2befb5a7752",
+   "size": 4580771,
+   "sha256": "c8337558b3eba09d751a15bcb1ed8f04c169195d262f7782a0346dea9734e147",
    "needs": [],
    "note": "",
    "was": [
     "FS25_DearbornImplements",
     "WC_FS25_DearbornImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_DearbornPlow.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_DearbornPlow.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/DearbornPlow",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -6392,23 +6392,23 @@
   {
    "name": "WC_FS25_FeedWagon",
    "title": "Mixer-Feeder Wagon",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_FeedWagon.zip",
-   "size": 3924537,
-   "sha256": "92f147a6614474aa2b38677c0e58e8b58b8ac138ee03793a8950d1548dfe5525",
+   "size": 4165264,
+   "sha256": "3985d7ba0a66d3564879baa78bac63d4738f8c975a8e3e82f331ff3c3cd77ec1",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FeedWagon.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_FeedWagon.zip",
    "category": "hay-and-forage",
    "page": "fs25/hay-and-forage/FeedWagon",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -7492,23 +7492,23 @@
   {
    "name": "WC_FS25_FoxForageBox",
    "title": "Self-Unloading Forage Box 14 ft (FOX unloader) (+1 more)",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_FoxForageBox.zip",
-   "size": 5063615,
-   "sha256": "17449a043626215fc78eea363d189891e256b07fc26559f92d5d7bfcc35b045f",
+   "size": 5270556,
+   "sha256": "a430f61e6d6994dc673da7ddb066b48dce5706f4e5ef3ba9dfa4a3c024f28599",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FoxForageBox.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_FoxForageBox.zip",
    "category": "trailers",
    "page": "fs25/trailers/FoxForageBox",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -7536,23 +7536,23 @@
   {
    "name": "WC_FS25_FoxForageMaster",
    "title": "FOX Forage Master 54B (PTO) (+1 more)",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_FoxForageMaster.zip",
-   "size": 2699451,
-   "sha256": "10fe1e2756692c96797aced8c6398dd21c85dcc491d94a0c7c0e5fbbfe3f3f82",
+   "size": 3395152,
+   "sha256": "a10e7c79082133abec98b6d6077d13afebebf807d838028bdf49f584d5011419",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FoxForageMaster.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_FoxForageMaster.zip",
    "category": "hay-and-forage",
    "page": "fs25/hay-and-forage/FoxForageMaster",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -7566,37 +7566,37 @@
      "Needs a tractor of": "30 hp",
      "Working width": "1.37 m (4.5 ft)",
      "Weight": "1,150 kg (2,535 lb)",
-     "Size": "4.9 x 2.28 m"
+     "Size": "5 x 2.28 m"
     },
     "FOX Forage Master (own power unit)": {
      "Price": "5,400",
      "Needs a tractor of": "10 hp",
      "Working width": "1.37 m (4.5 ft)",
      "Weight": "1,350 kg (2,976 lb)",
-     "Size": "4.9 x 2.28 m"
+     "Size": "5 x 2.28 m"
     }
    }
   },
   {
    "name": "WC_FS25_FriendSprayers",
    "title": "Friend NT 200 Tractor Trailer Sprayer (+2 more)",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_FriendSprayers.zip",
-   "size": 4091410,
-   "sha256": "670faeff6753ce925c24ab08c235c924ea5380f3957dc0695fa409cc3c9da890",
+   "size": 4191453,
+   "sha256": "2ddbedf85edb1c06cbb19b26261d8d966bd66a72ad5d098f10988c17b2fe95f1",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FriendSprayers.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_FriendSprayers.zip",
    "category": "spraying-and-spreading",
    "page": "fs25/spraying-and-spreading/FriendSprayers",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -8105,23 +8105,23 @@
   {
    "name": "WC_FS25_GrahamHoemeChisel",
    "title": "Graham-Hoeme Chisel Plow Model E 6 ft (+1 more)",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_GrahamHoemeChisel.zip",
-   "size": 2051309,
-   "sha256": "c4990eace345a749cc7bcb5eacdad611076ef290fc4cdfdfec7324c85bfd91d8",
+   "size": 2389114,
+   "sha256": "ae028dfaa631afee30791c99abbf5f6e8ef054c2ef6e76a7a105b175a63c685f",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_GrahamHoemeChisel.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_GrahamHoemeChisel.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/GrahamHoemeChisel",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -8135,14 +8135,14 @@
      "Needs a tractor of": "35 hp",
      "Working width": "1.829 m (6.0 ft)",
      "Weight": "790 kg (1,742 lb)",
-     "Size": "3.58 x 2.2 m"
+     "Size": "3.58 x 1.81 m"
     },
     "Graham-Hoeme Chisel Plow 10 ft": {
      "Price": "1,300",
      "Needs a tractor of": "55 hp",
      "Working width": "3.048 m (10.0 ft)",
      "Weight": "1,150 kg (2,535 lb)",
-     "Size": "3.58 x 3.59 m"
+     "Size": "3.58 x 3.2 m"
     }
    }
   },
@@ -8363,23 +8363,23 @@
   {
    "name": "WC_FS25_HammerMillStation",
    "title": "Hammer Mill Feed Station",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_HammerMillStation.zip",
-   "size": 4129187,
-   "sha256": "ec6eca78654f03534c25f72d8d888e1f913562da3e48c14150213a791ee4819c",
+   "size": 4004626,
+   "sha256": "674bab361f9278dc6e8e6362b78a402f59e5d6ab1ebf6bed1168c8040fbce141",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_HammerMillStation.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_HammerMillStation.zip",
    "category": "mills-and-markets",
    "page": "fs25/mills-and-markets/HammerMillStation",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -8592,23 +8592,23 @@
   {
    "name": "WC_FS25_HayLoaderRack",
    "title": "Hay Loader with Hay Rack",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_HayLoaderRack.zip",
-   "size": 1690283,
-   "sha256": "aeb65e9919bf8a03b824f0f9f70216efe0eb2f4ffd79a09411e04dbe6d54daf0",
+   "size": 3671618,
+   "sha256": "2562288cff9d6e6aae1f02dcbe3635bfc26dda55c85a2a4f68dcea3ebccd669d",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_HayLoaderRack.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_HayLoaderRack.zip",
    "category": "trailers",
    "page": "fs25/trailers/HayLoaderRack",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -8622,7 +8622,7 @@
      "Needs a tractor of": "20 hp",
      "Capacity": "20,000 l",
      "Weight": "1,420 kg (3,131 lb)",
-     "Size": "10.25 x 2.6 m"
+     "Size": "9.34 x 2.6 m"
     }
    }
   },
@@ -8804,23 +8804,23 @@
   {
    "name": "WC_FS25_HoneyWagon",
    "title": "Honey Wagon",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_HoneyWagon.zip",
-   "size": 2319830,
-   "sha256": "4a3603ed636f8c235647235bfc81a37ea8013408ff4010508e6e4d31dc5ac146",
+   "size": 2314869,
+   "sha256": "a0c07485ca093b8b75451ca887b699dd75107769f8153eba7961d1923722c1c0",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_HoneyWagon.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_HoneyWagon.zip",
    "category": "spraying-and-spreading",
    "page": "fs25/spraying-and-spreading/HoneyWagon",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -8934,23 +8934,23 @@
   {
    "name": "WC_FS25_HowardRotavator",
    "title": "Howard Rotavator",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_HowardRotavator.zip",
-   "size": 1466593,
-   "sha256": "0d2ed0f8d9517a70869fc0f50112663a85247c10296fef71418340b12607681a",
+   "size": 1259905,
+   "sha256": "33899e1c782165d9050470eaa3d4552a4a5820b2d96b0051e8d7d974fb831e47",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_HowardRotavator.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_HowardRotavator.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/HowardRotavator",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -9187,23 +9187,23 @@
   {
    "name": "WC_FS25_IH141Combine",
    "title": "McCormick No. 141 Self-Propelled Harvester-Thresher (+4 more)",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_IH141Combine.zip",
-   "size": 15117531,
-   "sha256": "303e540d82d5da6076b260abed75949ec573d431443988e391cf9dd8bd417a1a",
+   "size": 16868841,
+   "sha256": "eb0ac017226715ce92505d25b8396a74902f697bf757dc7e7b04db93ceca8dfb",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IH141Combine.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IH141Combine.zip",
    "category": "grain-and-cotton-harvest",
    "page": "fs25/grain-and-cotton-harvest/IH141Combine",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -9249,23 +9249,23 @@
   {
    "name": "WC_FS25_IHBaler46",
    "title": "McCormick No. 46 Hay Baler",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_IHBaler46.zip",
-   "size": 9046130,
-   "sha256": "6fee56fba3f70e32b6e3f672407e3d4dac436eff1bf7179f18c7385b13c22e88",
+   "size": 9056577,
+   "sha256": "8f25c407f3f3c6c0073e069221042d503fed683de809779addf2572b9ce34d2f",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHBaler46.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHBaler46.zip",
    "category": "hay-and-forage",
    "page": "fs25/hay-and-forage/IHBaler46",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -9287,23 +9287,23 @@
   {
    "name": "WC_FS25_IHBladeFH",
    "title": "McCormick No. 200 Fast-Hitch Blade (8 ft)",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_IHBladeFH.zip",
-   "size": 1829424,
-   "sha256": "dec7ccd340323c774894fdbbec745b7af6971dc81cfbe51fbef9e2328c5afacf",
+   "size": 1853478,
+   "sha256": "63e3a5a9a82b805a4de0f91ee0f2355f401ac99e280d97c8567c550a6c09afe7",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHBladeFH.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHBladeFH.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/IHBladeFH",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -9325,23 +9325,23 @@
   {
    "name": "WC_FS25_IHChopper",
    "title": "McCormick 20-C Field Harvester (hay pickup) (+1 more)",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_IHChopper.zip",
-   "size": 9426009,
-   "sha256": "a15562759b900665bb1ca8b7d00488cafaeb93d420ed5d39ec825c660a552bea",
+   "size": 9449476,
+   "sha256": "4c0b0109e9c6200545b4c9bbdc1e57a7a6094ac4bc469724044cf13bff4dcff7",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHChopper.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHChopper.zip",
    "category": "hay-and-forage",
    "page": "fs25/hay-and-forage/IHChopper",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -9369,23 +9369,23 @@
   {
    "name": "WC_FS25_IHCombine64",
    "title": "McCormick No. 64 Harvester-Thresher (6 ft, PTO)",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_IHCombine64.zip",
-   "size": 4907918,
-   "sha256": "5ccae2fcd28478087e99f1c8ce2d1f902f7f056f771e55041242f0aabe3c0678",
+   "size": 5349718,
+   "sha256": "b426448e1587f7f48c6894ba364a0e9b95410d65701a64197ced074039bd1ad1",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHCombine64.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHCombine64.zip",
    "category": "grain-and-cotton-harvest",
    "page": "fs25/grain-and-cotton-harvest/IHCombine64",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -9407,23 +9407,23 @@
   {
    "name": "WC_FS25_IHCornPicker14P",
    "title": "McCormick No. 14-P Corn Picker (1-row, pull-type)",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_IHCornPicker14P.zip",
-   "size": 2238720,
-   "sha256": "87bac95ff8b68856fcc416745fb777f2c957556e523eaf19c21a80148e7457bc",
+   "size": 2485538,
+   "sha256": "78198d80d6c50d27b61fe6d038da9fc61bd50cf79de2860f2edac14ffd2bffbb",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHCornPicker14P.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHCornPicker14P.zip",
    "category": "grain-and-cotton-harvest",
    "page": "fs25/grain-and-cotton-harvest/IHCornPicker14P",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -9445,23 +9445,23 @@
   {
    "name": "WC_FS25_IHCultivatorFH",
    "title": "McCormick Fast-Hitch Tool-Bar Cultivator",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_IHCultivatorFH.zip",
-   "size": 4029375,
-   "sha256": "9f56cf37f80d4d05bd10671fcc112b5c38547e7390104c22d123e75acc5452ae",
+   "size": 4075530,
+   "sha256": "a383e473977b379a98fc13eb687f2a1ddb7ae9d8e12973342ce7ff33e2cf96f2",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHCultivatorFH.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHCultivatorFH.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/IHCultivatorFH",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -9482,23 +9482,23 @@
   {
    "name": "WC_FS25_IHDisc",
    "title": "McCormick No. 35-A Tandem Disk Harrow 8 ft (+2 more)",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_IHDisc.zip",
-   "size": 12870714,
-   "sha256": "719e38e29785cd3fcd28837560c22760fa8058156d3beb8a65f84586c0774d2e",
+   "size": 11014785,
+   "sha256": "24a8aac1a1fb763311284eeaeb0671a60783161a6e00776c135a051f7c3d5b71",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHDisc.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHDisc.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/IHDisc",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -9533,23 +9533,23 @@
   {
    "name": "WC_FS25_IHFrameWeights",
    "title": "McCormick IH Frame Weights, long (pair) (+1 more)",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_IHFrameWeights.zip",
-   "size": 1529907,
-   "sha256": "b495a5f689092d53b493b9714d3f1adafd97f8f80c9d0476995278d9bdf19b2e",
+   "size": 2098274,
+   "sha256": "b3891e1d1181da87b232df80f5bbc063639a0de61f12561108db153f106215e0",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHFrameWeights.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHFrameWeights.zip",
    "category": "loaders-and-forklifts",
    "page": "fs25/loaders-and-forklifts/IHFrameWeights",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -9611,23 +9611,23 @@
   {
    "name": "WC_FS25_IHHayLoader",
    "title": "McCormick Cylinder-Rake Hay Loader",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_IHHayLoader.zip",
-   "size": 7684513,
-   "sha256": "71ebd06047b63ecda112f6494e4ce0d2716a2d6a90ceae4a327d0074dcf257a6",
+   "size": 7731215,
+   "sha256": "6b0a3f311fbf01372465072ce1ac43e047d50b043aca0822af619fa0d1c732f2",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHHayLoader.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHHayLoader.zip",
    "category": "trailers",
    "page": "fs25/trailers/IHHayLoader",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -9649,23 +9649,23 @@
   {
    "name": "WC_FS25_IHLoader33A",
    "title": "McCormick No. 33-A Power Loader (+2 more)",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_IHLoader33A.zip",
-   "size": 4891464,
-   "sha256": "0a7b52e2d6b90cf5f3c90e02a728200d0f1cbb4ac62cc3bfb738c6a8fd9bcf14",
+   "size": 5868163,
+   "sha256": "a89e2263a060e5212d27f21c16ba020033a3cbadf740a83aa4b059aecf97aaae",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHLoader33A.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHLoader33A.zip",
    "category": "loaders-and-forklifts",
    "page": "fs25/loaders-and-forklifts/IHLoader33A",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -9683,13 +9683,13 @@
      "Price": "950",
      "Capacity": "220 l",
      "Weight": "95 kg (209 lb)",
-     "Size": "0.95 x 1.06 m"
+     "Size": "0.9 x 1.14 m"
     },
     "McCormick Loader Manure Fork": {
      "Price": "780",
      "Capacity": "450 l",
-     "Weight": "75 kg (165 lb)",
-     "Size": "1.15 x 1.1 m"
+     "Weight": "85 kg (187 lb)",
+     "Size": "1.16 x 1.14 m"
     }
    }
   },
@@ -9734,23 +9734,23 @@
   {
    "name": "WC_FS25_IHMowerFH",
    "title": "McCormick Fast-Hitch Mower",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_IHMowerFH.zip",
-   "size": 2087139,
-   "sha256": "c576904ffd94dc457334c3fd08273192e7cac662ed75bcaa78d6bf12453c55e3",
+   "size": 2353116,
+   "sha256": "01f39697a6b5d74ccba3f2d109ab3d496e8844b02c480bed2a862bccc4df48be",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHMowerFH.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHMowerFH.zip",
    "category": "hay-and-forage",
    "page": "fs25/hay-and-forage/IHMowerFH",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -9764,30 +9764,30 @@
      "Needs a tractor of": "20 hp",
      "Working width": "2.13 m (7.0 ft)",
      "Weight": "300 kg (661 lb)",
-     "Size": "1.6 x 4.07 m"
+     "Size": "1.6 x 4.02 m"
     }
    }
   },
   {
    "name": "WC_FS25_IHPlanter251FH",
    "title": "McCormick No. 251 Fast-Hitch Planter",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_IHPlanter251FH.zip",
-   "size": 2695433,
-   "sha256": "0a4ab827e86e6e60672affc639b8e90fde1f949482d97f57b6a04b6701d80d1e",
+   "size": 2778023,
+   "sha256": "065f36ba6d9b50cfb007f0fb5073f1bc6a59a6bf73c184f53322069d29e7068e",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHPlanter251FH.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHPlanter251FH.zip",
    "category": "planting",
    "page": "fs25/planting/IHPlanter251FH",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -9809,23 +9809,23 @@
   {
    "name": "WC_FS25_IHPlow",
    "title": "McCormick No. 211 Fast-Hitch Plow (+1 more)",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_IHPlow.zip",
-   "size": 7723339,
-   "sha256": "bcb78901b031000500b6a05c87a56601819b0ea2d54a894aefdc3afb08f6823d",
+   "size": 11135323,
+   "sha256": "9738062d5532d890e73c1f444fdbbcea5b2c3b98d0c580884144b870dd25c3c1",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHPlow.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHPlow.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/IHPlow",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -9966,23 +9966,23 @@
   {
    "name": "WC_FS25_IHSpreader100",
    "title": "McCormick No. 100 Manure Spreader",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_IHSpreader100.zip",
-   "size": 9123615,
-   "sha256": "3036538e08842ba8870757cd09c89a1974bc9af93d35847bf91009c20f929b62",
+   "size": 9426825,
+   "sha256": "fb62766564165e2064d5bc4c1024d2edfc26b2b4514569c647c20a3f663c6565",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHSpreader100.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHSpreader100.zip",
    "category": "spraying-and-spreading",
    "page": "fs25/spraying-and-spreading/IHSpreader100",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -10004,23 +10004,23 @@
   {
    "name": "WC_FS25_IHSpringToothFH",
    "title": "McCormick 34U-F3 Fast-Hitch Spring-Tooth Harrow",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_IHSpringToothFH.zip",
-   "size": 2447768,
-   "sha256": "b818b9ccafcd32317987eba29c1ecfe32e5cc9bc54c3d7ca1f733c279a5c3cd3",
+   "size": 4369298,
+   "sha256": "59f48293f4dce0fdc4d2cdc5c3db9491d808f1b997ee66ddb3ea0b871bca9bac",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHSpringToothFH.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHSpringToothFH.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/IHSpringToothFH",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -10079,23 +10079,23 @@
   {
    "name": "WC_FS25_IHSubsoilerFH",
    "title": "McCormick Fast-Hitch Subsoiler",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_IHSubsoilerFH.zip",
-   "size": 1522145,
-   "sha256": "ed3ce97113774ecf7bae068db20b0e1a83fce6a909d408d79c2a7061625357e7",
+   "size": 1512585,
+   "sha256": "17f87ac1b5269111ef712b02d5ab221e6ce8c725c4b3f0a689498c32c51aa604",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHSubsoilerFH.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHSubsoilerFH.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/IHSubsoilerFH",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -10116,23 +10116,23 @@
   {
    "name": "WC_FS25_IHWagon",
    "title": "McCormick All-Purpose Farm Truck, All-Steel Grain Box (+1 more)",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_IHWagon.zip",
-   "size": 10302386,
-   "sha256": "7a468fb45421f343ace16708040fb4b2985e38bde3d721efe941c214652d2bcc",
+   "size": 10862630,
+   "sha256": "73948fa99a555bb2965f60fb6b6ce53f52cd6ed18c764eb3aa804884caad0874",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHWagon.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHWagon.zip",
    "category": "trailers",
    "page": "fs25/trailers/IHWagon",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -10160,23 +10160,23 @@
   {
    "name": "WC_FS25_IHWindrower120",
    "title": "McCormick No. 120 Windrower",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_IHWindrower120.zip",
-   "size": 8298196,
-   "sha256": "a15071b1abc5864916df1e87bc4c429f485306abc47c82ac0e74af30495d5520",
+   "size": 8311545,
+   "sha256": "e78c23581428154f8f640cfbb7d27317346e74d44cd9a22a1ff06b5014c427e8",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHWindrower120.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHWindrower120.zip",
    "category": "hay-and-forage",
    "page": "fs25/hay-and-forage/IHWindrower120",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -10190,7 +10190,7 @@
      "Needs a tractor of": "25 hp",
      "Working width": "3.66 m (12.0 ft)",
      "Weight": "726 kg (1,601 lb)",
-     "Size": "4.05 x 5.13 m"
+     "Size": "4.05 x 5.23 m"
     }
    }
   },
@@ -10554,23 +10554,23 @@
   {
    "name": "WC_FS25_JD45Loader",
    "title": "John Deere No. 45 Loader (+4 more)",
-   "version": "0.1.0.0",
+   "version": "0.1.0.2",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_JD45Loader.zip",
-   "size": 4004538,
-   "sha256": "6ce9653121ba761b63f263dad8bc2d01e1e65c59a34cdaf3855edffc9263a61e",
+   "size": 5015185,
+   "sha256": "3021934ca9708bfc8d267e8560586ea0f3f7d2398f0bc331d07139bb1363a59b",
    "needs": [],
    "note": "",
    "was": [
     "FS25_JohnDeereSeeding",
     "WC_FS25_JohnDeereSeeding"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JD45Loader.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_JD45Loader.zip",
    "category": "loaders-and-forklifts",
    "page": "fs25/loaders-and-forklifts/JD45Loader",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -11170,23 +11170,23 @@
   {
    "name": "WC_FS25_JDFBGrainDrill",
    "title": "John Deere Model FB 12x7 Grain Drill (+5 more)",
-   "version": "0.1.0.0",
+   "version": "0.1.0.2",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_JDFBGrainDrill.zip",
-   "size": 10654122,
-   "sha256": "4366dfe144c96c6f92cd8e18b6d0f8a2e10c49a863e4cde0c6f4e5630455168a",
+   "size": 14025099,
+   "sha256": "19609f7d33b7f79c52f6ec622d0e08e54615ddfa47b914d918fdcfda06824728",
    "needs": [],
    "note": "",
    "was": [
     "FS25_JohnDeereSeeding",
     "WC_FS25_JohnDeereSeeding"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JDFBGrainDrill.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_JDFBGrainDrill.zip",
    "category": "planting",
    "page": "fs25/planting/JDFBGrainDrill",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -11201,7 +11201,7 @@
      "Working width": "2.134 m (7.0 ft)",
      "Capacity": "210 l",
      "Weight": "562 kg (1,239 lb)",
-     "Size": "2.68 x 2.68 m"
+     "Size": "2.68 x 2.4 m"
     },
     "Johndeere Model FB 13x7 Grain Drill": {
      "Price": "4,055",
@@ -11209,7 +11209,7 @@
      "Working width": "2.311 m (7.6 ft)",
      "Capacity": "220 l",
      "Weight": "605 kg (1,334 lb)",
-     "Size": "2.68 x 2.85 m"
+     "Size": "2.68 x 2.57 m"
     },
     "Johndeere Model FB 14x7 Grain Drill": {
      "Price": "4,190",
@@ -11217,7 +11217,7 @@
      "Working width": "2.489 m (8.2 ft)",
      "Capacity": "240 l",
      "Weight": "648 kg (1,429 lb)",
-     "Size": "2.68 x 3.03 m"
+     "Size": "2.68 x 2.75 m"
     },
     "Johndeere Model FB 16x7 Grain Drill": {
      "Price": "4,460",
@@ -11225,7 +11225,7 @@
      "Working width": "2.845 m (9.3 ft)",
      "Capacity": "280 l",
      "Weight": "734 kg (1,618 lb)",
-     "Size": "2.68 x 3.39 m"
+     "Size": "2.68 x 3.11 m"
     },
     "Johndeere Model FB 17x7 Grain Drill": {
      "Price": "4,595",
@@ -11233,7 +11233,7 @@
      "Working width": "3.023 m (9.9 ft)",
      "Capacity": "300 l",
      "Weight": "777 kg (1,713 lb)",
-     "Size": "2.68 x 3.56 m"
+     "Size": "2.68 x 3.28 m"
     },
     "Johndeere Model FB 20x6 Grain Drill": {
      "Price": "5,000",
@@ -11241,7 +11241,7 @@
      "Working width": "3.048 m (10.0 ft)",
      "Capacity": "300 l",
      "Weight": "907 kg (2,000 lb)",
-     "Size": "2.68 x 3.62 m"
+     "Size": "2.68 x 3.34 m"
     }
    }
   },
@@ -11572,23 +11572,23 @@
   {
    "name": "WC_FS25_JDSpreader",
    "title": "John Deere Model L Spreader (75 bu) (+1 more)",
-   "version": "0.1.0.0",
+   "version": "0.1.0.2",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_JDSpreader.zip",
-   "size": 5817119,
-   "sha256": "50bb8245ca25a780e695376e7514236ad814ae1e5b7e09732afd939287fbabae",
+   "size": 6281877,
+   "sha256": "5f41e38d842d08e439a5913d3d06a8987bc23c44b51fc0f40e6d654f5bdd15b2",
    "needs": [],
    "note": "",
    "was": [
     "FS25_JohnDeereSeeding",
     "WC_FS25_JohnDeereSeeding"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JDSpreader.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_JDSpreader.zip",
    "category": "spraying-and-spreading",
    "page": "fs25/spraying-and-spreading/JDSpreader",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -11816,24 +11816,24 @@
   {
    "name": "WC_FS25_JohnDeere320",
    "title": "John Deere 320 Standard (1956-58)",
-   "version": "1.2.0.0",
+   "version": "1.2.1.0",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok & Big Chowboy",
    "file": "WC_FS25_JohnDeere320.zip",
-   "size": 74493446,
-   "sha256": "4e5614d96d793fc6867bc62b034c28f602f7540b17b5afe684cd358ba9867692",
+   "size": 74493069,
+   "sha256": "5e7acfa355c3b74ca63a2ed1ec93cdf818ce863833a802bf61286020069299a8",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sJohnDeere320",
     "WC_FS25_50sJohnDeere320"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JohnDeere320.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-9/WC_FS25_JohnDeere320.zip",
    "category": "tractors",
    "page": "fs25/tractors/JohnDeere320",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-9",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -11855,24 +11855,24 @@
   {
    "name": "WC_FS25_JohnDeere330",
    "title": "John Deere 330 Standard (1958-60)",
-   "version": "1.2.0.0",
+   "version": "1.2.1.0",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok & Big Chowboy",
    "file": "WC_FS25_JohnDeere330.zip",
-   "size": 76499532,
-   "sha256": "da253f13ae5553a74e73c65f0f7c0520a6df9f21f59527d0139356989be4a1b0",
+   "size": 76499162,
+   "sha256": "73e6033db61ef4000db4601716a8025ee42557349fb8a0846e35371cd0ddf0c5",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sJohnDeere330",
     "WC_FS25_50sJohnDeere330"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JohnDeere330.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-9/WC_FS25_JohnDeere330.zip",
    "category": "tractors",
    "page": "fs25/tractors/JohnDeere330",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-9",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -11894,24 +11894,24 @@
   {
    "name": "WC_FS25_JohnDeere40",
    "title": "John Deere 40 Standard (1953-55)",
-   "version": "1.2.0.0",
+   "version": "1.2.1.0",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok & Big Chowboy",
    "file": "WC_FS25_JohnDeere40.zip",
-   "size": 171443279,
-   "sha256": "cd39ec0f327e623028db5124441e5884d09c8e6cf5ca5e241ee93fd0be17fe5d",
+   "size": 171442310,
+   "sha256": "a1fc528fb50590a409497a077800aad4aa350e108cb84633e7b604e0fb815cad",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sJohnDeere40",
     "WC_FS25_50sJohnDeere40"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JohnDeere40.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-9/WC_FS25_JohnDeere40.zip",
    "category": "tractors",
    "page": "fs25/tractors/JohnDeere40",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-9",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -11932,24 +11932,24 @@
   {
    "name": "WC_FS25_JohnDeere420",
    "title": "John Deere 420 Standard (1956-58)",
-   "version": "1.2.0.0",
+   "version": "1.2.1.0",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok & Big Chowboy",
    "file": "WC_FS25_JohnDeere420.zip",
-   "size": 146218192,
-   "sha256": "665a0929be9a2db5dec8311e2e54f095df75d3b63cc953a51cd38d4de478a46d",
+   "size": 146217321,
+   "sha256": "332e7f12817440898b82a725c25673182029a6b6ce3d5490422e377dc6088d96",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sJohnDeere420",
     "WC_FS25_50sJohnDeere420"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JohnDeere420.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-9/WC_FS25_JohnDeere420.zip",
    "category": "tractors",
    "page": "fs25/tractors/JohnDeere420",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-9",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -11970,24 +11970,24 @@
   {
    "name": "WC_FS25_JohnDeere420W",
    "title": "John Deere 420W Row-Crop Utility (1956-58)",
-   "version": "1.2.0.0",
+   "version": "1.2.1.0",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok & Big Chowboy",
    "file": "WC_FS25_JohnDeere420W.zip",
-   "size": 73336644,
-   "sha256": "67841f956abab96811e25536bce314e5d9255b5d2aa1d666d9c8e737097844de",
+   "size": 73336267,
+   "sha256": "e01ee2e63ff890821794db5ff00bc432ddacd5e6eca6d718d360d07d09133b43",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sJohnDeere420W",
     "WC_FS25_50sJohnDeere420W"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JohnDeere420W.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-9/WC_FS25_JohnDeere420W.zip",
    "category": "tractors",
    "page": "fs25/tractors/JohnDeere420W",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-9",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -12008,24 +12008,24 @@
   {
    "name": "WC_FS25_JohnDeere430",
    "title": "John Deere 430 Standard (1958-60)",
-   "version": "1.2.0.0",
+   "version": "1.2.1.0",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok & Big Chowboy",
    "file": "WC_FS25_JohnDeere430.zip",
-   "size": 146242335,
-   "sha256": "cd0cd1eb77a758214960cf1151d767b025396e5e2202c0f750b94dd33bc55c27",
+   "size": 146241513,
+   "sha256": "01b0efa385731d13e2ce28b0221341bdc900f36d6cf9d08ea9a169d90d02a24d",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sJohnDeere430",
     "WC_FS25_50sJohnDeere430"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JohnDeere430.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-9/WC_FS25_JohnDeere430.zip",
    "category": "tractors",
    "page": "fs25/tractors/JohnDeere430",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-9",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -12046,24 +12046,24 @@
   {
    "name": "WC_FS25_JohnDeere430W",
    "title": "John Deere 430W Row-Crop Utility (1958-60)",
-   "version": "1.2.0.0",
+   "version": "1.2.1.0",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok & Big Chowboy",
    "file": "WC_FS25_JohnDeere430W.zip",
-   "size": 73292028,
-   "sha256": "9eb80ec99f08f3c2565debac66d46479d477e69754c2a8c85c8478eb9a329fd4",
+   "size": 73291667,
+   "sha256": "930e7a5bf616ec6c44ce3fb6db75ee6fc2a15462e63d160f00571e23355f9fcb",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sJohnDeere430W",
     "WC_FS25_50sJohnDeere430W"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JohnDeere430W.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-9/WC_FS25_JohnDeere430W.zip",
    "category": "tractors",
    "page": "fs25/tractors/JohnDeere430W",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-9",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -12640,23 +12640,23 @@
   {
    "name": "WC_FS25_KrauseOneWay",
    "title": "Krause One-Way Disc Plow",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_KrauseOneWay.zip",
-   "size": 2065530,
-   "sha256": "a3f24657a4d1752d3e37a8c4bb34acf6ed04bc73ff7f17a5a7c19b25f479829b",
+   "size": 2332738,
+   "sha256": "bf4415c55bac9dfa1399d89dd51776a23c664649c2d160415d461f403b67cfc9",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_KrauseOneWay.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_KrauseOneWay.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/KrauseOneWay",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -13743,23 +13743,23 @@
   {
    "name": "WC_FS25_McCormickCottonPicker",
    "title": "McCormick One-Row Cotton Picker (Farmall 400/450)",
-   "version": "0.1.0.4",
+   "version": "0.1.0.12",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_McCormickCottonPicker.zip",
-   "size": 2479558,
-   "sha256": "bcdc884f3300f922185826b72e5ce2854f3399c65923c24319e1a1e774c1b85a",
+   "size": 2481416,
+   "sha256": "fde9a6c62b31ad93a410cd30d6df85ccf177f24fc1b628cbf2075d49d99b988c",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickImplements",
     "WC_FS25_McCormickImplements"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_McCormickCottonPicker.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_McCormickCottonPicker.zip",
    "category": "grain-and-cotton-harvest",
    "page": "fs25/grain-and-cotton-harvest/McCormickCottonPicker",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -13895,23 +13895,23 @@
   {
    "name": "WC_FS25_MeadowDrag",
    "title": "Pasture Drag",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_MeadowDrag.zip",
-   "size": 2117959,
-   "sha256": "d6131e04b774c8ed64ef980f9db9d0b0743cb61f3a82f4c3543ab5b9b929c6fc",
+   "size": 3328852,
+   "sha256": "3d17febbe05641719198d2b1592e630bc23b8c755aaee4409835678a056037f0",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_MeadowDrag.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_MeadowDrag.zip",
    "category": "plows-and-tillage",
    "page": "fs25/plows-and-tillage/MeadowDrag",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -14061,23 +14061,23 @@
   {
    "name": "WC_FS25_MilkCanTrailer",
    "title": "Milk-Can Trailer, 16 cans (+1 more)",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_MilkCanTrailer.zip",
-   "size": 2752034,
-   "sha256": "2ac07722b5bbf4033f261f3162b1d8c6219acdbbfdf3b47a8a85b131526f7c5e",
+   "size": 2611823,
+   "sha256": "9409faca6158ca1304f0aff75213c50c45310d098aae5ec92bd95d8314871672",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_MilkCanTrailer.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_MilkCanTrailer.zip",
    "category": "trailers",
    "page": "fs25/trailers/MilkCanTrailer",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -14179,23 +14179,23 @@
   {
    "name": "WC_FS25_NHSuper77Baler",
    "title": "New Holland Super 77 P.T.O. Baler (+1 more)",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_NHSuper77Baler.zip",
-   "size": 3218300,
-   "sha256": "147b019a32a7c1be57c1fe711b46cf366726f4ab849babbb8c0bc80d311befa0",
+   "size": 3008770,
+   "sha256": "e166e3f3038e74cf63f61bc3e6f43b0ba293ccb55349e3833f62434c0edd38ae",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_NHSuper77Baler.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_NHSuper77Baler.zip",
    "category": "hay-and-forage",
    "page": "fs25/hay-and-forage/NHSuper77Baler",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -14225,23 +14225,23 @@
   {
    "name": "WC_FS25_NISideRake",
    "title": "New Idea Side-Delivery Rake",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_NISideRake.zip",
-   "size": 1093417,
-   "sha256": "682413cf48fec6705244cc2ea457af8682725c45e57e141a17c4d957a8ffd27b",
+   "size": 1007670,
+   "sha256": "f01c95ac3099d0eeddefbb9a45bdb7077e2cd853ead513502854bbf25d4ce2b6",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_NISideRake.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_NISideRake.zip",
    "category": "hay-and-forage",
    "page": "fs25/hay-and-forage/NISideRake",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -14255,30 +14255,30 @@
      "Needs a tractor of": "10 hp",
      "Working width": "2.33 m (7.6 ft)",
      "Weight": "382 kg (842 lb)",
-     "Size": "4.04 x 3.15 m"
+     "Size": "4.94 x 2.63 m"
     }
    }
   },
   {
    "name": "WC_FS25_NISpreader10A",
    "title": "New Idea No. 10-A Manure Spreader",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_NISpreader10A.zip",
-   "size": 2227032,
-   "sha256": "9b80baa8c6c3beb6b8fbe521e1cbfd69276c235be13c3ec6c5b6e91c1581d6e9",
+   "size": 2303586,
+   "sha256": "40d6d8f799b76a8f0a096442ed7348968da15cda7f704512b62b4031862b5fb7",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_NISpreader10A.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_NISpreader10A.zip",
    "category": "spraying-and-spreading",
    "page": "fs25/spraying-and-spreading/NISpreader10A",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -14293,30 +14293,30 @@
      "Working width": "2.4 m (7.9 ft)",
      "Capacity": "2,650 l",
      "Weight": "905 kg (1,995 lb)",
-     "Size": "5.34 x 1.79 m"
+     "Size": "5.38 x 1.79 m"
     }
    }
   },
   {
    "name": "WC_FS25_NewIdeaPicker",
    "title": "New Idea No. 7 One-Row Corn Picker (+1 more)",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_NewIdeaPicker.zip",
-   "size": 5856644,
-   "sha256": "6442e79a72d43e982db628ea704f704a47cba6beed40653b14d3905e806f7cce",
+   "size": 5355426,
+   "sha256": "9458f3e5dde466bff03e779805bc19d829125417694704541ef49b34deb50fd0",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_NewIdeaPicker.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_NewIdeaPicker.zip",
    "category": "grain-and-cotton-harvest",
    "page": "fs25/grain-and-cotton-harvest/NewIdeaPicker",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -14331,7 +14331,7 @@
      "Working width": "1.016 m (3.3 ft)",
      "Capacity": "400 l",
      "Weight": "1,180 kg (2,601 lb)",
-     "Size": "6.52 x 2.13 m"
+     "Size": "7.39 x 2.13 m"
     },
     "New Idea No. 6 Two-Row Corn Picker": {
      "Price": "5,200",
@@ -14339,7 +14339,7 @@
      "Working width": "2.032 m (6.7 ft)",
      "Capacity": "600 l",
      "Weight": "1,650 kg (3,638 lb)",
-     "Size": "6.52 x 3.14 m"
+     "Size": "7.39 x 3.14 m"
     }
    }
   },
@@ -14627,23 +14627,23 @@
   {
    "name": "WC_FS25_OntarioDrill",
    "title": "Ontario 14x7 Tractor Grain Drill (+3 more)",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_OntarioDrill.zip",
-   "size": 12945810,
-   "sha256": "0acbd2e64af928c73add286989d6b8e88870cca4c9c327df228755b9d8ab9bc0",
+   "size": 12621809,
+   "sha256": "50d42a0b61a9cd307fcddcd908204102fcdf21b3659ec5fb34027fc2866921f7",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_OntarioDrill.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_OntarioDrill.zip",
    "category": "planting",
    "page": "fs25/planting/OntarioDrill",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -14658,7 +14658,7 @@
      "Working width": "2.489 m (8.2 ft)",
      "Capacity": "258 l",
      "Weight": "612 kg (1,349 lb)",
-     "Size": "2.45 x 2.87 m"
+     "Size": "2.45 x 2.97 m"
     },
     "Ontario 15x7 Tractor Grain Drill": {
      "Price": "4,000",
@@ -14666,7 +14666,7 @@
      "Working width": "2.667 m (8.8 ft)",
      "Capacity": "276 l",
      "Weight": "644 kg (1,420 lb)",
-     "Size": "2.45 x 3.05 m"
+     "Size": "2.45 x 3.15 m"
     },
     "Ontario 16x7 Tractor Grain Drill": {
      "Price": "4,200",
@@ -14674,7 +14674,7 @@
      "Working width": "2.845 m (9.3 ft)",
      "Capacity": "293 l",
      "Weight": "680 kg (1,499 lb)",
-     "Size": "2.45 x 3.23 m"
+     "Size": "2.45 x 3.33 m"
     },
     "Ontario 14x8 Tractor Grain Drill": {
      "Price": "4,200",
@@ -14682,30 +14682,30 @@
      "Working width": "2.845 m (9.3 ft)",
      "Capacity": "291 l",
      "Weight": "680 kg (1,499 lb)",
-     "Size": "2.45 x 3.2 m"
+     "Size": "2.45 x 3.3 m"
     }
    }
   },
   {
    "name": "WC_FS25_OntarioLimeSower",
    "title": "Ontario Style H Lime Sower",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_OntarioLimeSower.zip",
-   "size": 2440356,
-   "sha256": "64c86e83e4b0baf96beb75f3e2dc3750e8b34d1d539a6c90bb14e68e9175f080",
+   "size": 2192023,
+   "sha256": "27c655f75c83d00d9eb8cbd638993864fc3ffb85143db441127f8f2399f6f080",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_OntarioLimeSower.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_OntarioLimeSower.zip",
    "category": "spraying-and-spreading",
    "page": "fs25/spraying-and-spreading/OntarioLimeSower",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -14743,23 +14743,23 @@
   {
    "name": "WC_FS25_OntarioSowerM36",
    "title": "Ontario Model 36 Fertilizer Sower",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_OntarioSowerM36.zip",
-   "size": 2465753,
-   "sha256": "3ef29fb26ba688b80a5b90f230ed84d06ed6391e2267ee7e7312b50bc8487bb2",
+   "size": 2299586,
+   "sha256": "46f883efd9f7ecfcfd954dc4626d1fc1883ae8b92233115ea90df612ce7fc5ff",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_OntarioSowerM36.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_OntarioSowerM36.zip",
    "category": "spraying-and-spreading",
    "page": "fs25/spraying-and-spreading/OntarioSowerM36",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -15196,23 +15196,23 @@
   {
    "name": "WC_FS25_PortableElevator",
    "title": "Portable Elevator",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_PortableElevator.zip",
-   "size": 6881363,
-   "sha256": "9b6e2f6c4dfa1ca35e8ff817838bd01a875ebe35892adca8e1cfcffef66ebb2f",
+   "size": 8666188,
+   "sha256": "aca0dadd480ca98b3631ca6beaa1452586829dfa94f47e90cc2eb2f4007225e5",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_PortableElevator.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_PortableElevator.zip",
    "category": "trailers",
    "page": "fs25/trailers/PortableElevator",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -15834,23 +15834,23 @@
   {
    "name": "WC_FS25_StoneBoat",
    "title": "Stone Boat",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_StoneBoat.zip",
-   "size": 892214,
-   "sha256": "2e833dbfe60376fa95a2c08de7dc898899b5300cc79fc8954e08e6decc34907a",
+   "size": 870772,
+   "sha256": "35678fb1145897988f7741493fed315616dac5ef506e2243dfdbcbbfd994f1ad",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_StoneBoat.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_StoneBoat.zip",
    "category": "trailers",
    "page": "fs25/trailers/StoneBoat",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -16231,23 +16231,23 @@
   {
    "name": "WC_FS25_ViconRakeTedder",
    "title": "Vicon-Lely Acrobat Rake-Tedder",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_ViconRakeTedder.zip",
-   "size": 1943552,
-   "sha256": "867548fc5df607837180d6f89bb0609734a7484782f21b10dc74d041d5858c15",
+   "size": 1657640,
+   "sha256": "2187c3be414fe8d75caa9cb16b621cc5d62f10f09fc853e835cf331be8c1a093",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_ViconRakeTedder.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_ViconRakeTedder.zip",
    "category": "hay-and-forage",
    "page": "fs25/hay-and-forage/ViconRakeTedder",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",
@@ -16260,8 +16260,8 @@
      "Price": "2,600",
      "Needs a tractor of": "15 hp",
      "Working width": "2.676 m (8.8 ft)",
-     "Weight": "330 kg (728 lb)",
-     "Size": "3.95 x 3.28 m"
+     "Weight": "300 kg (661 lb)",
+     "Size": "3.86 x 3.48 m"
     }
    }
   },
@@ -16331,23 +16331,23 @@
   {
    "name": "WC_FS25_WaterWagon",
    "title": "Water Wagon",
-   "version": "0.1.0.0",
+   "version": "0.1.0.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_WaterWagon.zip",
-   "size": 2394246,
-   "sha256": "3207a11cdfef8e9661c41c07ee4c75d47db0036145a3aa7311b304210947c1d9",
+   "size": 2392865,
+   "sha256": "be394f462065d341efd6bfa108bb39c5d0ea61ae269daffee4105c9b28c4bb6e",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sShortline",
     "WC_FS25_50sShortline"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_WaterWagon.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_WaterWagon.zip",
    "category": "trailers",
    "page": "fs25/trailers/WaterWagon",
-   "release": "fs25-beta-1",
+   "release": "fs25-beta-8",
    "updated": "2026-12-28",
    "experiences": [
     "1950s",

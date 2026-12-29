@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_DearbornDisc.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_DearbornDisc.zip) (3.2 MB)
+### [Download WC_FS25_DearbornDisc.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_DearbornDisc.zip) (3.4 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford Dearborn 11-61 Tandem Disc Harrow (7 ft), front left](img/dearbornDisc_big.jpg)
 
@@ -20,15 +20,13 @@ Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Ford Dearborn 11-61 Tandem Disc Harrow (7 ft), rear right](img/dearbornDisc_rear_big.jpg)
 
 ## Options in the shop
 
-- **Paint scheme:** Factory 1947-57: Dearborn / Ford Red; Factory 1958-62: Ford Red/Orange; Crusader: white with red crosses; Crusader, own colours; Own colours (colour menus)
+- **Paint scheme:** Factory 1947-57: Dearborn / Ford Red; Factory 1958-62: Ford Red/Orange; Crusader: white with red crosses; Crusader, own colours; Own colours (colour menus); Crusader: white crosses over your own colors
 - **Main color:** Ford Red (8N / Dearborn); Ford Red/Orange (1958-62); Ford Medium Gray; White; Green (John Deere style); Persian Orange (Allis-Chalmers style); Harvester Red; Black
 
 ## Also needs
@@ -47,4 +45,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_DearbornDisc.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `0a1315a6d57465f29f1ec7838a7ddfc0ac767b5bedb7f5f88e3bdf3b1fa654ca`
+Checksum (SHA-256): `5ee505d7c182779130e433ac95857ab6788e071ecf9bcc0c616f14b4243906ab`

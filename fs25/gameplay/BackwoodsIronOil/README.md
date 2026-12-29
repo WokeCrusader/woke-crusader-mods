@@ -6,7 +6,7 @@
 
 Version 1.10.1.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-<img src="img/workbench.jpg" width="400" alt="Iron &amp; Oil">
+![Backwoods Workbench, front left](img/workbench_big.jpg)
 
 Your machines wear, age and break, and you fix them yourself.
 
@@ -30,18 +30,30 @@ Console (host or single player): ioTest, ioInfo, ioPreset, ioSet, ioPart, ioTemp
 
 | Picture | Name | Price |
 | --- | --- | --- |
-| <a href="img/workbench.jpg"><img src="img/workbench.jpg" width="140" alt=""></a> | Backwoods Workbench | 2,500 |
-| <a href="img/counter.jpg"><img src="img/counter.jpg" width="140" alt=""></a> | Backwoods Parts Counter | 1,500 |
-| <a href="img/compressor.jpg"><img src="img/compressor.jpg" width="140" alt=""></a> | Air compressor | 700 |
-| <a href="img/hoist.jpg"><img src="img/hoist.jpg" width="140" alt=""></a> | Engine hoist | 450 |
-| <a href="img/press.jpg"><img src="img/press.jpg" width="140" alt=""></a> | Shop press | 600 |
-| <a href="img/welder.jpg"><img src="img/welder.jpg" width="140" alt=""></a> | Welder | 900 |
-| <a href="img/tireMachine.jpg"><img src="img/tireMachine.jpg" width="140" alt=""></a> | Tire machine | 2,200 |
-| <a href="img/splitStand.jpg"><img src="img/splitStand.jpg" width="140" alt=""></a> | Splitting stands | 1,200 |
-| <a href="img/crane.jpg"><img src="img/crane.jpg" width="140" alt=""></a> | Overhead crane | 6,500 |
-| <a href="img/computer.jpg"><img src="img/computer.jpg" width="140" alt=""></a> | Diagnostic computer | 1,800 |
+| <a href="img/workbench_big.jpg"><img src="img/workbench_small.jpg" width="140" alt=""></a> | Backwoods Workbench | 2,500 |
+| <a href="img/counter_big.jpg"><img src="img/counter_small.jpg" width="140" alt=""></a> | Backwoods Parts Counter | 1,500 |
+| <a href="img/compressor_big.jpg"><img src="img/compressor_small.jpg" width="140" alt=""></a> | Air compressor | 700 |
+| <a href="img/hoist_big.jpg"><img src="img/hoist_small.jpg" width="140" alt=""></a> | Engine hoist | 450 |
+| <a href="img/press_big.jpg"><img src="img/press_small.jpg" width="140" alt=""></a> | Shop press | 600 |
+| <a href="img/welder_big.jpg"><img src="img/welder_small.jpg" width="140" alt=""></a> | Welder | 900 |
+| <a href="img/tireMachine_big.jpg"><img src="img/tireMachine_small.jpg" width="140" alt=""></a> | Tire machine | 2,200 |
+| <a href="img/splitStand_big.jpg"><img src="img/splitStand_small.jpg" width="140" alt=""></a> | Splitting stands | 1,200 |
+| <a href="img/crane_big.jpg"><img src="img/crane_small.jpg" width="140" alt=""></a> | Overhead crane | 6,500 |
+| <a href="img/computer_big.jpg"><img src="img/computer_small.jpg" width="140" alt=""></a> | Diagnostic computer | 1,800 |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+## More pictures
+
+![Backwoods Parts Counter, front left](img/counter_big.jpg)
+
+![Air compressor, front left](img/compressor_big.jpg)
+
+![Engine hoist, front left](img/hoist_big.jpg)
+
+![Shop press, front left](img/press_big.jpg)
+
+![Welder, front left](img/welder_big.jpg)
 
 ## Keys
 

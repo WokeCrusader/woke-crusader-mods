@@ -6,7 +6,7 @@
 
 Version 1.4.0.0, by Big Chowboy. Part of: [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-<img src="img/oldblue.jpg" width="400" alt="Old Blue 1979 Peterbilt 359">
+![Peterbilt Old Blue 359, front left](img/oldblue_big.jpg)
 
 Old Blue: a heavy oilfield Peterbilt 359 with a Caterpillar 3408 V8, a driven front axle, a steerable lift axle, a 63 in sleeper and a sliding fifth wheel. The front ram and the matching 53 ft reefer are their own shop items.
 
@@ -22,11 +22,23 @@ Old Blue: a heavy oilfield Peterbilt 359 with a Caterpillar 3408 V8, a driven fr
 
 | Picture | Name | Price | Power | Top speed | Needs a tractor of | Working width | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/oldblue.jpg"><img src="img/oldblue.jpg" width="140" alt=""></a> | Peterbilt Old Blue 359 | 431,800 | 450 to 650 hp | 105 km/h (65 mph) |  |  | 1,045 l | 11,560 kg (25,485 lb) | 10.9 x 2.76 m |
-| <a href="img/oldblueRam.jpg"><img src="img/oldblueRam.jpg" width="140" alt=""></a> | Old Blue Front Ram | 17,300 |  |  |  | 3.3 m (10.8 ft) | 2,600 l | 1,100 kg (2,425 lb) | 3.6 x 3.3 m |
-| <a href="img/oldblueReefer.jpg"><img src="img/oldblueReefer.jpg" width="140" alt=""></a> | Old Blue 53 ft Reefer | 106,000 |  |  | 300 hp |  | 189 l | 6,940 kg (15,300 lb) | 17 x 2.7 m |
+| <a href="img/oldblue_big.jpg"><img src="img/oldblue_small.jpg" width="140" alt=""></a> | Peterbilt Old Blue 359 | 431,800 | 450 to 650 hp | 105 km/h (65 mph) |  |  | 1,045 l | 11,560 kg (25,485 lb) | 10.9 x 2.76 m |
+| <a href="img/oldblueRam_big.jpg"><img src="img/oldblueRam_small.jpg" width="140" alt=""></a> | Old Blue Front Ram | 17,300 |  |  |  | 3.3 m (10.8 ft) | 2,600 l | 1,100 kg (2,425 lb) | 3.6 x 3.3 m |
+| <a href="img/oldblueReefer_big.jpg"><img src="img/oldblueReefer_small.jpg" width="140" alt=""></a> | Old Blue 53 ft Reefer | 106,000 |  |  | 300 hp |  | 189 l | 6,940 kg (15,300 lb) | 17 x 2.7 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+## More pictures
+
+![Peterbilt Old Blue 359, rear right](img/oldblue_rear_big.jpg)
+
+![Old Blue Front Ram, front left](img/oldblueRam_big.jpg)
+
+![Old Blue Front Ram, rear right](img/oldblueRam_rear_big.jpg)
+
+![Old Blue 53 ft Reefer, front left](img/oldblueReefer_big.jpg)
+
+![Old Blue 53 ft Reefer, rear right](img/oldblueReefer_rear_big.jpg)
 
 ## Options in the shop
 

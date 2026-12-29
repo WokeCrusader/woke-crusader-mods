@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_DearbornLoader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_DearbornLoader.zip) (5.2 MB)
+### [Download WC_FS25_DearbornLoader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_DearbornLoader.zip) (5.4 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford Dearborn 19-61 Heavy Duty Loader, front left](img/dearbornLoader_big.jpg)
 
@@ -17,12 +17,10 @@ In this mod: Dearborn 19-61 Heavy Duty Loader, Dearborn 52 in Trip Bucket, Dearb
 | Picture | Name | Price | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- |
 | <a href="img/dearbornLoader_big.jpg"><img src="img/dearbornLoader_small.jpg" width="140" alt=""></a> | Ford Dearborn 19-61 Heavy Duty Loader | 3,600 |  | 300 kg (661 lb) | 2.84 x 1.24 m |
-| <a href="img/dearbornBucket_big.jpg"><img src="img/dearbornBucket_small.jpg" width="140" alt=""></a> | Ford Dearborn 52 in Trip Bucket | 650 | 180 l | 95 kg (209 lb) | 0.7 x 1.36 m |
+| <a href="img/dearbornBucket_big.jpg"><img src="img/dearbornBucket_small.jpg" width="140" alt=""></a> | Ford Dearborn 52 in Trip Bucket | 650 | 330 l | 95 kg (209 lb) | 0.7 x 1.36 m |
 | <a href="img/dearbornManureFork_big.jpg"><img src="img/dearbornManureFork_small.jpg" width="140" alt=""></a> | Ford Dearborn Loader Manure Fork | 520 | 300 l | 60 kg (132 lb) | 0.92 x 1.1 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -40,13 +38,13 @@ The pictures show our newest build. The download can be a little older until tha
 
 **Ford Dearborn 19-61 Heavy Duty Loader**
 
-- **Paint scheme:** Factory 1947-57: Dearborn / Ford Red; Factory 1958-62: Ford Red/Orange; Crusader: white with red crosses; Crusader, own colours; Own colours (colour menus)
+- **Paint scheme:** Factory 1947-57: Dearborn / Ford Red; Factory 1958-62: Ford Red/Orange; Crusader: white with red crosses; Crusader, own colours; Own colours (colour menus); Crusader: white crosses over your own colors
 - **Main color:** Ford Red (8N / Dearborn); Ford Red/Orange (1958-62); Ford Medium Gray; White; Green (John Deere style); Persian Orange (Allis-Chalmers style); Harvester Red; Black
 
 **Ford Dearborn 52 in Trip Bucket**
 
 - **Bucket teeth:** Plain cutting edge; 7 bolt-on teeth
-- **Paint scheme:** Factory 1947-57: Dearborn / Ford Red; Factory 1958-62: Ford Red/Orange; Crusader: white with red crosses; Crusader, own colours; Own colours (colour menus)
+- **Paint scheme:** Factory 1947-57: Dearborn / Ford Red; Factory 1958-62: Ford Red/Orange; Crusader: white with red crosses; Crusader, own colours; Own colours (colour menus); Crusader: white crosses over your own colors
 - **Main color:** Ford Red (8N / Dearborn); Ford Red/Orange (1958-62); Ford Medium Gray; White; Green (John Deere style); Persian Orange (Allis-Chalmers style); Harvester Red; Black
 
 ## Also needs
@@ -65,4 +63,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_DearbornLoader.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `552cd3764c1bdbf7991176530c2ad3559b9cafafbc5f71db645ba3b7f67fc977`
+Checksum (SHA-256): `ead360b9954fb896c3aa7aede3ad3ff569fc36decfe4b06e787eb924c4772b0a`

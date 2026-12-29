@@ -6,7 +6,7 @@
 
 Version 1.5.0.1, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-![Johndeere 80, front left](img/johnDeere80_front_left.jpg)
+![Johndeere 80, front left](img/johnDeere80_big.jpg)
 
 John Deere 80 Diesel, 1955-56. Part of the Woke Crusader Mod Pack.
 
@@ -54,13 +54,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ## More pictures
 
-![Johndeere 80, rear right](img/johnDeere80_rear_right.jpg)
-
-![Johndeere 80, left side](img/johnDeere80_left.jpg)
-
-![Johndeere 80, driver's place](img/johnDeere80_dash.jpg)
-
-Rendered from the December 23 build. Small details may have changed since.
+![Johndeere 80, rear right](img/johnDeere80_rear_big.jpg)
 
 ## Options in the shop
 

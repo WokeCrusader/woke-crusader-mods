@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_HowardRotavator.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_HowardRotavator.zip) (1.5 MB)
+### [Download WC_FS25_HowardRotavator.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_HowardRotavator.zip) (1.3 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Howard Rotavator 50 in, front left](img/howardRotavator50_big.jpg)
 
@@ -21,8 +21,6 @@ In this mod: Howard Rotavator 50 in, Howard Rotavator 60 in.
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Howard Rotavator 50 in, rear right](img/howardRotavator50_rear_big.jpg)
@@ -35,9 +33,9 @@ The pictures show our newest build. The download can be a little older until tha
 
 **Howard Rotavator 50 in**
 
-- **Main color:** 26 choices
+- **Main color:** 28 choices
 - **Wheel and trim colour:** 18 choices
-- **Paint scheme:** Howard: orange; Own colours (uses the colour menus)
+- **Paint scheme:** Howard: orange; Own colours (uses the colour menus); Crusader
 
 ## Also needs
 
@@ -55,4 +53,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_HowardRotavator.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `0d2ed0f8d9517a70869fc0f50112663a85247c10296fef71418340b12607681a`
+Checksum (SHA-256): `33899e1c782165d9050470eaa3d4552a4a5820b2d96b0051e8d7d974fb831e47`

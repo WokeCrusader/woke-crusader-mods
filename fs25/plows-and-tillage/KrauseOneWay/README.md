@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_KrauseOneWay.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_KrauseOneWay.zip) (2.1 MB)
+### [Download WC_FS25_KrauseOneWay.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_KrauseOneWay.zip) (2.3 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Krause One-Way Disc Plow 10 ft, front left](img/krauseOneWay10_big.jpg)
 
@@ -21,8 +21,6 @@ In this mod: Krause One-Way Disc Plow 10 ft, Krause One-Way Disc Plow 12 ft.
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Krause One-Way Disc Plow 10 ft, rear right](img/krauseOneWay10_rear_big.jpg)
@@ -35,9 +33,9 @@ The pictures show our newest build. The download can be a little older until tha
 
 **Krause One-Way Disc Plow 10 ft**
 
-- **Main color:** 26 choices
+- **Main color:** 28 choices
 - **Wheel and trim colour:** 18 choices
-- **Paint scheme:** Krause: red frame and wheels; Own colours (uses the colour menus)
+- **Paint scheme:** Krause: red frame and wheels; Own colours (uses the colour menus); Crusader
 
 ## Also needs
 
@@ -55,4 +53,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_KrauseOneWay.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `a3f24657a4d1752d3e37a8c4bb34acf6ed04bc73ff7f17a5a7c19b25f479829b`
+Checksum (SHA-256): `bf4415c55bac9dfa1399d89dd51776a23c664649c2d160415d461f403b67cfc9`

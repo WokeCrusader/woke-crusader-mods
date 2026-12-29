@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Planting and seeding](../README.md)
 
-### [Download WC_FS25_JDFBGrainDrill.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JDFBGrainDrill.zip) (11 MB)
+### [Download WC_FS25_JDFBGrainDrill.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_JDFBGrainDrill.zip) (14 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere Model FB 12x7 Grain Drill, front left](img/jdFB12x7_big.jpg)
 
@@ -16,16 +16,14 @@ In this mod: Model FB 12x7 Grain Drill, Model FB 13x7 Grain Drill, Model FB 14x7
 
 | Picture | Name | Price | Needs a tractor of | Working width | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/jdFB12x7_big.jpg"><img src="img/jdFB12x7_small.jpg" width="140" alt=""></a> | Johndeere Model FB 12x7 Grain Drill | 3,920 | 24 hp | 2.134 m (7.0 ft) | 210 l | 562 kg (1,239 lb) | 2.68 x 2.68 m |
-| <a href="img/jdFB13x7_big.jpg"><img src="img/jdFB13x7_small.jpg" width="140" alt=""></a> | Johndeere Model FB 13x7 Grain Drill | 4,055 | 25 hp | 2.311 m (7.6 ft) | 220 l | 605 kg (1,334 lb) | 2.68 x 2.85 m |
-| <a href="img/jdFB14x7_big.jpg"><img src="img/jdFB14x7_small.jpg" width="140" alt=""></a> | Johndeere Model FB 14x7 Grain Drill | 4,190 | 26 hp | 2.489 m (8.2 ft) | 240 l | 648 kg (1,429 lb) | 2.68 x 3.03 m |
-| <a href="img/jdFB16x7_big.jpg"><img src="img/jdFB16x7_small.jpg" width="140" alt=""></a> | Johndeere Model FB 16x7 Grain Drill | 4,460 | 28 hp | 2.845 m (9.3 ft) | 280 l | 734 kg (1,618 lb) | 2.68 x 3.39 m |
-| <a href="img/jdFB17x7_big.jpg"><img src="img/jdFB17x7_small.jpg" width="140" alt=""></a> | Johndeere Model FB 17x7 Grain Drill | 4,595 | 29 hp | 3.023 m (9.9 ft) | 300 l | 777 kg (1,713 lb) | 2.68 x 3.56 m |
-| <a href="img/jdFB20x6_big.jpg"><img src="img/jdFB20x6_small.jpg" width="140" alt=""></a> | Johndeere Model FB 20x6 Grain Drill | 5,000 | 32 hp | 3.048 m (10.0 ft) | 300 l | 907 kg (2,000 lb) | 2.68 x 3.62 m |
+| <a href="img/jdFB12x7_big.jpg"><img src="img/jdFB12x7_small.jpg" width="140" alt=""></a> | Johndeere Model FB 12x7 Grain Drill | 3,920 | 24 hp | 2.134 m (7.0 ft) | 210 l | 562 kg (1,239 lb) | 2.68 x 2.4 m |
+| <a href="img/jdFB13x7_big.jpg"><img src="img/jdFB13x7_small.jpg" width="140" alt=""></a> | Johndeere Model FB 13x7 Grain Drill | 4,055 | 25 hp | 2.311 m (7.6 ft) | 220 l | 605 kg (1,334 lb) | 2.68 x 2.57 m |
+| <a href="img/jdFB14x7_big.jpg"><img src="img/jdFB14x7_small.jpg" width="140" alt=""></a> | Johndeere Model FB 14x7 Grain Drill | 4,190 | 26 hp | 2.489 m (8.2 ft) | 240 l | 648 kg (1,429 lb) | 2.68 x 2.75 m |
+| <a href="img/jdFB16x7_big.jpg"><img src="img/jdFB16x7_small.jpg" width="140" alt=""></a> | Johndeere Model FB 16x7 Grain Drill | 4,460 | 28 hp | 2.845 m (9.3 ft) | 280 l | 734 kg (1,618 lb) | 2.68 x 3.11 m |
+| <a href="img/jdFB17x7_big.jpg"><img src="img/jdFB17x7_small.jpg" width="140" alt=""></a> | Johndeere Model FB 17x7 Grain Drill | 4,595 | 29 hp | 3.023 m (9.9 ft) | 300 l | 777 kg (1,713 lb) | 2.68 x 3.28 m |
+| <a href="img/jdFB20x6_big.jpg"><img src="img/jdFB20x6_small.jpg" width="140" alt=""></a> | Johndeere Model FB 20x6 Grain Drill | 5,000 | 32 hp | 3.048 m (10.0 ft) | 300 l | 907 kg (2,000 lb) | 2.68 x 3.34 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -60,6 +58,7 @@ The pictures show our newest build. The download can be a little older until tha
 - **Furrow openers:** Single disc; Double disc; Hoe (shoe)
 - **Grass-seed box:** None; Grass-seed attachment
 - **Box finish (factory):** John Deere Green box, John Deere Green lids; John Deere Green box, John Deere Yellow lids (lids follow the wheel colour); Galvanized box and lids, John Deere Green ends
+- **Paint scheme:** Own colors (color menus); Crusader
 - **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
 - **Rim color:** John Deere Yellow; John Deere Green; Crusader Red; Crusader White; Black
 
@@ -79,4 +78,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_JDFBGrainDrill.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `4366dfe144c96c6f92cd8e18b6d0f8a2e10c49a863e4cde0c6f4e5630455168a`
+Checksum (SHA-256): `19609f7d33b7f79c52f6ec622d0e08e54615ddfa47b914d918fdcfda06824728`

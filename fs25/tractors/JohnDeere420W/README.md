@@ -2,11 +2,11 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_JohnDeere420W.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JohnDeere420W.zip) (73 MB)
+### [Download WC_FS25_JohnDeere420W.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-9/WC_FS25_JohnDeere420W.zip) (73 MB)
 
-Version 1.2.0.0, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.2.1.0, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-![Johndeere 420W Row-Crop Utility, front left](img/johnDeere420W_front_left.jpg)
+![Johndeere 420W Row-Crop Utility, front left](img/johnDeere420W_big.jpg)
 
 John Deere 420W Row-Crop Utility, 1956-58. Part of the Woke Crusader Mod Pack.
 
@@ -34,13 +34,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ## More pictures
 
-![Johndeere 420W Row-Crop Utility, rear right](img/johnDeere420W_rear_right.jpg)
-
-![Johndeere 420W Row-Crop Utility, left side](img/johnDeere420W_left.jpg)
-
-![Johndeere 420W Row-Crop Utility, driver's place](img/johnDeere420W_dash.jpg)
-
-Rendered from the December 23 build. Small details may have changed since.
+![Johndeere 420W Row-Crop Utility, rear right](img/johnDeere420W_rear_big.jpg)
 
 ## Options in the shop
 
@@ -91,4 +85,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_JohnDeere420W.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `67841f956abab96811e25536bce314e5d9255b5d2aa1d666d9c8e737097844de`
+Checksum (SHA-256): `e01ee2e63ff890821794db5ff00bc432ddacd5e6eca6d718d360d07d09133b43`

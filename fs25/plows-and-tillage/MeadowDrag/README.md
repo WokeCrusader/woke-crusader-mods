@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_MeadowDrag.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_MeadowDrag.zip) (2.1 MB)
+### [Download WC_FS25_MeadowDrag.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_MeadowDrag.zip) (3.3 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Pasture Drag 8 ft, front left](img/meadowDrag8_big.jpg)
 
@@ -20,8 +20,6 @@ In this mod: Pasture Drag 8 ft, Pasture Drag 12 ft.
 | <a href="img/meadowDrag12_big.jpg"><img src="img/meadowDrag12_small.jpg" width="140" alt=""></a> | Pasture Drag 12 ft | 180 | 15 hp | 3.658 m (12.0 ft) | 256 kg (564 lb) | 3.12 x 3.76 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -47,4 +45,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MeadowDrag.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `d6131e04b774c8ed64ef980f9db9d0b0743cb61f3a82f4c3543ab5b9b929c6fc`
+Checksum (SHA-256): `3d17febbe05641719198d2b1592e630bc23b8c755aaee4409835678a056037f0`

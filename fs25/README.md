@@ -10,7 +10,7 @@ The **Woke Crusader Mod Pack** by wokewok and Big Chowboy: 403 mods of old Ameri
 | --- | --- | --- | --- |
 | [**1950s farm**](experiences/1950s.md) | The full 1950s Missouri farm on the Bolivar map, with only the machines of that time. | 399 | 8.0 GB |
 | [**1980s farm**](experiences/1980s.md) | A 1980s farm: the newer trucks, plus the older machines that were still at work then. Any map. | 394 | 9.9 GB |
-| [**Everything**](experiences/all.md) | Every mod on this site. | 403 | 10.2 GB |
+| [**Everything**](experiences/all.md) | Every mod on this site. | 403 | 10.3 GB |
 
 Each list has one command that downloads everything in it, and a plain list of all the links.
 
@@ -21,14 +21,14 @@ Each list has one command that downloads everything in it, and a plain list of a
 | <a href="tractors/README.md"><img src="tractors/AllisChalmersWD/img/allisChalmersWD_small.jpg" width="140" alt=""></a> | [**Tractors**](tractors/README.md) | 54 |
 | <a href="crawlers/README.md"><img src="crawlers/CaterpillarD4/img/catD4_small.jpg" width="140" alt=""></a> | [**Crawler tractors**](crawlers/README.md) | 18 |
 | <a href="pickups-and-farm-trucks/README.md"><img src="pickups-and-farm-trucks/IH_Pickups/img/ihPickup_small.jpg" width="140" alt=""></a> | [**Pickups and farm trucks**](pickups-and-farm-trucks/README.md) | 32 |
-| <a href="semi-trucks/README.md"><img src="semi-trucks/MackB61ST/img/mackB61ST_small.jpg" width="140" alt=""></a> | [**Semi trucks**](semi-trucks/README.md) | 19 |
+| <a href="semi-trucks/README.md"><img src="semi-trucks/BackwoodsOldBlue/img/oldblue_small.jpg" width="140" alt=""></a> | [**Semi trucks**](semi-trucks/README.md) | 19 |
 | <a href="cars-and-motorbikes/README.md"><img src="cars-and-motorbikes/VWType2Kombi/img/vwType2Kombi_small.jpg" width="140" alt=""></a> | [**Cars, vans and motorbikes**](cars-and-motorbikes/README.md) | 25 |
 | <a href="trailers/README.md"><img src="trailers/FlatbedTrailer/img/fs50Flatbed_small.jpg" width="140" alt=""></a> | [**Trailers and wagons**](trailers/README.md) | 27 |
 | <a href="plows-and-tillage/README.md"><img src="plows-and-tillage/JDKBADisc/img/jdKBA10_small.jpg" width="140" alt=""></a> | [**Plows and tillage**](plows-and-tillage/README.md) | 34 |
-| <a href="planting/README.md"><img src="planting/OntarioDrill/img/ontarioDrill14x7_small.jpg" width="140" alt=""></a> | [**Planting and seeding**](planting/README.md) | 9 |
+| <a href="planting/README.md"><img src="planting/JDFBGrainDrill/img/jdFB12x7_small.jpg" width="140" alt=""></a> | [**Planting and seeding**](planting/README.md) | 9 |
 | <a href="spraying-and-spreading/README.md"><img src="spraying-and-spreading/IHSpreader100/img/ihSpreader100_small.jpg" width="140" alt=""></a> | [**Spraying and spreading**](spraying-and-spreading/README.md) | 10 |
 | <a href="hay-and-forage/README.md"><img src="hay-and-forage/BaleWrapper/img/tfbw_lizardWrapper5_small.jpg" width="140" alt=""></a> | [**Hay, straw and forage**](hay-and-forage/README.md) | 22 |
-| <a href="grain-and-cotton-harvest/README.md"><img src="grain-and-cotton-harvest/MH90Combine/img/mh90Combine_small.jpg" width="140" alt=""></a> | [**Grain, corn and cotton harvest**](grain-and-cotton-harvest/README.md) | 16 |
+| <a href="grain-and-cotton-harvest/README.md"><img src="grain-and-cotton-harvest/IH141Combine/img/ih141Combine_small.jpg" width="140" alt=""></a> | [**Grain, corn and cotton harvest**](grain-and-cotton-harvest/README.md) | 16 |
 | <a href="beets-potatoes-and-vegetables/README.md"><img src="beets-potatoes-and-vegetables/IdahoHarvesters/img/idahoHarvester_small.jpg" width="140" alt=""></a> | [**Beets, potatoes, vegetables, cane and fruit**](beets-potatoes-and-vegetables/README.md) | 18 |
 | <a href="loaders-and-forklifts/README.md"><img src="loaders-and-forklifts/SuperSixLoaders/img/ssLoaderChamp_small.jpg" width="140" alt=""></a> | [**Loaders and forklifts**](loaders-and-forklifts/README.md) | 16 |
 | <a href="construction/README.md"><img src="construction/BucyrusErie22B/img/be22bHoe_small.jpg" width="140" alt=""></a> | [**Construction and earthmoving**](construction/README.md) | 13 |
@@ -39,8 +39,8 @@ Each list has one command that downloads everything in it, and a plain list of a
 | <a href="mills-and-markets/README.md"><img src="mills-and-markets/AuctionBarn/img/auctionBarn50x100_small.jpg" width="140" alt=""></a> | [**Mills, markets and production**](mills-and-markets/README.md) | 7 |
 | <a href="supplies/README.md"><img src="supplies/FarmSupplies/img/seedCornPioneer_small.jpg" width="140" alt=""></a> | [**Seed, feed and supplies**](supplies/README.md) | 1 |
 | <a href="maps-and-towns/README.md"><img src="maps-and-towns/Bolivar1955/img/preview.jpg" width="140" alt=""></a> | [**Maps, towns and people**](maps-and-towns/README.md) | 12 |
-| <a href="planes-and-military/README.md"><img src="planes-and-military/Armory/img/fs50Armory_small.jpg" width="140" alt=""></a> | [**Planes, tanks and armory**](planes-and-military/README.md) | 5 |
-| <a href="gameplay/README.md"><img src="gameplay/BackwoodsIronOilMechanic/img/icon.jpg" width="140" alt=""></a> | [**Gameplay and shop systems**](gameplay/README.md) | 11 |
+| <a href="planes-and-military/README.md"><img src="planes-and-military/MaDeuce/img/fs50M2Rack_small.jpg" width="140" alt=""></a> | [**Planes, tanks and armory**](planes-and-military/README.md) | 5 |
+| <a href="gameplay/README.md"><img src="gameplay/BackwoodsIronOil/img/workbench_small.jpg" width="140" alt=""></a> | [**Gameplay and shop systems**](gameplay/README.md) | 11 |
 
 ## Install
 

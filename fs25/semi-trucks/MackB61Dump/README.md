@@ -6,7 +6,7 @@
 
 Version 1.1.1.1, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-<img src="img/mackB61Dump.jpg" width="400" alt="Mack B-61 Dump">
+![Mack B-61 Dump, front left](img/mackB61Dump_big.jpg)
 
 Mack B-61 tandem dump truck, 1953 to 1966, with a 13 ft dump body and underbody hoist.
 
@@ -27,6 +27,10 @@ Private mod.
 | Size | 7.45 x 2.5 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+## More pictures
+
+![Mack B-61 Dump, rear right](img/mackB61Dump_rear_big.jpg)
 
 ## Options in the shop
 
