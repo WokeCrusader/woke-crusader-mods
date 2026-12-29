@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Crawler tractors](../README.md)
 
-### [Download WC_FS25_CaterpillarD7.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CaterpillarD7.zip) (12 MB)
+### [Download WC_FS25_CaterpillarD7.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CaterpillarD7.zip) (13 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Caterpillar D7, front left](img/catD7_big.jpg)
 
@@ -33,8 +33,6 @@ Earthmoving: blades cut and fill the ground itself to the cutting edge (lower th
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Caterpillar D7, rear right](img/catD7_rear_big.jpg)
@@ -58,7 +56,7 @@ The pictures show our newest build. The download can be a little older until tha
 - **Crusader accent colour:** Crusader red; Hi-Way Yellow; Black; White
 - **Paint scheme:** Caterpillar Hi-Way Yellow, black lettering (factory 1931 on); U.S. Army Olive Drab (military contract); Crusader (white with red crosses); Crusader, own colours (Main colour sets the white); Own colours (Main colour picker sets the paint)
 - **Hitch:** Fixed drawbar; Swinging drawbar
-- **Engine:** D8800 diesel 13.6 L, 89 hp at 1050 rpm, gear set A (1.4-5.0 mph); D8800 diesel 13.6 L, 89 hp at 1050 rpm, gear set B (1.4-6.0 mph)
+- **Transmission:** Gear set A, 5 forward / 4 reverse (1.4-5.0 mph); Gear set B, 5 forward / 4 reverse (1.4-6.0 mph)
 - **Rear winch:** None (drawbar only); Hyster D7 towing / logging winch, four-roller fairlead
 
 **Caterpillar D7 Bulldozer**
@@ -74,7 +72,7 @@ The pictures show our newest build. The download can be a little older until tha
 - **Crusader accent colour:** Crusader red; Hi-Way Yellow; Black; White
 - **Paint scheme:** Caterpillar Hi-Way Yellow, black lettering (factory 1931 on); U.S. Army Olive Drab (military contract); Crusader (white with red crosses); Crusader, own colours (Main colour sets the white); Own colours (Main colour picker sets the paint)
 - **Hitch:** Fixed drawbar; Swinging drawbar
-- **Engine:** D8800 diesel 13.6 L, 89 hp at 1050 rpm, gear set A (1.4-5.0 mph); D8800 diesel 13.6 L, 89 hp at 1050 rpm, gear set B (1.4-6.0 mph)
+- **Transmission:** Gear set A, 5 forward / 4 reverse (1.4-5.0 mph); Gear set B, 5 forward / 4 reverse (1.4-6.0 mph)
 - **Dozer blade:** Cat No. 7S straight bulldozer, 10 ft 11 in x 40 in; Cat No. 7A angledozer, 12 ft 2 in x 33 in (angles 25 deg each way)
 
 ## Keys
@@ -87,7 +85,7 @@ You can change them in the game's controls menu.
 
 ## Also needs
 
-Nothing else.
+[Earth (dug soil fill type)](../../construction/Earth/README.md).
 
 ## Known issues
 
@@ -101,4 +99,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_CaterpillarD7.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `28a8355c14214bb6418150195be382a2c3bd87fab21e062b0bad07b7bbb638d5`
+Checksum (SHA-256): `6709ccf88fbf8b7ef04fe2186bd6dc066a9cc92f42c42f964173bb38280d58b4`

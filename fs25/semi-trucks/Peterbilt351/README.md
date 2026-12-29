@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_Peterbilt351.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-6/WC_FS25_Peterbilt351.zip) (236 MB)
+### [Download WC_FS25_Peterbilt351.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_Peterbilt351.zip) (236 MB)
 
-Version 2.1.5.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 2.1.5.2, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 <img src="img/peterbilt351.jpg" width="400" alt="Peterbilt 280 / 281 / 350 / 351">
 
@@ -248,7 +248,7 @@ Changelog 2.0.0.0:
 
 ## Known issues
 
-The passenger seat does not work in single player. A fixed version follows. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
+None that we know of. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
 
 ## Model files (i3d)
 
@@ -258,4 +258,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_Peterbilt351.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `7040407232362cb3b56a8a93a1c08c43d43bb7c75352ca6ca9816caf2dbad0a5`
+Checksum (SHA-256): `1362e91adb4aff7f4efcad5b400b2087a7bad41fb19390f38b7104b53a66dc51`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Crawler tractors](../README.md)
 
-### [Download WC_FS25_CaterpillarD8.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CaterpillarD8.zip) (11 MB)
+### [Download WC_FS25_CaterpillarD8.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CaterpillarD8.zip) (11 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Caterpillar D8, front left](img/catD8_big.jpg)
 
@@ -32,8 +32,6 @@ Earthmoving: blades cut and fill the ground itself to the cutting edge (lower th
 | <a href="img/catD8Dozer_big.jpg"><img src="img/catD8Dozer_small.jpg" width="140" alt=""></a> | Caterpillar D8 Bulldozer | 101,200 | 148 to 180 hp | 9 km/h (6 mph) | 4,100 l | 19,635 kg (43,288 lb) | 5.92 x 4.18 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -101,4 +99,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_CaterpillarD8.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `7d5f6906ebbb5c41eeef472e79ceb48a0a651116983e140f7dbb13647ecb666e`
+Checksum (SHA-256): `709f767b6a2be4b245ce747e7c24c3743eab5c2a586717de830ce26f2c37947b`

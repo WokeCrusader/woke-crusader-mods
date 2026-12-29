@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_MackB61Dump.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-7/WC_FS25_MackB61Dump.zip) (18 MB)
+### [Download WC_FS25_MackB61Dump.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_MackB61Dump.zip) (18 MB)
 
-Version 1.1.1.1, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.1.1.3, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Mack B-61 Dump, front left](img/mackB61Dump_big.jpg)
 
@@ -113,4 +113,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_MackB61Dump.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `1ffbb0e42920e1841a1bc345890af7bdeaebcbbef87511cc7d994d5f88b2245b`
+Checksum (SHA-256): `ef107a5c8f9d09ce443ee6c1e2249234091a5df609e9464304ddfb4abf0bd5cd`

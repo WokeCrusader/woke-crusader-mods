@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Construction and earthmoving](../README.md)
 
-### [Download WC_FS25_CaterpillarNo6.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-3/WC_FS25_CaterpillarNo6.zip) (8.1 MB)
+### [Download WC_FS25_CaterpillarNo6.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CaterpillarNo6.zip) (8.1 MB)
 
 Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -32,8 +32,6 @@ Earthmoving: blades cut and fill the ground itself to the cutting edge (lower th
 | Size | 5 x 2.5 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -74,4 +72,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_CaterpillarNo6.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `14e69e9251ce5f58e37b7716e40a67111337ef64fac26f42d363ff7b4d107571`
+Checksum (SHA-256): `9945dddc057e464d812c6c2c10cf3f8716ebab586d1cded679fd60dff8151e80`

@@ -2,15 +2,15 @@
 
 [Woke Crusader Mods](../README.md)
 
-The **Woke Crusader Mod Pack** by wokewok and Big Chowboy: 403 mods of old American farm machines, buildings and the 1955 Bolivar, Missouri map. **This is a beta.** Expect rough edges, back up your savegames, and [tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues) what breaks.
+The **Woke Crusader Mod Pack** by wokewok and Big Chowboy: 404 mods of old American farm machines, buildings and the 1955 Bolivar, Missouri map. **This is a beta.** Expect rough edges, back up your savegames, and [tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues) what breaks.
 
 ## Recommended lists
 
 | Experience | What you get | Mods | Size |
 | --- | --- | --- | --- |
-| [**1950s farm**](experiences/1950s.md) | The full 1950s Missouri farm on the Bolivar map, with only the machines of that time. | 399 | 8.0 GB |
-| [**1980s farm**](experiences/1980s.md) | A 1980s farm: the newer trucks, plus the older machines that were still at work then. Any map. | 394 | 9.9 GB |
-| [**Everything**](experiences/all.md) | Every mod on this site. | 403 | 10.3 GB |
+| [**1950s farm**](experiences/1950s.md) | The full 1950s Missouri farm on the Bolivar map, with only the machines of that time. | 400 | 8.0 GB |
+| [**1980s farm**](experiences/1980s.md) | A 1980s farm: the newer trucks, plus the older machines that were still at work then. Any map. | 395 | 9.9 GB |
+| [**Everything**](experiences/all.md) | Every mod on this site. | 404 | 10.3 GB |
 
 Each list has one command that downloads everything in it, and a plain list of all the links.
 
@@ -22,7 +22,7 @@ Each list has one command that downloads everything in it, and a plain list of a
 | <a href="crawlers/README.md"><img src="crawlers/CaterpillarD4/img/catD4_small.jpg" width="140" alt=""></a> | [**Crawler tractors**](crawlers/README.md) | 18 |
 | <a href="pickups-and-farm-trucks/README.md"><img src="pickups-and-farm-trucks/IH_Pickups/img/ihPickup_small.jpg" width="140" alt=""></a> | [**Pickups and farm trucks**](pickups-and-farm-trucks/README.md) | 32 |
 | <a href="semi-trucks/README.md"><img src="semi-trucks/BackwoodsOldBlue/img/oldblue_small.jpg" width="140" alt=""></a> | [**Semi trucks**](semi-trucks/README.md) | 19 |
-| <a href="cars-and-motorbikes/README.md"><img src="cars-and-motorbikes/VWType2Kombi/img/vwType2Kombi_small.jpg" width="140" alt=""></a> | [**Cars, vans and motorbikes**](cars-and-motorbikes/README.md) | 25 |
+| <a href="cars-and-motorbikes/README.md"><img src="cars-and-motorbikes/HudsonHornet/img/hudsonHornet_small.jpg" width="140" alt=""></a> | [**Cars, vans and motorbikes**](cars-and-motorbikes/README.md) | 25 |
 | <a href="trailers/README.md"><img src="trailers/FlatbedTrailer/img/fs50Flatbed_small.jpg" width="140" alt=""></a> | [**Trailers and wagons**](trailers/README.md) | 27 |
 | <a href="plows-and-tillage/README.md"><img src="plows-and-tillage/JDKBADisc/img/jdKBA10_small.jpg" width="140" alt=""></a> | [**Plows and tillage**](plows-and-tillage/README.md) | 34 |
 | <a href="planting/README.md"><img src="planting/JDFBGrainDrill/img/jdFB12x7_small.jpg" width="140" alt=""></a> | [**Planting and seeding**](planting/README.md) | 9 |
@@ -39,7 +39,7 @@ Each list has one command that downloads everything in it, and a plain list of a
 | <a href="mills-and-markets/README.md"><img src="mills-and-markets/AuctionBarn/img/auctionBarn50x100_small.jpg" width="140" alt=""></a> | [**Mills, markets and production**](mills-and-markets/README.md) | 7 |
 | <a href="supplies/README.md"><img src="supplies/FarmSupplies/img/seedCornPioneer_small.jpg" width="140" alt=""></a> | [**Seed, feed and supplies**](supplies/README.md) | 1 |
 | <a href="maps-and-towns/README.md"><img src="maps-and-towns/Bolivar1955/img/preview.jpg" width="140" alt=""></a> | [**Maps, towns and people**](maps-and-towns/README.md) | 12 |
-| <a href="planes-and-military/README.md"><img src="planes-and-military/MaDeuce/img/fs50M2Rack_small.jpg" width="140" alt=""></a> | [**Planes, tanks and armory**](planes-and-military/README.md) | 5 |
+| <a href="planes-and-military/README.md"><img src="planes-and-military/MaDeuce/img/fs50M2Rack_small.jpg" width="140" alt=""></a> | [**Planes, tanks and armory**](planes-and-military/README.md) | 6 |
 | <a href="gameplay/README.md"><img src="gameplay/BackwoodsIronOil/img/workbench_small.jpg" width="140" alt=""></a> | [**Gameplay and shop systems**](gameplay/README.md) | 11 |
 
 ## Install
@@ -52,7 +52,7 @@ Each list has one command that downloads everything in it, and a plain list of a
 
 ## Credits
 
-- **wokewok** made 352 mods
+- **wokewok** made 353 mods
 - **Big Chowboy** made 29 mods
 - **Together** they made 22 mods
 

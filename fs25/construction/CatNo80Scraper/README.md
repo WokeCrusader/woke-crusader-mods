@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Construction and earthmoving](../README.md)
 
-### [Download WC_FS25_CatNo80Scraper.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CatNo80Scraper.zip) (1.6 MB)
+### [Download WC_FS25_CatNo80Scraper.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CatNo80Scraper.zip) (1.4 MB)
 
 Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -18,11 +18,9 @@ Picks up loose material and heaps into the bowl when the cutting edge is lowered
 | Needs a tractor of | 120 hp |
 | Capacity | 11,900 l |
 | Weight | 8,996 kg (19,833 lb) |
-| Size | 9.75 x 5.06 m |
+| Size | 8.15 x 4.53 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -50,4 +48,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_CatNo80Scraper.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `ae745b4b4e856a3323ebd48480a3b585ed042d1a262f58901f9b9dd411a1d3f9`
+Checksum (SHA-256): `56c588edc60d80c5d132c1d2a249f5b1560f748c630214d02a44bbbd2a73d1a5`

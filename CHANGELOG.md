@@ -1,5 +1,39 @@
 # Changelog
 
+## fs25-beta-10, 2026-12-29
+
+The B-26 Invader bomber is new, the bed loads show on three more trucks, and tractors, Cats, loaders and planes get newer builds that passed their tests.
+
+- Updated: [Base Armory & Ammunition](fs25/planes-and-military/Armory/README.md) 0.1.0.0
+- New: [Douglas B-26B Invader (1950s bomber with turrets)](fs25/planes-and-military/B26Invader/README.md) 0.1.0.0
+- Updated: [Kenworth W900 T800 Pack](fs25/semi-trucks/BackwoodsKenworth/README.md) 1.2.0.2
+- Updated: [Old Blue 1979 Peterbilt 359](fs25/semi-trucks/BackwoodsOldBlue/README.md) 1.4.0.1
+- Updated: [Case No. 151 Loader (+2 more)](fs25/loaders-and-forklifts/CaseLoader151/README.md) 0.1.0.0
+- Updated: [Caterpillar No. 10 Scraper](fs25/construction/CatNo10Scraper/README.md) 0.1.0.0
+- Updated: [Caterpillar No. 20 Scraper](fs25/construction/CatNo20Scraper/README.md) 0.1.0.0
+- Updated: [Caterpillar No. 40 Scraper](fs25/construction/CatNo40Scraper/README.md) 0.1.0.0
+- Updated: [Caterpillar No. 60 Scraper](fs25/construction/CatNo60Scraper/README.md) 0.1.0.0
+- Updated: [Caterpillar No. 70 Scraper](fs25/construction/CatNo70Scraper/README.md) 0.1.0.0
+- Updated: [Caterpillar No. 80 Scraper](fs25/construction/CatNo80Scraper/README.md) 0.1.0.0
+- Updated: [Caterpillar Sixty](fs25/crawlers/CatSixty/README.md) 1.0.9.2
+- Updated: [Caterpillar D7 (1944-55)](fs25/crawlers/CaterpillarD7/README.md) 0.1.1.0
+- Updated: [Caterpillar D8 (1945-55)](fs25/crawlers/CaterpillarD8/README.md) 0.1.1.0
+- Updated: [Caterpillar No. 12 Motor Grader (1947-59)](fs25/construction/CaterpillarNo12/README.md) 0.1.1.0
+- Updated: [Caterpillar No. 6 Shovel - Traxcavator (1953-55)](fs25/construction/CaterpillarNo6/README.md) 0.1.1.0
+- Updated: [Diamond T 201](fs25/pickups-and-farm-trucks/DiamondT201/README.md) 1.0.0.2
+- Updated: [McCormick Farmall Hundred Series (1954-58)](fs25/tractors/FarmallHundredSeries/README.md) 1.2.0.4
+- Updated: [McCormick Farmall 100 And 130 (1954-58)](fs25/tractors/FarmallOffsetSeries/README.md) 1.3.0.2
+- Updated: [Farmhand F-10 Loader (+2 more)](fs25/loaders-and-forklifts/FarmhandF10/README.md) 0.1.0.0
+- Updated: [Hudson Hornet 1953](fs25/cars-and-motorbikes/HudsonHornet/README.md) 1.0.3.4
+- Updated: [Hudson Trucks](fs25/pickups-and-farm-trucks/HudsonTrucks/README.md) 1.0.1.1
+- Updated: [Minneapolis-Moline Hydraulic Loader (+2 more)](fs25/loaders-and-forklifts/MMLoader/README.md) 0.1.0.0
+- Updated: [Mack B-61 Dump](fs25/semi-trucks/MackB61Dump/README.md) 1.1.1.3
+- Updated: [Massey Ferguson 65](fs25/tractors/MasseyFerguson65/README.md) 1.0.2.2
+- Updated: [McCormick Farmall M](fs25/tractors/McCormickFarmallM/README.md) 1.1.1.1
+- Updated: [Oliver Hydraulic Loader (+2 more)](fs25/loaders-and-forklifts/OliverLoader/README.md) 0.1.0.0
+- Updated: [Peterbilt 280 / 281 / 350 / 351](fs25/semi-trucks/Peterbilt351/README.md) 2.1.5.2
+- Updated: [1950s US Warbirds](fs25/planes-and-military/Warbirds/README.md) 0.1.0.0
+
 ## fs25-beta-9, 2026-12-29
 
 The small John Deeres shift up again with a plow in the ground.

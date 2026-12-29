@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_DiamondT201.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-6/WC_FS25_DiamondT201.zip) (21 MB)
+### [Download WC_FS25_DiamondT201.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_DiamondT201.zip) (21 MB)
 
 Version 1.0.0.2, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -97,4 +97,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_DiamondT201.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `7abf0f47fac72fc40ccc87ec1ee5cb8188f426bc634bb7f16995e80057411a8a`
+Checksum (SHA-256): `250a3f52d6342149af40e5a8aaa24b83a77fa80f1d332dfca042dbf575cc086a`

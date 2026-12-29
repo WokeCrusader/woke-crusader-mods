@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_McCormickFarmallM.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_McCormickFarmallM.zip) (131 MB)
+### [Download WC_FS25_McCormickFarmallM.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_McCormickFarmallM.zip) (131 MB)
 
-Version 1.1.1.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.1.1.1, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 <img src="img/farmallM.jpg" width="400" alt="McCormick Farmall M">
 
@@ -74,4 +74,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_McCormickFarmallM.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `44461e78929e6560ad781efd497ef0b02fadf21323b38359c12f80eb386fb5b3`
+Checksum (SHA-256): `0640a859e00bba6fe0abfe96d3b470a85c26d55ace58a021412b2d60e02159ce`

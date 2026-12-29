@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_BackwoodsKenworth.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-6/WC_FS25_BackwoodsKenworth.zip) (557 MB)
+### [Download WC_FS25_BackwoodsKenworth.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_BackwoodsKenworth.zip) (557 MB)
 
-Version 1.2.0.1, by Big Chowboy. Part of: [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.2.0.2, by Big Chowboy. Part of: [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 <img src="img/w900b.jpg" width="400" alt="Kenworth W900 T800 Pack">
 
@@ -200,6 +200,9 @@ Nothing else.
 
 ## Version history
 
+Changelog 1.2.0.2:
+- The load shows in the dump and grain bodies
+
 Changelog 1.2.0.1:
 - Cab visors rebuilt from photos: curved shells with a rolled front lip and closed ends, marker lights in the 13 and 14 inch drop visors, padded sun visors inside
 - The hood and tailgate keys have names of their own, so another mod can't switch them off
@@ -249,7 +252,7 @@ Changelog 1.0.0.0:
 
 ## Known issues
 
-Grain or dirt in the dump and grain bodies may not be visible. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
+None that we know of. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
 
 ## Model files (i3d)
 
@@ -259,4 +262,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_BackwoodsKenworth.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `c8c0597579648f67ff4369b3a6653b7d964b7efa6af36d36f0d2425b753209c3`
+Checksum (SHA-256): `f32ec9bab79a80eda3799b0ca438c69d14804a9e0439ab1c30745cdf9dbe1850`

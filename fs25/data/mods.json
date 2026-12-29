@@ -1247,19 +1247,19 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_Armory.zip",
-   "size": 29043604,
-   "sha256": "9e19fb655e1afc8f86efd5dcbda590b930c7783e3dce3dbfabde909c53a02788",
+   "size": 29080242,
+   "sha256": "8fef0d742bf1e96d902524a4be508c010b99da6a4bd8986058eabd699de3f477",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sArmory",
     "WC_FS25_50sArmory"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Armory.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_Armory.zip",
    "category": "planes-and-military",
    "page": "fs25/planes-and-military/Armory",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -1428,6 +1428,37 @@
      "Price": "90,000"
     }
    }
+  },
+  {
+   "name": "WC_FS25_B26Invader",
+   "title": "Douglas B-26B Invader (1950s bomber with turrets)",
+   "version": "0.1.0.0",
+   "home": "Mid-50s",
+   "carries": true,
+   "by": "wokewok",
+   "file": "WC_FS25_B26Invader.zip",
+   "size": 9643728,
+   "sha256": "3d4baf020614500ed2e8cc03ba96ff6d5c5fc60272970e2bebf99aea19a4db29",
+   "needs": [
+    "WC_FS25_Armory"
+   ],
+   "note": "",
+   "was": [
+    "FS25_50sB26Invader",
+    "WC_FS25_50sB26Invader"
+   ],
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_B26Invader.zip",
+   "category": "planes-and-military",
+   "page": "fs25/planes-and-military/B26Invader",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
+   "experiences": [
+    "1950s",
+    "1980s",
+    "all"
+   ],
+   "i3d": "open",
+   "specs": {}
   },
   {
    "name": "WC_FS25_BackwoodsAirBrakes",
@@ -1706,23 +1737,23 @@
   {
    "name": "WC_FS25_BackwoodsKenworth",
    "title": "Kenworth W900 T800 Pack",
-   "version": "1.2.0.1",
+   "version": "1.2.0.2",
    "home": "Mid-80s",
    "carries": true,
    "by": "Big Chowboy",
    "file": "WC_FS25_BackwoodsKenworth.zip",
-   "size": 557029540,
-   "sha256": "c8c0597579648f67ff4369b3a6653b7d964b7efa6af36d36f0d2425b753209c3",
+   "size": 557035270,
+   "sha256": "f32ec9bab79a80eda3799b0ca438c69d14804a9e0439ab1c30745cdf9dbe1850",
    "needs": [],
    "note": "",
    "was": [
     "FS25_BackwoodsKenworth"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-6/WC_FS25_BackwoodsKenworth.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_BackwoodsKenworth.zip",
    "category": "semi-trucks",
    "page": "fs25/semi-trucks/BackwoodsKenworth",
-   "release": "fs25-beta-6",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1980s",
     "all"
@@ -1843,23 +1874,23 @@
   {
    "name": "WC_FS25_BackwoodsOldBlue",
    "title": "Old Blue 1979 Peterbilt 359",
-   "version": "1.4.0.0",
+   "version": "1.4.0.1",
    "home": "Mid-80s",
    "carries": true,
    "by": "Big Chowboy",
    "file": "WC_FS25_BackwoodsOldBlue.zip",
-   "size": 93931509,
-   "sha256": "d4ac892659298c68bf2ce66b188acdebeaf1ceead2f17d3e96bf2110535b5a91",
+   "size": 94036892,
+   "sha256": "9d87322e0acfe19ffc939b6650064e32010d4da6396f21a7a55d67ffc41a5c14",
    "needs": [],
    "note": "",
    "was": [
     "FS25_BackwoodsOldBlue"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-7/WC_FS25_BackwoodsOldBlue.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_BackwoodsOldBlue.zip",
    "category": "semi-trucks",
    "page": "fs25/semi-trucks/BackwoodsOldBlue",
-   "release": "fs25-beta-7",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1980s",
     "all"
@@ -3256,19 +3287,19 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_CaseLoader151.zip",
-   "size": 4670288,
-   "sha256": "f411bd8a375ce58948afb04b1c3df203b2157c7d0535f21c2181bfe819e5c572",
+   "size": 4906199,
+   "sha256": "aeba33ff94312b4f9f073a63115237f568e223fa73eca35b5275b9c696ca177c",
    "needs": [],
    "note": "",
    "was": [
     "FS25_OliverCaseMMLoaders",
     "WC_FS25_OliverCaseMMLoaders"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_CaseLoader151.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CaseLoader151.zip",
    "category": "loaders-and-forklifts",
    "page": "fs25/loaders-and-forklifts/CaseLoader151",
-   "release": "fs25-beta-5",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -3341,8 +3372,8 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_CatNo10Scraper.zip",
-   "size": 1428202,
-   "sha256": "44f66a259ce026e662364744181a1ff9a3a5f183cc2e8009fdfcc2ef38891e0f",
+   "size": 980670,
+   "sha256": "b04a767a21c048d1231308f0ea7a02d5c6e2b02073f26e8e67d172432d426fae",
    "needs": [
     "WC_FS25_Earth"
    ],
@@ -3351,11 +3382,11 @@
     "FS25_CaterpillarScrapers",
     "WC_FS25_CaterpillarScrapers"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CatNo10Scraper.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CatNo10Scraper.zip",
    "category": "construction",
    "page": "fs25/construction/CatNo10Scraper",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -3368,7 +3399,7 @@
      "Needs a tractor of": "110 hp",
      "Capacity": "6,900 l",
      "Weight": "6,190 kg (13,647 lb)",
-     "Size": "5.6 x 3.44 m"
+     "Size": "4.74 x 3.75 m"
     }
    }
   },
@@ -3417,8 +3448,8 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_CatNo20Scraper.zip",
-   "size": 1439164,
-   "sha256": "264a0b80f3389f12cc6981726c41d81bb403936c6d1bcca9716341f92d252010",
+   "size": 1105785,
+   "sha256": "772baec1ae3a2bfc98d692509746254028b602b430741b21aa5cb2d1b4a156dc",
    "needs": [
     "WC_FS25_Earth"
    ],
@@ -3427,11 +3458,11 @@
     "FS25_CaterpillarScrapers",
     "WC_FS25_CaterpillarScrapers"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CatNo20Scraper.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CatNo20Scraper.zip",
    "category": "construction",
    "page": "fs25/construction/CatNo20Scraper",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -3444,7 +3475,7 @@
      "Needs a tractor of": "210 hp",
      "Capacity": "16,800 l",
      "Weight": "10,620 kg (23,413 lb)",
-     "Size": "7.05 x 3.96 m"
+     "Size": "5.88 x 4.28 m"
     }
    }
   },
@@ -3493,8 +3524,8 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_CatNo40Scraper.zip",
-   "size": 1536457,
-   "sha256": "e96368a1b8bf349e3862021db67e10fe330d28812f3090c88427b196f3c58aea",
+   "size": 1304965,
+   "sha256": "46a0620813ad36421ecd1c6a69c45635413b98577b35a88f287a3fdcf100b5f6",
    "needs": [
     "WC_FS25_Earth"
    ],
@@ -3503,11 +3534,11 @@
     "FS25_CaterpillarScrapers",
     "WC_FS25_CaterpillarScrapers"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CatNo40Scraper.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CatNo40Scraper.zip",
    "category": "construction",
    "page": "fs25/construction/CatNo40Scraper",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -3520,7 +3551,7 @@
      "Needs a tractor of": "45 hp",
      "Capacity": "2,700 l",
      "Weight": "2,576 kg (5,679 lb)",
-     "Size": "5.65 x 3.23 m"
+     "Size": "5.93 x 1.95 m"
     }
    }
   },
@@ -3532,8 +3563,8 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_CatNo60Scraper.zip",
-   "size": 1584530,
-   "sha256": "ed894c522ef333410eeee873e74ecff2515a80344d2eca9a20fd941f5ec4b610",
+   "size": 1340831,
+   "sha256": "9f7f053d226eb3f8cb59f384d3b531052b68b8389bd1137b4dc766e054d4a5de",
    "needs": [
     "WC_FS25_Earth"
    ],
@@ -3542,11 +3573,11 @@
     "FS25_CaterpillarScrapers",
     "WC_FS25_CaterpillarScrapers"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CatNo60Scraper.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CatNo60Scraper.zip",
    "category": "construction",
    "page": "fs25/construction/CatNo60Scraper",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -3559,7 +3590,7 @@
      "Needs a tractor of": "70 hp",
      "Capacity": "6,100 l",
      "Weight": "5,212 kg (11,490 lb)",
-     "Size": "7.6 x 4.14 m"
+     "Size": "6.46 x 3.7 m"
     }
    }
   },
@@ -3571,8 +3602,8 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_CatNo70Scraper.zip",
-   "size": 1605374,
-   "sha256": "fcaf9e9d0ecf1edb88f2277e755ea2db3afcf672e1ec0dccfc42313c6e499bc5",
+   "size": 1327718,
+   "sha256": "19520000fa6724f9a94bc68bb15058c347991827a65b10534b2ab5da78b4e0a6",
    "needs": [
     "WC_FS25_Earth"
    ],
@@ -3581,11 +3612,11 @@
     "FS25_CaterpillarScrapers",
     "WC_FS25_CaterpillarScrapers"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CatNo70Scraper.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CatNo70Scraper.zip",
    "category": "construction",
    "page": "fs25/construction/CatNo70Scraper",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -3598,7 +3629,7 @@
      "Needs a tractor of": "85 hp",
      "Capacity": "8,400 l",
      "Weight": "6,820 kg (15,036 lb)",
-     "Size": "8.6 x 4.56 m"
+     "Size": "7.24 x 4.08 m"
     }
    }
   },
@@ -3610,8 +3641,8 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_CatNo80Scraper.zip",
-   "size": 1625102,
-   "sha256": "ae745b4b4e856a3323ebd48480a3b585ed042d1a262f58901f9b9dd411a1d3f9",
+   "size": 1350837,
+   "sha256": "56c588edc60d80c5d132c1d2a249f5b1560f748c630214d02a44bbbd2a73d1a5",
    "needs": [
     "WC_FS25_Earth"
    ],
@@ -3620,11 +3651,11 @@
     "FS25_CaterpillarScrapers",
     "WC_FS25_CaterpillarScrapers"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CatNo80Scraper.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CatNo80Scraper.zip",
    "category": "construction",
    "page": "fs25/construction/CatNo80Scraper",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -3637,7 +3668,7 @@
      "Needs a tractor of": "120 hp",
      "Capacity": "11,900 l",
      "Weight": "8,996 kg (19,833 lb)",
-     "Size": "9.75 x 5.06 m"
+     "Size": "8.15 x 4.53 m"
     }
    }
   },
@@ -3649,18 +3680,18 @@
    "carries": true,
    "by": "Big Chowboy",
    "file": "WC_FS25_CatSixty.zip",
-   "size": 43693015,
-   "sha256": "4db276fa62d45f52d0417270b654f98043ce765dc807c54ce1cd60f9410298a4",
+   "size": 43716838,
+   "sha256": "40d04184aa5794ba20c4afebfc31c02cd458da2e9a0b968c22202c5c71ac475f",
    "needs": [],
    "note": "",
    "was": [
     "FS25_CatSixty"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CatSixty.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CatSixty.zip",
    "category": "crawlers",
    "page": "fs25/crawlers/CatSixty",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -3830,23 +3861,25 @@
   {
    "name": "WC_FS25_CaterpillarD7",
    "title": "Caterpillar D7 (1944-55)",
-   "version": "0.1.0.0",
+   "version": "0.1.1.0",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_CaterpillarD7.zip",
-   "size": 11733271,
-   "sha256": "28a8355c14214bb6418150195be382a2c3bd87fab21e062b0bad07b7bbb638d5",
-   "needs": [],
+   "size": 12513314,
+   "sha256": "6709ccf88fbf8b7ef04fe2186bd6dc066a9cc92f42c42f964173bb38280d58b4",
+   "needs": [
+    "WC_FS25_Earth"
+   ],
    "note": "",
    "was": [
     "FS25_CaterpillarD7"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CaterpillarD7.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CaterpillarD7.zip",
    "category": "crawlers",
    "page": "fs25/crawlers/CaterpillarD7",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -3857,6 +3890,7 @@
     "Caterpillar D7": {
      "Price": "68,000",
      "Power": "89 hp",
+     "Engine": "D8800 diesel 13.6 L, 89 hp at 1050 rpm",
      "Top speed": "9 km/h (6 mph)",
      "Capacity": "246 l",
      "Weight": "10,856 kg (23,933 lb)",
@@ -3865,6 +3899,7 @@
     "Caterpillar D7 Bulldozer": {
      "Price": "74,800",
      "Power": "89 hp",
+     "Engine": "D8800 diesel 13.6 L, 89 hp at 1050 rpm",
      "Top speed": "9 km/h (6 mph)",
      "Capacity": "3,000 l",
      "Weight": "13,206 kg (29,114 lb)",
@@ -3875,13 +3910,13 @@
   {
    "name": "WC_FS25_CaterpillarD8",
    "title": "Caterpillar D8 (1945-55)",
-   "version": "0.1.0.0",
+   "version": "0.1.1.0",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_CaterpillarD8.zip",
-   "size": 11388813,
-   "sha256": "7d5f6906ebbb5c41eeef472e79ceb48a0a651116983e140f7dbb13647ecb666e",
+   "size": 11474309,
+   "sha256": "709f767b6a2be4b245ce747e7c24c3743eab5c2a586717de830ce26f2c37947b",
    "needs": [
     "WC_FS25_Earth"
    ],
@@ -3889,11 +3924,11 @@
    "was": [
     "FS25_CaterpillarD8"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CaterpillarD8.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CaterpillarD8.zip",
    "category": "crawlers",
    "page": "fs25/crawlers/CaterpillarD8",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -4047,23 +4082,23 @@
   {
    "name": "WC_FS25_CaterpillarNo12",
    "title": "Caterpillar No. 12 Motor Grader (1947-59)",
-   "version": "0.1.0.0",
+   "version": "0.1.1.0",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_CaterpillarNo12.zip",
-   "size": 4470436,
-   "sha256": "329381f9e635be94eaa0af6f0050f717c397d2bc472fd8edcd3c2f3687407a47",
+   "size": 4566673,
+   "sha256": "157e36b2392a936ee2999eaff868d9eeb64f7ee3f5a4737f2d8160429c35b46f",
    "needs": [],
    "note": "",
    "was": [
     "FS25_CaterpillarNo12"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CaterpillarNo12.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CaterpillarNo12.zip",
    "category": "construction",
    "page": "fs25/construction/CaterpillarNo12",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -4090,8 +4125,8 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_CaterpillarNo6.zip",
-   "size": 8080588,
-   "sha256": "14e69e9251ce5f58e37b7716e40a67111337ef64fac26f42d363ff7b4d107571",
+   "size": 8081249,
+   "sha256": "9945dddc057e464d812c6c2c10cf3f8716ebab586d1cded679fd60dff8151e80",
    "needs": [
     "WC_FS25_Earth"
    ],
@@ -4099,11 +4134,11 @@
    "was": [
     "FS25_CaterpillarNo6"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-3/WC_FS25_CaterpillarNo6.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CaterpillarNo6.zip",
    "category": "construction",
    "page": "fs25/construction/CaterpillarNo6",
-   "release": "fs25-beta-3",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -5088,18 +5123,18 @@
    "carries": true,
    "by": "Big Chowboy",
    "file": "WC_FS25_DiamondT201.zip",
-   "size": 20792782,
-   "sha256": "7abf0f47fac72fc40ccc87ec1ee5cb8188f426bc634bb7f16995e80057411a8a",
+   "size": 20792744,
+   "sha256": "250a3f52d6342149af40e5a8aaa24b83a77fa80f1d332dfca042dbf575cc086a",
    "needs": [],
    "note": "",
    "was": [
     "FS25_DiamondT201"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-6/WC_FS25_DiamondT201.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_DiamondT201.zip",
    "category": "pickups-and-farm-trucks",
    "page": "fs25/pickups-and-farm-trucks/DiamondT201",
-   "release": "fs25-beta-6",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -6076,23 +6111,23 @@
   {
    "name": "WC_FS25_FarmallHundredSeries",
    "title": "McCormick Farmall Hundred Series (1954-58)",
-   "version": "1.2.0.1",
+   "version": "1.2.0.4",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok & Big Chowboy",
    "file": "WC_FS25_FarmallHundredSeries.zip",
-   "size": 220669892,
-   "sha256": "1119ea99afa6c2509c28d26e6d79c71252980e606b212d65a901c141c46ccf71",
+   "size": 220671682,
+   "sha256": "668c995d3435afaa7f1df1e3c76b69191416d9e392053842f418ae7128567be0",
    "needs": [],
    "note": "",
    "was": [
     "FS25_FarmallHundredSeries"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FarmallHundredSeries.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_FarmallHundredSeries.zip",
    "category": "tractors",
    "page": "fs25/tractors/FarmallHundredSeries",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -6121,23 +6156,23 @@
   {
    "name": "WC_FS25_FarmallOffsetSeries",
    "title": "McCormick Farmall 100 And 130 (1954-58)",
-   "version": "1.3.0.1",
+   "version": "1.3.0.2",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok & Big Chowboy",
    "file": "WC_FS25_FarmallOffsetSeries.zip",
-   "size": 140310874,
-   "sha256": "0ca461a1e625b9cc67043728f41d0d73978710a2afb66a0f18c7eb663afb986c",
+   "size": 140311015,
+   "sha256": "4db7bfc37b5006e458e3c54ed8cdca8bc4c51460d96e95e3051bee9145fc629a",
    "needs": [],
    "note": "",
    "was": [
     "FS25_FarmallOffsetSeries"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_FarmallOffsetSeries.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_FarmallOffsetSeries.zip",
    "category": "tractors",
    "page": "fs25/tractors/FarmallOffsetSeries",
-   "release": "fs25-beta-2",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -6209,19 +6244,19 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_FarmhandF10.zip",
-   "size": 6168964,
-   "sha256": "37bf8b5215f178904da0c24d80b1a0b40c132ab020580ae2a5a059b0d708c52a",
+   "size": 6399093,
+   "sha256": "9c726dccd9618e9de5091cdeb058093493bb78187995c721f55f96d496253384",
    "needs": [],
    "note": "",
    "was": [
     "FS25_OliverCaseMMLoaders",
     "WC_FS25_OliverCaseMMLoaders"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_FarmhandF10.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_FarmhandF10.zip",
    "category": "loaders-and-forklifts",
    "page": "fs25/loaders-and-forklifts/FarmhandF10",
-   "release": "fs25-beta-5",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -8978,29 +9013,29 @@
   {
    "name": "WC_FS25_HudsonHornet",
    "title": "Hudson Hornet 1953",
-   "version": "1.0.3.0",
+   "version": "1.0.3.4",
    "home": "Mid-50s",
    "carries": true,
    "by": "Big Chowboy",
    "file": "WC_FS25_HudsonHornet.zip",
-   "size": 40239489,
-   "sha256": "d7f01306ed1c18905eaae003ecf331b8d6cbfe458447b96551b19c7912a35e70",
+   "size": 21630488,
+   "sha256": "8a09b16aae0fd583e49d4f58f1c25829b9f3898e17dba17be41eed0608561100",
    "needs": [],
    "note": "",
    "was": [
     "FS25_HudsonHornet"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-7/WC_FS25_HudsonHornet.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_HudsonHornet.zip",
    "category": "cars-and-motorbikes",
    "page": "fs25/cars-and-motorbikes/HudsonHornet",
-   "release": "fs25-beta-7",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
     "all"
    ],
-   "i3d": "closed",
+   "i3d": "open",
    "specs": {
     "Hudson Hornet Club Coupe 1953": {
      "Price": "34,190",
@@ -9015,23 +9050,23 @@
   {
    "name": "WC_FS25_HudsonTrucks",
    "title": "Hudson Trucks",
-   "version": "1.0.1.0",
+   "version": "1.0.1.1",
    "home": "Mid-50s",
    "carries": true,
    "by": "Big Chowboy",
    "file": "WC_FS25_HudsonTrucks.zip",
-   "size": 434316242,
-   "sha256": "ddd650c66e382215c0fd6758527cab5b318ed9362f32f34ae62128ca412bbc3d",
+   "size": 434530732,
+   "sha256": "a23579ba252815b03b7bb2de9a98831ae35d700f43faee5719906c26c8e6f9d4",
    "needs": [],
    "note": "",
    "was": [
     "FS25_HudsonTrucks"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_HudsonTrucks.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_HudsonTrucks.zip",
    "category": "pickups-and-farm-trucks",
    "page": "fs25/pickups-and-farm-trucks/HudsonTrucks",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -13109,19 +13144,19 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_MMLoader.zip",
-   "size": 4969977,
-   "sha256": "5f36ed8ea4f747d2d95451809242c410d9487d9d4b6595983f77c78991b5f3e9",
+   "size": 5198236,
+   "sha256": "1957dfaf262c86123e3b442418df74ef02c12939a29c1697ffa62f8eed007765",
    "needs": [],
    "note": "",
    "was": [
     "FS25_OliverCaseMMLoaders",
     "WC_FS25_OliverCaseMMLoaders"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_MMLoader.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_MMLoader.zip",
    "category": "loaders-and-forklifts",
    "page": "fs25/loaders-and-forklifts/MMLoader",
-   "release": "fs25-beta-5",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -13341,23 +13376,23 @@
   {
    "name": "WC_FS25_MackB61Dump",
    "title": "Mack B-61 Dump",
-   "version": "1.1.1.1",
+   "version": "1.1.1.3",
    "home": "Mid-50s",
    "carries": true,
    "by": "Big Chowboy",
    "file": "WC_FS25_MackB61Dump.zip",
-   "size": 17910659,
-   "sha256": "1ffbb0e42920e1841a1bc345890af7bdeaebcbbef87511cc7d994d5f88b2245b",
+   "size": 17912779,
+   "sha256": "ef107a5c8f9d09ce443ee6c1e2249234091a5df609e9464304ddfb4abf0bd5cd",
    "needs": [],
    "note": "",
    "was": [
     "FS25_MackB61Dump"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-7/WC_FS25_MackB61Dump.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_MackB61Dump.zip",
    "category": "semi-trucks",
    "page": "fs25/semi-trucks/MackB61Dump",
-   "release": "fs25-beta-7",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -13563,23 +13598,23 @@
   {
    "name": "WC_FS25_MasseyFerguson65",
    "title": "Massey Ferguson 65",
-   "version": "1.0.2.0",
+   "version": "1.0.2.2",
    "home": "Mid-50s",
    "carries": true,
    "by": "Big Chowboy",
    "file": "WC_FS25_MasseyFerguson65.zip",
-   "size": 127327622,
-   "sha256": "7dd23f0d45dcff969bc669e9b841b6f86fcafa7c0c252351f4a8d1480abaffd2",
+   "size": 127342131,
+   "sha256": "f294fd669274ce5448d7cf9594a7445ef05770b4f750650cc0d111c18e7aef51",
    "needs": [],
    "note": "",
    "was": [
     "FS25_MasseyFerguson65"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_MasseyFerguson65.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_MasseyFerguson65.zip",
    "category": "tractors",
    "page": "fs25/tractors/MasseyFerguson65",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -13782,23 +13817,23 @@
   {
    "name": "WC_FS25_McCormickFarmallM",
    "title": "McCormick Farmall M",
-   "version": "1.1.1.0",
+   "version": "1.1.1.1",
    "home": "Mid-50s",
    "carries": true,
    "by": "Big Chowboy",
    "file": "WC_FS25_McCormickFarmallM.zip",
-   "size": 130966920,
-   "sha256": "44461e78929e6560ad781efd497ef0b02fadf21323b38359c12f80eb386fb5b3",
+   "size": 130968495,
+   "sha256": "0640a859e00bba6fe0abfe96d3b470a85c26d55ace58a021412b2d60e02159ce",
    "needs": [],
    "note": "",
    "was": [
     "FS25_McCormickFarmallM"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_McCormickFarmallM.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_McCormickFarmallM.zip",
    "category": "tractors",
    "page": "fs25/tractors/McCormickFarmallM",
-   "release": "fs25-beta-2",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -14389,19 +14424,19 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_OliverLoader.zip",
-   "size": 5012957,
-   "sha256": "77b00785b725dd1d0fae8c92095eccb11774915b724f0fd6bea25dec8eccb784",
+   "size": 5238705,
+   "sha256": "be4ef6ce9438a65c4a221198f861288beb947f3275e45c18547d44ca7a44ce4f",
    "needs": [],
    "note": "",
    "was": [
     "FS25_OliverCaseMMLoaders",
     "WC_FS25_OliverCaseMMLoaders"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_OliverLoader.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_OliverLoader.zip",
    "category": "loaders-and-forklifts",
    "page": "fs25/loaders-and-forklifts/OliverLoader",
-   "release": "fs25-beta-5",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -14865,23 +14900,23 @@
   {
    "name": "WC_FS25_Peterbilt351",
    "title": "Peterbilt 280 / 281 / 350 / 351",
-   "version": "2.1.5.0",
+   "version": "2.1.5.2",
    "home": "Mid-50s",
    "carries": true,
    "by": "Big Chowboy",
    "file": "WC_FS25_Peterbilt351.zip",
-   "size": 235993786,
-   "sha256": "7040407232362cb3b56a8a93a1c08c43d43bb7c75352ca6ca9816caf2dbad0a5",
+   "size": 236006434,
+   "sha256": "1362e91adb4aff7f4efcad5b400b2087a7bad41fb19390f38b7104b53a66dc51",
    "needs": [],
    "note": "",
    "was": [
     "FS25_Peterbilt351"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-6/WC_FS25_Peterbilt351.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_Peterbilt351.zip",
    "category": "semi-trucks",
    "page": "fs25/semi-trucks/Peterbilt351",
-   "release": "fs25-beta-6",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",
@@ -16273,8 +16308,8 @@
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_Warbirds.zip",
-   "size": 18074557,
-   "sha256": "509458f0ee7061482e44c6af1a70d00017840e8427bc71ea11bd65a1a3ce9202",
+   "size": 18464246,
+   "sha256": "508531bae31af44a5efcdcbf80411e4356d43c2e37347bb29a318846303a1c18",
    "needs": [
     "WC_FS25_Armory"
    ],
@@ -16283,11 +16318,11 @@
     "FS25_50sWarbirds",
     "WC_FS25_50sWarbirds"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Warbirds.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_Warbirds.zip",
    "category": "planes-and-military",
    "page": "fs25/planes-and-military/Warbirds",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-10",
+   "updated": "2026-12-29",
    "experiences": [
     "1950s",
     "1980s",

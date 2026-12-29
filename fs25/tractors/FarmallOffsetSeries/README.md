@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_FarmallOffsetSeries.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_FarmallOffsetSeries.zip) (140 MB)
+### [Download WC_FS25_FarmallOffsetSeries.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_FarmallOffsetSeries.zip) (140 MB)
 
-Version 1.3.0.1, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.3.0.2, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![McCormick Farmall Farmall 100 / 130, front left](img/farmall130_front_left.jpg)
 
@@ -47,7 +47,7 @@ Rendered from the December 23 build. Small details may have changed since.
 - **Rear fenders:** Round fenders; None
 - **Seat:** Pan seat; Cushion seat; Pan seat with red vinyl pad; Deluxe cushion seat with backrest; Deluxe cushion seat with armrests
 - **Belt pulley:** None; 8-1/2 in belt pulley; PTO with shield; Right-angle PTO drive; No PTO, cover plate
-- **Paint scheme:** Own colours (use the colour pickers); Factory 1956-58: Harvester Red, IH White grille and panel; All Harvester Red (red grille repaint); Harvester Red, aged cream grille (as found today); White demonstrator style (1950 promotion), red wheels; Crusader: IH White, Harvester Red crosses; Crusader: Harvester Red, IH White crosses; Crusader: IH White, black crosses, red wheels; Crusader, own colours (pickers), red crosses
+- **Paint scheme:** Own colours (use the colour pickers); Factory 1956-58: Harvester Red, IH White grille and panel; All Harvester Red (red grille repaint); Harvester Red, aged cream grille (as found today); White demonstrator style (1950 promotion), red wheels; Crusader: IH White, Harvester Red crosses; Crusader: Harvester Red, IH White crosses; Crusader: IH White, black crosses, red wheels; Crusader, own colours (pickers), red crosses; Crusader: white crosses over your own colors
 - **Lights:** Head lamps and rear lamp; No lights; Head lamps, rear lamp and red tail light; Head lamps, rear lamp and safety light; All lights and trailer socket
 - **Rear wheel weights:** IH wheel weights, 1 per wheel; IH wheel weights, 2 per wheel; IH wheel weights, 3 per wheel
 - **Front weights:** IH 6788-D front wheel weights, 1 per wheel (42.5 lb); IH 6788-D front wheel weights, 2 per wheel; Front frame weights; Front frame weights and 2 weights per front wheel
@@ -71,7 +71,7 @@ Rendered from the December 23 build. Small details may have changed since.
 - **Rear fenders:** Round fenders; None
 - **Seat:** Pan seat; Cushion seat
 - **Belt pulley:** None; 8 in belt pulley
-- **Paint scheme:** Own colours (use the colour pickers); Factory 1947-58: all Harvester Red; Factory 1950: Demonstrator White, red wheels; Factory 1960 industrial: Federal Yellow; Harvester Red, aged cream grille (as found today); Crusader: IH White, Harvester Red crosses; Crusader: Harvester Red, IH White crosses; Crusader: IH White, black crosses, red wheels; Crusader, own colours (pickers), red crosses
+- **Paint scheme:** Own colours (use the colour pickers); Factory 1947-58: all Harvester Red; Factory 1950: Demonstrator White, red wheels; Factory 1960 industrial: Federal Yellow; Harvester Red, aged cream grille (as found today); Crusader: IH White, Harvester Red crosses; Crusader: Harvester Red, IH White crosses; Crusader: IH White, black crosses, red wheels; Crusader, own colours (pickers), red crosses; Crusader: white crosses over your own colors
 - **Lights:** Head lamps and rear lamp; No lights
 - **Radio:** None; Radio
 
@@ -123,4 +123,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_FarmallOffsetSeries.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `0ca461a1e625b9cc67043728f41d0d73978710a2afb66a0f18c7eb663afb986c`
+Checksum (SHA-256): `4db7bfc37b5006e458e3c54ed8cdca8bc4c51460d96e95e3051bee9145fc629a`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_BackwoodsOldBlue.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-7/WC_FS25_BackwoodsOldBlue.zip) (94 MB)
+### [Download WC_FS25_BackwoodsOldBlue.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_BackwoodsOldBlue.zip) (94 MB)
 
-Version 1.4.0.0, by Big Chowboy. Part of: [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.4.0.1, by Big Chowboy. Part of: [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Peterbilt Old Blue 359, front left](img/oldblue_big.jpg)
 
@@ -50,8 +50,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Axle ratio:** 4.11; 3.55; 3.70; 3.90; 4.33; 4.63; 5.29; 6.14
 - **Engine brake:** Jacobs engine brake; None
 - **Paint:** 23 choices
-- **Fender color:** 21 choices
-- **Frame color:** 21 choices
+- **Fender color:** 23 choices
+- **Frame color:** 23 choices
 - **Pinstripe color:** 21 choices
 - **Stripe color 1:** 21 choices
 - **Stripe color 2:** 21 choices
@@ -71,7 +71,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 **Old Blue Front Ram**
 
 - **Condition:** Original, worn; Restored
-- **Paint:** 21 choices
+- **Paint:** 23 choices
 
 **Old Blue 53 ft Reefer**
 
@@ -162,4 +162,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_BackwoodsOldBlue.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `d4ac892659298c68bf2ce66b188acdebeaf1ceead2f17d3e96bf2110535b5a91`
+Checksum (SHA-256): `9d87322e0acfe19ffc939b6650064e32010d4da6396f21a7a55d67ffc41a5c14`

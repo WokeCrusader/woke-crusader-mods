@@ -2,11 +2,11 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_HudsonHornet.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-7/WC_FS25_HudsonHornet.zip) (40 MB)
+### [Download WC_FS25_HudsonHornet.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_HudsonHornet.zip) (22 MB)
 
-Version 1.0.3.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.0.3.4, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-<img src="img/hudsonHornet.jpg" width="400" alt="Hudson Hornet 1953">
+![Hudson Hornet Club Coupe 1953, front left](img/hudsonHornet_big.jpg)
 
 1953 Hudson Hornet Club Coupe, modelled from sourced photos and the 1953 factory specifications. Engines: the 308 six with one carburetor, Twin H-Power or the 7-X race package, plus a Cummins 12-valve swap with your choice of two hood bulges. Every factory gearbox and rear axle, the factory overdrive, later swap gearboxes with floor shifters, all twelve 1953 colors, whitewall or blackwall tires, wire or stock wheel covers and the outside mirror.
 
@@ -22,6 +22,8 @@ Version 1.0.3.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.m
 | Size | 5.29 x 1.96 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## Options in the shop
 
@@ -60,10 +62,10 @@ None that we know of. Found one? [Tell us](https://github.com/WokeCrusader/woke-
 
 ## Model files (i3d)
 
-The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
+The zip holds the open i3d files. Unzip a copy outside your mods folder and open the `.i3d` in GIANTS Editor 10 ([free from GIANTS](https://gdn.giants-software.com)). Keep the folders together, so it finds its textures.
 
 ## Install
 
 Put `WC_FS25_HudsonHornet.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `d7f01306ed1c18905eaae003ecf331b8d6cbfe458447b96551b19c7912a35e70`
+Checksum (SHA-256): `8a09b16aae0fd583e49d4f58f1c25829b9f3898e17dba17be41eed0608561100`

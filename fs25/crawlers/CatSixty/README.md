@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Crawler tractors](../README.md)
 
-### [Download WC_FS25_CatSixty.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CatSixty.zip) (44 MB)
+### [Download WC_FS25_CatSixty.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CatSixty.zip) (44 MB)
 
 Version 1.0.9.2, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -28,7 +28,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Winch:** No winch; Hyster winch
 - **Engine:** Sixty, gasoline-kerosene, 3 speeds; Best Sixty, gasoline-kerosene, early 2 speeds; Diesel Sixty (D9900), 1931 to 1932; Cat diesel conversion kit (D7700); Atlas Imperial diesel conversion (Kaiser, 1928)
 - **Transmission:** Three speeds (1.86, 2.51, 3.62 mph); Early Best Sixty, two speeds
-- **Color: frame, tanks, radiator, fenders, dozer:** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
+- **Color: frame, tanks, radiator, fenders, dozer:** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red; Crusader; Crusader red
 - **Color: rollers, levers, lettering:** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
 - **Color: engine:** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
 - **Color: castings (case, final drives, sprockets, idlers, rollers):** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
@@ -153,4 +153,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_CatSixty.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `4db276fa62d45f52d0417270b654f98043ce765dc807c54ce1cd60f9410298a4`
+Checksum (SHA-256): `40d04184aa5794ba20c4afebfc31c02cd458da2e9a0b968c22202c5c71ac475f`
