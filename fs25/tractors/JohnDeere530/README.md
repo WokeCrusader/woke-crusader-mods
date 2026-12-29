@@ -6,7 +6,7 @@
 
 Version 1.2.0.0, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-![Johndeere 530, front left](img/johnDeere530_front_left.jpg)
+![Johndeere 530, front left](img/johnDeere530_big.jpg)
 
 John Deere 530, 1958-60. Part of the Woke Crusader Mod Pack.
 
@@ -38,13 +38,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ## More pictures
 
-![Johndeere 530, rear right](img/johnDeere530_rear_right.jpg)
-
-![Johndeere 530, left side](img/johnDeere530_left.jpg)
-
-![Johndeere 530, driver's place](img/johnDeere530_dash.jpg)
-
-Rendered from the December 23 build. Small details may have changed since.
+![Johndeere 530, rear right](img/johnDeere530_rear_big.jpg)
 
 ## Options in the shop
 

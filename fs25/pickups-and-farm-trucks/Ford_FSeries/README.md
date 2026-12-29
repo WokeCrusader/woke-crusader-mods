@@ -6,7 +6,7 @@
 
 Version 1.1.0.0, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-![Ford F-100 (1953-55), front left](img/fordF100_front_left.jpg)
+![Ford F-100 (1953-55), front left](img/fordF100_big.jpg)
 
 Ford F-100 half-ton, F-250 three-quarter-ton, F-350 one-ton Express and F-350 Stake with dual rears, 1953-55, part of the Woke Crusader Mod Pack.
 
@@ -29,30 +29,28 @@ Remodeled together with Backwoods Programming after Ford drawings and photos: ne
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/fordF100.jpg"><img src="img/fordF100.jpg" width="140" alt=""></a> | Ford F-100 (1953-55) | 16,500 | 101 to 132 hp | 110 km/h (68 mph) | 64 l | 1,330 kg (2,932 lb) | 4.85 x 1.95 m |
-| <a href="img/fordF250.jpg"><img src="img/fordF250.jpg" width="140" alt=""></a> | Ford F-250 3/4-ton (1953-55) | 18,900 | 101 to 132 hp | 95 km/h (59 mph) | 64 l | 1,660 kg (3,660 lb) | 5.25 x 1.95 m |
-| <a href="img/fordF350.jpg"><img src="img/fordF350.jpg" width="140" alt=""></a> | Ford F-350 1-ton Express (1953-55) | 20,900 | 101 to 132 hp | 88 km/h (55 mph) | 64 l | 1,868 kg (4,118 lb) | 5.55 x 1.95 m |
-| <a href="img/fordF350Stake.jpg"><img src="img/fordF350Stake.jpg" width="140" alt=""></a> | Ford F-350 1-ton Stake, dual rears (1953-55) | 23,400 | 101 to 132 hp | 85 km/h (53 mph) | 64 l | 2,123 kg (4,680 lb) | 5.45 x 2.2 m |
+| <a href="img/fordF100_big.jpg"><img src="img/fordF100_small.jpg" width="140" alt=""></a> | Ford F-100 (1953-55) | 16,500 | 101 to 132 hp | 110 km/h (68 mph) | 64 l | 1,330 kg (2,932 lb) | 4.85 x 1.95 m |
+| <a href="img/fordF250_big.jpg"><img src="img/fordF250_small.jpg" width="140" alt=""></a> | Ford F-250 3/4-ton (1953-55) | 18,900 | 101 to 132 hp | 95 km/h (59 mph) | 64 l | 1,660 kg (3,660 lb) | 5.25 x 1.95 m |
+| <a href="img/fordF350_big.jpg"><img src="img/fordF350_small.jpg" width="140" alt=""></a> | Ford F-350 1-ton Express (1953-55) | 20,900 | 101 to 132 hp | 88 km/h (55 mph) | 64 l | 1,868 kg (4,118 lb) | 5.55 x 1.95 m |
+| <a href="img/fordF350Stake_big.jpg"><img src="img/fordF350Stake_small.jpg" width="140" alt=""></a> | Ford F-350 1-ton Stake, dual rears (1953-55) | 23,400 | 101 to 132 hp | 85 km/h (53 mph) | 64 l | 2,123 kg (4,680 lb) | 5.45 x 2.2 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ## More pictures
 
-![Ford F-100 (1953-55), rear right](img/fordF100_rear_right.jpg)
+![Ford F-100 (1953-55), rear right](img/fordF100_rear_big.jpg)
 
-![Ford F-250 3/4-ton (1953-55), front left](img/fordF250_front_left.jpg)
+![Ford F-250 3/4-ton (1953-55), front left](img/fordF250_big.jpg)
 
-![Ford F-250 3/4-ton (1953-55), rear right](img/fordF250_rear_right.jpg)
+![Ford F-250 3/4-ton (1953-55), rear right](img/fordF250_rear_big.jpg)
 
-![Ford F-350 1-ton Express (1953-55), front left](img/fordF350_front_left.jpg)
+![Ford F-350 1-ton Express (1953-55), front left](img/fordF350_big.jpg)
 
-![Ford F-350 1-ton Express (1953-55), rear right](img/fordF350_rear_right.jpg)
+![Ford F-350 1-ton Express (1953-55), rear right](img/fordF350_rear_big.jpg)
 
-![Ford F-350 1-ton Stake, dual rears (1953-55), front left](img/fordF350Stake_front_left.jpg)
+![Ford F-350 1-ton Stake, dual rears (1953-55), front left](img/fordF350Stake_big.jpg)
 
-![Ford F-350 1-ton Stake, dual rears (1953-55), rear right](img/fordF350Stake_rear_right.jpg)
-
-Rendered from the December 23 build. Small details may have changed since.
+![Ford F-350 1-ton Stake, dual rears (1953-55), rear right](img/fordF350Stake_rear_big.jpg)
 
 ## Options in the shop
 

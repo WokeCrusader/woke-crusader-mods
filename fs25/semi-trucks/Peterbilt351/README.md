@@ -6,7 +6,7 @@
 
 Version 2.1.5.2, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-<img src="img/peterbilt351.jpg" width="400" alt="Peterbilt 280 / 281 / 350 / 351">
+![Peterbilt Model 351, front left](img/peterbilt351_big.jpg)
 
 Peterbilt Models 280 and 350 (1949 to 1953) and 281 and 351 (1954 to 1960), single axle and tandem, as tractors and with bodies. 15 engines, eight main gearboxes with auxiliaries and a third stick, two-speed axle, air brakes and Jake, period and aftermarket options. Hood opens with Z.
 
@@ -14,12 +14,28 @@ Peterbilt Models 280 and 350 (1949 to 1953) and 281 and 351 (1954 to 1960), sing
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/peterbilt351.jpg"><img src="img/peterbilt351.jpg" width="140" alt=""></a> | Peterbilt Model 351 | 205,100 | 150 to 425 hp | 90 km/h (56 mph) | 15,599 l | 5,000 kg (11,023 lb) | 8.6 x 2.5 m |
-| <a href="img/pb281.jpg"><img src="img/pb281.jpg" width="140" alt=""></a> | Peterbilt Model 281 | 167,800 | 150 to 425 hp | 90 km/h (56 mph) | 9,191 l | 5,050 kg (11,133 lb) | 8.6 x 2.5 m |
-| <a href="img/pb350.jpg"><img src="img/pb350.jpg" width="140" alt=""></a> | Peterbilt Model 350 | 205,100 | 150 to 425 hp | 90 km/h (56 mph) | 15,599 l | 6,273 kg (13,830 lb) | 8.6 x 2.5 m |
-| <a href="img/pb280.jpg"><img src="img/pb280.jpg" width="140" alt=""></a> | Peterbilt Model 280 | 167,800 | 150 to 425 hp | 90 km/h (56 mph) | 9,191 l | 5,050 kg (11,133 lb) | 8.6 x 2.5 m |
+| <a href="img/peterbilt351_big.jpg"><img src="img/peterbilt351_small.jpg" width="140" alt=""></a> | Peterbilt Model 351 | 205,100 | 150 to 425 hp | 90 km/h (56 mph) | 15,599 l | 5,000 kg (11,023 lb) | 8.6 x 2.5 m |
+| <a href="img/pb281_big.jpg"><img src="img/pb281_small.jpg" width="140" alt=""></a> | Peterbilt Model 281 | 167,800 | 150 to 425 hp | 90 km/h (56 mph) | 9,191 l | 5,050 kg (11,133 lb) | 8.6 x 2.5 m |
+| <a href="img/pb350_big.jpg"><img src="img/pb350_small.jpg" width="140" alt=""></a> | Peterbilt Model 350 | 205,100 | 150 to 425 hp | 90 km/h (56 mph) | 15,599 l | 6,273 kg (13,830 lb) | 8.6 x 2.5 m |
+| <a href="img/pb280_big.jpg"><img src="img/pb280_small.jpg" width="140" alt=""></a> | Peterbilt Model 280 | 167,800 | 150 to 425 hp | 90 km/h (56 mph) | 9,191 l | 5,050 kg (11,133 lb) | 8.6 x 2.5 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+## More pictures
+
+![Peterbilt Model 351, rear right](img/peterbilt351_rear_big.jpg)
+
+![Peterbilt Model 281, front left](img/pb281_big.jpg)
+
+![Peterbilt Model 281, rear right](img/pb281_rear_big.jpg)
+
+![Peterbilt Model 350, front left](img/pb350_big.jpg)
+
+![Peterbilt Model 350, rear right](img/pb350_rear_big.jpg)
+
+![Peterbilt Model 280, front left](img/pb280_big.jpg)
+
+![Peterbilt Model 280, rear right](img/pb280_rear_big.jpg)
 
 ## Options in the shop
 

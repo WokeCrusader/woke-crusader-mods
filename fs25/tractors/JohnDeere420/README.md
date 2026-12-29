@@ -6,7 +6,7 @@
 
 Version 1.2.1.4, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-![Johndeere 420 Standard, front left](img/johnDeere420_front_left.jpg)
+![Johndeere 420 Standard, front left](img/johnDeere420_big.jpg)
 
 John Deere 420 Standard (420S), 1956-58. Part of the Woke Crusader Mod Pack.
 
@@ -34,13 +34,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ## More pictures
 
-![Johndeere 420 Standard, rear right](img/johnDeere420_rear_right.jpg)
-
-![Johndeere 420 Standard, left side](img/johnDeere420_left.jpg)
-
-![Johndeere 420 Standard, driver's place](img/johnDeere420_dash.jpg)
-
-Rendered from the December 23 build. Small details may have changed since.
+![Johndeere 420 Standard, rear right](img/johnDeere420_rear_big.jpg)
 
 ## Options in the shop
 

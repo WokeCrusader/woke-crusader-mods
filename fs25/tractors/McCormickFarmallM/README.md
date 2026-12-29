@@ -6,7 +6,7 @@
 
 Version 1.1.1.1, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-<img src="img/farmallM.jpg" width="400" alt="McCormick Farmall M">
+![McCormick Farmall Farmall M, front left](img/farmallM_big.jpg)
 
 McCormick Farmall M, built 1939 to 1954: M, MD, Super M, Super MD, Super M-TA and Super MD-TA in one shop page, on gasoline, distillate, kerosene, LP-gas and diesel. Narrow, single and wide front ends, high-clearance, duals, steel wheels, Fast Hitch, power steering and more. The Torque Amplifier shifts under load.
 
@@ -24,6 +24,10 @@ Backwoods Programming.
 | Size | 3.6 x 2.2 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+## More pictures
+
+![McCormick Farmall Farmall M, rear right](img/farmallM_rear_big.jpg)
 
 ## Options in the shop
 

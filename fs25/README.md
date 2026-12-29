@@ -18,10 +18,10 @@ Each list has one command that downloads everything in it, and a plain list of a
 
 | | Category | Mods |
 | --- | --- | --- |
-| <a href="tractors/README.md"><img src="tractors/FarmallHundredSeries/img/farmall450_small.jpg" width="140" alt=""></a> | [**Tractors**](tractors/README.md) | 54 |
-| <a href="crawlers/README.md"><img src="crawlers/CaterpillarD4/img/catD4_small.jpg" width="140" alt=""></a> | [**Crawler tractors**](crawlers/README.md) | 18 |
-| <a href="pickups-and-farm-trucks/README.md"><img src="pickups-and-farm-trucks/IH_Pickups/img/ihPickup_small.jpg" width="140" alt=""></a> | [**Pickups and farm trucks**](pickups-and-farm-trucks/README.md) | 32 |
-| <a href="semi-trucks/README.md"><img src="semi-trucks/BackwoodsOldBlue/img/oldblue_small.jpg" width="140" alt=""></a> | [**Semi trucks**](semi-trucks/README.md) | 19 |
+| <a href="tractors/README.md"><img src="tractors/JohnDeere720_730/img/johnDeere720_small.jpg" width="140" alt=""></a> | [**Tractors**](tractors/README.md) | 54 |
+| <a href="crawlers/README.md"><img src="crawlers/CatSixty/img/catSixty_small.jpg" width="140" alt=""></a> | [**Crawler tractors**](crawlers/README.md) | 18 |
+| <a href="pickups-and-farm-trucks/README.md"><img src="pickups-and-farm-trucks/HudsonTrucks/img/hudson_factory_small.jpg" width="140" alt=""></a> | [**Pickups and farm trucks**](pickups-and-farm-trucks/README.md) | 32 |
+| <a href="semi-trucks/README.md"><img src="semi-trucks/BackwoodsKenworth/img/w900b_small.jpg" width="140" alt=""></a> | [**Semi trucks**](semi-trucks/README.md) | 19 |
 | <a href="cars-and-motorbikes/README.md"><img src="cars-and-motorbikes/HudsonHornet/img/hudsonHornet_small.jpg" width="140" alt=""></a> | [**Cars, vans and motorbikes**](cars-and-motorbikes/README.md) | 25 |
 | <a href="trailers/README.md"><img src="trailers/FlatbedTrailer/img/fs50Flatbed_small.jpg" width="140" alt=""></a> | [**Trailers and wagons**](trailers/README.md) | 27 |
 | <a href="plows-and-tillage/README.md"><img src="plows-and-tillage/JDKBADisc/img/jdKBA10_small.jpg" width="140" alt=""></a> | [**Plows and tillage**](plows-and-tillage/README.md) | 34 |
@@ -36,11 +36,11 @@ Each list has one command that downloads everything in it, and a plain list of a
 | <a href="forestry/README.md"><img src="forestry/AsplundhChipper/img/tffAsplundhChipper9_small.jpg" width="140" alt=""></a> | [**Forestry**](forestry/README.md) | 9 |
 | <a href="hand-tools-and-mowers/README.md"><img src="hand-tools-and-mowers/DietzLanterns/img/fs50DietzD2Red_small.jpg" width="140" alt=""></a> | [**Hand tools and lawn mowers**](hand-tools-and-mowers/README.md) | 12 |
 | <a href="farm-buildings/README.md"><img src="farm-buildings/FarmhouseSunFoursquare/img/farmhouseSunFoursquare_small.jpg" width="140" alt=""></a> | [**Farm buildings**](farm-buildings/README.md) | 32 |
-| <a href="mills-and-markets/README.md"><img src="mills-and-markets/AuctionBarn/img/auctionBarn50x100_small.jpg" width="140" alt=""></a> | [**Mills, markets and production**](mills-and-markets/README.md) | 7 |
+| <a href="mills-and-markets/README.md"><img src="mills-and-markets/BackwoodsMoonshine/img/copperStill_small.jpg" width="140" alt=""></a> | [**Mills, markets and production**](mills-and-markets/README.md) | 7 |
 | <a href="supplies/README.md"><img src="supplies/FarmSupplies/img/seedCornPioneer_small.jpg" width="140" alt=""></a> | [**Seed, feed and supplies**](supplies/README.md) | 1 |
 | <a href="maps-and-towns/README.md"><img src="maps-and-towns/Bolivar1955/img/preview.jpg" width="140" alt=""></a> | [**Maps, towns and people**](maps-and-towns/README.md) | 12 |
 | <a href="planes-and-military/README.md"><img src="planes-and-military/MaDeuce/img/fs50M2Rack_small.jpg" width="140" alt=""></a> | [**Planes, tanks and armory**](planes-and-military/README.md) | 6 |
-| <a href="gameplay/README.md"><img src="gameplay/BackwoodsIronOil/img/workbench_small.jpg" width="140" alt=""></a> | [**Gameplay and shop systems**](gameplay/README.md) | 11 |
+| <a href="gameplay/README.md"><img src="gameplay/BackwoodsChopShop/img/shop50s_small.jpg" width="140" alt=""></a> | [**Gameplay and shop systems**](gameplay/README.md) | 11 |
 
 ## Install
 

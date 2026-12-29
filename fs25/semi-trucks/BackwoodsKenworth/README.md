@@ -6,7 +6,7 @@
 
 Version 1.2.0.2, by Big Chowboy. Part of: [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-<img src="img/w900b.jpg" width="400" alt="Kenworth W900 T800 Pack">
+![Kenworth W900B / W900L, front left](img/w900b_big.jpg)
 
 Kenworth conventional trucks: W900A, W900B / W900L, W900S and T800, with every factory and aftermarket option we could find.
 
@@ -18,12 +18,28 @@ Kenworth conventional trucks: W900A, W900B / W900L, W900S and T800, with every f
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/w900b.jpg"><img src="img/w900b.jpg" width="140" alt=""></a> | Kenworth W900B / W900L | 227,200 | 350 to 625 hp | 105 km/h (65 mph) | 18,000 l | 6,900 kg (15,212 lb) | 8.7 x 2.5 m |
-| <a href="img/t800.jpg"><img src="img/t800.jpg" width="140" alt=""></a> | Kenworth T800 | 257,700 | 425 to 625 hp | 105 km/h (65 mph) | 18,000 l | 6,806 kg (15,005 lb) | 8.5 x 2.5 m |
-| <a href="img/w900s.jpg"><img src="img/w900s.jpg" width="140" alt=""></a> | Kenworth W900S | 252,300 | 425 to 565 hp | 105 km/h (65 mph) | 12,200 l | 11,800 kg (26,015 lb) | 9.9 x 2.5 m |
-| <a href="img/w900a.jpg"><img src="img/w900a.jpg" width="140" alt=""></a> | Kenworth W900A | 272,700 | 350 to 600 hp | 105 km/h (65 mph) | 18,000 l | 6,700 kg (14,771 lb) | 8.4 x 2.5 m |
+| <a href="img/w900b_big.jpg"><img src="img/w900b_small.jpg" width="140" alt=""></a> | Kenworth W900B / W900L | 227,200 | 350 to 625 hp | 105 km/h (65 mph) | 18,000 l | 6,900 kg (15,212 lb) | 8.7 x 2.5 m |
+| <a href="img/t800_big.jpg"><img src="img/t800_small.jpg" width="140" alt=""></a> | Kenworth T800 | 257,700 | 425 to 625 hp | 105 km/h (65 mph) | 18,000 l | 6,806 kg (15,005 lb) | 8.5 x 2.5 m |
+| <a href="img/w900s_big.jpg"><img src="img/w900s_small.jpg" width="140" alt=""></a> | Kenworth W900S | 252,300 | 425 to 565 hp | 105 km/h (65 mph) | 12,200 l | 11,800 kg (26,015 lb) | 9.9 x 2.5 m |
+| <a href="img/w900a_big.jpg"><img src="img/w900a_small.jpg" width="140" alt=""></a> | Kenworth W900A | 272,700 | 350 to 600 hp | 105 km/h (65 mph) | 18,000 l | 6,700 kg (14,771 lb) | 8.4 x 2.5 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+## More pictures
+
+![Kenworth W900B / W900L, rear right](img/w900b_rear_big.jpg)
+
+![Kenworth T800, front left](img/t800_big.jpg)
+
+![Kenworth T800, rear right](img/t800_rear_big.jpg)
+
+![Kenworth W900S, front left](img/w900s_big.jpg)
+
+![Kenworth W900S, rear right](img/w900s_rear_big.jpg)
+
+![Kenworth W900A, front left](img/w900a_big.jpg)
+
+![Kenworth W900A, rear right](img/w900a_rear_big.jpg)
 
 ## Options in the shop
 

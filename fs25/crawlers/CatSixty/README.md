@@ -6,7 +6,7 @@
 
 Version 1.0.9.2, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-<img src="img/catSixty.jpg" width="400" alt="Caterpillar Sixty">
+![Caterpillar Sixty, front left](img/catSixty_big.jpg)
 
 Caterpillar Sixty crawler, 1919 to 1932: the San Leandro gasoline-kerosene Sixty, the Best Sixty and Logging Cruiser, the Diesel Sixty and the diesel conversions. The Diesel Sixty is its own shop entry, every factory and aftermarket option is in the shop, plus parts marked CUSTOM that never came from the factory. LeTourneau dozer and LaPlant-Choate snowplow level and push, the Hyster winch pulls logs. Starts with the Backwoods hand crank.
 
@@ -14,10 +14,18 @@ Caterpillar Sixty crawler, 1919 to 1932: the San Leandro gasoline-kerosene Sixty
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/catSixty.jpg"><img src="img/catSixty.jpg" width="140" alt=""></a> | Caterpillar Sixty | 114,240 | 60 to 70 hp | 6 km/h (4 mph) | 6,000 l | 9,000 kg (19,842 lb) | 4.7 x 2.4 m |
-| <a href="img/catSixtyDiesel.jpg"><img src="img/catSixtyDiesel.jpg" width="140" alt=""></a> | Caterpillar Diesel Sixty | 114,240 | 60 to 70 hp | 6 km/h (4 mph) | 6,000 l | 9,000 kg (19,842 lb) | 4.7 x 2.4 m |
+| <a href="img/catSixty_big.jpg"><img src="img/catSixty_small.jpg" width="140" alt=""></a> | Caterpillar Sixty | 114,240 | 60 to 70 hp | 6 km/h (4 mph) | 6,000 l | 9,000 kg (19,842 lb) | 4.7 x 2.4 m |
+| <a href="img/catSixtyDiesel_big.jpg"><img src="img/catSixtyDiesel_small.jpg" width="140" alt=""></a> | Caterpillar Diesel Sixty | 114,240 | 60 to 70 hp | 6 km/h (4 mph) | 6,000 l | 9,000 kg (19,842 lb) | 4.7 x 2.4 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+## More pictures
+
+![Caterpillar Sixty, rear right](img/catSixty_rear_big.jpg)
+
+![Caterpillar Diesel Sixty, front left](img/catSixtyDiesel_big.jpg)
+
+![Caterpillar Diesel Sixty, rear right](img/catSixtyDiesel_rear_big.jpg)
 
 ## Options in the shop
 

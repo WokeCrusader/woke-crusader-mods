@@ -6,7 +6,7 @@
 
 Version 1.2.1.4, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-![Johndeere 430W Row-Crop Utility, front left](img/johnDeere430W_front_left.jpg)
+![Johndeere 430W Row-Crop Utility, front left](img/johnDeere430W_big.jpg)
 
 John Deere 430W Row-Crop Utility, 1958-60. Part of the Woke Crusader Mod Pack.
 
@@ -34,13 +34,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ## More pictures
 
-![Johndeere 430W Row-Crop Utility, rear right](img/johnDeere430W_rear_right.jpg)
-
-![Johndeere 430W Row-Crop Utility, left side](img/johnDeere430W_left.jpg)
-
-![Johndeere 430W Row-Crop Utility, driver's place](img/johnDeere430W_dash.jpg)
-
-Rendered from the December 23 build. Small details may have changed since.
+![Johndeere 430W Row-Crop Utility, rear right](img/johnDeere430W_rear_big.jpg)
 
 ## Options in the shop
 

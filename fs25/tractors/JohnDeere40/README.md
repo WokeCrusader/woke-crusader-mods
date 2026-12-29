@@ -6,7 +6,7 @@
 
 Version 1.2.1.4, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-![Johndeere 40 Standard, front left](img/johnDeere40_front_left.jpg)
+![Johndeere 40 Standard, front left](img/johnDeere40_big.jpg)
 
 John Deere 40 Standard (40S), 1953-55. Part of the Woke Crusader Mod Pack.
 
@@ -34,13 +34,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ## More pictures
 
-![Johndeere 40 Standard, rear right](img/johnDeere40_rear_right.jpg)
-
-![Johndeere 40 Standard, left side](img/johnDeere40_left.jpg)
-
-![Johndeere 40 Standard, driver's place](img/johnDeere40_dash.jpg)
-
-Rendered from the December 23 build. Small details may have changed since.
+![Johndeere 40 Standard, rear right](img/johnDeere40_rear_big.jpg)
 
 ## Options in the shop
 

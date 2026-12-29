@@ -6,7 +6,7 @@
 
 Version 1.2.0.0, by Big Chowboy. Part of: [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-<img src="img/peterbilt359.jpg" width="400" alt="Peterbilt 359 379 389 Pack">
+![Peterbilt 359, front left](img/peterbilt359_big.jpg)
 
 Peterbilt conventional trucks with every factory and aftermarket option we could find. In this version: 359, 379, 389.
 
@@ -18,11 +18,23 @@ Peterbilt conventional trucks with every factory and aftermarket option we could
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/peterbilt359.jpg"><img src="img/peterbilt359.jpg" width="140" alt=""></a> | Peterbilt 359 | 194,700 | 335 to 600 hp | 105 km/h (65 mph) | 1,136 l | 6,420 kg (14,154 lb) | 8.75 x 2.5 m |
-| <a href="img/peterbilt379.jpg"><img src="img/peterbilt379.jpg" width="140" alt=""></a> | Peterbilt 379 | 171,900 | 400 to 600 hp | 105 km/h (65 mph) | 1,136 l | 7,296 kg (16,085 lb) | 8.65 x 2.5 m |
-| <a href="img/peterbilt389.jpg"><img src="img/peterbilt389.jpg" width="140" alt=""></a> | Peterbilt 389 | 193,700 | 430 to 625 hp | 105 km/h (65 mph) | 1,136 l | 7,151 kg (15,765 lb) | 9.15 x 2.5 m |
+| <a href="img/peterbilt359_big.jpg"><img src="img/peterbilt359_small.jpg" width="140" alt=""></a> | Peterbilt 359 | 194,700 | 335 to 600 hp | 105 km/h (65 mph) | 1,136 l | 6,420 kg (14,154 lb) | 8.75 x 2.5 m |
+| <a href="img/peterbilt379_big.jpg"><img src="img/peterbilt379_small.jpg" width="140" alt=""></a> | Peterbilt 379 | 171,900 | 400 to 600 hp | 105 km/h (65 mph) | 1,136 l | 7,296 kg (16,085 lb) | 8.65 x 2.5 m |
+| <a href="img/peterbilt389_big.jpg"><img src="img/peterbilt389_small.jpg" width="140" alt=""></a> | Peterbilt 389 | 193,700 | 430 to 625 hp | 105 km/h (65 mph) | 1,136 l | 7,151 kg (15,765 lb) | 9.15 x 2.5 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+## More pictures
+
+![Peterbilt 359, rear right](img/peterbilt359_rear_big.jpg)
+
+![Peterbilt 379, front left](img/peterbilt379_big.jpg)
+
+![Peterbilt 379, rear right](img/peterbilt379_rear_big.jpg)
+
+![Peterbilt 389, front left](img/peterbilt389_big.jpg)
+
+![Peterbilt 389, rear right](img/peterbilt389_rear_big.jpg)
 
 ## Options in the shop
 

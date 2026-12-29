@@ -6,7 +6,7 @@
 
 Version 1.0.1.1, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-<img src="img/hudson_factory.jpg" width="400" alt="Hudson Trucks">
+![Hudson 3/4-Ton Cab Pickup 1946-47, front left](img/hudson_factory_big.jpg)
 
 Hudson 3/4-ton Cab Pickup, 1946 to 1947, the 1940 pickups and panel deliveries, the 1941 and 1942 Big Boy and half-ton, the 1941 All-Purpose Delivery, the 1940 to 1942 Utility Coupes, the 1948 step-down pickup prototype, a step-down pickup with the 1951, 1952 or 1953 Hornet front that Hudson never built, and a custom 3/4 and one ton built on a fabricated chassis with a 12-valve Cummins. The engine swaps, the custom chassis and the later gearboxes are not factory equipment.
 
@@ -14,21 +14,45 @@ Hudson 3/4-ton Cab Pickup, 1946 to 1947, the 1940 pickups and panel deliveries, 
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/hudson_factory.jpg"><img src="img/hudson_factory.jpg" width="140" alt=""></a> | Hudson 3/4-Ton Cab Pickup 1946-47 | 25,030 | 102 to 215 hp | 120 km/h (75 mph) | 62 l | 1,478 kg (3,258 lb) | 5.44 x 1.85 m |
-| <a href="img/hudson_bigboy.jpg"><img src="img/hudson_bigboy.jpg" width="140" alt=""></a> | Hudson Big Boy 3/4-Ton Pickup 1941-42 | 20,170 | 98 to 215 hp | 115 km/h (71 mph) | 62 l | 1,448 kg (3,192 lb) | 5.39 x 1.85 m |
-| <a href="img/hudson_halfton.jpg"><img src="img/hudson_halfton.jpg" width="140" alt=""></a> | Hudson Half-Ton Cab Pickup 1941-42 | 17,180 | 92 to 215 hp | 120 km/h (75 mph) | 62 l | 1,388 kg (3,060 lb) | 5.01 x 1.85 m |
-| <a href="img/hudson_half40.jpg"><img src="img/hudson_half40.jpg" width="140" alt=""></a> | Hudson Half-Ton Cab Pickup 1940 | 16,440 | 92 to 215 hp | 120 km/h (75 mph) | 62 l | 1,406 kg (3,100 lb) | 4.91 x 1.85 m |
-| <a href="img/hudson_tq40.jpg"><img src="img/hudson_tq40.jpg" width="140" alt=""></a> | Hudson 3/4-Ton Cab Pickup 1940 | 19,420 | 98 to 215 hp | 115 km/h (71 mph) | 62 l | 1,448 kg (3,192 lb) | 5.24 x 1.85 m |
-| <a href="img/hudson_pan113.jpg"><img src="img/hudson_pan113.jpg" width="140" alt=""></a> | Hudson Half-Ton Panel Delivery 1940 | 18,680 | 92 to 215 hp | 115 km/h (71 mph) | 62 l | 1,488 kg (3,280 lb) | 4.9 x 1.85 m |
-| <a href="img/hudson_pan125.jpg"><img src="img/hudson_pan125.jpg" width="140" alt=""></a> | Hudson 3/4-Ton Panel Delivery 1940 | 21,670 | 98 to 215 hp | 110 km/h (68 mph) | 62 l | 1,558 kg (3,435 lb) | 5.23 x 1.85 m |
-| <a href="img/hudson_van41.jpg"><img src="img/hudson_van41.jpg" width="140" alt=""></a> | Hudson All-Purpose Delivery 1941 | 20,920 | 92 to 215 hp | 100 km/h (62 mph) | 62 l | 1,748 kg (3,854 lb) | 5.05 x 1.85 m |
-| <a href="img/hudson_cpe40.jpg"><img src="img/hudson_cpe40.jpg" width="140" alt=""></a> | Hudson Utility Coupe 1940 | 13,000 | 92 to 215 hp | 135 km/h (84 mph) | 62 l | 1,295 kg (2,855 lb) | 4.91 x 1.85 m |
-| <a href="img/hudson_cpe41.jpg"><img src="img/hudson_cpe41.jpg" width="140" alt=""></a> | Hudson Utility Coupe 1941-42 | 13,750 | 92 to 215 hp | 135 km/h (84 mph) | 62 l | 1,295 kg (2,855 lb) | 5.06 x 1.85 m |
-| <a href="img/hudson_step48.jpg"><img src="img/hudson_step48.jpg" width="140" alt=""></a> | Hudson Step-Down Pickup Prototype 1948 | 33,200 | 124 to 210 hp | 150 km/h (93 mph) | 136 l | 1,772 kg (3,907 lb) | 5.27 x 1.96 m |
-| <a href="img/hudson_step51.jpg"><img src="img/hudson_step51.jpg" width="140" alt=""></a> | Hudson Step-Down Pickup 1951-53 (custom) | 40,560 | 124 to 210 hp | 160 km/h (99 mph) | 76 l | 1,742 kg (3,840 lb) | 5.28 x 1.96 m |
-| <a href="img/hudson_custom.jpg"><img src="img/hudson_custom.jpg" width="140" alt=""></a> | Hudson Custom 3/4 and One Ton | 53,790 | 102 to 215 hp | 140 km/h (87 mph) | 114 l | 2,042 kg (4,502 lb) | 5.44 x 1.88 m |
+| <a href="img/hudson_factory_big.jpg"><img src="img/hudson_factory_small.jpg" width="140" alt=""></a> | Hudson 3/4-Ton Cab Pickup 1946-47 | 25,030 | 102 to 215 hp | 120 km/h (75 mph) | 62 l | 1,478 kg (3,258 lb) | 5.44 x 1.85 m |
+| <a href="img/hudson_bigboy_big.jpg"><img src="img/hudson_bigboy_small.jpg" width="140" alt=""></a> | Hudson Big Boy 3/4-Ton Pickup 1941-42 | 20,170 | 98 to 215 hp | 115 km/h (71 mph) | 62 l | 1,448 kg (3,192 lb) | 5.39 x 1.85 m |
+| <a href="img/hudson_halfton_big.jpg"><img src="img/hudson_halfton_small.jpg" width="140" alt=""></a> | Hudson Half-Ton Cab Pickup 1941-42 | 17,180 | 92 to 215 hp | 120 km/h (75 mph) | 62 l | 1,388 kg (3,060 lb) | 5.01 x 1.85 m |
+| <a href="img/hudson_half40_big.jpg"><img src="img/hudson_half40_small.jpg" width="140" alt=""></a> | Hudson Half-Ton Cab Pickup 1940 | 16,440 | 92 to 215 hp | 120 km/h (75 mph) | 62 l | 1,406 kg (3,100 lb) | 4.91 x 1.85 m |
+| <a href="img/hudson_tq40_big.jpg"><img src="img/hudson_tq40_small.jpg" width="140" alt=""></a> | Hudson 3/4-Ton Cab Pickup 1940 | 19,420 | 98 to 215 hp | 115 km/h (71 mph) | 62 l | 1,448 kg (3,192 lb) | 5.24 x 1.85 m |
+| <a href="img/hudson_pan113_big.jpg"><img src="img/hudson_pan113_small.jpg" width="140" alt=""></a> | Hudson Half-Ton Panel Delivery 1940 | 18,680 | 92 to 215 hp | 115 km/h (71 mph) | 62 l | 1,488 kg (3,280 lb) | 4.9 x 1.85 m |
+| <a href="img/hudson_pan125_big.jpg"><img src="img/hudson_pan125_small.jpg" width="140" alt=""></a> | Hudson 3/4-Ton Panel Delivery 1940 | 21,670 | 98 to 215 hp | 110 km/h (68 mph) | 62 l | 1,558 kg (3,435 lb) | 5.23 x 1.85 m |
+| <a href="img/hudson_van41_big.jpg"><img src="img/hudson_van41_small.jpg" width="140" alt=""></a> | Hudson All-Purpose Delivery 1941 | 20,920 | 92 to 215 hp | 100 km/h (62 mph) | 62 l | 1,748 kg (3,854 lb) | 5.05 x 1.85 m |
+| <a href="img/hudson_cpe40_big.jpg"><img src="img/hudson_cpe40_small.jpg" width="140" alt=""></a> | Hudson Utility Coupe 1940 | 13,000 | 92 to 215 hp | 135 km/h (84 mph) | 62 l | 1,295 kg (2,855 lb) | 4.91 x 1.85 m |
+| <a href="img/hudson_cpe41_big.jpg"><img src="img/hudson_cpe41_small.jpg" width="140" alt=""></a> | Hudson Utility Coupe 1941-42 | 13,750 | 92 to 215 hp | 135 km/h (84 mph) | 62 l | 1,295 kg (2,855 lb) | 5.06 x 1.85 m |
+| <a href="img/hudson_step48_big.jpg"><img src="img/hudson_step48_small.jpg" width="140" alt=""></a> | Hudson Step-Down Pickup Prototype 1948 | 33,200 | 124 to 210 hp | 150 km/h (93 mph) | 136 l | 1,772 kg (3,907 lb) | 5.27 x 1.96 m |
+| <a href="img/hudson_step51_big.jpg"><img src="img/hudson_step51_small.jpg" width="140" alt=""></a> | Hudson Step-Down Pickup 1951-53 (custom) | 40,560 | 124 to 210 hp | 160 km/h (99 mph) | 76 l | 1,742 kg (3,840 lb) | 5.28 x 1.96 m |
+| <a href="img/hudson_custom_big.jpg"><img src="img/hudson_custom_small.jpg" width="140" alt=""></a> | Hudson Custom 3/4 and One Ton | 53,790 | 102 to 215 hp | 140 km/h (87 mph) | 114 l | 2,042 kg (4,502 lb) | 5.44 x 1.88 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+## More pictures
+
+![Hudson 3/4-Ton Cab Pickup 1946-47, rear right](img/hudson_factory_rear_big.jpg)
+
+![Hudson Big Boy 3/4-Ton Pickup 1941-42, front left](img/hudson_bigboy_big.jpg)
+
+![Hudson Big Boy 3/4-Ton Pickup 1941-42, rear right](img/hudson_bigboy_rear_big.jpg)
+
+![Hudson Half-Ton Cab Pickup 1941-42, front left](img/hudson_halfton_big.jpg)
+
+![Hudson Half-Ton Cab Pickup 1941-42, rear right](img/hudson_halfton_rear_big.jpg)
+
+![Hudson Half-Ton Cab Pickup 1940, front left](img/hudson_half40_big.jpg)
+
+![Hudson Half-Ton Cab Pickup 1940, rear right](img/hudson_half40_rear_big.jpg)
+
+![Hudson 3/4-Ton Cab Pickup 1940, front left](img/hudson_tq40_big.jpg)
+
+![Hudson 3/4-Ton Cab Pickup 1940, rear right](img/hudson_tq40_rear_big.jpg)
+
+![Hudson Half-Ton Panel Delivery 1940, front left](img/hudson_pan113_big.jpg)
+
+![Hudson Half-Ton Panel Delivery 1940, rear right](img/hudson_pan113_rear_big.jpg)
 
 ## Options in the shop
 

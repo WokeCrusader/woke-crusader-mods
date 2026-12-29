@@ -6,7 +6,7 @@
 
 Version 1.4.1.1, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-![Johndeere 70, front left](img/johnDeere70_front_left.jpg)
+![Johndeere 70, front left](img/johnDeere70_big.jpg)
 
 John Deere 70, 1953-56. Part of the Woke Crusader Mod Pack.
 
@@ -37,13 +37,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ## More pictures
 
-![Johndeere 70, rear right](img/johnDeere70_rear_right.jpg)
-
-![Johndeere 70, left side](img/johnDeere70_left.jpg)
-
-![Johndeere 70, driver's place](img/johnDeere70_dash.jpg)
-
-Rendered from the December 23 build. Small details may have changed since.
+![Johndeere 70, rear right](img/johnDeere70_rear_big.jpg)
 
 ## Options in the shop
 

@@ -6,7 +6,7 @@
 
 Version 1.3.0.3, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-![McCormick Farmall Farmall 100 / 130, front left](img/farmall130_front_left.jpg)
+![McCormick Farmall Farmall 100 / 130, front left](img/farmall130_big.jpg)
 
 McCormick Farmall 100 and 130, the Culti-Vision offset tractors with the engine to the left and the driver to the right. One shop page: the model and the fuel are picked with the engine.
 Built from TractorData dimensions and photos of real tractors. Remodeled together with Backwoods Programming, with the factory and aftermarket options of the time: front ends, wheel centers, weights, seats, hitches, exhaust, air cleaners, gauges, lights, steering and more. Needs no other mod. The Farmall Cub (1947-58) is in here too.
@@ -15,22 +15,22 @@ Built from TractorData dimensions and photos of real tractors. Remodeled togethe
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/farmall130.jpg"><img src="img/farmall130.jpg" width="140" alt=""></a> | McCormick Farmall Farmall 100 / 130 | 4,500 | 18 to 23 hp | 16 km/h (10 mph) | 41 l | 1,270 kg (2,800 lb) | 3.1 x 1.55 m |
-| <a href="img/farmallcub.jpg"><img src="img/farmallcub.jpg" width="140" alt=""></a> | McCormick Farmall Farmall Cub | 2,600 | 10 hp | 10 km/h (6 mph) | 28 l | 851 kg (1,876 lb) | 2.7 x 1.5 m |
+| <a href="img/farmall130_big.jpg"><img src="img/farmall130_small.jpg" width="140" alt=""></a> | McCormick Farmall Farmall 100 / 130 | 4,500 | 18 to 23 hp | 16 km/h (10 mph) | 41 l | 1,270 kg (2,800 lb) | 3.1 x 1.55 m |
+| <a href="img/farmallcub_big.jpg"><img src="img/farmallcub_small.jpg" width="140" alt=""></a> | McCormick Farmall Farmall Cub | 2,600 | 10 hp | 10 km/h (6 mph) | 28 l | 851 kg (1,876 lb) | 2.7 x 1.5 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ## More pictures
 
-![McCormick Farmall Farmall 100 / 130, rear right](img/farmall130_rear_right.jpg)
+![McCormick Farmall Farmall 100 / 130, rear right](img/farmall130_rear_big.jpg)
+
+![McCormick Farmall Farmall Cub, front left](img/farmallcub_big.jpg)
+
+![McCormick Farmall Farmall Cub, rear right](img/farmallcub_rear_big.jpg)
 
 ![McCormick Farmall Farmall 100, front left](img/farmall100_front_left.jpg)
 
 ![McCormick Farmall Farmall 100, rear right](img/farmall100_rear_right.jpg)
-
-![McCormick Farmall Farmall Cub, front left](img/farmallcub_front_left.jpg)
-
-![McCormick Farmall Farmall Cub, rear right](img/farmallcub_rear_right.jpg)
 
 Rendered from the December 23 build. Small details may have changed since.
 

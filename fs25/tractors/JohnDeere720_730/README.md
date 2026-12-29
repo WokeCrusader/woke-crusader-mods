@@ -6,7 +6,7 @@
 
 Version 1.3.0.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-<img src="img/johnDeere720.jpg" width="400" alt="John Deere 720/730">
+![Johndeere 720, front left](img/johnDeere720_big.jpg)
 
 The last of the two-cylinder row-crop tractors in the 50 horsepower class: the John Deere 720 (1956 to 1958) and the restyled John Deere 730 (1958 to 1960, longer in Argentina), each with its own shop page.
 
@@ -23,10 +23,18 @@ Backwoods Programming and Woke Crusader. A joint build with the John Deere 70 an
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/johnDeere720.jpg"><img src="img/johnDeere720.jpg" width="140" alt=""></a> | Johndeere 720 | 17,830 | 44 to 58 hp | 18 km/h (11 mph) | 125 l | 2,659 kg (5,862 lb) | 3.5 x 2.2 m |
-| <a href="img/johnDeere730.jpg"><img src="img/johnDeere730.jpg" width="140" alt=""></a> | Johndeere 730 | 17,830 | 44 to 58 hp | 18 km/h (11 mph) | 125 l | 2,659 kg (5,862 lb) | 3.5 x 2.2 m |
+| <a href="img/johnDeere720_big.jpg"><img src="img/johnDeere720_small.jpg" width="140" alt=""></a> | Johndeere 720 | 17,830 | 44 to 58 hp | 18 km/h (11 mph) | 125 l | 2,659 kg (5,862 lb) | 3.5 x 2.2 m |
+| <a href="img/johnDeere730_big.jpg"><img src="img/johnDeere730_small.jpg" width="140" alt=""></a> | Johndeere 730 | 17,830 | 44 to 58 hp | 18 km/h (11 mph) | 125 l | 2,659 kg (5,862 lb) | 3.5 x 2.2 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+## More pictures
+
+![Johndeere 720, rear right](img/johnDeere720_rear_big.jpg)
+
+![Johndeere 730, front left](img/johnDeere730_big.jpg)
+
+![Johndeere 730, rear right](img/johnDeere730_rear_big.jpg)
 
 ## Options in the shop
 

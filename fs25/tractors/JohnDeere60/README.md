@@ -6,7 +6,7 @@
 
 Version 1.2.0.0, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-![Johndeere 60, front left](img/johnDeere60_front_left.jpg)
+![Johndeere 60, front left](img/johnDeere60_big.jpg)
 
 John Deere 60, 1952-56. Part of the Woke Crusader Mod Pack.
 
@@ -28,17 +28,23 @@ Features:
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/johnDeere60.jpg"><img src="img/johnDeere60.jpg" width="140" alt=""></a> | Johndeere 60 | 11,500 | 32 to 41 hp | 18 km/h (11 mph) | 106 l | 2,404 kg (5,300 lb) | 3.55 x 2.2 m |
-| <a href="img/johnDeere60Standard.jpg"><img src="img/johnDeere60Standard.jpg" width="140" alt=""></a> | Johndeere 60 Standard | 11,800 | 32 to 40 hp | 18 km/h (11 mph) | 81 l | 2,425 kg (5,346 lb) | 3.35 x 1.92 m |
-| <a href="img/johnDeere60Orchard.jpg"><img src="img/johnDeere60Orchard.jpg" width="140" alt=""></a> | Johndeere 60 Orchard | 11,900 | 32 to 40 hp | 18 km/h (11 mph) | 81 l | 2,419 kg (5,333 lb) | 3.3 x 2.1 m |
+| <a href="img/johnDeere60_big.jpg"><img src="img/johnDeere60_small.jpg" width="140" alt=""></a> | Johndeere 60 | 11,500 | 32 to 41 hp | 18 km/h (11 mph) | 106 l | 2,404 kg (5,300 lb) | 3.55 x 2.2 m |
+| <a href="img/johnDeere60Standard_big.jpg"><img src="img/johnDeere60Standard_small.jpg" width="140" alt=""></a> | Johndeere 60 Standard | 11,800 | 32 to 40 hp | 18 km/h (11 mph) | 81 l | 2,425 kg (5,346 lb) | 3.35 x 1.92 m |
+| <a href="img/johnDeere60Orchard_big.jpg"><img src="img/johnDeere60Orchard_small.jpg" width="140" alt=""></a> | Johndeere 60 Orchard | 11,900 | 32 to 40 hp | 18 km/h (11 mph) | 81 l | 2,419 kg (5,333 lb) | 3.3 x 2.1 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ## More pictures
 
-![Johndeere 60, rear right](img/johnDeere60_rear_right.jpg)
+![Johndeere 60, rear right](img/johnDeere60_rear_big.jpg)
 
-Rendered from the December 23 build. Small details may have changed since.
+![Johndeere 60 Standard, front left](img/johnDeere60Standard_big.jpg)
+
+![Johndeere 60 Standard, rear right](img/johnDeere60Standard_rear_big.jpg)
+
+![Johndeere 60 Orchard, front left](img/johnDeere60Orchard_big.jpg)
+
+![Johndeere 60 Orchard, rear right](img/johnDeere60Orchard_rear_big.jpg)
 
 ## Options in the shop
 

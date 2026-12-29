@@ -6,7 +6,7 @@
 
 Version 1.0.0.6, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-<img src="img/copperStill.jpg" width="400" alt="Backwoods Moonshine">
+![Copper Pot Still, front left](img/copperStill_big.jpg)
 
 Run your own Appalachian still.
 
@@ -24,19 +24,27 @@ Multiplayer supported.
 
 | Picture | Name | Price | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- |
-| <a href="img/copperStill.jpg"><img src="img/copperStill.jpg" width="140" alt=""></a> | Copper Pot Still | 30,000 |  |  |  |
-| <a href="img/submarineStill.jpg"><img src="img/submarineStill.jpg" width="140" alt=""></a> | Submarine Still | 24,000 |  |  |  |
-| <a href="img/bootleggerBarn.jpg"><img src="img/bootleggerBarn.jpg" width="140" alt=""></a> | Bootlegger's Barn Drop | 18,000 |  |  |  |
-| <a href="img/roadhouse.jpg"><img src="img/roadhouse.jpg" width="140" alt=""></a> | Roadhouse | 45,000 |  |  |  |
-| <a href="img/sugarSackPallet.jpg"><img src="img/sugarSackPallet.jpg" width="140" alt=""></a> | Sugar, 10 sacks of 100 lb | 970 | 454 l | 22 kg (50 lb) | 1.219 x 1.016 m |
-| <a href="img/maltSackPallet.jpg"><img src="img/maltSackPallet.jpg" width="140" alt=""></a> | Yeast & Malt, 10 sacks | 410 | 412 l | 22 kg (50 lb) | 1.219 x 1.016 m |
-| <a href="img/firewoodPallet.jpg"><img src="img/firewoodPallet.jpg" width="140" alt=""></a> | Firewood, stacked pallet | 430 | 1,440 l | 25 kg (55 lb) | 1.219 x 1.016 m |
-| <a href="img/flavoringCratePallet.jpg"><img src="img/flavoringCratePallet.jpg" width="140" alt=""></a> | Flavoring, 12 bushel crates | 510 | 423 l | 30 kg (66 lb) | 1.219 x 1.016 m |
-| <a href="img/emptyJarCase12qt.jpg"><img src="img/emptyJarCase12qt.jpg" width="140" alt=""></a> | Empty quart jars, carton of 12 | 15 |  |  | 0.413 x 0.311 m |
-| <a href="img/emptyJarCase6halfgal.jpg"><img src="img/emptyJarCase6halfgal.jpg" width="140" alt=""></a> | Empty half-gallon jars, carton of 6 | 15 |  |  | 0.364 x 0.245 m |
-| <a href="img/emptyJugCase4gal.jpg"><img src="img/emptyJugCase4gal.jpg" width="140" alt=""></a> | Empty gallon jugs, crate of 4 | 25 |  |  | 0.384 x 0.384 m |
+| <a href="img/copperStill_big.jpg"><img src="img/copperStill_small.jpg" width="140" alt=""></a> | Copper Pot Still | 30,000 |  |  |  |
+| <a href="img/submarineStill_big.jpg"><img src="img/submarineStill_small.jpg" width="140" alt=""></a> | Submarine Still | 24,000 |  |  |  |
+| <a href="img/bootleggerBarn_big.jpg"><img src="img/bootleggerBarn_small.jpg" width="140" alt=""></a> | Bootlegger's Barn Drop | 18,000 |  |  |  |
+| <a href="img/roadhouse_big.jpg"><img src="img/roadhouse_small.jpg" width="140" alt=""></a> | Roadhouse | 45,000 |  |  |  |
+| <a href="img/sugarSackPallet_big.jpg"><img src="img/sugarSackPallet_small.jpg" width="140" alt=""></a> | Sugar, 10 sacks of 100 lb | 970 | 454 l | 22 kg (50 lb) | 1.219 x 1.016 m |
+| <a href="img/maltSackPallet_big.jpg"><img src="img/maltSackPallet_small.jpg" width="140" alt=""></a> | Yeast & Malt, 10 sacks | 410 | 412 l | 22 kg (50 lb) | 1.219 x 1.016 m |
+| <a href="img/firewoodPallet_big.jpg"><img src="img/firewoodPallet_small.jpg" width="140" alt=""></a> | Firewood, stacked pallet | 430 | 1,440 l | 25 kg (55 lb) | 1.219 x 1.016 m |
+| <a href="img/flavoringCratePallet_big.jpg"><img src="img/flavoringCratePallet_small.jpg" width="140" alt=""></a> | Flavoring, 12 bushel crates | 510 | 423 l | 30 kg (66 lb) | 1.219 x 1.016 m |
+| <a href="img/emptyJarCase12qt_big.jpg"><img src="img/emptyJarCase12qt_small.jpg" width="140" alt=""></a> | Empty quart jars, carton of 12 | 15 |  |  | 0.413 x 0.311 m |
+| <a href="img/emptyJarCase6halfgal_big.jpg"><img src="img/emptyJarCase6halfgal_small.jpg" width="140" alt=""></a> | Empty half-gallon jars, carton of 6 | 15 |  |  | 0.364 x 0.245 m |
+| <a href="img/emptyJugCase4gal_big.jpg"><img src="img/emptyJugCase4gal_small.jpg" width="140" alt=""></a> | Empty gallon jugs, crate of 4 | 25 |  |  | 0.384 x 0.384 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+## More pictures
+
+![Submarine Still, front left](img/submarineStill_big.jpg)
+
+![Bootlegger's Barn Drop, front left](img/bootleggerBarn_big.jpg)
+
+![Roadhouse, front left](img/roadhouse_big.jpg)
 
 ## Options in the shop
 

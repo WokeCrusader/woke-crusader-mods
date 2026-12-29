@@ -6,7 +6,7 @@
 
 Version 1.0.0.2, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-<img src="img/diamondT201.jpg" width="400" alt="Diamond T 201">
+![Diamond T Model 201, front left](img/diamondT201_big.jpg)
 
 Diamond T Model 201 one-ton pickup, 1938 to 1949. Changelog 1.0.0.1:
 - Works without our other mods (Fuels, Era Pricing, Transmissions, Air Brakes). Each one is used when it is installed, with or without WC_ in front of its name
@@ -15,10 +15,18 @@ Diamond T Model 201 one-ton pickup, 1938 to 1949. Changelog 1.0.0.1:
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/diamondT201.jpg"><img src="img/diamondT201.jpg" width="140" alt=""></a> | Diamond T Model 201 | 22,980 | 73 to 430 hp | 101 km/h (63 mph) | 68 l | 1,550 kg (3,417 lb) | 5.2 x 1.9 m |
-| <a href="img/diamondT201RatRod.jpg"><img src="img/diamondT201RatRod.jpg" width="140" alt=""></a> | Diamond T Model 201 Rat Rod | 22,980 | 73 to 430 hp | 101 km/h (63 mph) | 68 l | 1,550 kg (3,417 lb) | 5.2 x 1.9 m |
+| <a href="img/diamondT201_big.jpg"><img src="img/diamondT201_small.jpg" width="140" alt=""></a> | Diamond T Model 201 | 22,980 | 73 to 430 hp | 101 km/h (63 mph) | 68 l | 1,550 kg (3,417 lb) | 5.2 x 1.9 m |
+| <a href="img/diamondT201RatRod_big.jpg"><img src="img/diamondT201RatRod_small.jpg" width="140" alt=""></a> | Diamond T Model 201 Rat Rod | 22,980 | 73 to 430 hp | 101 km/h (63 mph) | 68 l | 1,550 kg (3,417 lb) | 5.2 x 1.9 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+## More pictures
+
+![Diamond T Model 201, rear right](img/diamondT201_rear_big.jpg)
+
+![Diamond T Model 201 Rat Rod, front left](img/diamondT201RatRod_big.jpg)
+
+![Diamond T Model 201 Rat Rod, rear right](img/diamondT201RatRod_rear_big.jpg)
 
 ## Options in the shop
 

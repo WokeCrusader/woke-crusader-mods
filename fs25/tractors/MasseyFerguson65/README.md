@@ -6,7 +6,7 @@
 
 Version 1.0.2.2, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-<img src="img/masseyFerguson65HighArch.jpg" width="400" alt="Massey Ferguson 65">
+![Masseyferguson 65 High-Arch, front left](img/masseyFerguson65HighArch_big.jpg)
 
 Massey Ferguson 65 tractors built in Detroit from 1958 to 1964: High-Arch, Standard and Utility, and Orchard, with gasoline, LP-gas and Perkins diesel engines, three transmissions and the factory options. The Massey Ferguson 38 and 99 loaders come with it.
 
@@ -14,13 +14,33 @@ Massey Ferguson 65 tractors built in Detroit from 1958 to 1964: High-Arch, Stand
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/masseyFerguson65HighArch.jpg"><img src="img/masseyFerguson65HighArch.jpg" width="140" alt=""></a> | Masseyferguson 65 High-Arch | 42,300 | 43 to 51 hp | 23 km/h (14 mph) | 80 l | 1,776 kg (3,915 lb) | 3.6 x 2.1 m |
-| <a href="img/masseyFerguson65.jpg"><img src="img/masseyFerguson65.jpg" width="140" alt=""></a> | Masseyferguson 65 Standard and Utility | 40,900 | 43 to 51 hp | 23 km/h (14 mph) | 80 l | 1,750 kg (3,858 lb) | 3.6 x 2.1 m |
-| <a href="img/masseyFerguson65Orchard.jpg"><img src="img/masseyFerguson65Orchard.jpg" width="140" alt=""></a> | Masseyferguson 65 Orchard | 41,900 | 43 to 51 hp | 23 km/h (14 mph) | 80 l | 1,750 kg (3,858 lb) | 3.6 x 2.1 m |
-| <a href="img/mf65_loaderMF99.jpg"><img src="img/mf65_loaderMF99.jpg" width="140" alt=""></a> | Masseyferguson 99 Loader | 9,800 |  |  | 283 l | 420 kg (926 lb) | 3.1 x 1.1 m |
-| <a href="img/mf65_loaderMF38.jpg"><img src="img/mf65_loaderMF38.jpg" width="140" alt=""></a> | Masseyferguson 38 Loader | 6,200 |  |  | 198 l | 279 kg (615 lb) | 3 x 1 m |
+| <a href="img/masseyFerguson65HighArch_big.jpg"><img src="img/masseyFerguson65HighArch_small.jpg" width="140" alt=""></a> | Masseyferguson 65 High-Arch | 42,300 | 43 to 51 hp | 23 km/h (14 mph) | 80 l | 1,776 kg (3,915 lb) | 3.6 x 2.1 m |
+| <a href="img/masseyFerguson65_big.jpg"><img src="img/masseyFerguson65_small.jpg" width="140" alt=""></a> | Masseyferguson 65 Standard and Utility | 40,900 | 43 to 51 hp | 23 km/h (14 mph) | 80 l | 1,750 kg (3,858 lb) | 3.6 x 2.1 m |
+| <a href="img/masseyFerguson65Orchard_big.jpg"><img src="img/masseyFerguson65Orchard_small.jpg" width="140" alt=""></a> | Masseyferguson 65 Orchard | 41,900 | 43 to 51 hp | 23 km/h (14 mph) | 80 l | 1,750 kg (3,858 lb) | 3.6 x 2.1 m |
+| <a href="img/mf65_loaderMF99_big.jpg"><img src="img/mf65_loaderMF99_small.jpg" width="140" alt=""></a> | Masseyferguson 99 Loader | 9,800 |  |  | 283 l | 420 kg (926 lb) | 3.1 x 1.1 m |
+| <a href="img/mf65_loaderMF38_big.jpg"><img src="img/mf65_loaderMF38_small.jpg" width="140" alt=""></a> | Masseyferguson 38 Loader | 6,200 |  |  | 198 l | 279 kg (615 lb) | 3 x 1 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+## More pictures
+
+![Masseyferguson 65 High-Arch, rear right](img/masseyFerguson65HighArch_rear_big.jpg)
+
+![Masseyferguson 65 Standard and Utility, front left](img/masseyFerguson65_big.jpg)
+
+![Masseyferguson 65 Standard and Utility, rear right](img/masseyFerguson65_rear_big.jpg)
+
+![Masseyferguson 65 Orchard, front left](img/masseyFerguson65Orchard_big.jpg)
+
+![Masseyferguson 65 Orchard, rear right](img/masseyFerguson65Orchard_rear_big.jpg)
+
+![Masseyferguson 99 Loader, front left](img/mf65_loaderMF99_big.jpg)
+
+![Masseyferguson 99 Loader, rear right](img/mf65_loaderMF99_rear_big.jpg)
+
+![Masseyferguson 38 Loader, front left](img/mf65_loaderMF38_big.jpg)
+
+![Masseyferguson 38 Loader, rear right](img/mf65_loaderMF38_rear_big.jpg)
 
 ## Options in the shop
 

@@ -6,7 +6,7 @@
 
 | | Mod | At a glance | By | Download |
 | --- | --- | --- | --- | --- |
-| <a href="BackwoodsMoonshine/README.md"><img src="BackwoodsMoonshine/img/copperStill.jpg" width="160" alt=""></a> | [Backwoods Moonshine](BackwoodsMoonshine/README.md) | 11 shop items | Big Chowboy | [88 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsMoonshine.zip) |
+| <a href="BackwoodsMoonshine/README.md"><img src="BackwoodsMoonshine/img/copperStill_small.jpg" width="160" alt=""></a> | [Backwoods Moonshine](BackwoodsMoonshine/README.md) | 11 shop items | Big Chowboy | [88 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsMoonshine.zip) |
 | <a href="BelsawMill/README.md"><img src="BelsawMill/img/belsawMill_small.jpg" width="160" alt=""></a> | [Belsaw M-14 sawmill (+1 more)](BelsawMill/README.md) |  | wokewok | [5.1 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BelsawMill.zip) |
 | <a href="FeedMill/README.md"><img src="FeedMill/img/feedMill_small.jpg" width="160" alt=""></a> | [Country feed mill (+1 more)](FeedMill/README.md) |  | wokewok | [6.3 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FeedMill.zip) |
 | <a href="GrainElevatorTin/README.md"><img src="GrainElevatorTin/img/grainElevatorTin_small.jpg" width="160" alt=""></a> | [Country grain elevator (tin-clad)](GrainElevatorTin/README.md) |  | wokewok | [7.4 MB](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_GrainElevatorTin.zip) |

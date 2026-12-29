@@ -6,7 +6,7 @@
 
 Version 1.4.0.1, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-<img src="img/johnDeere830.jpg" width="400" alt="John Deere 830">
+![Johndeere 830, front left](img/johnDeere830_big.jpg)
 
 John Deere 830, built 1958 to 1960: the last of the big two-cylinder diesels, with 73 belt horsepower, also as the 830 Industrial with bumper, heavy front axle and truck front tires. It starts with its V-4 pony motor, or with an electric start.
 
@@ -26,6 +26,10 @@ Needs no other mod. With the Backwoods Pony Start, Transmissions and Fuels mods 
 | Size | 3.7 x 2.1 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
+
+## More pictures
+
+![Johndeere 830, rear right](img/johnDeere830_rear_big.jpg)
 
 ## Options in the shop
 
