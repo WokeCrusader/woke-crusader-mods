@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_MasseyFerguson65.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_MasseyFerguson65.zip) (127 MB)
+### [Download WC_FS25_MasseyFerguson65.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-25/WC_FS25_MasseyFerguson65.zip) (127 MB)
 
-Version 1.0.2.2, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.0.2.5, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Masseyferguson 65 High-Arch, front left](img/masseyFerguson65HighArch_big.jpg)
 
@@ -50,7 +50,9 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Hitch and drawbar:** 3-point hitch and swinging drawbar; 3-point hitch with stabilizers, swinging drawbar; 3-point hitch and roller drawbar; 3-point hitch with stabilizers, roller drawbar; Straight drawbar on the lower arms; 3-point hitch with Category 2 pins, swinging drawbar
 - **Engine:** Continental G-176 gasoline; Continental G-176 gasoline, high altitude; Continental LP-gas; Perkins A4-203 diesel; Perkins AD4-203 diesel, direct injection
 - **Transmission:** Dual Range, 6 forward and 2 reverse; Multi-Power, 12 forward and 4 reverse; Manual Shuttle, 6 forward and 6 reverse
-- **Hood, fenders and wheel centers:** MF red; Industrial yellow; Flint gray; White; Green; Blue; Black; Crusader (white and red); Crusader red
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Hood, fenders and wheel centers:** MF red; Industrial yellow; Flint gray; White; Green; Blue; Black; Plain Crusader red
 - **Rear rims:** Silver Mist gray; MF red; Industrial yellow; White
 - **Loader brackets:** None; Massey Ferguson 38 loader brackets; Massey Ferguson 99 loader brackets
 - **Rear tread width:** 52 in; 56 in; 60 in; 64 in; 68 in; 72 in; 76 in; 80 in; 84 in; 88 in
@@ -75,7 +77,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Hitch and drawbar:** 3-point hitch and swinging drawbar; 3-point hitch with stabilizers, swinging drawbar; 3-point hitch and roller drawbar; 3-point hitch with stabilizers, roller drawbar; Straight drawbar on the lower arms; 3-point hitch with Category 2 pins, swinging drawbar
 - **Engine:** Continental G-176 gasoline; Continental G-176 gasoline, high altitude; Continental LP-gas; Perkins A4-203 diesel; Perkins AD4-203 diesel, direct injection
 - **Transmission:** Dual Range, 6 forward and 2 reverse; Multi-Power, 12 forward and 4 reverse; Manual Shuttle, 6 forward and 6 reverse
-- **Hood, fenders and wheel centers:** MF red; Industrial yellow; Flint gray; White; Green; Blue; Black; Crusader (white and red); Crusader red
+- **Crusader crosses on your own colors:** None; Crusader red; White; Black; Blue; Gold
+- **Hood, fenders and wheel centers:** MF red; Industrial yellow; Flint gray; White; Green; Blue; Black; Crusader
 - **Rear rims:** Silver Mist gray; MF red; Industrial yellow; White
 - **Loader brackets:** None; Massey Ferguson 38 loader brackets; Massey Ferguson 99 loader brackets
 - **Rear tread width:** 52 in; 56 in; 60 in; 64 in; 68 in; 72 in; 76 in; 80 in; 84 in; 88 in
@@ -101,7 +104,9 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Hitch and drawbar:** 3-point hitch and swinging drawbar; 3-point hitch with stabilizers, swinging drawbar; 3-point hitch and roller drawbar; 3-point hitch with stabilizers, roller drawbar; Straight drawbar on the lower arms; 3-point hitch with Category 2 pins, swinging drawbar
 - **Engine:** Continental G-176 gasoline; Continental G-176 gasoline, high altitude; Continental LP-gas; Perkins A4-203 diesel; Perkins AD4-203 diesel, direct injection
 - **Transmission:** Dual Range, 6 forward and 2 reverse; Multi-Power, 12 forward and 4 reverse; Manual Shuttle, 6 forward and 6 reverse
-- **Hood, fenders and wheel centers:** MF red; Industrial yellow; Flint gray; White; Green; Blue; Black; Crusader (white and red); Crusader red
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Hood, fenders and wheel centers:** MF red; Industrial yellow; Flint gray; White; Green; Blue; Black; Plain Crusader red
 - **Rear rims:** Silver Mist gray; MF red; Industrial yellow; White
 - **Rear ballast and duals:** None; Cast wheel weights; Liquid in the tires; Wheel weights and liquid
 - **Front ballast:** None; Front wheel weights; Front frame with two 60 lb weights; Front frame with four 60 lb weights; Front frame with six 60 lb weights; Front frame with eight 60 lb weights
@@ -117,13 +122,17 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 **Masseyferguson 99 Loader**
 
-- **Loader paint:** Loader yellow; MF red; Flint gray; Crusader (white and red); Crusader red
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Loader paint:** Loader yellow; MF red; Flint gray; Plain white; Plain black; Plain blue; Plain Crusader red
 - **Bucket or fork:** 42 in material bucket, 10 cu ft; Manure fork
 - **Grille guard:** Grille guard; No guard
 
 **Masseyferguson 38 Loader**
 
-- **Loader paint:** Loader yellow; MF red; Flint gray; Crusader (white and red); Crusader red
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Loader paint:** Loader yellow; MF red; Flint gray; Plain white; Plain black; Plain blue; Plain Crusader red
 - **Bucket or fork:** 36 in material bucket, 7 cu ft; Manure fork
 
 ## Also needs
@@ -156,4 +165,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_MasseyFerguson65.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `f294fd669274ce5448d7cf9594a7445ef05770b4f750650cc0d111c18e7aef51`
+Checksum (SHA-256): `b7ac40e29c64c8578548f9d25219bcc81e7827a8c1fd279d019704afa27a476b`

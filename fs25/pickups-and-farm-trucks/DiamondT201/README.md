@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_DiamondT201.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_DiamondT201.zip) (21 MB)
+### [Download WC_FS25_DiamondT201.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-25/WC_FS25_DiamondT201.zip) (21 MB)
 
-Version 1.0.0.3, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.0.0.6, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Diamond T Model 201, front left](img/diamondT201_big.jpg)
 
@@ -37,7 +37,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Engine:** Hercules QXLD3; Hercules QXB-3 (prewar); Cummins 6BT 12-valve, exhaust under the bed; Cummins 6BT 12-valve, stack; Power Stroke 7.3, stack; LS3 V8 in the bed, collectors; LS3 V8 in the bed, zoomies; Power Stroke 7.3, exhaust under the bed
 - **Transmission:** Warner T-9 4-speed; NV4500 5-speed; ZF S6-650 6-speed; 4L80E 4-speed automatic
 - **Auxiliary transmission:** None; Spicer 5831 3-speed, twin stick
-- **Body color:** Red; Black; Dark blue; Light blue; Dark green; Light green; Tan; Cream; Crusader; Crusader red
+- **Crusader crosses on your own colors:** None; Crusader red; White; Black; Blue; Gold
+- **Body color:** Red; Black; Dark blue; Light blue; Dark green; Light green; Tan; Cream; Crusader
 - **Fender color:** Red; Black; Dark blue; Light blue; Dark green; Light green; Tan; Cream
 - **Belt color:** Red; Black; Dark blue; Light blue; Dark green; Light green; Tan; Cream
 - **Body:** Express pickup; Flatbed
@@ -64,7 +65,9 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Engine:** Hercules QXLD3; Hercules QXB-3 (prewar); Cummins 6BT 12-valve, exhaust under the bed; Cummins 6BT 12-valve, stack; Power Stroke 7.3, stack; LS3 V8 in the bed, collectors; LS3 V8 in the bed, zoomies; Power Stroke 7.3, exhaust under the bed
 - **Transmission:** Warner T-9 4-speed; NV4500 5-speed; ZF S6-650 6-speed; 4L80E 4-speed automatic
 - **Auxiliary transmission:** None; Spicer 5831 3-speed, twin stick
-- **Body color:** Red; Black; Dark blue; Light blue; Dark green; Light green; Tan; Cream; Crusader; Crusader red
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Body color:** Red; Black; Dark blue; Light blue; Dark green; Light green; Tan; Cream; Plain white; Plain blue
 - **Fender color:** Red; Black; Dark blue; Light blue; Dark green; Light green; Tan; Cream
 - **Belt color:** Red; Black; Dark blue; Light blue; Dark green; Light green; Tan; Cream
 - **Roof:** Standard roof; Roof panels removed; Glass roof panels
@@ -105,4 +108,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_DiamondT201.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `cbc99f6519647c9248538c121b436d0eb663e7b67ec8e9c467dce2798c5dafc7`
+Checksum (SHA-256): `fc43a859d68140df11deabd1d34f733206df4b38c3a49b55496541ac97bf6cc6`

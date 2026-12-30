@@ -1,5 +1,13 @@
 # Changelog
 
+## fs25-beta-25, 2026-12-30
+
+The Massey Ferguson 65 and the Diamond T 201 now have the simpler paint menu: stock colors, Crusader, Crusader in your own colors, or custom colors. The Massey Ferguson 65 has the Crusader sword on its hood. The headlights of both now light the road and stay on when you switch to high beam. On the Farmall Cub the right headlight and the rear work lamp now glow at night. Machines you already own from this update keep their paint, also when you change something else on them in the workshop.
+
+- Updated: [Diamond T 201](fs25/pickups-and-farm-trucks/DiamondT201/README.md) 1.0.0.6
+- Updated: [McCormick Farmall 100 And 130 (1954-58)](fs25/tractors/FarmallOffsetSeries/README.md) 1.3.0.7
+- Updated: [Massey Ferguson 65](fs25/tractors/MasseyFerguson65/README.md) 1.0.2.5
+
 ## fs25-beta-24, 2026-12-30
 
 The Ford F-800 trucks, the International grain, stake and log trucks and the Allis-Chalmers WD now have the simpler paint menu: factory colors, Crusader, Crusader in your own colors, or custom colors. The Allis WD has the Crusader sword on its hood. The Mack B61 dump has a hoist that extends in stages as the bed goes up, and a red cross on the tailgate with Crusader paint. The headlights of the F-800s, the International trucks and the Allis WD now light the road and stay on when you switch to high beam. Machines you already own from this update keep their paint, also when you change something else on them in the workshop.
