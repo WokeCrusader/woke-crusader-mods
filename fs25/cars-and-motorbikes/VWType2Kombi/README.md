@@ -28,7 +28,6 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ## Options in the shop
 
-- **Wheels:** 5.50-16 (1950-55 barndoor; set by the model year option); 6.40-15 (from March 1955; set by the model year option)
 - **Main color:** L 31 Dove Blue (Kombi / Panel); L 21 Pearl Grey (Kombi / Panel); L 28 Grey (Kombi / Panel); L 62 Ivory (Kombi / Panel); L 75 Light Beige (Microbus); L 76 Brown Beige (Microbus); L 22 Medium Grey (Microbus); L 23 Silver Grey (Microbus); L 53 Sealing Wax Red (Deluxe); L 73 Chestnut Brown (Deluxe); L 221 Stone Grey (Microbus); Primer (code 29 / 49); Pearl White (not 1955)
 - **Interior paint:** L 31 Dove Blue (Kombi / Panel); L 21 Pearl Grey (Kombi / Panel); L 28 Grey (Kombi / Panel); L 62 Ivory (Kombi / Panel); L 75 Light Beige (Microbus); L 76 Brown Beige (Microbus); L 22 Medium Grey (Microbus); L 23 Silver Grey (Microbus); L 53 Sealing Wax Red (Deluxe); L 73 Chestnut Brown (Deluxe); L 221 Stone Grey (Microbus); Primer (code 29 / 49); Pearl White (not 1955)
 - **Upholstery:** Black (Kombi / Panel); Beige (Microbus); Westfalia plaid (green-grey); Red vinyl

@@ -41,7 +41,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 **Peterbilt Model 351**
 
-- **Wheels:** Model 351 tandem, four-spring, 10.00-20 on Budd discs; Model 351 tandem, four-spring, 11.00-22 on Budd discs; Model 351 tandem, four-spring, 11.00-22 on Alcoa aluminum; Model 351 tandem, walking beam, 10.00-20 on Budd discs; Model 351 tandem, walking beam, 11.00-22 on Budd discs; Model 351 tandem, walking beam, 11.00-22 on Alcoa aluminum; Model 281 single axle, 10.00-20 on Budd discs; Model 281 single axle, 11.00-22 on Budd discs; Model 281 single axle, 11.00-22 on Alcoa aluminum
+- **Wheels:** Model 351 tandem, four-spring, 10.00-20 on Budd discs; Model 351 tandem, four-spring, 11.00-22 on Budd discs; Model 351 tandem, four-spring, 11.00-22 on Alcoa aluminum; Model 351 tandem, walking beam, 10.00-20 on Budd discs; Model 351 tandem, walking beam, 11.00-22 on Budd discs; Model 351 tandem, walking beam, 11.00-22 on Alcoa aluminum
 - **Engine:** 15 choices
 - **Transmission:** Brown-Lipe 5-speed; Spicer 5-speed; Fuller 5-speed; Spicer 8041-A 4-speed; Fuller Roadranger RT-910 10-speed; Fuller Roadranger RT-12513 13-speed; Eaton Fuller RTO-14915 15-speed (restomod); Eaton Fuller RTLO-18918 18-speed (restomod)
 - **Auxiliary transmission:** None; 3-speed auxiliary (Spicer 8031-Q); 4-speed auxiliary (Spicer 8341)

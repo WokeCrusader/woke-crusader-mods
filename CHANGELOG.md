@@ -1,5 +1,20 @@
 # Changelog
 
+## fs25-beta-17, 2026-12-30
+
+The John Deere 420, 50, 520 and 530 have a simpler paint menu: factory colors, Crusader, Crusader in your own colors, or custom colors. In the Crusader skin they now carry a sword on the hood. The 50, 520 and 530 also get four more exhausts, a repaired top link on the 3-point hitch, and a new place in the shop under medium tractors. Tractors you already own keep their paint.
+
+- Updated: [John Deere 420 Standard (1956-58)](fs25/tractors/JohnDeere420/README.md) 1.2.1.8
+- Updated: [John Deere 50 (1952-56)](fs25/tractors/JohnDeere50/README.md) 1.3.0.2
+- Updated: [John Deere 520 (1956-58)](fs25/tractors/JohnDeere520/README.md) 1.3.0.2
+- Updated: [John Deere 530 (1958-60)](fs25/tractors/JohnDeere530/README.md) 1.3.0.2
+
+## fs25-beta-16, 2026-12-30
+
+Three bridges now cross the creeks between the starting farm and town, so you can haul loads across and hired workers can drive there too. The Bolivar map also has a repair shop next to the IH dealer, a wholesale dock that buys pallets of goods nobody took before, a yard that buys and sells manure and slurry, and five stands where you can fill a tank with water. They appear in your savegame by themselves. There are 51 more open field gates, and every workshop in town now has a marker. The first start after this update can take longer, because the game maps the new roads for hired workers. Everyone needs this map file to join the server.
+
+- Updated: [Bolivar, Missouri 1955 (4x)](fs25/maps-and-towns/Bolivar1955/README.md) 0.1.0.6
+
 ## fs25-beta-15, 2026-12-30
 
 The Bolivar map has 427 new open gates, so you can drive into every field from a road. Nearly every field has a way in on all four sides, and the fences stay. Hired workers get a route through each gate; that part has not been tried in the game yet. The map also has 35 new place icons you can visit, a fuller map picture and a better loading picture. The first start after this update can take longer, because the game maps the new gates for hired workers. Everyone needs this map file to join the server.

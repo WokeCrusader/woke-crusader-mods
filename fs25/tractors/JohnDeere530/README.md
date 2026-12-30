@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_JohnDeere530.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JohnDeere530.zip) (111 MB)
+### [Download WC_FS25_JohnDeere530.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-17/WC_FS25_JohnDeere530.zip) (111 MB)
 
-Version 1.2.0.0, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.3.0.2, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere 530, front left](img/johnDeere530_big.jpg)
 
@@ -49,8 +49,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rim color:** John Deere Yellow; John Deere Green; Industrial Yellow; Black; White; Cream; Silver
 - **Crusader accent colour:** Crusader red; John Deere Yellow; Black; White; John Deere Green
 - **Steering:** Manual steering; Factory power steering (from 1954)
-- **Exhaust:** Tall vertical stack (factory); Short side-outlet stack (clears a cotton-picker basket)
-- **Paint scheme:** Factory: John Deere Green with John Deere Yellow side panels and wheels; Factory: Industrial Yellow with black lettering (Deere industrial line); Crusader: white with red crosses; Crusader: white with black crosses; Crusader: white with blue crosses; Crusader: white with gold crosses; Crusader: cream with red crosses; Crusader: black with red crosses; Crusader, own colours (Main, Rim and Accent pickers); Own colours (Main and Rim colour pickers)
+- **Exhaust:** Tall vertical stack (factory); Short side-outlet stack (clears a cotton-picker basket); Tall exhaust with rain cap, opens when the engine runs; Round muffler, polished stainless steel; Straight stack, 4 in chrome; Curved stack, 4 in chrome, blows to the right
+- **Paint scheme:** Factory: John Deere Green with John Deere Yellow side panels and wheels; Factory: Industrial Yellow with black lettering (Deere industrial line); Crusader; Crusader, your own colors; Custom colors
 - **Weights:** Rear wheel weights (2 x 150 lb); Liquid in the rear tires; Rear wheel weights and liquid in the tires
 - **Air intake:** Under the hood; Air stack with pre-cleaner
 - **Fenders:** Flat-top fenders with grab rails and lamps; Clamshell fenders
@@ -63,6 +63,10 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 Nothing else.
 
 ## Version history
+
+Changelog 1.3.0.0:
+- Four more exhausts: tall one with a rain cap that opens when the engine runs, polished stainless muffler, straight chrome stack, curved chrome stack
+- The short stack now sits on the hood instead of above it
 
 Changelog 1.2.0.0:
 - Dash, hood nose, wheels, axles, hitch and both sides of the engine measured again from photos of real tractors
@@ -84,4 +88,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_JohnDeere530.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `45db9bafc3b3905f05da071e126d34e5e55c9a6a7aced5ef372e46bf15607889`
+Checksum (SHA-256): `0aa604b98f70f681f314bb55ef8ab171c7ee3d77a86a4b8f4bf6b3514aa2f6c1`

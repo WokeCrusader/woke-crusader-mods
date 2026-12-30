@@ -86,7 +86,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Spare tire:** Spare under the bed; Spare standing at the front of the bed, passenger side (needs that corner free); No spare
 - **Tachometer and A-pillar gauges:** Factory gauges; Factory tachometer; A-pillar gauges: exhaust and transmission temperature, boost with a turbo engine; Factory tachometer and A-pillar gauges
 - **Paint theme:** Factory (as ordered); Factory + dealer pinstripes; Explorer package stripes; Crusader (white / red); Crusader (Colonial White / Bright Canyon Red); Crusader (Raven Black / Bright Canyon Red); Crusader (white / Dark Shadow Blue); Crusader, own colours (crosses in red); Ecto Camo (worn black, repaired camo, rust)
-- **Convenience and tachometer:** 16 choices
+- **Convenience and tachometer:** None (crank windows), fixed rear glass; Sliding rear window; Tilt steering wheel + speed control, fixed rear glass; Air conditioning, fixed rear glass; Air conditioning + tilt wheel + speed control, fixed rear glass; A/C, tilt, speed control + sliding rear window; A/C, tilt, speed control + power windows and locks, fixed rear glass; Everything: A/C, tilt, speed control, power windows/locks, sliding window
 - **Steps & mud flaps:** None; Rear mud flaps; Front and rear mud flaps; Running boards (dealer); Running boards + mud flaps; Chrome step bars (dealer); Step bars + mud flaps
 - **Flags:** 15 choices
 - **Rear-window gun rack:** None; Empty two-gun rack; Rack + lever-action .30-30; Rack + side-by-side 12 ga double; Rack + AR-15 rifle; Rack + lever-action .30-30 + side-by-side 12 ga double; Rack + lever-action .30-30 + AR-15 rifle; Rack + side-by-side 12 ga double + AR-15 rifle
@@ -144,7 +144,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear seat:** Forward-facing rear bench; Two center-facing jump seats
 - **Tachometer and A-pillar gauges:** Factory gauges; Factory tachometer; A-pillar gauges: exhaust and transmission temperature, boost with a turbo engine; Factory tachometer and A-pillar gauges
 - **Paint theme:** Factory (as ordered); Factory + dealer pinstripes; Explorer package stripes; Crusader (white / red); Crusader (Colonial White / Bright Canyon Red); Crusader (Raven Black / Bright Canyon Red); Crusader (white / Dark Shadow Blue); Crusader, own colours (crosses in red); Ecto Camo (worn black, repaired camo, rust)
-- **Convenience and tachometer:** 16 choices
+- **Convenience and tachometer:** None (crank windows), fixed rear glass; Sliding rear window; Tilt steering wheel + speed control, fixed rear glass; Air conditioning, fixed rear glass; Air conditioning + tilt wheel + speed control, fixed rear glass; A/C, tilt, speed control + sliding rear window; A/C, tilt, speed control + power windows and locks, fixed rear glass; Everything: A/C, tilt, speed control, power windows/locks, sliding window
 - **Steps & mud flaps:** None; Rear mud flaps; Front and rear mud flaps; Running boards (dealer); Running boards + mud flaps; Chrome step bars (dealer); Step bars + mud flaps
 - **Flags:** 15 choices
 - **Rear-window gun rack:** None; Empty two-gun rack; Rack + lever-action .30-30; Rack + side-by-side 12 ga double; Rack + AR-15 rifle; Rack + lever-action .30-30 + side-by-side 12 ga double; Rack + lever-action .30-30 + AR-15 rifle; Rack + side-by-side 12 ga double + AR-15 rifle
@@ -201,7 +201,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Spare tire:** Spare under the bed; Spare standing at the front of the bed, passenger side (needs that corner free); No spare
 - **Tachometer and A-pillar gauges:** Factory gauges; Factory tachometer; A-pillar gauges: exhaust and transmission temperature, boost with a turbo engine; Factory tachometer and A-pillar gauges
 - **Paint theme:** Factory (as ordered); Factory + dealer pinstripes; Explorer package stripes; Crusader (white / red); Crusader (Colonial White / Bright Canyon Red); Crusader (Raven Black / Bright Canyon Red); Crusader (white / Dark Shadow Blue); Crusader, own colours (crosses in red); Ecto Camo (worn black, repaired camo, rust)
-- **Convenience and tachometer:** 16 choices
+- **Convenience and tachometer:** None (crank windows), fixed rear glass; Sliding rear window; Tilt steering wheel + speed control, fixed rear glass; Air conditioning, fixed rear glass; Air conditioning + tilt wheel + speed control, fixed rear glass; A/C, tilt, speed control + sliding rear window; A/C, tilt, speed control + power windows and locks (owner conversion: power windows/locks NA on 1986 Crew Cab), fixed rear glass; Everything: A/C, tilt, speed control, power windows/locks, sliding window (owner conversion: power windows/locks NA on 1986 Crew Cab)
 - **Steps & mud flaps:** None; Rear mud flaps; Front and rear mud flaps; Running boards (dealer); Running boards + mud flaps; Chrome step bars (dealer); Step bars + mud flaps
 - **Flags:** 15 choices
 - **Rear-window gun rack:** None; Empty two-gun rack; Rack + lever-action .30-30; Rack + side-by-side 12 ga double; Rack + AR-15 rifle; Rack + lever-action .30-30 + side-by-side 12 ga double; Rack + lever-action .30-30 + AR-15 rifle; Rack + side-by-side 12 ga double + AR-15 rifle
@@ -257,7 +257,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Spare tire:** Spare under the bed; Spare standing at the front of the bed, passenger side (needs that corner free); No spare
 - **Tachometer and A-pillar gauges:** Factory gauges; Factory tachometer; A-pillar gauges: exhaust and transmission temperature, boost with a turbo engine; Factory tachometer and A-pillar gauges
 - **Paint theme:** Factory (as ordered); Factory + dealer pinstripes; Explorer package stripes; Crusader (white / red); Crusader (Colonial White / Bright Canyon Red); Crusader (Raven Black / Bright Canyon Red); Crusader (white / Dark Shadow Blue); Crusader, own colours (crosses in red); Ecto Camo (worn black, repaired camo, rust)
-- **Convenience and tachometer:** 16 choices
+- **Convenience and tachometer:** None (crank windows), fixed rear glass; Sliding rear window; Tilt steering wheel + speed control, fixed rear glass; Air conditioning, fixed rear glass; Air conditioning + tilt wheel + speed control, fixed rear glass; A/C, tilt, speed control + sliding rear window; A/C, tilt, speed control + power windows and locks, fixed rear glass; Everything: A/C, tilt, speed control, power windows/locks, sliding window
 - **Steps & mud flaps:** None; Rear mud flaps; Front and rear mud flaps; Running boards (dealer); Running boards + mud flaps; Chrome step bars (dealer); Step bars + mud flaps
 - **Flags:** 15 choices
 - **Rear-window gun rack:** None; Empty two-gun rack; Rack + lever-action .30-30; Rack + side-by-side 12 ga double; Rack + AR-15 rifle; Rack + lever-action .30-30 + side-by-side 12 ga double; Rack + lever-action .30-30 + AR-15 rifle; Rack + side-by-side 12 ga double + AR-15 rifle
@@ -309,7 +309,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Spare tire:** Spare under the bed; Spare standing at the front of the bed, passenger side (needs that corner free); No spare
 - **Tachometer and A-pillar gauges:** Factory gauges; Factory tachometer; A-pillar gauges: exhaust and transmission temperature, boost with a turbo engine; Factory tachometer and A-pillar gauges
 - **Paint theme:** Factory (as ordered); Factory + dealer pinstripes; Explorer package stripes; Crusader (white / red); Crusader (Colonial White / Bright Canyon Red); Crusader (Raven Black / Bright Canyon Red); Crusader (white / Dark Shadow Blue); Crusader, own colours (crosses in red); Ecto Camo (worn black, repaired camo, rust)
-- **Convenience and tachometer:** 16 choices
+- **Convenience and tachometer:** None (crank windows), fixed rear glass; Sliding rear window; Tilt steering wheel + speed control, fixed rear glass; Air conditioning, fixed rear glass; Air conditioning + tilt wheel + speed control, fixed rear glass; A/C, tilt, speed control + sliding rear window; A/C, tilt, speed control + power windows and locks, fixed rear glass; Everything: A/C, tilt, speed control, power windows/locks, sliding window
 - **Steps & mud flaps:** None; Rear mud flaps; Front and rear mud flaps; Running boards (dealer); Running boards + mud flaps; Chrome step bars (dealer); Step bars + mud flaps
 - **Flags:** 15 choices
 - **Rear-window gun rack:** None; Empty two-gun rack; Rack + lever-action .30-30; Rack + side-by-side 12 ga double; Rack + AR-15 rifle; Rack + lever-action .30-30 + side-by-side 12 ga double; Rack + lever-action .30-30 + AR-15 rifle; Rack + side-by-side 12 ga double + AR-15 rifle
@@ -366,7 +366,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear seat:** Forward-facing rear bench; Two center-facing jump seats
 - **Tachometer and A-pillar gauges:** Factory gauges; Factory tachometer; A-pillar gauges: exhaust and transmission temperature, boost with a turbo engine; Factory tachometer and A-pillar gauges
 - **Paint theme:** Factory (as ordered); Factory + dealer pinstripes; Explorer package stripes; Crusader (white / red); Crusader (Colonial White / Bright Canyon Red); Crusader (Raven Black / Bright Canyon Red); Crusader (white / Dark Shadow Blue); Crusader, own colours (crosses in red); Ecto Camo (worn black, repaired camo, rust)
-- **Convenience and tachometer:** 16 choices
+- **Convenience and tachometer:** None (crank windows), fixed rear glass; Sliding rear window; Tilt steering wheel + speed control, fixed rear glass; Air conditioning, fixed rear glass; Air conditioning + tilt wheel + speed control, fixed rear glass; A/C, tilt, speed control + sliding rear window; A/C, tilt, speed control + power windows and locks, fixed rear glass; Everything: A/C, tilt, speed control, power windows/locks, sliding window
 - **Steps & mud flaps:** None; Rear mud flaps; Front and rear mud flaps; Running boards (dealer); Running boards + mud flaps; Chrome step bars (dealer); Step bars + mud flaps
 - **Flags:** 15 choices
 - **Rear-window gun rack:** None; Empty two-gun rack; Rack + lever-action .30-30; Rack + side-by-side 12 ga double; Rack + AR-15 rifle; Rack + lever-action .30-30 + side-by-side 12 ga double; Rack + lever-action .30-30 + AR-15 rifle; Rack + side-by-side 12 ga double + AR-15 rifle
@@ -419,7 +419,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear seat:** Forward-facing rear bench; Two center-facing jump seats
 - **Tachometer and A-pillar gauges:** Factory gauges; Factory tachometer; A-pillar gauges: exhaust and transmission temperature, boost with a turbo engine; Factory tachometer and A-pillar gauges
 - **Paint theme:** Factory (as ordered); Factory + dealer pinstripes; Explorer package stripes; Crusader (white / red); Crusader (Colonial White / Bright Canyon Red); Crusader (Raven Black / Bright Canyon Red); Crusader (white / Dark Shadow Blue); Crusader, own colours (crosses in red); Ecto Camo (worn black, repaired camo, rust)
-- **Convenience and tachometer:** 16 choices
+- **Convenience and tachometer:** None (crank windows), fixed rear glass; Sliding rear window; Tilt steering wheel + speed control, fixed rear glass; Air conditioning, fixed rear glass; Air conditioning + tilt wheel + speed control, fixed rear glass; A/C, tilt, speed control + sliding rear window; A/C, tilt, speed control + power windows and locks, fixed rear glass; Everything: A/C, tilt, speed control, power windows/locks, sliding window
 - **Steps & mud flaps:** None; Rear mud flaps; Front and rear mud flaps; Running boards (dealer); Running boards + mud flaps; Chrome step bars (dealer); Step bars + mud flaps
 - **Flags:** 15 choices
 - **Rear-window gun rack:** None; Empty two-gun rack; Rack + lever-action .30-30; Rack + side-by-side 12 ga double; Rack + AR-15 rifle; Rack + lever-action .30-30 + side-by-side 12 ga double; Rack + lever-action .30-30 + AR-15 rifle; Rack + side-by-side 12 ga double + AR-15 rifle

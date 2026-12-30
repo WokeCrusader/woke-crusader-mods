@@ -50,11 +50,9 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 **Chevrolet 6400 Grain Truck (1955-57)**
 
-- **Body:** 12 ft grain box, 24 in sides (4800 l); 12 ft grain box + 12 in sideboards (7200 l); 12 ft stake body; 12 ft platform with headboard; 12 ft bare flatbed; 24 in sides; sideboards; none
-- **Trailer:** grain box; none
+- **Body:** 12 ft grain box, 24 in sides (4800 l); 12 ft grain box + 12 in sideboards (7200 l); 12 ft stake body; 12 ft platform with headboard; 12 ft bare flatbed
 - **Engine:** 235 Thriftmaster six, 1955 rating (123 hp); 235 Thriftmaster six, 1956-57 rating (140 hp); 261 Jobmaster six (148 hp); 265 Taskmaster V8 (approx. 155 hp); Cummins 5.9 12-valve diesel swap, 160 hp; Cummins 5.9 12-valve diesel swap, 215 hp
 - **Transmission:** 4-speed Synchro-Mesh, floor shift; 5-speed Synchro-Mesh, 1956-57; Powermatic 6-speed automatic, 1956-57; NV4500 5-speed, floor shift (modern swap)
-- **Straps:** platform; none
 - **Main color:** 22 choices
 - **Rim color:** 22 choices
 - **Dash and interior paint:** 22 choices
@@ -89,11 +87,9 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 **Chevrolet 6400 Stake / Platform Truck (1955-57)**
 
 - **Bed equipment:** None; .50 cal tripod
-- **Body:** 12 ft stake body; 12 ft platform with headboard; 12 ft bare flatbed; Backwoods Ranch Flat gooseneck bed, 11.3 ft; Backwoods Oak Deck gooseneck bed, 11.3 ft; Backwoods Skirted gooseneck bed, 11.3 ft; Backwoods Hauler gooseneck bed, 11.3 ft; Backwoods Tradesman gooseneck bed, 11.3 ft; 24 in sides; sideboards; none
-- **Trailer:** grain box; none
+- **Body:** 12 ft stake body; 12 ft platform with headboard; 12 ft bare flatbed; Backwoods Ranch Flat gooseneck bed, 11.3 ft; Backwoods Oak Deck gooseneck bed, 11.3 ft; Backwoods Skirted gooseneck bed, 11.3 ft; Backwoods Hauler gooseneck bed, 11.3 ft; Backwoods Tradesman gooseneck bed, 11.3 ft
 - **Engine:** 235 Thriftmaster six, 1955 rating (123 hp); 235 Thriftmaster six, 1956-57 rating (140 hp); 261 Jobmaster six (148 hp); 265 Taskmaster V8 (approx. 155 hp); Cummins 5.9 12-valve diesel swap, 160 hp; Cummins 5.9 12-valve diesel swap, 215 hp
 - **Transmission:** 4-speed Synchro-Mesh, floor shift; 5-speed Synchro-Mesh, 1956-57; Powermatic 6-speed automatic, 1956-57; NV4500 5-speed, floor shift (modern swap)
-- **Straps:** platform; none
 - **Main color:** 22 choices
 - **Rim color:** 22 choices
 - **Dash and interior paint:** 22 choices

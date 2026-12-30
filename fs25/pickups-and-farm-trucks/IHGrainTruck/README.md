@@ -28,11 +28,9 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 ## Options in the shop
 
 - **Wheels:** 8.25-20 10-ply, dual rear; 7.50-20 8-ply, dual rear (R-160 recommended); Disc wheels (stock); Dayton cast spoke wheels
-- **Body:** 12 ft grain box, 24 in sides (4800 l); 12 ft grain box + 12 in sideboards (7200 l); 12 ft stake rack; 12 ft flatbed; 24 in sides; sideboards; none
-- **Trailer:** grain box; none
+- **Body:** 12 ft grain box, 24 in sides (4800 l); 12 ft grain box + 12 in sideboards (7200 l); 12 ft stake rack; 12 ft flatbed
 - **Engine:** Silver Diamond 240 (131 hp); Black Diamond 264 (140 hp)
 - **Transmission:** 5-speed x 2; 4-speed x 2
-- **Straps:** platform; none
 - **Main color:** Harvester Red (70019); Canyon Red (70524); Black Canyon Black (9000); Gulfstream Blue (11220); Chesapeake Gray (30456); Adirondack Green (40409); Cumberland Green (41625); Cascade Light Green (41626); Valencia Orange (60115); Apache Yellow (80315); Yuma Cream (80704); White (Crusader); Primer Gray (shop)
 - **Rim color:** Black (factory); Harvester Red; Cream; White
 - **Dash paint:** Harvester Red (70019); Canyon Red (70524); Black Canyon Black (9000); Gulfstream Blue (11220); Chesapeake Gray (30456); Adirondack Green (40409); Cumberland Green (41625); Cascade Light Green (41626); Valencia Orange (60115); Apache Yellow (80315); Yuma Cream (80704); White (Crusader); Primer Gray (shop)

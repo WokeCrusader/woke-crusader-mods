@@ -28,10 +28,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 ## Options in the shop
 
 - **Bed equipment:** None; .50 cal tripod
-- **Body:** 12 ft stake body; 12 ft platform with headboard; 12 ft bare flatbed; 24 in sides; sideboards; none
-- **Trailer:** grain box; none
+- **Body:** 12 ft stake body; 12 ft platform with headboard; 12 ft bare flatbed
 - **Engine:** 248 GMC six, 1955 (130 hp); 270 GMC six, 1956-57 (270B, 140 hp); 288 V8, Pontiac-built, 1955 (155 hp); 316 V8, Pontiac-built, 1956-57 (180 hp)
-- **Straps:** platform; none
 - **Main color:** Delta Green (1); Aspen Green (3); Marlin Blue (10); Placid Blue (11); Aqua Blue (2); Seminole Brown (5); Omaha Orange (7); Chrome Yellow (8); Flame Red (9); Harmony Gray (13); Ebony Black (4); Dover White (12); Panama Cream (6); Prime (14-17, factory primer)
 - **Rim color:** Delta Green (1); Aspen Green (3); Marlin Blue (10); Placid Blue (11); Aqua Blue (2); Seminole Brown (5); Omaha Orange (7); Chrome Yellow (8); Flame Red (9); Harmony Gray (13); Ebony Black (4); Dover White (12); Panama Cream (6); Prime (14-17, factory primer)
 - **Dash and interior paint:** Delta Green (1); Aspen Green (3); Marlin Blue (10); Placid Blue (11); Aqua Blue (2); Seminole Brown (5); Omaha Orange (7); Chrome Yellow (8); Flame Red (9); Harmony Gray (13); Ebony Black (4); Dover White (12); Panama Cream (6); Prime (14-17, factory primer)

@@ -30,9 +30,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Wheels:** 10.00-20 12-ply; 9.00-20 10-ply
 - **Hitch:** Rear pintle hook; Rear ball hitch
 - **Engine:** 317 Cargo King V8 (170 hp, 286 lb-ft); 279 Cargo King V8 (152 hp, 246 lb-ft)
-- **Body:** 12 ft grain box, 24 in sides (4800 l); 12 ft grain box + 12 in sideboards (7200 l); 12 ft steel dump body (4800 l); 12 ft stake rack; 12 ft milk-can rack (32 x 10 gal cans, 1211 l); 12 ft flatbed; 24 in sides; sideboards; none
-- **Trailer:** grain box; none; dump body
-- **Straps:** platform; none
+- **Body:** 12 ft grain box, 24 in sides (4800 l); 12 ft grain box + 12 in sideboards (7200 l); 12 ft steel dump body (4800 l); 12 ft stake rack; 12 ft milk-can rack (32 x 10 gal cans, 1211 l); 12 ft flatbed
 - **Main color:** 16 choices
 - **Dash and interior paint:** 16 choices
 - **Seat upholstery:** Saddle brown vinyl; Black vinyl; Red vinyl; Gray woven cloth

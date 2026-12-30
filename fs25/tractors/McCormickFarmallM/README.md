@@ -33,7 +33,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 - **Front end and tires:** 29 choices
 - **Hitch:** Swinging drawbar; Fast Hitch, two sockets
-- **Model and fuel:** 19 choices
+- **Model and fuel:** Farmall M, gasoline; Farmall M, distillate; Farmall M, kerosene; Farmall M, LP-gas conversion; Farmall MD, diesel; Farmall Super M, gasoline; Farmall Super M, LP-gas; Farmall Super MD, diesel; Farmall Super M-TA, gasoline; Farmall Super M-TA, LP-gas; Farmall Super MD-TA, diesel
 - **Paint:** Farmall red; Faded red; White; Industrial yellow; Black; Cream; Red oxide primer; Crusader (white and red); Crusader red
 - **Rims:** Silver; Farmall red; White; Cream; Black; Industrial yellow
 - **Exhaust:** Muffler with rain cap; Muffler, open pipe; Straight pipe; Stainless muffler with rain cap

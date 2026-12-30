@@ -56,7 +56,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Air intake:** Pre-cleaner cap; Pre-cleaner with glass bowl
 - **Radio:** Without radio; 6-volt radio on the left fender (goes with the fenders)
 - **Transmission:** 4-speed gearbox; 5-speed gearbox
-- **Engine:** 113 cu in two-cylinder, gasoline (Nebraska 599); 113 cu in two-cylinder, gasoline, 5-speed (Nebraska 599); 113 cu in two-cylinder, all-fuel (Nebraska 600); 113 cu in two-cylinder, all-fuel, 5-speed (Nebraska 600); 113 cu in two-cylinder, LP-gas; 113 cu in two-cylinder, LP-gas, 5-speed
+- **Engine:** 113 cu in two-cylinder, gasoline (Nebraska 599); 113 cu in two-cylinder, all-fuel (Nebraska 600); 113 cu in two-cylinder, LP-gas
 
 ## Also needs
 

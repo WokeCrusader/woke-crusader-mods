@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_JohnDeere420.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-11/WC_FS25_JohnDeere420.zip) (146 MB)
+### [Download WC_FS25_JohnDeere420.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-17/WC_FS25_JohnDeere420.zip) (146 MB)
 
-Version 1.2.1.4, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.2.1.8, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere 420 Standard, front left](img/johnDeere420_big.jpg)
 
@@ -45,7 +45,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Clutch and reverser:** Standard clutch; Direction reverser, every gear also backwards; Live power shaft with two-stage clutch
 - **Exhaust:** Factory muffler, slim; Round muffler; Straight pipe, 2 x 48 in, black; Straight pipe, 2 x 48 in, chrome; Curved pipe, chrome; Round muffler, stainless
 - **Steering:** Upright steering wheel; Slanted steering wheel, late 1957-58; Upright steering wheel, power steering; Slanted steering wheel, power steering
-- **Paint scheme:** Factory: John Deere Green with John Deere Yellow side panels and wheels; Factory: Industrial Yellow with black lettering (Deere industrial line); Crusader: white with red crosses; Crusader: white with black crosses; Crusader: white with blue crosses; Crusader: white with gold crosses; Crusader: cream with red crosses; Crusader: black with red crosses; Crusader, own colours (Main, Rim and Accent pickers); Own colours (Main and Rim colour pickers)
+- **Paint scheme:** Factory: John Deere Green with John Deere Yellow side panels and wheels; Factory: Industrial Yellow with black lettering (Deere industrial line); Crusader; Crusader, your own colors; Custom colors
 - **Weights:** Rear wheel weights (2 x 73 lb); Front bumper weight + front wheel weights; Front and rear weights
 - **Fenders:** Rear fenders; Without fenders
 - **Seat:** Black cushions; Yellow cushions
@@ -57,7 +57,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Hood lettering:** Yellow stripe, 1956-58; All green with yellow letters, early 1956
 - **Radio:** Without radio; 6-volt radio on the left fender (goes with the fenders)
 - **Transmission:** 4-speed gearbox; 5-speed gearbox
-- **Engine:** 113 cu in two-cylinder, gasoline (Nebraska 599); 113 cu in two-cylinder, gasoline, 5-speed (Nebraska 599); 113 cu in two-cylinder, all-fuel (Nebraska 600); 113 cu in two-cylinder, all-fuel, 5-speed (Nebraska 600); 113 cu in two-cylinder, LP-gas; 113 cu in two-cylinder, LP-gas, 5-speed
+- **Engine:** 113 cu in two-cylinder, gasoline (Nebraska 599); 113 cu in two-cylinder, all-fuel (Nebraska 600); 113 cu in two-cylinder, LP-gas
 
 ## Also needs
 
@@ -85,4 +85,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_JohnDeere420.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `0eae29e7ae17f9c07695122f99eaaf6c6aeae389298cb7cb9eee3c932944ab7f`
+Checksum (SHA-256): `4c9c0dcab9b8248ee49fa828448b9daec9eee0ce0e81e6b4f7455a6e280dcd94`

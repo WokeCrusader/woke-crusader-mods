@@ -31,9 +31,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Hitch:** Rear pintle hook; Rear ball hitch
 - **Bed equipment:** None; .50 cal tripod
 - **Engine:** 317 Cargo King V8 (170 hp, 286 lb-ft); 279 Cargo King V8 (152 hp, 246 lb-ft)
-- **Body:** 12 ft stake rack; 12 ft flatbed; 24 in sides; sideboards; none
-- **Trailer:** grain box; none; dump body
-- **Straps:** platform; none
+- **Body:** 12 ft stake rack; 12 ft flatbed
 - **Main color:** 16 choices
 - **Dash and interior paint:** 16 choices
 - **Seat upholstery:** Saddle brown vinyl; Black vinyl; Red vinyl; Gray woven cloth
