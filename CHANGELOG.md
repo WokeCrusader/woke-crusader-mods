@@ -1,5 +1,22 @@
 # Changelog
 
+## fs25-beta-23, 2026-12-30
+
+The Hudson Hornet, the Hudson trucks, the Mack B61 dump, the 1955 Chevrolet cars, the GMC 350, the International pickups, Old Blue and the Waterloo Boy now have the simpler paint menu: factory colors, Crusader, Crusader in your own colors, or custom colors. The Peterbilt 350/351 can wear the Crusader crosses on your own colors. The headlights of the cars and trucks now light the road and stay on when you switch to high beam. The GMC 350 has new wood boards in its box. Machines you already own from this update keep their paint, also when you change something else on them in the workshop.
+
+- Updated: [Old Blue 1979 Peterbilt 359](fs25/semi-trucks/BackwoodsOldBlue/README.md) 1.4.0.5
+- Updated: [Chevrolet 150 / 210 / Bel Air 4-door sedan (1955)](fs25/cars-and-motorbikes/Chevrolet55Sedan/README.md) 0.1.1.4
+- Updated: [Chevrolet 210 taxicab (1955)](fs25/cars-and-motorbikes/Chevrolet55Taxi/README.md) 0.1.1.4
+- Updated: [Chevrolet 210 Townsman 4-door wagon (1955)](fs25/cars-and-motorbikes/Chevrolet55Wagon/README.md) 0.1.1.4
+- Updated: [GMC 350 Grain Truck (1955-57)](fs25/pickups-and-farm-trucks/GMC350/README.md) 0.1.2.7
+- Updated: [GMC 350 Stake / Platform Truck (1955-57)](fs25/pickups-and-farm-trucks/GMC350Stake/README.md) 0.1.2.7
+- Updated: [Hudson Hornet 1953](fs25/cars-and-motorbikes/HudsonHornet/README.md) 1.0.3.10
+- Updated: [Hudson Trucks](fs25/pickups-and-farm-trucks/HudsonTrucks/README.md) 1.0.1.4
+- Updated: [International L / R / S Pickups (1950-57)](fs25/pickups-and-farm-trucks/IH_Pickups/README.md) 0.2.1.4
+- Updated: [Mack B-61 Dump](fs25/semi-trucks/MackB61Dump/README.md) 1.1.1.6
+- Updated: [Peterbilt 280 / 281 / 350 / 351](fs25/semi-trucks/Peterbilt351/README.md) 2.1.5.6
+- Updated: [Waterloo Boy](fs25/tractors/WaterlooBoy/README.md) 1.0.7.2
+
 ## fs25-beta-22, 2026-12-30
 
 The Chevrolet Advance Design pickups, the John Deere 40, 60, 320, 330, 420W, 430, 430W, A and B and the Allis-Chalmers CA now have the simpler paint menu: factory colors, Crusader, Crusader in your own colors, or custom colors. Their headlights now light the road and stay on when you switch to high beam. The John Deere 60, A and B get four more exhausts, and the A and B can have a 3-point hitch. On the John Deere 40, 50, 60, 320, 330, 420, 420W, 430, 430W, 520 and 530 the Crusader swords and crosses are repaired, and they take the color you pick. All of these machines keep an older Crusader paint when you change something else on them in the workshop.

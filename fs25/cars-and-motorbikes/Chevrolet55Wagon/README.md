@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_Chevrolet55Wagon.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_Chevrolet55Wagon.zip) (7.7 MB)
+### [Download WC_FS25_Chevrolet55Wagon.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-23/WC_FS25_Chevrolet55Wagon.zip) (7.7 MB)
 
-Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Chevrolet 210 Townsman 4-door wagon (1955), front left](img/chevy55Wagon_big.jpg)
 
@@ -41,7 +41,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Sticker, rear left:** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Sticker, rear right:** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
-- **Paint scheme (1955 factory colours, Crusader, own colours):** 41 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme (1955 factory colours, Crusader, own colours):** 38 choices
 
 ## Keys
 
@@ -70,4 +71,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Chevrolet55Wagon.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `736889f7327cbc2923b5520e17d3d4da06a1d8a610c1ac1ed964d0d9add1cee9`
+Checksum (SHA-256): `fe9ba58f3b01e6f6ddc71e0360fdf720d51fce084b759e03084831dc59a40886`

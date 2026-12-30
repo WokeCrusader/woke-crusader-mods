@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_WaterlooBoy.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_WaterlooBoy.zip) (39 MB)
+### [Download WC_FS25_WaterlooBoy.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-23/WC_FS25_WaterlooBoy.zip) (39 MB)
 
-Version 1.0.7.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.0.7.2, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Waterloo Boy Model N, 1920 to 1924, front left](img/waterlooBoyN_big.jpg)
 
@@ -34,14 +34,15 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Wheels:** Steel wheels, angle cleats; Steel wheels, 8 in extension rims; Spade lugs; Spade lugs, 8 in extension rims; Bolted flat rubber, all wheels; Bolted tread rubber, rear; CUSTOM air tires; CUSTOM road bands over cleats
 - **Hitch:** Drawbar; CUSTOM Category I three-point hitch
 - **Engine:** Model N, 465 cu in, 2 speeds; CUSTOM Cummins 5.9 12-valve
-- **Color: frame, fenders, axles:** Waterloo green; Waterloo yellow; Waterloo red; Overtime green; Overtime gray; Overtime orange; Overtime red; Crusader; Crusader red
+- **Color: frame, fenders, axles:** Waterloo green; Waterloo yellow; Waterloo red; Overtime green; Overtime gray; Overtime orange; Overtime red; Plain white
 - **Color: engine:** Waterloo green; Waterloo yellow; Waterloo red; Overtime green; Overtime gray; Overtime orange; Overtime red
 - **Color: flywheel:** Waterloo green; Waterloo yellow; Waterloo red; Overtime green; Overtime gray; Overtime orange; Overtime red
 - **Color: belt pulley:** Waterloo green; Waterloo yellow; Waterloo red; Overtime green; Overtime gray; Overtime orange; Overtime red
 - **Color: fuel tank, radiator:** Waterloo green; Waterloo yellow; Waterloo red; Overtime green; Overtime gray; Overtime orange; Overtime red
 - **Color: wheels:** Waterloo green; Waterloo yellow; Waterloo red; Overtime green; Overtime gray; Overtime orange; Overtime red
 - **Color: hub caps:** Waterloo green; Waterloo yellow; Waterloo red; Overtime green; Overtime gray; Overtime orange; Overtime red
-- **Paint scheme:** Factory green, 1920 Model N; Factory green, red engine and flywheel; Factory green, late yellow lettering; Overtime (Britain and Ireland); Custom colors; Crusader (white and red); Crusader red
+- **Paint scheme:** Factory green, 1920 Model N; Factory green, red engine and flywheel; Factory green, late yellow lettering; Overtime (Britain and Ireland); Custom colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
 - **Lettering:** Red with yellow edge; Yellow; Overtime; No lettering
 - **Canopy or umbrella:** None; Canopy top, with CUSTOM hanging lantern; Canopy top with curtains, with CUSTOM hanging lantern; CUSTOM umbrella
 - **Air cleaner:** Air stack; Bennett air cleaner; Donaldson air cleaner
@@ -60,14 +61,15 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Wheels:** Steel wheels, angle cleats; Steel wheels, 8 in extension rims; Spade lugs; Spade lugs, 8 in extension rims; Bolted flat rubber, all wheels; Bolted tread rubber, rear; CUSTOM air tires; CUSTOM road bands over cleats
 - **Hitch:** Drawbar; CUSTOM Category I three-point hitch
 - **Engine:** Model R, 465 cu in, 1 speed; Early Model N, 465 cu in, 2 speeds; CUSTOM Cummins 5.9 12-valve
-- **Color: frame, fenders, axles:** Waterloo green; Waterloo yellow; Waterloo red; Overtime green; Overtime gray; Overtime orange; Overtime red; Crusader; Crusader red
+- **Color: frame, fenders, axles:** Waterloo green; Waterloo yellow; Waterloo red; Overtime green; Overtime gray; Overtime orange; Overtime red; Plain white
 - **Color: engine:** Waterloo green; Waterloo yellow; Waterloo red; Overtime green; Overtime gray; Overtime orange; Overtime red
 - **Color: flywheel:** Waterloo green; Waterloo yellow; Waterloo red; Overtime green; Overtime gray; Overtime orange; Overtime red
 - **Color: belt pulley:** Waterloo green; Waterloo yellow; Waterloo red; Overtime green; Overtime gray; Overtime orange; Overtime red
 - **Color: fuel tank, radiator:** Waterloo green; Waterloo yellow; Waterloo red; Overtime green; Overtime gray; Overtime orange; Overtime red
 - **Color: wheels:** Waterloo green; Waterloo yellow; Waterloo red; Overtime green; Overtime gray; Overtime orange; Overtime red
 - **Color: hub caps:** Waterloo green; Waterloo yellow; Waterloo red; Overtime green; Overtime gray; Overtime orange; Overtime red
-- **Paint scheme:** Factory green, 1920 Model N; Factory green, red engine and flywheel; Factory green, late yellow lettering; Overtime (Britain and Ireland); Custom colors; Crusader (white and red); Crusader red
+- **Paint scheme:** Factory green, 1920 Model N; Factory green, red engine and flywheel; Factory green, late yellow lettering; Overtime (Britain and Ireland); Custom colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
 - **Lettering:** Red with yellow edge; Yellow; Overtime; No lettering
 - **Canopy or umbrella:** None; Canopy top, with CUSTOM hanging lantern; Canopy top with curtains, with CUSTOM hanging lantern; CUSTOM umbrella
 - **Air cleaner:** Air stack; Bennett air cleaner; Donaldson air cleaner
@@ -151,4 +153,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_WaterlooBoy.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `006182942b73fc65b62439c14bcef66ae6972f1a673a876b9a1634c64e693c20`
+Checksum (SHA-256): `2e8d786ce76f7ab83ef82c1c5d9494e43ddd3115feb6e1ce1e0f3d01c3706495`

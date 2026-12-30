@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_MackB61Dump.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_MackB61Dump.zip) (18 MB)
+### [Download WC_FS25_MackB61Dump.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-23/WC_FS25_MackB61Dump.zip) (18 MB)
 
-Version 1.1.1.3, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.1.1.6, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Mack B-61 Dump, front left](img/mackB61Dump_big.jpg)
 
@@ -39,10 +39,12 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Transmission:** Mack TR-72 5-speed; Mack TR-720 5-speed, overdrive top; Mack TR-671 5-speed; Mack TR-6710 5-speed, overdrive top; Mack TR-7220 5-speed, overdrive top; Fuller 5A 5-speed; Spicer 5-speed; Fuller R-96 Roadranger 10-speed
 - **Auxiliary transmission:** None; Mack Duplex 2-speed compound (TRD); Mack Duplex with low hole (TRDX); Mack Triplex 3-speed compound (TRT); Mack Quadruplex 4-speed compound (TRQ); Mack Quadruplex TRQ-7210 with overgear; Brown-Lipe 8031C auxiliary; Mack 8031G auxiliary; Brown-Lipe 8035G auxiliary; Spicer 8000 4-speed auxiliary; Brown-Lipe "Brownie" 3-speed auxiliary
 - **Rear axle:** Mack SWD 571 bogie, 40,000 lb (8.38); Mack SWD 571 bogie, deep reduction 11.8 (11.8); Mack SWDL 56 bogie, 34,000 lb (7.24); Mack SWD 68 bogie (SX) (9.02); Mack SWD 592 bogie (SX) (9.02); Mack 2-speed rear (10.3 / 7.24); Rockwell-Standard LHARNX11 2-speed tandem (6.17 / 4.44)
-- **Cab, hood and fenders:** Mack Green No. 804; Black; Mack Red; Highway Yellow; Orange; Gray; White; Dark blue; Forest green; Crusader (white and red); Crusader red
-- **Dump body:** Body red; Mack Green No. 804; Black; Mack Red; Highway Yellow; Orange; Gray; White; Dark blue; Forest green; Crusader (white and red); Crusader red
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Cab, hood and fenders:** Mack Green No. 804; Black; Mack Red; Highway Yellow; Orange; Gray; White; Dark blue; Forest green; Red; Plain blue; Plain Crusader red
+- **Dump body:** Body red; Mack Green No. 804; Black; Mack Red; Highway Yellow; Orange; Gray; White; Dark blue; Forest green; Red
 - **Wheels:** Wheel red; Mack Green No. 804; Black; Mack Red; Highway Yellow; Orange; Gray; White; Dark blue; Forest green
-- **Frame:** Black; Mack Green No. 804; Mack Red; Highway Yellow; Orange; Gray; White; Dark blue; Forest green
+- **Frame:** Frame black; Mack Green No. 804; Black; Mack Red; Highway Yellow; Orange; Gray; White; Dark blue; Forest green
 - **Front bumper:** Standard bumper, 27 1/2 in ahead of the axle; Extended bumper, 33 1/2 in; Heavy channel bumper
 - **Plow frame:** None; Plow hitch frame
 - **Grille mask:** Open grille; Flat-bar grille mask
@@ -113,4 +115,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_MackB61Dump.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `ef107a5c8f9d09ce443ee6c1e2249234091a5df609e9464304ddfb4abf0bd5cd`
+Checksum (SHA-256): `d14e4b37bfe63cfcefdcb6e60eb4aa7047f6902a07cb61c248c44cd129cbfc0c`

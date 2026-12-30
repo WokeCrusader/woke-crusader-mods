@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_HudsonTrucks.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_HudsonTrucks.zip) (435 MB)
+### [Download WC_FS25_HudsonTrucks.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-23/WC_FS25_HudsonTrucks.zip) (435 MB)
 
-Version 1.0.1.1, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.0.1.4, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Hudson 3/4-Ton Cab Pickup 1946-47, front left](img/hudson_factory_big.jpg)
 
@@ -64,8 +64,10 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Transmission:** Hudson 3-speed; Hudson 3-speed with Drive-Master; Hydra-Matic 4-speed automatic; Borg-Warner T-10 4-speed; NV4500 5-speed; 47RH 4-speed automatic
 - **Overdrive:** None; Hudson factory overdrive; Gear Vendors overdrive
 - **Rear axle:** 4 5/9 (4.556); 4 1/9 (4.111); 4 7/8 (4.875); 3.73
-- **Body color:** Belvidere Blue; Ebony Black; Gun Metal; Bar Harbor Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; Crusader (white and red); Crusader red
-- **Fender color:** Belvidere Blue; Ebony Black; Gun Metal; Bar Harbor Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; Crusader white; Crusader red
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Body color:** 16 choices
+- **Fender color:** Belvidere Blue; Ebony Black; Gun Metal; Bar Harbor Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; White; Red
 - **Wheel color:** Cream; Red; Black; Body blue; Silver; White
 - **Seat trim:** Dark blue leatherette; Oxblood leather; Tan leather; Black leather
 - **Body:** Cab pickup; Cab pickup with Caravan canvas top; Oak stake bed
@@ -89,8 +91,10 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Transmission:** Hudson 3-speed; Hudson 3-speed with Drive-Master; Hydra-Matic 4-speed automatic; Borg-Warner T-10 4-speed; NV4500 5-speed; 47RH 4-speed automatic
 - **Overdrive:** None; Hudson factory overdrive; Gear Vendors overdrive
 - **Rear axle:** 4 5/9 (4.556); 4 1/9 (4.111); 4 7/8 (4.875); 3.73
-- **Body color:** Ebony Black; Gun Metal; Belvidere Blue; Bar Harbor Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; Crusader (white and red); Crusader red
-- **Fender color:** Ebony Black; Gun Metal; Belvidere Blue; Bar Harbor Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; Crusader white; Crusader red
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Body color:** 16 choices
+- **Fender color:** Ebony Black; Gun Metal; Belvidere Blue; Bar Harbor Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; White; Red
 - **Wheel color:** Cream; Red; Black; Body blue; Silver; White
 - **Seat trim:** Dark blue leatherette; Oxblood leather; Tan leather; Black leather
 - **Front end year:** 1941 hood, fenders and grille; 1942 hood, fenders and grille
@@ -115,8 +119,10 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Transmission:** Hudson 3-speed; Hudson 3-speed with Drive-Master; Hydra-Matic 4-speed automatic; Borg-Warner T-10 4-speed; NV4500 5-speed; 47RH 4-speed automatic
 - **Overdrive:** None; Hudson factory overdrive; Gear Vendors overdrive
 - **Rear axle:** 4 1/9 (4.111); 4 5/9 (4.556); 4 7/8 (4.875); 3.73
-- **Body color:** Gun Metal; Ebony Black; Belvidere Blue; Bar Harbor Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; Crusader (white and red); Crusader red
-- **Fender color:** Gun Metal; Ebony Black; Belvidere Blue; Bar Harbor Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; Crusader white; Crusader red
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Body color:** 16 choices
+- **Fender color:** Gun Metal; Ebony Black; Belvidere Blue; Bar Harbor Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; White; Red
 - **Wheel color:** Cream; Red; Black; Body blue; Silver; White
 - **Seat trim:** Dark blue leatherette; Oxblood leather; Tan leather; Black leather
 - **Front end year:** 1941 hood, fenders and grille; 1942 hood, fenders and grille
@@ -140,8 +146,10 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Transmission:** Hudson 3-speed; Hudson 3-speed with Drive-Master; Hydra-Matic 4-speed automatic; Borg-Warner T-10 4-speed; NV4500 5-speed; 47RH 4-speed automatic
 - **Overdrive:** None; Hudson factory overdrive; Gear Vendors overdrive
 - **Rear axle:** 4 1/9 (4.111); 4 5/9 (4.556); 4 7/8 (4.875); 3.73
-- **Body color:** Belvidere Blue; Ebony Black; Gun Metal; Bar Harbor Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; Crusader (white and red); Crusader red
-- **Fender color:** Belvidere Blue; Ebony Black; Gun Metal; Bar Harbor Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; Crusader white; Crusader red
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Body color:** 16 choices
+- **Fender color:** Belvidere Blue; Ebony Black; Gun Metal; Bar Harbor Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; White; Red
 - **Wheel color:** Cream; Red; Black; Body blue; Silver; White
 - **Seat trim:** Dark blue leatherette; Oxblood leather; Tan leather; Black leather
 - **Body:** Cab pickup; Cab pickup with Caravan canvas top; Oak stake bed
@@ -164,8 +172,10 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Transmission:** Hudson 3-speed; Hudson 3-speed with Drive-Master; Hydra-Matic 4-speed automatic; Borg-Warner T-10 4-speed; NV4500 5-speed; 47RH 4-speed automatic
 - **Overdrive:** None; Hudson factory overdrive; Gear Vendors overdrive
 - **Rear axle:** 4 5/9 (4.556); 4 1/9 (4.111); 4 7/8 (4.875); 3.73
-- **Body color:** Forest green; Ebony Black; Gun Metal; Belvidere Blue; Bar Harbor Blue; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; Crusader (white and red); Crusader red
-- **Fender color:** Forest green; Ebony Black; Gun Metal; Belvidere Blue; Bar Harbor Blue; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; Crusader white; Crusader red
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Body color:** 16 choices
+- **Fender color:** Forest green; Ebony Black; Gun Metal; Belvidere Blue; Bar Harbor Blue; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; White; Red
 - **Wheel color:** Cream; Red; Black; Body blue; Silver; White
 - **Seat trim:** Dark blue leatherette; Oxblood leather; Tan leather; Black leather
 - **Body:** Cab pickup; Cab pickup with Caravan canvas top; Oak stake bed
@@ -189,8 +199,10 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Transmission:** Hudson 3-speed; Hudson 3-speed with Drive-Master; Hydra-Matic 4-speed automatic; Borg-Warner T-10 4-speed; NV4500 5-speed; 47RH 4-speed automatic
 - **Overdrive:** None; Hudson factory overdrive; Gear Vendors overdrive
 - **Rear axle:** 4 1/9 (4.111); 4 5/9 (4.556); 4 7/8 (4.875); 3.73
-- **Body color:** Cream; Ebony Black; Gun Metal; Belvidere Blue; Bar Harbor Blue; Forest green; Hornet maroon; Two-stage red; Pearl white; Burnt orange; Steel gray; Crusader (white and red); Crusader red
-- **Fender color:** Cream; Ebony Black; Gun Metal; Belvidere Blue; Bar Harbor Blue; Forest green; Hornet maroon; Two-stage red; Pearl white; Burnt orange; Steel gray; Crusader white; Crusader red
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Body color:** 16 choices
+- **Fender color:** Cream; Ebony Black; Gun Metal; Belvidere Blue; Bar Harbor Blue; Forest green; Hornet maroon; Two-stage red; Pearl white; Burnt orange; Steel gray; White; Red
 - **Wheel color:** Cream; Red; Black; Body blue; Silver; White
 - **Seat trim:** Dark blue leatherette; Oxblood leather; Tan leather; Black leather
 - **Cargo area:** Oak slats along the walls; Slats and two shelves on each side
@@ -212,8 +224,10 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Transmission:** Hudson 3-speed; Hudson 3-speed with Drive-Master; Hydra-Matic 4-speed automatic; Borg-Warner T-10 4-speed; NV4500 5-speed; 47RH 4-speed automatic
 - **Overdrive:** None; Hudson factory overdrive; Gear Vendors overdrive
 - **Rear axle:** 4 5/9 (4.556); 4 1/9 (4.111); 4 7/8 (4.875); 3.73
-- **Body color:** Bar Harbor Blue; Ebony Black; Gun Metal; Belvidere Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; Crusader (white and red); Crusader red
-- **Fender color:** Bar Harbor Blue; Ebony Black; Gun Metal; Belvidere Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; Crusader white; Crusader red
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Body color:** 16 choices
+- **Fender color:** Bar Harbor Blue; Ebony Black; Gun Metal; Belvidere Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; White; Red
 - **Wheel color:** Cream; Red; Black; Body blue; Silver; White
 - **Seat trim:** Dark blue leatherette; Oxblood leather; Tan leather; Black leather
 - **Cargo area:** Oak slats along the walls; Slats and two shelves on each side
@@ -236,8 +250,10 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Transmission:** Hudson 3-speed; Hudson 3-speed with Drive-Master; Hydra-Matic 4-speed automatic; Borg-Warner T-10 4-speed; NV4500 5-speed; 47RH 4-speed automatic
 - **Overdrive:** None; Hudson factory overdrive; Gear Vendors overdrive
 - **Rear axle:** 4 5/9 (4.556); 4 1/9 (4.111); 4 7/8 (4.875); 3.73
-- **Body color:** Cream; Ebony Black; Gun Metal; Belvidere Blue; Bar Harbor Blue; Forest green; Hornet maroon; Two-stage red; Pearl white; Burnt orange; Steel gray; Crusader (white and red); Crusader red
-- **Fender color:** Cream; Ebony Black; Gun Metal; Belvidere Blue; Bar Harbor Blue; Forest green; Hornet maroon; Two-stage red; Pearl white; Burnt orange; Steel gray; Crusader white; Crusader red
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Body color:** 16 choices
+- **Fender color:** Cream; Ebony Black; Gun Metal; Belvidere Blue; Bar Harbor Blue; Forest green; Hornet maroon; Two-stage red; Pearl white; Burnt orange; Steel gray; White; Red
 - **Wheel color:** Cream; Red; Black; Body blue; Silver; White
 - **Seat trim:** Dark blue leatherette; Oxblood leather; Tan leather; Black leather
 - **Cargo area:** Oak slats along the walls; Slats and two shelves on each side
@@ -256,8 +272,10 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Transmission:** Hudson 3-speed; Hudson 3-speed with Drive-Master; Hydra-Matic 4-speed automatic; Borg-Warner T-10 4-speed; NV4500 5-speed; 47RH 4-speed automatic
 - **Overdrive:** None; Hudson factory overdrive; Gear Vendors overdrive
 - **Rear axle:** 4 1/9 (4.111); 4 5/9 (4.556); 4 7/8 (4.875); 3.73
-- **Body color:** Bar Harbor Blue; Ebony Black; Gun Metal; Belvidere Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; Crusader (white and red); Crusader red
-- **Fender color:** Bar Harbor Blue; Ebony Black; Gun Metal; Belvidere Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; Crusader white; Crusader red
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Body color:** 16 choices
+- **Fender color:** Bar Harbor Blue; Ebony Black; Gun Metal; Belvidere Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; White; Red
 - **Wheel color:** Cream; Red; Black; Body blue; Silver; White
 - **Seat trim:** Dark blue leatherette; Oxblood leather; Tan leather; Black leather
 - **Trunk:** Steel slide-out cargo box; Plain trunk with a flat floor
@@ -279,8 +297,10 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Transmission:** Hudson 3-speed; Hudson 3-speed with Drive-Master; Hydra-Matic 4-speed automatic; Borg-Warner T-10 4-speed; NV4500 5-speed; 47RH 4-speed automatic
 - **Overdrive:** None; Hudson factory overdrive; Gear Vendors overdrive
 - **Rear axle:** 4 1/9 (4.111); 4 5/9 (4.556); 4 7/8 (4.875); 3.73
-- **Body color:** Ebony Black; Gun Metal; Belvidere Blue; Bar Harbor Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; Crusader (white and red); Crusader red
-- **Fender color:** Ebony Black; Gun Metal; Belvidere Blue; Bar Harbor Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; Crusader white; Crusader red
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Body color:** 16 choices
+- **Fender color:** Ebony Black; Gun Metal; Belvidere Blue; Bar Harbor Blue; Forest green; Hornet maroon; Cream; Two-stage red; Pearl white; Burnt orange; Steel gray; White; Red
 - **Wheel color:** Cream; Red; Black; Body blue; Silver; White
 - **Seat trim:** Dark blue leatherette; Oxblood leather; Tan leather; Black leather
 - **Front end year:** 1941 hood, fenders and grille; 1942 hood, fenders and grille
@@ -303,7 +323,9 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Transmission:** Hudson 3-speed, 1951-52 ratios; Hudson 3-speed, 1953 ratios; GM Hydra-Matic 4-speed automatic; GM Dual-Range Hydra-Matic; Borg-Warner automatic (1954); Close-ratio severe-usage 3-speed; Borg-Warner T-10 4-speed; NV4500 5-speed; 47RH 4-speed automatic
 - **Overdrive:** None; Hudson factory overdrive; Add-on overdrive splitter
 - **Rear axle:** 4.09 (standard); 4.55 (with overdrive); 3.07 (with Hydra-Matic); 4.10; 4.27; 3.54; 3.31; 3.58
-- **Paint (1953 Hudson colors):** 15 choices
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint (1953 Hudson colors):** 18 choices
 - **Wheel covers:** Hudson wheel covers; Wire wheel covers
 - **Outside mirror:** None; Outside rear view mirror
 - **Swap hood (12-valve only):** Low bulge, 65 mm, low-mount turbo; Tall bulge, 120 mm, turbo in the stock Dodge spot
@@ -319,7 +341,9 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Transmission:** Hudson 3-speed, 1951-52 ratios; Hudson 3-speed, 1953 ratios; GM Hydra-Matic 4-speed automatic; GM Dual-Range Hydra-Matic; Borg-Warner automatic (1954); Close-ratio severe-usage 3-speed; Borg-Warner T-10 4-speed; NV4500 5-speed; 47RH 4-speed automatic
 - **Overdrive:** None; Hudson factory overdrive; Add-on overdrive splitter
 - **Rear axle:** 4.09 (standard); 4.55 (with overdrive); 3.07 (with Hydra-Matic); 4.10; 4.27; 3.54; 3.31; 3.58
-- **Paint (1953 Hudson colors):** 15 choices
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint (1953 Hudson colors):** 18 choices
 - **Front end year:** 1951 grille with plate guard; 1952 grille, round-ended lamps; 1953 grille and hood scoop
 - **Wheel covers:** Hudson wheel covers; Wire wheel covers
 - **Outside mirror:** None; Outside rear view mirror
@@ -404,4 +428,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_HudsonTrucks.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `a23579ba252815b03b7bb2de9a98831ae35d700f43faee5719906c26c8e6f9d4`
+Checksum (SHA-256): `c748ce4b0e17f77ffb64ba6a9c23b363b59d46951f99b65f69b16b3696a3232c`

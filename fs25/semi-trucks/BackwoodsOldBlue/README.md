@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_BackwoodsOldBlue.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_BackwoodsOldBlue.zip) (94 MB)
+### [Download WC_FS25_BackwoodsOldBlue.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-23/WC_FS25_BackwoodsOldBlue.zip) (94 MB)
 
-Version 1.4.0.1, by Big Chowboy. Part of: [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.4.0.5, by Big Chowboy. Part of: [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Peterbilt Old Blue 359, front left](img/oldblue_big.jpg)
 
@@ -49,15 +49,16 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Auxiliary transmission:** Spicer AMO1750-4 4-speed auxiliary; 3-speed auxiliary
 - **Axle ratio:** 4.11; 3.55; 3.70; 3.90; 4.33; 4.63; 5.29; 6.14
 - **Engine brake:** Jacobs engine brake; None
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors; Old Blue, cream pinstripes; Solid color; Color bands; 1975 factory stripes; 1979 catalog stripes; Two-tone; Seminole
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
 - **Paint:** 23 choices
-- **Fender color:** 23 choices
-- **Frame color:** 23 choices
+- **Fender color:** 22 choices
+- **Frame color:** 22 choices
 - **Pinstripe color:** 21 choices
 - **Stripe color 1:** 21 choices
 - **Stripe color 2:** 21 choices
 - **Stripe color 3:** 21 choices
 - **Interior color:** Old Blue interior; Slate gray; Royal blue; Burgundy; Sandstone tan
-- **Paint scheme:** Old Blue, cream pinstripes; Solid color; Color bands; 1975 factory stripes; 1979 catalog stripes; Two-tone; Seminole
 - **Front bumper:** Oilfield bumper with hidden ram connectors; Oilfield bumper; Chrome bumper
 - **Grille guard:** None; Chrome grille guard
 - **Stack tips:** Straight with rain caps; Miter cut; Curved
@@ -71,6 +72,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 **Old Blue Front Ram**
 
 - **Condition:** Original, worn; Restored
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
 - **Paint:** 23 choices
 
 **Old Blue 53 ft Reefer**
@@ -79,7 +82,9 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Inside:** Logistics, two rows of E-track; Field workshop in the front, load space behind; Bare walls
 - **Storage under the floor:** Tool box and pallet rack; Two spare tires on a rack; None
 - **Condition:** Original, worn; Restored
-- **Box paint:** 22 choices
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Box paint:** 23 choices
 - **Stripes:** 21 choices
 - **Steel wheels:** 21 choices
 
@@ -162,4 +167,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_BackwoodsOldBlue.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `9d87322e0acfe19ffc939b6650064e32010d4da6396f21a7a55d67ffc41a5c14`
+Checksum (SHA-256): `fb5063749490929cfbb7203ba391b0c070a151081fa10b48cfcbad387970e73c`

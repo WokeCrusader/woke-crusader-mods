@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_GMC350.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_GMC350.zip) (11 MB)
+### [Download WC_FS25_GMC350.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-23/WC_FS25_GMC350.zip) (11 MB)
 
-Version 0.1.2.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.2.7, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![GMC 350 Grain Truck (1955-57), front left](img/gmc350_big.jpg)
 
@@ -49,7 +49,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns
 - **Mirrors:** Round mirrors (stock); West-coast mirrors
-- **Paint scheme (factory, Crusader, own colours):** 38 choices
+- **Paint scheme (factory, Crusader, own colours):** 36 choices
 
 ## Keys
 
@@ -77,4 +77,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_GMC350.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `e2ed312746a6ec24359e04694859d5c0de361692c9fbe14168cb5410ca323382`
+Checksum (SHA-256): `a27aaa1df43b819adc09d476d9815a311bbfc3b73925ba14bd01ac4874c07612`

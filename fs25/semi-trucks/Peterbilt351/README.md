@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_Peterbilt351.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_Peterbilt351.zip) (236 MB)
+### [Download WC_FS25_Peterbilt351.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-23/WC_FS25_Peterbilt351.zip) (236 MB)
 
-Version 2.1.5.2, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 2.1.5.6, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Peterbilt Model 351, front left](img/peterbilt351_big.jpg)
 
@@ -48,9 +48,10 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Third stick:** None; 2-speed deep reduction; 3-speed auxiliary
 - **Rear axle:** Single-speed 4.11; Single-speed 4.63; Single-speed 5.29; Eaton 2-speed 6.17 / 4.56
 - **Engine brake:** None; Jacobs engine brake; Custom fab engine brake
-- **Hood and fenders:** Black; White; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray; Crusader (white and red); Crusader red
-- **Cab colour:** White; Black; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray; Crusader (white and red); Crusader red
-- **Body colour:** Black; White; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray; Crusader (white and red); Crusader red
+- **Crusader crosses on your own colors:** None; Crusader red; White; Black; Blue; Gold
+- **Hood and fenders:** Black; White; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray; Crusader
+- **Cab colour:** White; Black; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray
+- **Body colour:** Black; White; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray
 - **Hood:** 119 in BBC narrow hood; 123 in BBC narrow hood; 127 in BBC narrow hood
 - **Cab:** Early cab (1954 to 1959); Unilite cab (1960)
 - **Exhaust:** Single 4 in vertical stack; Dual 5 in stacks; Under-cab exhaust; Dual 7 in tall stacks; Dual 8 in tall stacks
@@ -90,9 +91,10 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Third stick:** None; 2-speed deep reduction; 3-speed auxiliary
 - **Rear axle:** Single-speed 4.11; Single-speed 4.63; Single-speed 5.29; Eaton 2-speed 6.17 / 4.56
 - **Engine brake:** None; Jacobs engine brake; Custom fab engine brake
-- **Hood and fenders:** Black; White; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray; Crusader (white and red); Crusader red
-- **Cab colour:** White; Black; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray; Crusader (white and red); Crusader red
-- **Body colour:** Black; White; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray; Crusader (white and red); Crusader red
+- **Crusader crosses on your own colors:** None; Crusader red; White; Black; Blue; Gold
+- **Hood and fenders:** Black; White; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray; Crusader
+- **Cab colour:** White; Black; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray
+- **Body colour:** Black; White; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray
 - **Hood:** 119 in BBC narrow hood; 123 in BBC narrow hood; 127 in BBC narrow hood
 - **Cab:** Early cab (1954 to 1959); Unilite cab (1960)
 - **Exhaust:** Single 4 in vertical stack; Dual 5 in stacks; Under-cab exhaust; Dual 7 in tall stacks; Dual 8 in tall stacks
@@ -132,9 +134,10 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Third stick:** None; 2-speed deep reduction; 3-speed auxiliary
 - **Rear axle:** Single-speed 4.11; Single-speed 4.63; Single-speed 5.29; Eaton 2-speed 6.17 / 4.56
 - **Engine brake:** None; Jacobs engine brake; Custom fab engine brake
-- **Hood and fenders:** Black; White; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray; Crusader (white and red); Crusader red
-- **Cab colour:** White; Black; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray; Crusader (white and red); Crusader red
-- **Body colour:** Black; White; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray; Crusader (white and red); Crusader red
+- **Crusader crosses on your own colors:** None; Crusader red; White; Black; Blue; Gold
+- **Hood and fenders:** Black; White; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray; Crusader
+- **Cab colour:** White; Black; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray
+- **Body colour:** Black; White; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray
 - **Hood:** 119 in BBC narrow hood; 123 in BBC narrow hood; 127 in BBC narrow hood
 - **Exhaust:** Single 4 in vertical stack; Dual 5 in stacks; Under-cab exhaust; Dual 7 in tall stacks; Dual 8 in tall stacks
 - **Grille guard:** None; Vertical bar grille guard; Flat-bar grille mask; Logging brush guard
@@ -174,9 +177,10 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Third stick:** None; 2-speed deep reduction; 3-speed auxiliary
 - **Rear axle:** Single-speed 4.11; Single-speed 4.63; Single-speed 5.29; Eaton 2-speed 6.17 / 4.56
 - **Engine brake:** None; Jacobs engine brake; Custom fab engine brake
-- **Hood and fenders:** Black; White; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray; Crusader (white and red); Crusader red
-- **Cab colour:** White; Black; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray; Crusader (white and red); Crusader red
-- **Body colour:** Black; White; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray; Crusader (white and red); Crusader red
+- **Crusader crosses on your own colors:** None; Crusader red; White; Black; Blue; Gold
+- **Hood and fenders:** Black; White; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray; Crusader
+- **Cab colour:** White; Black; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray
+- **Body colour:** Black; White; Peterbilt red; Dark green; Dark blue; Cream; School bus yellow; Gray
 - **Hood:** 119 in BBC narrow hood; 123 in BBC narrow hood; 127 in BBC narrow hood
 - **Exhaust:** Single 4 in vertical stack; Dual 5 in stacks; Under-cab exhaust; Dual 7 in tall stacks; Dual 8 in tall stacks
 - **Grille guard:** None; Vertical bar grille guard; Flat-bar grille mask; Logging brush guard
@@ -274,4 +278,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_Peterbilt351.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `1362e91adb4aff7f4efcad5b400b2087a7bad41fb19390f38b7104b53a66dc51`
+Checksum (SHA-256): `b9aad93e34714a570d1dd1623f1d0b0e00006cc34f91892acb3acc2d81cac12a`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_HudsonHornet.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_HudsonHornet.zip) (22 MB)
+### [Download WC_FS25_HudsonHornet.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-23/WC_FS25_HudsonHornet.zip) (42 MB)
 
-Version 1.0.3.6, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.0.3.10, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Hudson Hornet Club Coupe 1953, front left](img/hudsonHornet_big.jpg)
 
@@ -34,7 +34,9 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Transmission:** Hudson 3-speed, 1953 ratios; Hudson 3-speed, 1951-52 ratios; GM Hydra-Matic 4-speed automatic; GM Dual-Range Hydra-Matic; Borg-Warner automatic (1954); Close-ratio severe-usage 3-speed; Borg-Warner T-10 4-speed; NV4500 5-speed; 47RH 4-speed automatic
 - **Overdrive:** None; Hudson factory overdrive; Add-on overdrive splitter
 - **Rear axle:** 4.09 (standard); 4.55 (with overdrive); 3.07 (with Hydra-Matic); 4.10; 4.27; 3.54; 3.31; 3.58
-- **Paint (1953 Hudson colors):** Honey Cream (N-135); Ebony Black (K-5); Broadway Blue (B-96); Texas Tan (H-27); Southern Blue (J-97); Toro Red (M-64); Pearl Gray (G-128); Blue Grass Green (P-136); Surf Green (Q-133); Meadow Green (S-132); Robins Egg Green (CC-134); Seal Gray (RR-137); Crusader (white and red); Crusader red
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint (1953 Hudson colors):** 17 choices
 - **Wheel covers:** Wire wheel covers; 1953 Hudson wheel covers
 - **Outside mirror:** None; Outside rear view mirror
 - **Swap hood (12-valve only):** Low bulge, 65 mm, low-mount turbo; Tall bulge, 120 mm, turbo in the stock Dodge spot
@@ -64,10 +66,10 @@ None that we know of. Found one? [Tell us](https://github.com/WokeCrusader/woke-
 
 ## Model files (i3d)
 
-The zip holds the open i3d files. Unzip a copy outside your mods folder and open the `.i3d` in GIANTS Editor 10 ([free from GIANTS](https://gdn.giants-software.com)). Keep the folders together, so it finds its textures.
+The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 ## Install
 
 Put `WC_FS25_HudsonHornet.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `8ab46746713c2ff12ecf79c75ee2b7088644e796e4f54c19bf354f4bd7c2e9e6`
+Checksum (SHA-256): `86957aff1e901430a355b6829b402ac6d16ff1ed2665b62e009a9c2c9ace7783`

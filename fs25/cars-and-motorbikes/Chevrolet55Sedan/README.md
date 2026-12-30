@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_Chevrolet55Sedan.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_Chevrolet55Sedan.zip) (8.3 MB)
+### [Download WC_FS25_Chevrolet55Sedan.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-23/WC_FS25_Chevrolet55Sedan.zip) (8.3 MB)
 
-Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Chevrolet 150 / 210 / Bel Air 4-door sedan (1955), front left](img/chevy55Sedan_big.jpg)
 
@@ -42,7 +42,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Sticker, rear left:** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Sticker, rear right:** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
-- **Paint scheme (1955 factory colours, Crusader, own colours):** 41 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme (1955 factory colours, Crusader, own colours):** 38 choices
 - **Two-tone style:** Two-tone style A: upper colour on the roof; Two-tone style B: roof, C pillars and rear quarters above the side molding (best with Bel Air trim)
 
 ## Keys
@@ -72,4 +73,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Chevrolet55Sedan.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `f1ae4e936f7202e52fcbb809cb061cdb75b5eaf7194af476a5e81583b2dd84d2`
+Checksum (SHA-256): `db05774696b28ccf6d1606d4822d081f4b135671f0f8c2cf017b0605a99201b0`
