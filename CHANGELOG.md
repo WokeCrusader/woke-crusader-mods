@@ -1,5 +1,15 @@
 # Changelog
 
+## fs25-beta-26, 2026-12-30
+
+The Farmall 200, 230, 300, 350, 400 and 450, the Farmall M and the Silver King now have the simpler paint menu: stock colors, Crusader, Crusader in your own colors, or custom colors. The Farmalls have the Crusader sword on their hoods. The headlights of these tractors now light the road and stay on when you switch to high beam. The Allis-Chalmers CA in automatic now shifts down to a gear that pulls when its clutch keeps slipping under a heavy tool. Machines you already own from this update keep their paint, also when you change something else on them in the workshop.
+
+- Updated: [Allis-Chalmers Model CA (1950-58)](fs25/tractors/AllisChalmersCA/README.md) 1.0.1.4
+- Updated: [McCormick Farmall Hundred Series (1954-58)](fs25/tractors/FarmallHundredSeries/README.md) 1.2.0.11
+- Updated: [McCormick Farmall 200 And 230 (1954-58)](fs25/tractors/FarmallSmallSeries/README.md) 1.2.0.8
+- Updated: [McCormick Farmall M](fs25/tractors/McCormickFarmallM/README.md) 1.1.1.5
+- Updated: [Silver King](fs25/tractors/SilverKing/README.md) 1.2.0.3
+
 ## fs25-beta-25, 2026-12-30
 
 The Massey Ferguson 65 and the Diamond T 201 now have the simpler paint menu: stock colors, Crusader, Crusader in your own colors, or custom colors. The Massey Ferguson 65 has the Crusader sword on its hood. The headlights of both now light the road and stay on when you switch to high beam. On the Farmall Cub the right headlight and the rear work lamp now glow at night. Machines you already own from this update keep their paint, also when you change something else on them in the workshop.

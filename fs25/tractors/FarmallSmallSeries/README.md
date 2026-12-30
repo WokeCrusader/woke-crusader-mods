@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_FarmallSmallSeries.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_FarmallSmallSeries.zip) (97 MB)
+### [Download WC_FS25_FarmallSmallSeries.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-26/WC_FS25_FarmallSmallSeries.zip) (97 MB)
 
-Version 1.2.0.3, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.2.0.8, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![McCormick Farmall Farmall 200 / 230, front left](img/farmall230_big.jpg)
 
@@ -39,7 +39,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear fenders:** None; Flat-top fenders
 - **Seat:** Pan seat; Cushion seat; Pan seat with red vinyl pad; Deluxe cushion seat with backrest; Deluxe cushion seat with armrests
 - **Belt pulley:** None; 11 in belt pulley; PTO with shield; No PTO, cover plate
-- **Paint scheme:** Own colours (use the colour pickers); All Harvester Red (red grille repaint); Factory: Harvester Red, IH White grille and panel (1956-58); Harvester Red, aged cream grille (as found today); White demonstrator style (1950 promotion), red wheels; Crusader: IH White, Harvester Red crosses; Crusader: Harvester Red, IH White crosses; Crusader: IH White, black crosses, red wheels; Crusader, own colours (pickers), red crosses; Crusader: white crosses over your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; All Harvester Red (red grille repaint); Factory: Harvester Red, IH White grille and panel (1956-58); Harvester Red, aged cream grille (as found today); White demonstrator style (1950 promotion), red wheels; Crusader; Crusader, your own colors
 - **Front weights:** IH frame weights, short (2 x 116 lb); IH frame weights, long (2 x 137 lb)
 - **Rear wheel weights:** IH wheel weights, 1 set (148 lb per wheel); IH wheel weights, 2 sets (296 lb per wheel); IH wheel weights, 3 sets (444 lb per wheel)
 - **Front wheel weights:** IH 6788-D, 1 per wheel (42 lb each); IH 6788-D, 2 per wheel (85 lb per wheel)
@@ -96,4 +97,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_FarmallSmallSeries.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `5952620368d08f23264d26076e2575d1900f1051b072f6da7bcb247e21b703d4`
+Checksum (SHA-256): `e3400295e1f696e1bf4388f38182528c05d9d7e99ae3870cc99e357e9785f304`

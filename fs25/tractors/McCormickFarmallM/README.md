@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_McCormickFarmallM.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_McCormickFarmallM.zip) (131 MB)
+### [Download WC_FS25_McCormickFarmallM.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-26/WC_FS25_McCormickFarmallM.zip) (131 MB)
 
-Version 1.1.1.1, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.1.1.5, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![McCormick Farmall Farmall M, front left](img/farmallM_big.jpg)
 
@@ -34,7 +34,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Front end and tires:** 29 choices
 - **Hitch:** Swinging drawbar; Fast Hitch, two sockets
 - **Model and fuel:** Farmall M, gasoline; Farmall M, distillate; Farmall M, kerosene; Farmall M, LP-gas conversion; Farmall MD, diesel; Farmall Super M, gasoline; Farmall Super M, LP-gas; Farmall Super MD, diesel; Farmall Super M-TA, gasoline; Farmall Super M-TA, LP-gas; Farmall Super MD-TA, diesel
-- **Paint:** Farmall red; Faded red; White; Industrial yellow; Black; Cream; Red oxide primer; Crusader (white and red); Crusader red
+- **Crusader crosses on your own colors:** None; Crusader red; White; Black; Blue; Gold
+- **Paint:** Farmall red; Faded red; White; Industrial yellow; Black; Cream; Red oxide primer; Crusader
 - **Rims:** Silver; Farmall red; White; Cream; Black; Industrial yellow
 - **Exhaust:** Muffler with rain cap; Muffler, open pipe; Straight pipe; Stainless muffler with rain cap
 - **Fenders:** None; Shell fenders
@@ -78,4 +79,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_McCormickFarmallM.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `0640a859e00bba6fe0abfe96d3b470a85c26d55ace58a021412b2d60e02159ce`
+Checksum (SHA-256): `7436a8d52d573836befef8cac9cf763e148f33ac41eecb4a85d4a29767295285`

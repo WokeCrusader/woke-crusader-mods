@@ -18,7 +18,7 @@ https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_AirstreamFlyingCloud.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AllisChalmersB.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AllisChalmersC.zip
-https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-22/WC_FS25_AllisChalmersCA.zip
+https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-26/WC_FS25_AllisChalmersCA.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_AllisChalmersG.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AllisChalmersHD10.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AllisChalmersHD19.zip
@@ -139,9 +139,9 @@ https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FarmFuelTank.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FarmSupplies.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_FarmWagons.zip
-https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-11/WC_FS25_FarmallHundredSeries.zip
+https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-26/WC_FS25_FarmallHundredSeries.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-25/WC_FS25_FarmallOffsetSeries.zip
-https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_FarmallSmallSeries.zip
+https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-26/WC_FS25_FarmallSmallSeries.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_FarmhandF10.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FarmhouseFoursquare.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FarmhouseSunFoursquare.zip
@@ -327,7 +327,7 @@ https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_MasseyHarris44.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_MasseyHarrisPony.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_McCormickCottonPicker.zip
-https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_McCormickFarmallM.zip
+https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-26/WC_FS25_McCormickFarmallM.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_McDPlanter.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_McDPlanterFert.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_MeadowDrag.zip
@@ -369,7 +369,7 @@ https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_Shasta1500.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_SheepShed.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_SideDumpTrailer.zip
-https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_SilverKing.zip
+https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-26/WC_FS25_SilverKing.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_SpartanManor.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_SpinachLoader.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Sportlawn21.zip

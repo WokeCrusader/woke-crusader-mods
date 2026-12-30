@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_SilverKing.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_SilverKing.zip) (18 MB)
+### [Download WC_FS25_SilverKing.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-26/WC_FS25_SilverKing.zip) (18 MB)
 
-Version 1.2.0.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.2.0.3, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Silver King 349 Row Crop (1949), front left](img/silverKingRowCrop_big.jpg)
 
@@ -32,7 +32,9 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Wheels:** 16 choices
 - **Drawbar and PTO:** Drawbar with 540 rpm PTO; Drawbar only
 - **Engine:** Continental F-162, factory gears; Continental F-162, highway gears
-- **Paint:** Silver King silver; Ohio highway yellow; Highway orange; Crusader; Crusader red
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint:** Silver King silver; Ohio highway yellow; Highway orange; Red; Plain white; Plain black; Plain blue; Plain Crusader red
 - **Wheel color:** Red; Blue
 - **Fenders and lights:** Fenders and headlights; Fenders, no lights; No fenders, no lights
 - **Belt pulley:** Yes; No
@@ -69,4 +71,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_SilverKing.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `9ad7e2305f13f40616b8f858f8bedb58bb04a91925ed777c00f6d8bc0f9818b7`
+Checksum (SHA-256): `ca792e9a7b470e4b601f8306f65f3bc1994bea00da8bf0b1ed7a2a5407689667`

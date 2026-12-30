@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_FarmallHundredSeries.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-11/WC_FS25_FarmallHundredSeries.zip) (221 MB)
+### [Download WC_FS25_FarmallHundredSeries.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-26/WC_FS25_FarmallHundredSeries.zip) (221 MB)
 
-Version 1.2.0.5, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.2.0.11, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![McCormick Farmall Farmall 400 / 450, front left](img/farmall450_big.jpg)
 
@@ -15,8 +15,8 @@ Built from TractorData dimensions and camera-solved photos of real tractors. Two
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/farmall450_big.jpg"><img src="img/farmall450_small.jpg" width="140" alt=""></a> | McCormick Farmall Farmall 400 / 450 | 9,800 | 44 to 57 hp | 26 km/h (16 mph) | 81 l | 2,858 kg (6,301 lb) | 3.65 x 2.3 m |
-| <a href="img/farmall350_big.jpg"><img src="img/farmall350_small.jpg" width="140" alt=""></a> | McCormick Farmall Farmall 300 / 350 | 7,600 | 40 to 41 hp | 26 km/h (16 mph) | 64 l | 2,418 kg (5,331 lb) | 3.65 x 2.3 m |
+| <a href="img/farmall450_big.jpg"><img src="img/farmall450_small.jpg" width="140" alt=""></a> | McCormick Farmall Farmall 400 / 450 | 9,800 | 42 to 55 hp | 26 km/h (16 mph) | 81 l | 2,858 kg (6,301 lb) | 3.65 x 2.3 m |
+| <a href="img/farmall350_big.jpg"><img src="img/farmall350_small.jpg" width="140" alt=""></a> | McCormick Farmall Farmall 300 / 350 | 7,600 | 38 to 39 hp | 26 km/h (16 mph) | 64 l | 2,418 kg (5,331 lb) | 3.65 x 2.3 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
@@ -41,7 +41,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear fenders:** None; Flat-top fenders; Fenders with crown extensions
 - **Seat:** Pan seat; Cushion seat
 - **Belt pulley:** None; 11 in belt pulley; Electrall generator (looks only)
-- **Paint scheme:** Own colours (use the colour pickers); All Harvester Red (red grille repaint); Factory: Harvester Red, IH White grille and panel (1956-58); Harvester Red, aged cream grille (as found today); White demonstrator style (1950 promotion), red wheels; Crusader: IH White, Harvester Red crosses; Crusader: Harvester Red, IH White crosses; Crusader: IH White, black crosses, red wheels; Crusader, own colours (pickers), red crosses; Crusader: white crosses over your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; All Harvester Red (red grille repaint); Factory: Harvester Red, IH White grille and panel (1956-58); Harvester Red, aged cream grille (as found today); White demonstrator style (1950 promotion), red wheels; Crusader; Crusader, your own colors
 - **Front weights:** IH frame weights, short (2 x 116 lb); IH frame weights, long (2 x 137 lb)
 - **Rear wheel weights:** IH wheel weights, 1 set (148 lb per wheel); IH wheel weights, 2 sets (296 lb per wheel); IH wheel weights, 3 sets (444 lb per wheel)
 - **Front wheel weights:** IH 6788-D, 1 per wheel (42 lb each); IH 6788-D, 2 per wheel (85 lb per wheel)
@@ -68,7 +69,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear fenders:** None; Flat-top fenders; Fenders with crown extensions
 - **Seat:** Pan seat; Cushion seat
 - **Belt pulley:** None; 11 in belt pulley; Electrall generator (looks only)
-- **Paint scheme:** Own colours (use the colour pickers); All Harvester Red (red grille repaint); Factory: Harvester Red, IH White grille and panel (1956-58); Harvester Red, aged cream grille (as found today); White demonstrator style (1950 promotion), red wheels; Crusader: IH White, Harvester Red crosses; Crusader: Harvester Red, IH White crosses; Crusader: IH White, black crosses, red wheels; Crusader, own colours (pickers), red crosses; Crusader: white crosses over your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; All Harvester Red (red grille repaint); Factory: Harvester Red, IH White grille and panel (1956-58); Harvester Red, aged cream grille (as found today); White demonstrator style (1950 promotion), red wheels; Crusader; Crusader, your own colors
 - **Front weights:** IH frame weights, short (2 x 116 lb); IH frame weights, long (2 x 137 lb)
 - **Rear wheel weights:** IH wheel weights, 1 set (148 lb per wheel); IH wheel weights, 2 sets (296 lb per wheel); IH wheel weights, 3 sets (444 lb per wheel)
 - **Front wheel weights:** IH 6788-D, 1 per wheel (42 lb each); IH 6788-D, 2 per wheel (85 lb per wheel)
@@ -132,4 +134,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_FarmallHundredSeries.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `63052e5aebf37913e9adfe6a746097cbea3807f094d881e1db7317f5593b9f32`
+Checksum (SHA-256): `804e9fa256938c5335dab6ef5d042a326f6012cf0da6d611937400e3f06a3833`

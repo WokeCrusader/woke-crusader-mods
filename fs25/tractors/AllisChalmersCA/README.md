@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_AllisChalmersCA.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-22/WC_FS25_AllisChalmersCA.zip) (18 MB)
+### [Download WC_FS25_AllisChalmersCA.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-26/WC_FS25_AllisChalmersCA.zip) (18 MB)
 
-Version 1.0.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.0.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Allis-Chalmers Model CA, front left](img/allisChalmersCA_big.jpg)
 
@@ -66,4 +66,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_AllisChalmersCA.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `a9d3d76107d9ff166c103bfa4c8646540eddd91df09544a7b526bdd5cf252662`
+Checksum (SHA-256): `04a71210ddadb27b7e5e65495bb91ad1cc1bd75bbebcc6f22e088c6ab02aeb42`
