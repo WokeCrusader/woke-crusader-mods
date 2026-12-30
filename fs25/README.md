@@ -50,6 +50,8 @@ Each list has a short way to download everything in it, and a plain list of all 
 
 **By hand:** the changed zips of every update are together under [Releases](https://github.com/WokeCrusader/woke-crusader-mods/releases). Put them in your mods folder over the old ones.
 
+**Memory:** with every mod and the Bolivar map, the game used about 7.4 GB of memory while loading. Close your web browser and chat programs before you start it.
+
 **With friends:** everyone needs the same files, so update again before you join.
 
 **You build mods yourself?** Copy unfinished builds out of your mods folder first. The scripts only replace files that we published, but a copy is safer.

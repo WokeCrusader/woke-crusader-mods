@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Maps, towns and people](../README.md)
 
-### [Download WC_FS25_Bolivar1955.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-14/WC_FS25_Bolivar1955.zip) (118 MB)
+### [Download WC_FS25_Bolivar1955.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-15/WC_FS25_Bolivar1955.zip) (136 MB)
 
-Version 0.1.0.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [Everything](../../experiences/all.md).
 
 ![Bolivar, Missouri 1955 (4x)](img/preview.jpg)
 
@@ -22,7 +22,7 @@ The easiest way to get it with everything it needs is the [1950s farm list](../.
 
 ## Known issues
 
-None that we know of. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
+Hired workers cannot drive between the starting farm and the town yet, because the creek banks on the way are too steep for them. You can get across yourself. Bridges are planned. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
 
 ## Model files (i3d)
 
@@ -32,4 +32,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_Bolivar1955.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `0cbae59b18c330a39c7028008ee945656daf5157fd01649afcb55c80942821e0`
+Checksum (SHA-256): `7d79cfb1d5bec996c71264265eef3713f194ccf3f22eb015b6439687f78528ae`

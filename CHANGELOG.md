@@ -1,5 +1,13 @@
 # Changelog
 
+## fs25-beta-15, 2026-12-30
+
+The Bolivar map has 427 new open gates, so you can drive into every field from a road. Nearly every field has a way in on all four sides, and the fences stay. Hired workers get a route through each gate; that part has not been tried in the game yet. The map also has 35 new place icons you can visit, a fuller map picture and a better loading picture. The first start after this update can take longer, because the game maps the new gates for hired workers. Everyone needs this map file to join the server.
+
+The game used about 7.4 GB of memory while loading the whole pack on the Bolivar map. Close your web browser and chat programs before you start it.
+
+- Updated: [Bolivar, Missouri 1955 (4x)](fs25/maps-and-towns/Bolivar1955/README.md) 0.1.0.4
+
 ## fs25-beta-14, 2026-12-30
 
 The Bolivar map has a new loading screen. Nothing else in the map changed, and your savegame stays as it is. Everyone needs this map file to join the server.

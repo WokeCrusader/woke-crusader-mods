@@ -53,7 +53,7 @@ https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-7/WC_FS25_Bible.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_BlackHawkSheller.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_BoatTrailer.zip
-https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-14/WC_FS25_Bolivar1955.zip
+https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-15/WC_FS25_Bolivar1955.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BolivarAmish.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BolivarEggs.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BolivarFolk.zip
