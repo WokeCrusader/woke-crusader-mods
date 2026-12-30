@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_AllisChalmersWD.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_AllisChalmersWD.zip) (126 MB)
+### [Download WC_FS25_AllisChalmersWD.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-24/WC_FS25_AllisChalmersWD.zip) (126 MB)
 
-Version 1.3.0.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.3.0.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Allis-Chalmers Model WD / WD-45, front left](img/allisChalmersWD_big.jpg)
 
@@ -36,8 +36,6 @@ Features:
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Allis-Chalmers Model WD / WD-45, rear right](img/allisChalmersWD_rear_big.jpg)
@@ -50,7 +48,7 @@ The pictures show our newest build. The download can be a little older until tha
 - **Electrical system:** 6 volt generator (original); 12 volt alternator conversion
 - **Seat:** Steel pan seat on coil spring; Pan seat with cushion pad; WD-45 deluxe seat: cushion and backrest; Flip-over seat (corn picker)
 - **Crusader accent colour:** Crusader red; Persian Orange (No. 1); Black; White
-- **Paint scheme:** Factory: Persian Orange (No. 1), 1929-1960; Factory late style: Persian Orange No. 2 with Cream wheels (late-1950s dealer update); Crusader: white with red crosses; Crusader: white with black crosses; Crusader: white with blue crosses; Crusader: white with gold crosses; Crusader: cream with red crosses; Crusader: black with red crosses; Crusader, own colours (Main, Rim and Accent pickers); Own colours (Main and Rim colour pickers)
+- **Paint scheme:** Factory: Persian Orange (No. 1), 1929-1960; Factory late style: Persian Orange No. 2 with Cream wheels (late-1950s dealer update); Crusader; Crusader, your own colors; Custom colors
 - **Ballast:** No ballast; Front donut wheel weights (2 x 93 lb); Rear wheel weights, 1 per wheel (2 x 135 lb); Rear wheel weights, 2 per wheel (4 x 135 lb); WD-45 front bracket + 4 suitcase weights (about 500 lb); Front donuts + rear wheel weights, 2 per wheel; Full: front bracket + suitcase weights + rear wheel weights, 2 per wheel; Calcium chloride solution in the rear tires (about 800 lb); Solution in the rear tires + rear wheel weights, 2 per wheel
 - **Steering:** Manual steering; Allis-Chalmers power steering (1956); Char-Lynn add-on power steering
 - **Drawbar:** Drawbar; Swinging drawbar; Snap-Coupler hitch
@@ -120,4 +118,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_AllisChalmersWD.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `32b66f2e2bafad5b4c96201ea3e32c4b4d1e83ec6b5b3e3bc6d55affbb415619`
+Checksum (SHA-256): `58c8b00d5f2e05f22309fa98844b16af24525e2c5f9a7498a27f6d7bf0f1226e`

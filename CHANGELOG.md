@@ -1,5 +1,20 @@
 # Changelog
 
+## fs25-beta-24, 2026-12-30
+
+The Ford F-800 trucks, the International grain, stake and log trucks and the Allis-Chalmers WD now have the simpler paint menu: factory colors, Crusader, Crusader in your own colors, or custom colors. The Allis WD has the Crusader sword on its hood. The Mack B61 dump has a hoist that extends in stages as the bed goes up, and a red cross on the tailgate with Crusader paint. The headlights of the F-800s, the International trucks and the Allis WD now light the road and stay on when you switch to high beam. Machines you already own from this update keep their paint, also when you change something else on them in the workshop.
+
+- Updated: [Allis-Chalmers Model WD (1948-53)](fs25/tractors/AllisChalmersWD/README.md) 1.3.0.3
+- Updated: [Ford F-800 Big Job grain truck (1953-56)](fs25/pickups-and-farm-trucks/FordF800Grain/README.md) 0.1.1.3
+- Updated: [Ford F-800 Big Job log truck (1953-56)](fs25/pickups-and-farm-trucks/FordF800Log/README.md) 0.1.1.3
+- Updated: [Ford F-800 Big Job stake and platform truck (1953-56)](fs25/pickups-and-farm-trucks/FordF800Platform/README.md) 0.1.1.3
+- Updated: [Ford F-800 Big Job snowplow and sander (1953-56)](fs25/pickups-and-farm-trucks/FordF800Plow/README.md) 0.1.1.3
+- Updated: [Ford F-800 Big Job lime and fertilizer spreader (1953-56)](fs25/pickups-and-farm-trucks/FordF800Spreader/README.md) 0.1.1.3
+- Updated: [International R-160 Grain Truck](fs25/pickups-and-farm-trucks/IHGrainTruck/README.md) 0.2.1.6
+- Updated: [International R-160 Log Truck](fs25/pickups-and-farm-trucks/IHLogTruck/README.md) 0.2.1.6
+- Updated: [International R-160 Stake / Platform Truck](fs25/pickups-and-farm-trucks/IHStakeTruck/README.md) 0.2.1.6
+- Updated: [Mack B-61 Dump](fs25/semi-trucks/MackB61Dump/README.md) 1.1.1.7
+
 ## fs25-beta-23, 2026-12-30
 
 The Hudson Hornet, the Hudson trucks, the Mack B61 dump, the 1955 Chevrolet cars, the GMC 350, the International pickups, Old Blue and the Waterloo Boy now have the simpler paint menu: factory colors, Crusader, Crusader in your own colors, or custom colors. The Peterbilt 350/351 can wear the Crusader crosses on your own colors. The headlights of the cars and trucks now light the road and stay on when you switch to high beam. The GMC 350 has new wood boards in its box. Machines you already own from this update keep their paint, also when you change something else on them in the workshop.

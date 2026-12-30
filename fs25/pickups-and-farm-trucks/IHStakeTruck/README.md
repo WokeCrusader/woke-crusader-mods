@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_IHStakeTruck.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_IHStakeTruck.zip) (11 MB)
+### [Download WC_FS25_IHStakeTruck.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-24/WC_FS25_IHStakeTruck.zip) (11 MB)
 
-Version 0.2.1.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.1.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![International Harvester R-160 Stake / Platform Truck, front left](img/ihStakeTruck_big.jpg)
 
@@ -48,7 +48,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear sticker (right):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns
-- **Paint scheme:** 25 choices
+- **Paint scheme:** 23 choices
 - **Mirrors:** Round mirrors (stock); West-coast mirrors
 - **Seat cover:** Vinyl (stock); Cloth seat cover; Saddle blanket
 - **Cab floor:** Rubber mat (stock); Carpet
@@ -80,4 +80,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_IHStakeTruck.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `bb07d055a6df7b2480a9e3fbf1ea3d90d564e1f6b3808de4c08ada4dfcd6e929`
+Checksum (SHA-256): `97ca11724e286ee76c55e5514db4d14e711e73b7c925f20ac2a421ab66f8bfc8`

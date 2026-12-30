@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_FordF800Log.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_FordF800Log.zip) (13 MB)
+### [Download WC_FS25_FordF800Log.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-24/WC_FS25_FordF800Log.zip) (13 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford F-800 Big Job log truck (1953-56), front left](img/fordF800Log_big.jpg)
 
@@ -38,7 +38,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Two-tone roof color:** 16 choices
 - **Crusader cross color:** Crusader red; Black; Royal blue; Gold
 - **Rim color:** Ivory; Black; Body red; White
-- **Paint scheme:** 29 choices
+- **Paint scheme:** 27 choices
 - **Grille:** 1955 V-bar grille; 1953-54 bar grille
 - **Front bumper:** Painted channel bumper (stock); Chrome bumper; Chrome bumper + guards
 - **Radio:** Factory AM tube radio; No radio (blank plate); Under-dash aftermarket radio
@@ -82,4 +82,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FordF800Log.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `52a8e63381155fb35ac6540a7a275a21819f2f066e43f7294e872aee860dcec5`
+Checksum (SHA-256): `d18276fd5610a1b9b71cc3a1f73402e1b5524ccb12fb385ad4d1999aa33eadec`
