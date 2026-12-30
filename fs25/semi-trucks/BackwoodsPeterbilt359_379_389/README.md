@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_BackwoodsPeterbilt359_379_389.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-7/WC_FS25_BackwoodsPeterbilt359_379_389.zip) (536 MB)
+### [Download WC_FS25_BackwoodsPeterbilt359_379_389.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-21/WC_FS25_BackwoodsPeterbilt359_379_389.zip) (542 MB)
 
-Version 1.2.0.0, by Big Chowboy. Part of: [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.2.1.7, by Big Chowboy. Part of: [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Peterbilt 359, front left](img/peterbilt359_big.jpg)
 
@@ -18,9 +18,9 @@ Peterbilt conventional trucks with every factory and aftermarket option we could
 
 | Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/peterbilt359_big.jpg"><img src="img/peterbilt359_small.jpg" width="140" alt=""></a> | Peterbilt 359 | 194,700 | 335 to 600 hp | 105 km/h (65 mph) | 1,136 l | 6,420 kg (14,154 lb) | 8.75 x 2.5 m |
-| <a href="img/peterbilt379_big.jpg"><img src="img/peterbilt379_small.jpg" width="140" alt=""></a> | Peterbilt 379 | 171,900 | 400 to 600 hp | 105 km/h (65 mph) | 1,136 l | 7,296 kg (16,085 lb) | 8.65 x 2.5 m |
-| <a href="img/peterbilt389_big.jpg"><img src="img/peterbilt389_small.jpg" width="140" alt=""></a> | Peterbilt 389 | 193,700 | 430 to 625 hp | 105 km/h (65 mph) | 1,136 l | 7,151 kg (15,765 lb) | 9.15 x 2.5 m |
+| <a href="img/peterbilt359_big.jpg"><img src="img/peterbilt359_small.jpg" width="140" alt=""></a> | Peterbilt 359 | 194,700 | 335 to 600 hp | 105 km/h (65 mph) | 1,136 l | 7,470 kg (16,469 lb) | 8.75 x 2.5 m |
+| <a href="img/peterbilt379_big.jpg"><img src="img/peterbilt379_small.jpg" width="140" alt=""></a> | Peterbilt 379 | 171,900 | 400 to 600 hp | 105 km/h (65 mph) | 1,136 l | 8,346 kg (18,400 lb) | 8.65 x 2.5 m |
+| <a href="img/peterbilt389_big.jpg"><img src="img/peterbilt389_small.jpg" width="140" alt=""></a> | Peterbilt 389 | 193,700 | 430 to 625 hp | 105 km/h (65 mph) | 1,136 l | 8,151 kg (17,970 lb) | 9.15 x 2.5 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
@@ -46,7 +46,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Auxiliary transmission:** None; Spicer AMO1750-4D 4-speed auxiliary; 3-speed auxiliary
 - **Axle ratio:** 4.11; 3.55; 2.93; 3.25; 3.36; 3.70; 3.90; 4.33; 4.63; 5.29; 6.14
 - **Engine brake:** Jacobs engine brake; None
-- **Paint:** 19 choices
+- **Crusader crosses on your own colors:** None; Crusader red; White; Black; Blue; Gold
+- **Paint:** 18 choices
 - **Stripe color 1:** 17 choices
 - **Stripe color 2:** 17 choices
 - **Frame color:** 17 choices
@@ -94,7 +95,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Transmission:** 18 choices
 - **Axle ratio:** 3.70; 3.55; 2.93; 3.25; 3.36; 3.90; 4.11; 4.33; 4.63; 5.29; 6.14
 - **Engine brake:** Jacobs engine brake; None
-- **Paint:** 19 choices
+- **Crusader crosses on your own colors:** None; Crusader red; White; Black; Blue; Gold
+- **Paint:** 18 choices
 - **Stripe color 1:** 17 choices
 - **Stripe color 2:** 17 choices
 - **Frame color:** 17 choices
@@ -147,7 +149,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Transmission:** 18 choices
 - **Axle ratio:** 3.55; 2.93; 3.25; 3.36; 3.70; 3.90; 4.11; 4.33; 4.63; 5.29; 6.14
 - **Engine brake:** Jacobs engine brake; None
-- **Paint:** 19 choices
+- **Crusader crosses on your own colors:** None; Crusader red; White; Black; Blue; Gold
+- **Paint:** 18 choices
 - **Stripe color 1:** 17 choices
 - **Stripe color 2:** 17 choices
 - **Frame color:** 17 choices
@@ -208,6 +211,13 @@ Nothing else.
 
 ## Version history
 
+Changelog 1.2.1.0:
+- Changed: the trucks press on the ground with their full listed weight: 359 7,470 kg, 379 8,346 kg, 389 8,151 kg
+- New: a tridem weighs 1,120 kg more and a lift axle 760 kg more
+- Changed: the hood takes 2.5 seconds to open
+- Fixed: parts that didn't touch what holds them: steering rods of the lift axle and the driven front axle, brake chambers, spring rods, tow pins, top tank steps, the single muffler's right pipe, the raised roof's console unit, the big sleeper's vents and the lifting eyes of the V engines
+- Fixed: rubber sleeves with clamps on the 359's air intake
+
 Changelog 1.2.0.0:
 - New: dashes, seats, doors and cab interiors rebuilt from photos of real trucks; the 379 has the round-gauge dash, the flat panel or the 2006 cluster
 - New: all 44 engine choices are modelled engines with their own fans, filters, turbos and pipes
@@ -260,4 +270,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_BackwoodsPeterbilt359_379_389.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `782cb5fac6178014f25ba3a289151e501dcd3fcc26969c639c54f8e8f6e27d8e`
+Checksum (SHA-256): `22f3ed8e530c009277b094c7d980a70bac0cfea5572ae88c28adfea6578940f9`

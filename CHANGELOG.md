@@ -1,5 +1,14 @@
 # Changelog
 
+## fs25-beta-21, 2026-12-30
+
+The Peterbilt 359/379/389, the Chevrolet 6400 and the John Deere 80 now have the simpler paint menu: factory colors, Crusader, Crusader in your own colors, or custom colors. Their headlights now light the road and stay on when you switch to high beam. The John Deere 80 can have a 3-point hitch as an add-on. The Chevrolet 6400 has a new wood floor in its grain box. The Farmall 100, 130 and Cub get the headlight repair, and they keep an older Crusader paint when you change something else on them in the workshop.
+
+- Updated: [Peterbilt 359 379 389 Pack](fs25/semi-trucks/BackwoodsPeterbilt359_379_389/README.md) 1.2.1.7
+- Updated: [Chevrolet 6400 Grain Truck (1955-57)](fs25/pickups-and-farm-trucks/Chevrolet_6400Grain/README.md) 1.3.0.7
+- Updated: [McCormick Farmall 100 And 130 (1954-58)](fs25/tractors/FarmallOffsetSeries/README.md) 1.3.0.6
+- Updated: [John Deere 80 (1955-56)](fs25/tractors/JohnDeere80/README.md) 1.6.0.1
+
 ## fs25-beta-20, 2026-12-30
 
 The Ford F-Series, the Backwoods Kenworth, the Chevrolet Task Force, Panel and Suburban, the stock trailers and the Cat Sixty now have the simpler paint menu: factory colors, Crusader, Crusader in your own colors, or custom colors. Headlights now light the road and stay on when you switch to high beam. The Cat Sixty is one shop item with all its engines, and propane is a new one. If you already own one of these, it keeps its paint, also when you change something else on it in the workshop.

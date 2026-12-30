@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_JohnDeere80.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JohnDeere80.zip) (66 MB)
+### [Download WC_FS25_JohnDeere80.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-21/WC_FS25_JohnDeere80.zip) (66 MB)
 
-Version 1.5.0.1, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.6.0.1, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere 80, front left](img/johnDeere80_big.jpg)
 
@@ -59,13 +59,14 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 ## Options in the shop
 
 - **Wheels and tires:** Standard front axle (7.50-18, 55 in tread), 15-34 rear; Standard front axle (7.50-18, 55 in tread), 14-34 rear
+- **Drawbar and 3-point hitch:** Swinging drawbar; 3-point hitch, category 1 and 2 (add-on), with swinging drawbar
 - **Main color:** John Deere Green; John Deere Green, weathered; John Deere Yellow; Industrial Yellow; White; Black; Cream; Red oxide primer
 - **Rim color:** John Deere Yellow; John Deere Green; Industrial Yellow; Black; White; Cream; Silver
 - **Crusader accent colour:** Crusader red; John Deere Yellow; Black; White; John Deere Green
 - **Diesel starting:** V-4 gasoline pony motor (factory); 12-volt electric start conversion
 - **Steering:** Manual steering; Factory power steering (from 1954)
 - **Weights:** Rear wheel weights (2 x 150 lb); Liquid in the rear tires; Rear wheel weights and liquid; Front wheel weights (2 x 100 lb); Rear and front wheel weights; Rear and front wheel weights and liquid
-- **Paint scheme:** Factory: John Deere Green with John Deere Yellow wheels; Factory: Industrial Yellow with black lettering (Deere industrial line); Crusader: white with red crosses; Crusader: white with black crosses; Crusader: white with blue crosses; Crusader: white with gold crosses; Crusader: cream with red crosses; Crusader: black with red crosses; Crusader, own colours (Main, Rim and Accent pickers); Own colours (Main and Rim colour pickers)
+- **Paint scheme:** Factory: John Deere Green with John Deere Yellow wheels; Factory: Industrial Yellow with black lettering (Deere industrial line); Crusader; Crusader, your own colors; Custom colors
 - **Air intake:** Screened air stack (factory); Pre-cleaner with glass bowl
 - **Exhaust:** Straight pipe; Muffler
 - **Rear fenders:** Standard; With wide fender extensions
@@ -82,6 +83,11 @@ You can change them in the game's controls menu.
 
 Nothing else.
 
+## Version history
+
+Changelog 1.6.0.0:
+- New in the drawbar menu: a 3-point hitch as an add-on, for category 1 and 2 tools. It has two rams of its own that work off the tractor hydraulics. Deere never sold one for this tractor, so it is named an add-on. It does not go with the steel cab
+
 ## Known issues
 
 None that we know of. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
@@ -94,4 +100,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_JohnDeere80.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `45c9cca13bae5922e6e42965b16807023cb30f3ca9b0103602943913a11d0afd`
+Checksum (SHA-256): `3cf186c934fb1d5154625d215b0c6329fb810a3ebfad74359e4a2b9be38765fe`

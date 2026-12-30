@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_Chevrolet_6400Grain.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_Chevrolet_6400Grain.zip) (155 MB)
+### [Download WC_FS25_Chevrolet_6400Grain.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-21/WC_FS25_Chevrolet_6400Grain.zip) (156 MB)
 
-Version 1.3.0.3, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.3.0.7, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Chevrolet 6400 Grain Truck (1955-57), front left](img/chevy6400_big.jpg)
 
@@ -71,7 +71,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns; Hood ornament
 - **Mirrors:** Round mirrors (stock); West-coast mirrors
-- **Paint scheme (factory, Crusader, own colours):** 50 choices
+- **Paint scheme (factory, Crusader, own colours):** 48 choices
 - **Rear window:** Standard rear window; Full-view rear window
 - **Sun visor and window shades:** None; Outside sun visor; Ventshades; Sun visor and ventshades
 - **Fog and spot lamps:** None; Fog lamps; Safetylight spot lamp; Fog lamps and spot lamp
@@ -109,7 +109,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns; Hood ornament
 - **Mirrors:** Round mirrors (stock); West-coast mirrors
-- **Paint scheme (factory, Crusader, own colours):** 50 choices
+- **Paint scheme (factory, Crusader, own colours):** 48 choices
 - **Rear window:** Standard rear window; Full-view rear window
 - **Sun visor and window shades:** None; Outside sun visor; Ventshades; Sun visor and ventshades
 - **Fog and spot lamps:** None; Fog lamps; Safetylight spot lamp; Fog lamps and spot lamp
@@ -190,4 +190,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_Chevrolet_6400Grain.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `2c5c059026c37c17e91a4c91a0fbe71ad19dc1d62992eb93721043d43177ff16`
+Checksum (SHA-256): `7a65c2c1de8e87e356d9d74bab197aa74f603f7967d5989010de901ffa959e09`

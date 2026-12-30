@@ -2,7 +2,7 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_FarmallOffsetSeries.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-18/WC_FS25_FarmallOffsetSeries.zip) (140 MB)
+### [Download WC_FS25_FarmallOffsetSeries.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-21/WC_FS25_FarmallOffsetSeries.zip) (140 MB)
 
 Version 1.3.0.6, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
@@ -125,4 +125,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_FarmallOffsetSeries.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `23f086e2d111a9be384d57f5710c5a3b3f00ffe9b89b7b8a76304827d8f8f920`
+Checksum (SHA-256): `8a4262a31ec96f424935fb77b7d87cb20004972252b2d6d5b3e48c1929ae0297`
