@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_BackwoodsKenworth.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_BackwoodsKenworth.zip) (557 MB)
+### [Download WC_FS25_BackwoodsKenworth.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-20/WC_FS25_BackwoodsKenworth.zip) (557 MB)
 
-Version 1.2.0.2, by Big Chowboy. Part of: [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.2.0.7, by Big Chowboy. Part of: [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Kenworth W900B / W900L, front left](img/w900b_big.jpg)
 
@@ -51,11 +51,13 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Auxiliary transmission:** None; Spicer AMO1750-4D 4-speed auxiliary; 3-speed auxiliary
 - **Axle ratio:** 3.70; 2.93; 3.25; 3.36; 3.55; 3.90; 4.11; 4.33; 4.63
 - **Engine brake:** Jacobs engine brake; None
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
 - **Paint:** 18 choices
-- **Stripe color 1:** 18 choices
-- **Stripe color 2:** 18 choices
-- **Frame color:** 18 choices
-- **Body color:** 18 choices
+- **Stripe color 1:** 17 choices
+- **Stripe color 2:** 17 choices
+- **Frame color:** 17 choices
+- **Body color:** 17 choices
 - **Interior color:** Slate gray; Royal blue; Burgundy; Sandstone tan
 - **Hood:** W900B, 120 in BBC; W900L, 130 in BBC
 - **Windshield and dash:** Curved glass, flat dash (to 2005); Flat glass, flat dash; Curved glass, molded dash (2006 on)
@@ -92,11 +94,12 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Auxiliary transmission:** None; Spicer AMO1750-4D 4-speed auxiliary; 3-speed auxiliary
 - **Axle ratio:** 3.70; 2.93; 3.25; 3.36; 3.55; 3.90; 4.11; 4.33; 4.63; 5.29; 6.14; 6.83; 7.17
 - **Engine brake:** Jacobs engine brake; None
-- **Paint:** 18 choices
-- **Stripe color 1:** 18 choices
-- **Stripe color 2:** 18 choices
-- **Frame color:** 18 choices
-- **Body color:** 18 choices
+- **Crusader crosses on your own colors:** None; Crusader red; White; Black; Blue; Gold
+- **Paint:** 17 choices
+- **Stripe color 1:** 17 choices
+- **Stripe color 2:** 17 choices
+- **Frame color:** 17 choices
+- **Body color:** 17 choices
 - **Interior color:** Slate gray; Royal blue; Burgundy; Sandstone tan
 - **Hood:** T800, sloped; T800, short; T800, wide; T800, front engine PTO
 - **Windshield and dash:** Curved glass, flat dash (to 2005); Flat glass, flat dash; Curved glass, molded dash (2006 on)
@@ -134,11 +137,13 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Auxiliary transmission:** None; Spicer AMO1750-4D 4-speed auxiliary; 3-speed auxiliary
 - **Axle ratio:** 4.63; 3.90; 4.11; 4.33; 5.29; 6.14
 - **Engine brake:** Jacobs engine brake; None
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
 - **Paint:** 18 choices
-- **Stripe color 1:** 18 choices
-- **Stripe color 2:** 18 choices
-- **Frame color:** 18 choices
-- **Body color:** 18 choices
+- **Stripe color 1:** 17 choices
+- **Stripe color 2:** 17 choices
+- **Frame color:** 17 choices
+- **Body color:** 17 choices
 - **Interior color:** Slate gray; Royal blue; Burgundy; Sandstone tan
 - **Windshield and dash:** Curved glass, flat dash (to 2005); Flat glass, flat dash; Curved glass, molded dash (2006 on)
 - **Rear suspension:** Hendrickson RT-463 walking beam; Hendrickson Haulmaax rubber; Chalmers 854 rubber spring; Kenworth AG460 air ride; Hendrickson Primaax-type air ride, 46,000 lb; Reyco 102 four-spring
@@ -169,11 +174,13 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Auxiliary transmission:** None; Spicer AMO1750-4D 4-speed auxiliary; 3-speed auxiliary
 - **Axle ratio:** 4.11; 3.55; 3.70; 3.90; 4.33; 4.63
 - **Engine brake:** Jacobs engine brake; None
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
 - **Paint:** 18 choices
-- **Stripe color 1:** 18 choices
-- **Stripe color 2:** 18 choices
-- **Frame color:** 18 choices
-- **Body color:** 18 choices
+- **Stripe color 1:** 17 choices
+- **Stripe color 2:** 17 choices
+- **Frame color:** 17 choices
+- **Body color:** 17 choices
 - **Interior color:** Slate gray; Royal blue; Burgundy; Sandstone tan
 - **Hood:** W900A, short; W900A, extended
 - **Cab and sleeper:** Day cab; 32 in sleeper; 36 in sleeper; 60 in double sleeper; 60 in Aerodyne
@@ -278,4 +285,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_BackwoodsKenworth.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `f32ec9bab79a80eda3799b0ca438c69d14804a9e0439ab1c30745cdf9dbe1850`
+Checksum (SHA-256): `97086371b3df9090740e001cbe56d0d2526006fc31e7ef73fac6bc40606a8b59`

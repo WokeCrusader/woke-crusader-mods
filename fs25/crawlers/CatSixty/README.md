@@ -2,20 +2,24 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Crawler tractors](../README.md)
 
-### [Download WC_FS25_CatSixty.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_CatSixty.zip) (30 MB)
+### [Download WC_FS25_CatSixty.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-20/WC_FS25_CatSixty.zip) (30 MB)
 
-Version 1.0.9.5, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.1.0.3, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Caterpillar Sixty, front left](img/catSixty_big.jpg)
 
-Caterpillar Sixty crawler, 1919 to 1932: the San Leandro gasoline-kerosene Sixty, the Best Sixty and Logging Cruiser, the Diesel Sixty and the diesel conversions. The Diesel Sixty is its own shop entry, every factory and aftermarket option is in the shop, plus parts marked CUSTOM that never came from the factory. LeTourneau dozer and LaPlant-Choate snowplow level and push, the Hyster winch pulls logs. Starts with the Backwoods hand crank.
+Caterpillar Sixty crawler, 1919 to 1932: the San Leandro gasoline-kerosene Sixty, the Best Sixty and Logging Cruiser, the Diesel Sixty and the diesel conversions. One shop entry: pick gasoline-kerosene, propane, a diesel conversion or the Diesel Sixty on the engine tab. Every factory and aftermarket option is in the shop, plus parts marked CUSTOM that never came from the factory. LeTourneau dozer and LaPlant-Choate snowplow level and push, the Hyster winch pulls logs. Starts with the Backwoods hand crank.
 
-## In the shop
+## Specs
 
-| Picture | Name | Price | Power | Top speed | Capacity | Weight | Size |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| <a href="img/catSixty_big.jpg"><img src="img/catSixty_small.jpg" width="140" alt=""></a> | Caterpillar Sixty | 114,240 | 60 to 66 hp | 6 km/h (4 mph) | 6,000 l | 9,000 kg (19,842 lb) | 4.7 x 2.4 m |
-| <a href="img/catSixtyDiesel_big.jpg"><img src="img/catSixtyDiesel_small.jpg" width="140" alt=""></a> | Caterpillar Diesel Sixty | 114,240 | 70 hp | 6 km/h (4 mph) | 6,000 l | 9,000 kg (19,842 lb) | 4.7 x 2.4 m |
+| | |
+| --- | --- |
+| Price | 114,240 |
+| Power | 70 to 80 hp |
+| Top speed | 6 km/h (4 mph) |
+| Capacity | 6,000 l |
+| Weight | 9,000 kg (19,842 lb) |
+| Size | 4.7 x 2.4 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
@@ -23,41 +27,14 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ![Caterpillar Sixty, rear right](img/catSixty_rear_big.jpg)
 
-![Caterpillar Diesel Sixty, front left](img/catSixtyDiesel_big.jpg)
-
-![Caterpillar Diesel Sixty, rear right](img/catSixtyDiesel_rear_big.jpg)
-
 ## Options in the shop
 
-**Caterpillar Sixty**
-
 - **Tracks:** 20 in shoes, grousers trailing; 20 in shoes, grousers leading; 16 in shoes
-- **Engine:** Sixty, gasoline-kerosene, 3 speeds; Cat diesel conversion kit (D7700); Atlas Imperial diesel conversion (Kaiser, 1928)
+- **Engine:** Sixty, gasoline-kerosene, 3 speeds; Diesel Sixty (D9900), 1931 to 1932; Cat diesel conversion kit (D7700); Atlas Imperial diesel conversion (Kaiser, 1928); Sixty, gasoline engine on propane (LP gas)
 - **Transmission:** Three speeds (1.86, 2.51, 3.62 mph); Early Best Sixty, two speeds
-- **Color: frame, tanks, radiator, fenders, dozer:** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red; Crusader; Crusader red
-- **Color: rollers, levers, lettering:** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
-- **Color: engine:** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
-- **Color: castings (case, final drives, sprockets, idlers, rollers):** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
-- **Color: canopy:** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
-- **Finish:** Fresh paint; Worn, working machine
-- **Badge and style:** Caterpillar Sixty; Best Sixty; Best Sixty Logging Cruiser
-- **Fuel tank:** Left side tank; Right side tank; Rear tank
-- **Seat:** Seat right (not with right tank); Seat left (not with left tank)
-- **Front idler:** 7-spoke idler; 5-spoke idler (Best)
-- **Operator station:** Open; Canopy; Canopy with rear brace; Wood cab
-- **Starting:** Starting bar in the flywheel; CUSTOM front crank
-- **Front equipment:** None; Curved bumper; LeTourneau angledozer; LaPlant-Choate snowplow
-- **Radiator guard:** None; Mesh guard; Plate guard; Plate guard with side wings
-- **Rear equipment:** Drawbar only; Belt pulley; Hyster winch; CUSTOM 3-point hitch, Category II
-- **Hood sides:** No; Yes
-- **Electric lights:** No; Yes
-- **Spark arrester:** No; Yes
-
-**Caterpillar Diesel Sixty**
-
-- **Tracks:** 20 in shoes, grousers trailing; 20 in shoes, grousers leading; 16 in shoes
-- **Transmission:** Three speeds (1.86, 2.51, 3.62 mph); Early Best Sixty, two speeds
-- **Color: frame, tanks, radiator, fenders, dozer:** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red; Crusader; Crusader red
+- **Paint scheme:** Custom colors; Stock colors; Crusader; Crusader, your own colors
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Color: frame, tanks, radiator, fenders, dozer:** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red; Plain white; Plain blue; Plain Crusader red
 - **Color: rollers, levers, lettering:** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
 - **Color: engine:** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
 - **Color: castings (case, final drives, sprockets, idlers, rollers):** Caterpillar gray; Caterpillar red; Hi-Way Yellow; Black; Best black; Best red; Atlas red
@@ -81,6 +58,11 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 Nothing else.
 
 ## Version history
+
+Changelog 1.1.0.0:
+- One Caterpillar Sixty in the shop again: the Diesel Sixty is a choice on the engine tab. Diesel Sixtys already bought keep working
+- New engine choice: propane (LP gas) conversion with a pressure tank at the left, right or rear, a regulator and a hand wheel valve. It starts on propane, no gasoline needed
+- Crusader red shows white crosses
 
 Changelog 1.0.9.3:
 - Diesel Sixty: exhaust manifold rebuilt as on the museum tractor, a cast log above the ports with four curved branches
@@ -187,4 +169,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_CatSixty.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `43dc3eab095fc29fc4e818896c73dd1d1eaff63457bbdef99ecdc77f377c6b02`
+Checksum (SHA-256): `0ebee0c13f92c6260a9b056d3375b99ea636b236e29c1a3a8f49d4e6834e41e5`

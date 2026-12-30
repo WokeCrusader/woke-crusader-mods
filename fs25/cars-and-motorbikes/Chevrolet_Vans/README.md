@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_Chevrolet_Vans.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_Chevrolet_Vans.zip) (92 MB)
+### [Download WC_FS25_Chevrolet_Vans.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-20/WC_FS25_Chevrolet_Vans.zip) (98 MB)
 
-Version 1.3.0.2, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.3.0.7, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Chevrolet 3100 Suburban Carryall (1955-57), front left](img/chevy55Suburban_big.jpg)
 
@@ -64,7 +64,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns; Hood ornament
 - **Rear opening:** Model 3106: full-height rear panel doors; Model 3116: lift gate and tailgate (endgate)
-- **Paint scheme (factory, Crusader, own colours):** 60 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme (factory, Crusader, own colours):** 58 choices
 - **Bumper guards:** None; Bumper guards
 - **Two-tone layout:** Upper colour on the roof panel; Upper colour on the roof and the body above the belt; Upper colour above the belt, roof in body colour
 - **Seats:** Three seats, eight passengers (standard); Front seat only, centre and rear seats removed (cargo); Front and centre seats
@@ -102,7 +103,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear door sticker (right):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns; Hood ornament
-- **Paint scheme (factory, Crusader, own colours):** 60 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme (factory, Crusader, own colours):** 58 choices
 - **Bumper guards:** None; Bumper guards
 - **Two-tone layout:** Upper colour on the roof panel; Upper colour on the roof and the body above the belt; Upper colour above the belt, roof in body colour
 - **Seats:** Driver's bucket seat (standard); Driver's and auxiliary passenger bucket seats; Full-width bench seat
@@ -174,4 +176,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_Chevrolet_Vans.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `c925ae838ac59166c6258bbcf12318766b81e0c1fa51dbaadb1f207a9160b351`
+Checksum (SHA-256): `266e3f175630e2fb1b3ae451b9530d844bc0bb208ac323f9e637ac38a0225c57`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_Chevrolet_TaskForce.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_Chevrolet_TaskForce.zip) (316 MB)
+### [Download WC_FS25_Chevrolet_TaskForce.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-20/WC_FS25_Chevrolet_TaskForce.zip) (326 MB)
 
-Version 1.3.0.2, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.3.0.7, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Chevrolet 3100 1/2 ton (1955-57), front left](img/chevy3100_big.jpg)
 
@@ -85,7 +85,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns; Hood ornament
 - **Rear window:** Standard rear window; Panoramic wrap-around rear window (Custom Cab)
-- **Paint scheme (factory, Crusader, own colours):** 60 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme (factory, Crusader, own colours):** 59 choices
 - **Bumper guards / rear bumper:** None; Bumper guards; Chrome rear bumper; Bumper guards + chrome rear bumper
 - **Two-tone layout:** Standard cab: upper colour on the roof panel (factory); Deluxe cab: upper colour on the window area, drip to belt (factory); Roof and window area (not factory)
 - **Sun visor and window shades:** None; Outside sun visor; Ventshades; Sun visor and ventshades
@@ -129,7 +130,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns; Hood ornament
 - **Rear window:** Standard rear window; Panoramic wrap-around rear window (Custom Cab)
-- **Paint scheme (factory, Crusader, own colours):** 60 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme (factory, Crusader, own colours):** 59 choices
 - **Bumper guards / rear bumper:** None; Bumper guards
 - **Two-tone layout:** Standard cab: upper colour on the roof panel (factory); Deluxe cab: upper colour on the window area, drip to belt (factory); Roof and window area (not factory)
 - **Sun visor and window shades:** None; Outside sun visor; Ventshades; Sun visor and ventshades
@@ -169,7 +171,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns; Hood ornament
 - **Rear window:** Standard rear window; Panoramic wrap-around rear window (Custom Cab)
-- **Paint scheme (factory, Crusader, own colours):** 60 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme (factory, Crusader, own colours):** 59 choices
 - **Bumper guards / rear bumper:** None; Bumper guards; Chrome rear bumper; Bumper guards + chrome rear bumper
 - **Two-tone layout:** Standard cab: upper colour on the roof panel (factory); Deluxe cab: upper colour on the window area, drip to belt (factory); Roof and window area (not factory)
 - **Sun visor and window shades:** None; Outside sun visor; Ventshades; Sun visor and ventshades
@@ -217,7 +220,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns; Hood ornament
 - **Rear window:** Standard rear window; Panoramic wrap-around rear window (Custom Cab)
-- **Paint scheme (factory, Crusader, own colours):** 60 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme (factory, Crusader, own colours):** 59 choices
 - **Bumper guards / rear bumper:** None; Bumper guards; Chrome rear bumper; Bumper guards + chrome rear bumper
 - **Two-tone layout:** Standard cab: upper colour on the roof panel (factory); Deluxe cab: upper colour on the window area, drip to belt (factory); Roof and window area (not factory)
 - **Sun visor and window shades:** None; Outside sun visor; Ventshades; Sun visor and ventshades
@@ -266,7 +270,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns; Hood ornament
 - **Rear window:** Standard rear window; Panoramic wrap-around rear window (Custom Cab)
-- **Paint scheme (factory, Crusader, own colours):** 60 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme (factory, Crusader, own colours):** 59 choices
 - **Bumper guards / rear bumper:** None; Bumper guards; Chrome rear bumper; Bumper guards + chrome rear bumper
 - **Two-tone layout:** Standard cab: upper colour on the roof panel (factory); Deluxe cab: upper colour on the window area, drip to belt (factory); Roof and window area (not factory)
 - **Body:** Pickup box (factory step-side); Stake body, 30 in oak racks (Model 3809, 109 x 85 in floor); Platform with headboard (racks off); Bare flatbed platform (Model 3808, 115.5 x 91.5 in); Backwoods Ranch Flat gooseneck bed, 9.3 ft; Backwoods Oak Deck gooseneck bed, 9.3 ft; Backwoods Skirted gooseneck bed, 9.3 ft; Backwoods Hauler gooseneck bed, 9.3 ft; Backwoods Tradesman gooseneck bed, 9.3 ft
@@ -351,4 +356,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_Chevrolet_TaskForce.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `675c82b9cc213911d46a7714434b0c60e110c6989f1f663ee6cb96647730c5ca`
+Checksum (SHA-256): `8bf6556e9bbde99b62f0e53750e06a7aa862a8d13b64c3aef8ecf7645f919895`

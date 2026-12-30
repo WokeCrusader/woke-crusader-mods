@@ -1,5 +1,17 @@
 # Changelog
 
+## fs25-beta-20, 2026-12-30
+
+The Ford F-Series, the Backwoods Kenworth, the Chevrolet Task Force, Panel and Suburban, the stock trailers and the Cat Sixty now have the simpler paint menu: factory colors, Crusader, Crusader in your own colors, or custom colors. Headlights now light the road and stay on when you switch to high beam. The Cat Sixty is one shop item with all its engines, and propane is a new one. If you already own one of these, it keeps its paint, also when you change something else on it in the workshop.
+
+- Updated: [Kenworth W900 T800 Pack](fs25/semi-trucks/BackwoodsKenworth/README.md) 1.2.0.7
+- Updated: [Caterpillar Sixty](fs25/crawlers/CatSixty/README.md) 1.1.0.3
+- Updated: [Chevrolet Task Force Trucks (1955-57)](fs25/pickups-and-farm-trucks/Chevrolet_TaskForce/README.md) 1.3.0.7
+- Updated: [Chevrolet Suburban Carryall And Panel Delivery (1955-57)](fs25/cars-and-motorbikes/Chevrolet_Vans/README.md) 1.3.0.7
+- Updated: [Ford F-Series Trucks (1953-55)](fs25/pickups-and-farm-trucks/Ford_FSeries/README.md) 1.1.0.5
+- Updated: [12 ft bumper-pull stock trailer](fs25/trailers/StockTrailerBP12/README.md) 0.1.0.5
+- Updated: [16 ft gooseneck stock trailer](fs25/trailers/StockTrailerGN16/README.md) 0.1.0.5
+
 ## fs25-beta-19, 2026-12-30
 
 Big Chowboy's Iron & Oil and Iron & Oil Mechanic have a big update. Generators, starters, thermostats, water pumps, breaker points, diesel injectors and injection pumps now wear out, and with Mechanic you can fix each one by hand at the machine. The carburetor comes all the way apart on a folding work bench beside the machine. In multiplayer everyone sees the same open jobs and can do every repair. The oil and water gauges now look like the game's own display. Pony Start no longer asks for the pony controls when the game's automatic engine start is on. Update all three together.

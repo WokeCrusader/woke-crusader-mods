@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_Ford_FSeries.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Ford_FSeries.zip) (377 MB)
+### [Download WC_FS25_Ford_FSeries.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-20/WC_FS25_Ford_FSeries.zip) (383 MB)
 
-Version 1.1.0.0, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.1.0.5, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford F-100 (1953-55), front left](img/fordF100_big.jpg)
 
@@ -74,7 +74,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Tailgate sticker (right):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns; Hood ornament
-- **Paint scheme:** 44 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** 41 choices
 - **Two-tone roof colour:** 22 choices
 - **Outside mirrors:** Driver side; Both sides; Long-arm mirrors, both sides; West Coast mirrors (aftermarket)
 - **Trim:** Standard; Custom Cab 1955 / Driverized Deluxe 1953 chrome
@@ -110,7 +111,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Tailgate sticker (right):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns; Hood ornament
-- **Paint scheme:** 44 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** 41 choices
 - **Two-tone roof colour:** 22 choices
 - **Gooseneck bed: color:** 26 choices
 - **Outside mirrors:** Driver side; Both sides; Long-arm mirrors, both sides; West Coast mirrors (aftermarket)
@@ -154,7 +156,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Tailgate sticker (right):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns; Hood ornament
-- **Paint scheme:** 44 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** 41 choices
 - **Two-tone roof colour:** 22 choices
 - **Gooseneck bed: color:** 26 choices
 - **Outside mirrors:** Driver side; Both sides; Long-arm mirrors, both sides; West Coast mirrors (aftermarket)
@@ -198,7 +201,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Bumper sticker, rear sill (right):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns; Hood ornament
-- **Paint scheme:** 44 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** 41 choices
 - **Two-tone roof colour:** 22 choices
 - **Gooseneck bed: color:** 26 choices
 - **Body:** Stake body (30 in oak racks); Platform with headboard (racks off); Bare flatbed platform; Backwoods Ranch Flat gooseneck bed, 9 1/3 ft; Backwoods Oak Deck gooseneck bed, 9 1/3 ft; Backwoods Skirted gooseneck bed, 9 1/3 ft; Backwoods Hauler gooseneck bed, 9 1/3 ft; Backwoods Tradesman gooseneck bed, 9 1/3 ft
@@ -257,4 +261,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_Ford_FSeries.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `3fd947cf15034238f0d5d6a501382533a451cff792f1f937e613dd3ce3b62347`
+Checksum (SHA-256): `acadd296d0b93be1fd549f60b4672ef3561f9417723d5f9a610477fb87676c66`
