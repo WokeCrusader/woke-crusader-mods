@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_AllisChalmersCA.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AllisChalmersCA.zip) (17 MB)
+### [Download WC_FS25_AllisChalmersCA.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-22/WC_FS25_AllisChalmersCA.zip) (18 MB)
 
-Version 1.0.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.0.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Allis-Chalmers Model CA, front left](img/allisChalmersCA_big.jpg)
 
@@ -29,7 +29,7 @@ Allis-Chalmers style implement hitch (rear and belly mount); base-game 3-point t
 | Engine | AC CE 125 cu in |
 | Top speed | 18 km/h (11 mph) |
 | Capacity | 53 l |
-| Weight | 940 kg (2,072 lb) |
+| Weight | 1,106 kg (2,438 lb) |
 | Size | 2.95 x 1.75 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
@@ -45,7 +45,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Wheels and tires:** Rear 10-24 at 60 in (Power-Adjust), dual 4.00-15 front; Rear 10-24 at 52 in (Power-Adjust), dual 4.00-15 front; Rear 10-24 at 68 in (Power-Adjust), dual 4.00-15 front; Rear 10-24 at 80 in (Power-Adjust), dual 4.00-15 front; Rear 9-24 at 60 in (Power-Adjust), dual 4.00-15 front; Rear 9-24 at 52 in (Power-Adjust), dual 4.00-15 front; Rear 9-24 at 68 in (Power-Adjust), dual 4.00-15 front; Rear 9-24 at 80 in (Power-Adjust), dual 4.00-15 front; Rear 10-24 at 60 in (Power-Adjust), single 6.00-12 front; Rear 10-24 at 68 in (Power-Adjust), single 6.00-12 front; Rear 10-24 at 60 in (Power-Adjust), adjustable wide front, 5.00-15 at 54 in; Rear 10-24 at 68 in (Power-Adjust), adjustable wide front, 5.00-15 at 54 in; Rear 9-24 at 60 in (Power-Adjust), adjustable wide front, 5.00-15 at 54 in
 - **Electrical system:** 6 volt generator (original); 12 volt alternator conversion
 - **Crusader accent colour:** Crusader red; Persian Orange (No. 1); Black; White
-- **Paint scheme:** Factory: Persian Orange (No. 1), 1929-1960; Factory late style: Persian Orange No. 2 with Cream wheels (late-1950s dealer update); Crusader: white with red crosses; Crusader: white with black crosses; Crusader: white with blue crosses; Crusader: white with gold crosses; Crusader: cream with red crosses; Crusader: black with red crosses; Crusader, own colours (Main, Rim and Accent pickers); Own colours (Main and Rim colour pickers)
+- **Paint scheme:** Factory: Persian Orange (No. 1), 1929-1960; Factory late style: Persian Orange No. 2 with Cream wheels (late-1950s dealer update); Crusader; Crusader, your own colors; Custom colors
 - **Ballast:** No ballast; Engine side weights (2 x 90 lb); Cast front wheel weights (2 x 50 lb); B-style cast rear wheel weights, 1 per wheel (2 x 150 lb); B-style cast rear wheel weights, 2 per wheel (4 x 150 lb); Full: Engine side weights (2 x 90 lb), Cast front wheel weights (2 x 50 lb), rear wheel weights 2 per wheel
 - **Radio:** No radio; Add-on farm radio on the left fender (AM)
 - **Hitch:** PTO with 8 x 5-1/2 in belt pulley; No PTO, cover plate
@@ -66,4 +66,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_AllisChalmersCA.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `123668ba4e9e71973df91bcf2e26f552a171a59b11a0454587c852c61ad31590`
+Checksum (SHA-256): `a9d3d76107d9ff166c103bfa4c8646540eddd91df09544a7b526bdd5cf252662`

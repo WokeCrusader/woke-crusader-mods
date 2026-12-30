@@ -1,5 +1,28 @@
 # Changelog
 
+## fs25-beta-22, 2026-12-30
+
+The Chevrolet Advance Design pickups, the John Deere 40, 60, 320, 330, 420W, 430, 430W, A and B and the Allis-Chalmers CA now have the simpler paint menu: factory colors, Crusader, Crusader in your own colors, or custom colors. Their headlights now light the road and stay on when you switch to high beam. The John Deere 60, A and B get four more exhausts, and the A and B can have a 3-point hitch. On the John Deere 40, 50, 60, 320, 330, 420, 420W, 430, 430W, 520 and 530 the Crusader swords and crosses are repaired, and they take the color you pick. All of these machines keep an older Crusader paint when you change something else on them in the workshop.
+
+- Updated: [Allis-Chalmers Model CA (1950-58)](fs25/tractors/AllisChalmersCA/README.md) 1.0.1.3
+- Updated: [Chevrolet Advance Design Pickups (1947-55)](fs25/pickups-and-farm-trucks/Chevrolet_AdvanceDesign/README.md) 1.3.0.8
+- Updated: [John Deere 320 Standard (1956-58)](fs25/tractors/JohnDeere320/README.md) 1.2.1.9
+- Updated: [John Deere 330 Standard (1958-60)](fs25/tractors/JohnDeere330/README.md) 1.2.1.9
+- Updated: [John Deere 40 Standard (1953-55)](fs25/tractors/JohnDeere40/README.md) 1.2.1.9
+- Updated: [John Deere 420 Standard (1956-58)](fs25/tractors/JohnDeere420/README.md) 1.2.1.9
+- Updated: [John Deere 420W Row-Crop Utility (1956-58)](fs25/tractors/JohnDeere420W/README.md) 1.2.1.9
+- Updated: [John Deere 430 Standard (1958-60)](fs25/tractors/JohnDeere430/README.md) 1.2.1.9
+- Updated: [John Deere 430W Row-Crop Utility (1958-60)](fs25/tractors/JohnDeere430W/README.md) 1.2.1.9
+- Updated: [John Deere 50 (1952-56)](fs25/tractors/JohnDeere50/README.md) 1.3.0.3
+- Updated: [John Deere 520 (1956-58)](fs25/tractors/JohnDeere520/README.md) 1.3.0.3
+- Updated: [John Deere 530 (1958-60)](fs25/tractors/JohnDeere530/README.md) 1.3.0.3
+- Updated: [John Deere 60 (1952-56)](fs25/tractors/JohnDeere60/README.md) 1.3.0.3
+- Updated: [John Deere 70 (1953-56)](fs25/tractors/JohnDeere70/README.md) 1.4.2.3
+- Updated: [John Deere 820](fs25/tractors/JohnDeere820/README.md) 1.5.0.2
+- Updated: [John Deere 830](fs25/tractors/JohnDeere830/README.md) 1.5.0.2
+- Updated: [John Deere A, late styled (1947-52)](fs25/tractors/JohnDeereA/README.md) 1.2.0.2
+- Updated: [John Deere B, late styled (1947-52)](fs25/tractors/JohnDeereB/README.md) 1.2.0.2
+
 ## fs25-beta-21, 2026-12-30
 
 The Peterbilt 359/379/389, the Chevrolet 6400 and the John Deere 80 now have the simpler paint menu: factory colors, Crusader, Crusader in your own colors, or custom colors. Their headlights now light the road and stay on when you switch to high beam. The John Deere 80 can have a 3-point hitch as an add-on. The Chevrolet 6400 has a new wood floor in its grain box. The Farmall 100, 130 and Cub get the headlight repair, and they keep an older Crusader paint when you change something else on them in the workshop.

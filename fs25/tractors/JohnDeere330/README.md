@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_JohnDeere330.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-11/WC_FS25_JohnDeere330.zip) (77 MB)
+### [Download WC_FS25_JohnDeere330.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-22/WC_FS25_JohnDeere330.zip) (77 MB)
 
-Version 1.2.1.4, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.2.1.9, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere 330 Standard, front left](img/johnDeere330_big.jpg)
 
@@ -44,7 +44,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Crusader accent colour:** Crusader red; John Deere Yellow; Black; White; John Deere Green
 - **Wheels and tires:** 9-24 rear, 5.00-15 front, 44 in tread; 10-24 rear, 5.00-15 front, 44 in tread; 9-24 rear, 5.00-15 front, 52 in tread; 10-24 rear, 5.00-15 front, 52 in tread; 330 Utility, 12-28 rear; 330 Utility, 13-26 rear; 330 Utility, 12-28 rear, 7.50-16 front; 330 Utility, 13-26 rear, 7.50-16 front
 - **Exhaust:** Factory muffler; Round muffler; Straight pipe, 2 x 48 in, black; Straight pipe, 2 x 48 in, chrome; Curved pipe, chrome; Round muffler, stainless
-- **Paint scheme:** Factory: John Deere Green with John Deere Yellow side panels and wheels; Factory: Industrial Yellow with black lettering (Deere industrial line); Crusader: white with red crosses; Crusader: white with black crosses; Crusader: white with blue crosses; Crusader: white with gold crosses; Crusader: cream with red crosses; Crusader: black with red crosses; Crusader, own colours (Main, Rim and Accent pickers); Own colours (Main and Rim colour pickers)
+- **Paint scheme:** Factory: John Deere Green with John Deere Yellow side panels and wheels; Factory: Industrial Yellow with black lettering (Deere industrial line); Crusader; Crusader, your own colors; Custom colors
 - **Weights:** Rear wheel weights (2 x 73 lb); Front bumper weight + front wheel weights; Front and rear weights
 - **Fenders:** Rear fenders; Without fenders
 - **Seat:** Standard cushion seat; Float-Ride seat
@@ -81,4 +81,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_JohnDeere330.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `0aed434622f0bff6cacd6af5a5dbca9cb8e159289c4ace52b87047a2cbe903c2`
+Checksum (SHA-256): `e701d0b7516206090aae71636550d3264156875e03635a7d6fd63e57ae307927`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_JohnDeere60.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_JohnDeere60.zip) (193 MB)
+### [Download WC_FS25_JohnDeere60.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-22/WC_FS25_JohnDeere60.zip) (193 MB)
 
-Version 1.2.0.0, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.3.0.3, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere 60, front left](img/johnDeere60_big.jpg)
 
@@ -57,8 +57,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rim color:** John Deere Yellow; John Deere Green; Industrial Yellow; Black; White; Cream; Silver
 - **Crusader accent colour:** Crusader red; John Deere Yellow; Black; White; John Deere Green
 - **Steering:** Manual steering; Factory power steering (from 1954)
-- **Exhaust:** Tall vertical stack (factory); Short side-outlet stack (clears a cotton-picker basket); Round muffler (aftermarket)
-- **Paint scheme:** Factory: John Deere Green with John Deere Yellow wheels; Factory: Industrial Yellow with black lettering (Deere industrial line); Crusader: white with red crosses; Crusader: white with black crosses; Crusader: white with blue crosses; Crusader: white with gold crosses; Crusader: cream with red crosses; Crusader: black with red crosses; Crusader, own colours (Main, Rim and Accent pickers); Own colours (Main and Rim colour pickers)
+- **Exhaust:** Tall vertical stack (factory); Short side-outlet stack (clears a cotton-picker basket); Round muffler (aftermarket); Tall exhaust with rain cap, opens when the engine runs; Round muffler, polished stainless steel; Straight stack, 4 in chrome; Curved stack, 4 in chrome, blows to the right
+- **Paint scheme:** Factory: John Deere Green with John Deere Yellow wheels; Factory: Industrial Yellow with black lettering (Deere industrial line); Crusader; Crusader, your own colors; Custom colors
 - **Weights:** Rear wheel weights (2 x 150 lb); Liquid in the rear tires; Rear wheel weights and liquid in the tires
 - **Air intake:** Under the hood; Air stack with pre-cleaner
 - **Powr-Trol:** Breakaway couplers; Couplers and remote cylinder
@@ -71,7 +71,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Engine:** 321 cu in two-cylinder, gasoline (Nebraska 472); 321 cu in two-cylinder, all-fuel / tractor fuel (Nebraska 490)
 - **Main color:** John Deere Green; John Deere Green, weathered; John Deere Yellow; Industrial Yellow; White; Black; Cream; Red oxide primer
 - **Rim color:** John Deere Yellow; John Deere Green; Industrial Yellow; Black; White; Cream; Silver
-- **Paint scheme:** Factory: John Deere Green with John Deere Yellow wheels; Factory: Industrial Yellow with black lettering (Deere industrial line); Crusader: white with red crosses; Crusader: white with black crosses; Crusader: white with blue crosses; Crusader: white with gold crosses; Crusader: cream with red crosses; Crusader: black with red crosses; Own colours (Main and Rim colour pickers)
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Factory: John Deere Green with John Deere Yellow wheels; Factory: Industrial Yellow with black lettering (Deere industrial line); Crusader; Custom colors; Crusader, your own colors
 - **Engine oil check:** Level plug in the crankcase; Screw-in dipstick with full mark
 
 **Johndeere 60 Orchard**
@@ -79,7 +80,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Engine:** 321 cu in two-cylinder, gasoline (Nebraska 472); 321 cu in two-cylinder, all-fuel / tractor fuel (Nebraska 490)
 - **Main color:** John Deere Green; John Deere Green, weathered; John Deere Yellow; Industrial Yellow; White; Black; Cream; Red oxide primer
 - **Rim color:** John Deere Yellow; John Deere Green; Industrial Yellow; Black; White; Cream; Silver
-- **Paint scheme:** Factory: John Deere Green with John Deere Yellow wheels; Factory: Industrial Yellow with black lettering (Deere industrial line); Crusader: white with red crosses; Crusader: white with black crosses; Crusader: white with blue crosses; Crusader: white with gold crosses; Crusader: cream with red crosses; Crusader: black with red crosses; Own colours (Main and Rim colour pickers)
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Factory: John Deere Green with John Deere Yellow wheels; Factory: Industrial Yellow with black lettering (Deere industrial line); Crusader; Custom colors; Crusader, your own colors
 - **Engine oil check:** Level plug in the crankcase; Screw-in dipstick with full mark
 
 ## Also needs
@@ -87,6 +89,9 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 Nothing else.
 
 ## Version history
+
+Changelog 1.3.0.0:
+- Four more exhausts: tall one with a rain cap that opens when the engine runs, polished stainless muffler, straight chrome stack, curved chrome stack
 
 Changelog 1.2.0.0:
 - Dash, hood nose, wheels, axles, hitch and both sides of the engine measured again from photos of real tractors
@@ -108,4 +113,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_JohnDeere60.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `d3240720c02b8c77148a63140c27ffe98e644f95b31a0547971104aaf03f55a5`
+Checksum (SHA-256): `f3eb9fd7a375a2d76f3fe3d6e7377e801d18cf0f2f19269cea3ff44180bc0009`

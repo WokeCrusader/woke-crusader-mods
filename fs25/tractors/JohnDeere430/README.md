@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_JohnDeere430.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-11/WC_FS25_JohnDeere430.zip) (146 MB)
+### [Download WC_FS25_JohnDeere430.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-22/WC_FS25_JohnDeere430.zip) (146 MB)
 
-Version 1.2.1.4, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.2.1.9, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere 430 Standard, front left](img/johnDeere430_big.jpg)
 
@@ -45,7 +45,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Clutch and reverser:** Standard clutch; Direction reverser, every gear also backwards; Live power shaft with two-stage clutch
 - **Exhaust:** Factory muffler; Round muffler; Straight pipe, 2 x 48 in, black; Straight pipe, 2 x 48 in, chrome; Curved pipe, chrome; Round muffler, stainless
 - **Steering:** Manual steering; Power steering
-- **Paint scheme:** Factory: John Deere Green with John Deere Yellow side panels and wheels; Factory: Industrial Yellow with black lettering (Deere industrial line); Crusader: white with red crosses; Crusader: white with black crosses; Crusader: white with blue crosses; Crusader: white with gold crosses; Crusader: cream with red crosses; Crusader: black with red crosses; Crusader, own colours (Main, Rim and Accent pickers); Own colours (Main and Rim colour pickers)
+- **Paint scheme:** Factory: John Deere Green with John Deere Yellow side panels and wheels; Factory: Industrial Yellow with black lettering (Deere industrial line); Crusader; Crusader, your own colors; Custom colors
 - **Weights:** Rear wheel weights (2 x 73 lb); Front bumper weight + front wheel weights; Front and rear weights
 - **Fenders:** Rear fenders; Without fenders
 - **Seat:** Standard cushion seat; Float-Ride seat
@@ -84,4 +84,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_JohnDeere430.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `3710b097f62166aedfb911b547cf10befe23002e7f0c959ae99eb7313ec1e1c1`
+Checksum (SHA-256): `6688adc03e7b8f78559ca617c6b98a272c3201523681b7a2a835ffc362bf86f1`

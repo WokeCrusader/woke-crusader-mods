@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_JohnDeere420.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-17/WC_FS25_JohnDeere420.zip) (146 MB)
+### [Download WC_FS25_JohnDeere420.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-22/WC_FS25_JohnDeere420.zip) (146 MB)
 
-Version 1.2.1.8, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.2.1.9, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere 420 Standard, front left](img/johnDeere420_big.jpg)
 
@@ -85,4 +85,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_JohnDeere420.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `4c9c0dcab9b8248ee49fa828448b9daec9eee0ce0e81e6b4f7455a6e280dcd94`
+Checksum (SHA-256): `b1bf7d91cb0c30f2665b2dfd28b46622482446bdac1a0c72ab60a0fd3a03cc60`

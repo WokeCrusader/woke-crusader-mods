@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_Chevrolet_AdvanceDesign.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Chevrolet_AdvanceDesign.zip) (262 MB)
+### [Download WC_FS25_Chevrolet_AdvanceDesign.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-22/WC_FS25_Chevrolet_AdvanceDesign.zip) (284 MB)
 
-Version 1.3.0.1, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.3.0.8, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Chevrolet 3100 Half-Ton Pickup (1947-55), front left](img/chevroletAD3100_front_left.jpg)
 
@@ -83,7 +83,8 @@ Rendered from the December 23 build. Small details may have changed since.
 - **Tailgate sticker (right):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns; Hood ornament
-- **Paint scheme:** 39 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** 36 choices
 - **Two-tone:** Single color; Two-tone: fenders in the second color
 - **Tail lamps:** Single tail lamp (standard); Dual tail lamps
 - **Sun visor and window shades:** None; Outside sun visor; Ventshades; Sun visor and ventshades
@@ -131,7 +132,8 @@ Rendered from the December 23 build. Small details may have changed since.
 - **Tailgate sticker (right):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns; Hood ornament
-- **Paint scheme:** 39 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** 36 choices
 - **Two-tone:** Single color; Two-tone: fenders in the second color
 - **Tail lamps:** Single tail lamp (standard); Dual tail lamps
 - **Sun visor and window shades:** None; Outside sun visor; Ventshades; Sun visor and ventshades
@@ -180,7 +182,8 @@ Rendered from the December 23 build. Small details may have changed since.
 - **Tailgate sticker (right):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns; Hood ornament
-- **Paint scheme:** 39 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** 36 choices
 - **Two-tone:** Single color; Two-tone: fenders in the second color
 - **Tail lamps:** Single tail lamp (standard); Dual tail lamps
 - **Body:** Pickup box (9 ft); Stake body (3809, 38.5 in racks); Platform with headboard (3808); Bare flatbed platform (3808); Backwoods Ranch Flat gooseneck bed, 9.3 ft; Backwoods Oak Deck gooseneck bed, 9.3 ft; Backwoods Skirted gooseneck bed, 9.3 ft; Backwoods Hauler gooseneck bed, 9.3 ft; Backwoods Tradesman gooseneck bed, 9.3 ft
@@ -265,4 +268,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_Chevrolet_AdvanceDesign.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `83b8a37128a128d4dede341429870ac9748eb752c1c300010b39d21423bd5e6b`
+Checksum (SHA-256): `b1b6a9d2579fbdf5824c7ce113d06dbbd4a35afbf17c5113705cf597b5e1c213`

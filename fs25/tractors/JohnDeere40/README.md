@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_JohnDeere40.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-11/WC_FS25_JohnDeere40.zip) (171 MB)
+### [Download WC_FS25_JohnDeere40.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-22/WC_FS25_JohnDeere40.zip) (171 MB)
 
-Version 1.2.1.4, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.2.1.9, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere 40 Standard, front left](img/johnDeere40_big.jpg)
 
@@ -43,7 +43,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Crusader accent colour:** Crusader red; John Deere Yellow; Black; White; John Deere Green
 - **Wheels and tires:** 29 choices
 - **Exhaust:** Factory muffler, slim; Round muffler; Straight pipe, 2 x 48 in, black; Straight pipe, 2 x 48 in, chrome; Curved pipe, chrome; Round muffler, stainless
-- **Paint scheme:** Factory: John Deere Green with John Deere Yellow wheels; Factory: Industrial Yellow with black lettering (Deere industrial line); Crusader: white with red crosses; Crusader: white with black crosses; Crusader: white with blue crosses; Crusader: white with gold crosses; Crusader: cream with red crosses; Crusader: black with red crosses; Crusader, own colours (Main, Rim and Accent pickers); Own colours (Main and Rim colour pickers)
+- **Paint scheme:** Factory: John Deere Green with John Deere Yellow wheels; Factory: Industrial Yellow with black lettering (Deere industrial line); Crusader; Crusader, your own colors; Custom colors
 - **Weights:** Rear wheel weights (2 x 73 lb); Front bumper weight + front wheel weights; Front and rear weights
 - **Fenders:** Rear fenders; Without fenders
 - **Seat:** Black cushions; Yellow cushions
@@ -81,4 +81,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_JohnDeere40.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `1827f02b0e7a0f0917d3b86b58cb8e5bf7090403c8270450d79e7b27163b8051`
+Checksum (SHA-256): `c1f09a5e81ce6670a37f46283d29be85d47f14c0b151dc523cf82c06cdca1da8`
