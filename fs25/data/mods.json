@@ -2343,13 +2343,13 @@
   {
    "name": "WC_FS25_Bolivar1955",
    "title": "Bolivar, Missouri 1955 (4x)",
-   "version": "0.1.0.0",
+   "version": "0.1.0.1",
    "home": "Mid-50s",
    "carries": false,
    "by": "wokewok",
    "file": "WC_FS25_Bolivar1955.zip",
-   "size": 118078044,
-   "sha256": "9f7203962f24bcdd5949531e7c7801f260135e4e0d8e6f31dd7df0a30cd2db25",
+   "size": 118148184,
+   "sha256": "0cbae59b18c330a39c7028008ee945656daf5157fd01649afcb55c80942821e0",
    "needs": [
     "WC_FS25_Airport",
     "WC_FS25_Armory",
@@ -2406,11 +2406,11 @@
    "was": [
     "FS25_Bolivar1955"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-3/WC_FS25_Bolivar1955.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-14/WC_FS25_Bolivar1955.zip",
    "category": "maps-and-towns",
    "page": "fs25/maps-and-towns/Bolivar1955",
-   "release": "fs25-beta-3",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-14",
+   "updated": "2026-12-30",
    "experiences": [
     "1950s",
     "all"

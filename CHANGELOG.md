@@ -1,5 +1,11 @@
 # Changelog
 
+## fs25-beta-14, 2026-12-30
+
+The Bolivar map has a new loading screen. Nothing else in the map changed, and your savegame stays as it is. Everyone needs this map file to join the server.
+
+- Updated: [Bolivar, Missouri 1955 (4x)](fs25/maps-and-towns/Bolivar1955/README.md) 0.1.0.1
+
 ## fs25-beta-13, 2026-12-29
 
 Loads stay in the Dodge beds, tow trailers turn behind the truck again, the log loader lifts logs, dug dirt falls down instead of up, and the Chevrolets, Ford cars, Plymouth and Silver King wear their Crusader marks. A color you picked earlier on a Ford 8N or NAA, a Dearborn implement or a forestry machine now shows if it stayed hidden before. The gearing choice of the Cushman Eagle and the Harley Servi-Car moved to the Transmission menu; a bike bought with the old choice goes back to standard gearing.
