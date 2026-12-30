@@ -5,6 +5,7 @@ This repository offers game mods for download. The zips are under Releases, not 
 ## Find things fast
 
 - `fs25/data/mods.json` is the one file with everything about every Farming Simulator 25 mod. Read it instead of the pages.
+- `fs25/data/published.txt` has the checksum of every zip ever published. The download scripts only replace those, never a player's own build.
 - `fs25/data/packs.json` holds the recommended lists (experiences) as mod names.
 - `fs25/<category>/<Mod>/README.md` is the page of one mod. `fs25/experiences/<id>-urls.txt` has the plain links of a list, `<id>.sha256` the checksums with links.
 - `RULES.md` holds the rules for everything here, `CHANGELOG.md` what changed in each release.

@@ -18,6 +18,8 @@ Close the game first. Do the same again any time to update: it only downloads wh
 
 Keep the file for the next update.
 
+**You build mods yourself?** Copy unfinished builds out of your mods folder first.
+
 **Linux and macOS** (bash):
 
 ```bash

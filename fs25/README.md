@@ -52,6 +52,8 @@ Each list has a short way to download everything in it, and a plain list of all 
 
 **With friends:** everyone needs the same files, so update again before you join.
 
+**You build mods yourself?** Copy unfinished builds out of your mods folder first. The scripts only replace files that we published, but a copy is safer.
+
 ## Credits
 
 - **wokewok** made 353 mods
