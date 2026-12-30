@@ -2,11 +2,11 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Gameplay and shop systems](../README.md)
 
-### [Download WC_FS25_BackwoodsIronOilMechanic.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsIronOilMechanic.zip) (52 MB)
+### [Download WC_FS25_BackwoodsIronOilMechanic.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-19/WC_FS25_BackwoodsIronOilMechanic.zip) (90 MB)
 
-Version 1.9.1.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.14.0.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
-<img src="img/icon.jpg" width="400" alt="Iron &amp; Oil Mechanic">
+<img src="img/kennedy297.jpg" width="400" alt="Iron &amp; Oil Mechanic">
 
 **Needs Iron & Oil.**
 
@@ -20,11 +20,24 @@ The hands-on add-on for Iron & Oil. The clock no longer does the work for you, y
 
 Needs Iron & Oil 1.5.0.0 or newer. Jobs without a screen of their own still run on the clock.
 
+## In the shop
+
+| Picture | Name | Price |
+| --- | --- | --- |
+| <a href="img/kennedy297.jpg"><img src="img/kennedy297.jpg" width="140" alt=""></a> | Kennedy 297 | 900 |
+| <a href="img/craftsman41.jpg"><img src="img/craftsman41.jpg" width="140" alt=""></a> | Craftsman S2000 41" | 489 |
+| <a href="img/usGeneral42.jpg"><img src="img/usGeneral42.jpg" width="140" alt=""></a> | U.S. General 42" | 600 |
+| <a href="img/snapon54.jpg"><img src="img/snapon54.jpg" width="140" alt=""></a> | Snap-on KRA2411 54" | 9,000 |
+| <a href="img/usGeneral72.jpg"><img src="img/usGeneral72.jpg" width="140" alt=""></a> | U.S. General 72" | 1,700 |
+
+Prices are in the game's own currency, before the Era Pricing mod changes them.
+
 ## Keys
 
 | Action | Key |
 | --- | --- |
 | Iron & Oil: Work on this by hand | Left Alt + B |
+| Iron & Oil: Open your tool box | Left Alt + T |
 
 You can change them in the game's controls menu.
 
@@ -33,6 +46,55 @@ You can change them in the game's controls menu.
 Nothing else.
 
 ## Version history
+
+Changelog 1.14.0.0:
+- The work bench never lands in the tractor any more: a folding one stands beside the machine, clear of walls and of other machines. With a work bench of yours nearby you carry the carburetor over to it and back in your hands
+- The carburetor comes all the way apart and goes back together. Click a part to pick it up, click the carburetor to put it on. If something is in the way, it says what
+- Every bolt, nut, plug and cap turns about its own axis, out to the left, in to the right
+- Steady view: it stays where you put it. Left drag turns, right drag slides, the wheel zooms toward the part under the pointer
+- An oil can stays up at the filler until you put it down, so you can keep pouring
+- Every click answers, on every difficulty. Clean filter cans, cups and bowls go back on with a click
+- Players who joined a server can do every repair, wheels too. What is open on a machine is the same for everybody, also after coming back
+- Oil change: the last can stops at the full mark, the screen shows what the manual says the engine takes, and what is left in an open can goes in first. The dipstick is right as soon as the oil is in
+- The oil filter can be changed while the oil runs out
+- Every job has a button that puts everything back as it was, nothing is paid. A job nobody can open any more closes by itself
+- Together with Iron & Oil 1.13.0.0 an open job no longer holds up the other ones
+- The fuel is turned on again after work on the filter or bowl, except on the hardest setting
+- The generator by hand: ground strap off, wires and belt off, down from its bracket, new brushes or a rebuilt one, commutator sanded and its mica cut back, belt tight again, then polarize it with a jumper wire
+- Thermostat and water pump by hand: let the water down into a clean pan, hose and bolts off, scrape the old gasket off, try the thermostat in hot water, fan and belt off for the pump. A forgotten gasket seeps
+- The starter by hand: with the ground strap still on, the wrench throws sparks. New brushes, commutator sanded, the drive washed and left dry. Oil on it collects dust
+- Distributor points and condenser by hand, also in a magneto: cap and rotor off, new set in or the old one filed, turn the engine until the points stand wide open, set the gap with the feeler gauge, grease the cam
+- Diesel injectors by hand: let the engine idle and loosen one line nut after the other, the one that changes nothing is the bad one. Take it out, try it on the hand tester, put a new one in on a new copper washer and crank the air out of the line
+- Injection pump by hand: lines, throttle rod and three nuts off, turn the drive of the rebuilt pump until it fits, new gasket, set the line on the flange to the mark on the engine. The timing alone can be set too
+
+Changelog 1.13.0.0:
+- Four big tool cabinets: Craftsman S2000 41 in, U.S. General 42 in and 72 in, Snap-on KRA2411 54 in. 10 to 14 drawers, and every one opens
+- They hold spare parts too: plugs, points, filters, belts, hoses, carburetor kits, oil, grease, antifreeze and, in the biggest, batteries. The parts are those on your shelf in Iron & Oil, and what a job uses up is gone from the drawer
+
+Changelog 1.12.0.0:
+- The battery by hand: ground strap off first, soda and a brush for the crust, old one out, new one in, ground strap on last. In the wrong order it sparks
+- 6 and 12 volt batteries, and the plus post on the frame where the old systems had it there
+- The sediment bowl of gasoline engines: tap shut, glass down, water and rust out, screen and gasket, finger tight. Too tight and the glass cracks
+- The fuel filter of diesels, spin-on or can with an element, and then the air has to be pumped out or it won't start
+- Both need an Iron & Oil that knows these jobs. With an older one they aren't offered
+
+Changelog 1.11.0.0:
+- Hand tools are bought one at a time on the tools page of the workbench, and each takes up room. 14 new ones, from the socket set to the valve core tool
+- You carry a tool box: Kennedy K20 with a lift-out tray, or Kennedy 1022 with four trays that step out. Left Alt + T opens it wherever you stand
+- Kennedy 297 roller cabinet for the shop, under Buildings, Tools. Walk up to it, pull a drawer, and click a tool to move it between the drawer and your box
+- A tool counts when it is in your box, or in a cabinet within 50 ft of the machine. The tool setting of Iron & Oil decides what happens without it: nothing, borrowed for a fee, or no job
+- Old saves: every tool the farm owns stays, and you get a K20 with all the small ones in it
+- The farm owns the tools, every player has a box of their own
+- The picture of the engine in Iron & Oil opens the carburetor job
+- Needs Iron & Oil 1.11.0.0 for all of this. With an older one everything works as before
+
+Changelog 1.10.0.0:
+- Tires come off the rim by hand. Air out, both beads broken, soap, tire irons, tube out, rim bare. Then all of it back on, and air until the beads sit
+- Small bites with the irons are safe, big ones can pinch the tube. Dry beads tear and need too much air, and too much air bursts the tube
+- A tube can be patched or replaced. Welding or changing a rim now needs the tire off it
+- With the tire machine from Iron & Oil it is one click each way
+- A wheel that only comes off and goes back on keeps the air it had. A flat tire stays flat until you see to it
+- Works on every machine whose wheel can come off. You can stop anywhere, it stays as you left it
 
 Changelog 1.9.1.0:
 - An oil change, a service or a carburetor counts as done as soon as everything is closed up, also when you leave with Esc. Before, the machine stayed locked: no start, no other job
@@ -141,4 +203,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_BackwoodsIronOilMechanic.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `7d98e785a005ef16d5b9e62c1a23a226b14aa41a828d0390abfd420176ce7d4b`
+Checksum (SHA-256): `f0d746547715538f52dfb1099030e87f67c3eacc311e6dc9607c0533309813c5`

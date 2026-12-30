@@ -1650,23 +1650,23 @@
   {
    "name": "WC_FS25_BackwoodsIronOil",
    "title": "Iron & Oil",
-   "version": "1.10.1.0",
+   "version": "1.13.0.1",
    "home": "Shared",
    "carries": true,
    "by": "Big Chowboy",
    "file": "WC_FS25_BackwoodsIronOil.zip",
-   "size": 67886718,
-   "sha256": "402da6db03d21e7b4557407dd1d998be67342c4e6b95db9bf1e60806b9e82c3b",
+   "size": 67935805,
+   "sha256": "e3ded341cbb1a9fea0db9f130732aa6eca8d49eec4ea39cf72ac6cfc32216f43",
    "needs": [],
    "note": "",
    "was": [
     "FS25_BackwoodsIronOil"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsIronOil.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-19/WC_FS25_BackwoodsIronOil.zip",
    "category": "gameplay",
    "page": "fs25/gameplay/BackwoodsIronOil",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-19",
+   "updated": "2026-12-30",
    "experiences": [
     "1950s",
     "1980s",
@@ -1709,30 +1709,46 @@
   {
    "name": "WC_FS25_BackwoodsIronOilMechanic",
    "title": "Iron & Oil Mechanic",
-   "version": "1.9.1.0",
+   "version": "1.14.0.0",
    "home": "Shared",
    "carries": true,
    "by": "Big Chowboy",
    "file": "WC_FS25_BackwoodsIronOilMechanic.zip",
-   "size": 52052715,
-   "sha256": "7d98e785a005ef16d5b9e62c1a23a226b14aa41a828d0390abfd420176ce7d4b",
+   "size": 90244951,
+   "sha256": "f0d746547715538f52dfb1099030e87f67c3eacc311e6dc9607c0533309813c5",
    "needs": [],
    "note": "Needs Iron & Oil.",
    "was": [
     "FS25_BackwoodsIronOilMechanic"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsIronOilMechanic.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-19/WC_FS25_BackwoodsIronOilMechanic.zip",
    "category": "gameplay",
    "page": "fs25/gameplay/BackwoodsIronOilMechanic",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-19",
+   "updated": "2026-12-30",
    "experiences": [
     "1950s",
     "1980s",
     "all"
    ],
    "i3d": "closed",
-   "specs": {}
+   "specs": {
+    "Kennedy 297": {
+     "Price": "900"
+    },
+    "Craftsman S2000 41\"": {
+     "Price": "489"
+    },
+    "U.S. General 42\"": {
+     "Price": "600"
+    },
+    "Snap-on KRA2411 54\"": {
+     "Price": "9,000"
+    },
+    "U.S. General 72\"": {
+     "Price": "1,700"
+    }
+   }
   },
   {
    "name": "WC_FS25_BackwoodsKenworth",
@@ -1976,23 +1992,23 @@
   {
    "name": "WC_FS25_BackwoodsPonyStart",
    "title": "Backwoods Pony Start",
-   "version": "1.4.0.2",
+   "version": "1.4.0.3",
    "home": "Shared",
    "carries": true,
    "by": "Big Chowboy",
    "file": "WC_FS25_BackwoodsPonyStart.zip",
-   "size": 116642,
-   "sha256": "b3cee59208afecc0035b14b47e4bd3855ed80164fd6c87d9f3ffd14e4f1247d6",
+   "size": 117042,
+   "sha256": "23b5396128562e3ee6682abb57e6b9210746f6b26b07dfb0f46c5c3e84abb0d6",
    "needs": [],
    "note": "",
    "was": [
     "FS25_BackwoodsPonyStart"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsPonyStart.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-19/WC_FS25_BackwoodsPonyStart.zip",
    "category": "gameplay",
    "page": "fs25/gameplay/BackwoodsPonyStart",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-19",
+   "updated": "2026-12-30",
    "experiences": [
     "1950s",
     "1980s",
@@ -6158,23 +6174,23 @@
   {
    "name": "WC_FS25_FarmallOffsetSeries",
    "title": "McCormick Farmall 100 And 130 (1954-58)",
-   "version": "1.3.0.3",
+   "version": "1.3.0.6",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok & Big Chowboy",
    "file": "WC_FS25_FarmallOffsetSeries.zip",
-   "size": 140311044,
-   "sha256": "28ae9019748e79f76f454aad31458032274d69fd0a6d3360fa0d2fa944822f2a",
+   "size": 140340629,
+   "sha256": "23f086e2d111a9be384d57f5710c5a3b3f00ffe9b89b7b8a76304827d8f8f920",
    "needs": [],
    "note": "",
    "was": [
     "FS25_FarmallOffsetSeries"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-11/WC_FS25_FarmallOffsetSeries.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-18/WC_FS25_FarmallOffsetSeries.zip",
    "category": "tractors",
    "page": "fs25/tractors/FarmallOffsetSeries",
-   "release": "fs25-beta-11",
-   "updated": "2026-12-29",
+   "release": "fs25-beta-18",
+   "updated": "2026-12-30",
    "experiences": [
     "1950s",
     "1980s",
@@ -12290,24 +12306,24 @@
   {
    "name": "WC_FS25_JohnDeere70",
    "title": "John Deere 70 (1953-56)",
-   "version": "1.4.1.1",
+   "version": "1.4.2.3",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok & Big Chowboy",
    "file": "WC_FS25_JohnDeere70.zip",
-   "size": 145117531,
-   "sha256": "7bba71651697e0fed557c0a2c423c8d6dac528103dfaaf3711b23be7f20a7e11",
+   "size": 145333863,
+   "sha256": "27f87df2688ed9946ba4369b1386ccea9ab9f1dd51520f49cf80229a12f4c5a0",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sJohnDeere70",
     "WC_FS25_50sJohnDeere70"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JohnDeere70.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-18/WC_FS25_JohnDeere70.zip",
    "category": "tractors",
    "page": "fs25/tractors/JohnDeere70",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-18",
+   "updated": "2026-12-30",
    "experiences": [
     "1950s",
     "1980s",
@@ -12413,24 +12429,24 @@
   {
    "name": "WC_FS25_JohnDeere820",
    "title": "John Deere 820",
-   "version": "1.4.0.1",
+   "version": "1.5.0.2",
    "home": "Mid-50s",
    "carries": true,
    "by": "Big Chowboy",
    "file": "WC_FS25_JohnDeere820.zip",
-   "size": 102713628,
-   "sha256": "aebdf165b8b2af4b0f46c1adde37d6a384798c0e2ec393294aeca34cadb97e1c",
+   "size": 103381614,
+   "sha256": "cdc82336a7ab0126319b232cd95b3c130c5621d1172199539ca94996cd25dba4",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sJohnDeere820",
     "WC_FS25_50sJohnDeere820"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JohnDeere820.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-18/WC_FS25_JohnDeere820.zip",
    "category": "tractors",
    "page": "fs25/tractors/JohnDeere820",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-18",
+   "updated": "2026-12-30",
    "experiences": [
     "1950s",
     "1980s",
@@ -12451,24 +12467,24 @@
   {
    "name": "WC_FS25_JohnDeere830",
    "title": "John Deere 830",
-   "version": "1.4.0.1",
+   "version": "1.5.0.2",
    "home": "Mid-50s",
    "carries": true,
    "by": "Big Chowboy",
    "file": "WC_FS25_JohnDeere830.zip",
-   "size": 117087367,
-   "sha256": "5099b1748ff0549def1a3e78faf7a029f0f7c36c986680b21ce3802177cfe59b",
+   "size": 117755481,
+   "sha256": "0fb7ee507ffc5b700b2caf451334534ec80a04a734bcee38d1bb36c97d1c2c89",
    "needs": [],
    "note": "",
    "was": [
     "FS25_50sJohnDeere830",
     "WC_FS25_50sJohnDeere830"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JohnDeere830.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-18/WC_FS25_JohnDeere830.zip",
    "category": "tractors",
    "page": "fs25/tractors/JohnDeere830",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-18",
+   "updated": "2026-12-30",
    "experiences": [
     "1950s",
     "1980s",

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_JohnDeere70.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JohnDeere70.zip) (145 MB)
+### [Download WC_FS25_JohnDeere70.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-18/WC_FS25_JohnDeere70.zip) (145 MB)
 
-Version 1.4.1.1, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.4.2.3, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere 70, front left](img/johnDeere70_big.jpg)
 
@@ -16,7 +16,7 @@ Features:
 - Engines: gasoline, all-fuel, LP-gas with the hood-mounted tank, or the diesel (Nebraska tests 493, 506, 514, 528)
 - Diesel starting: V-4 pony motor with lever or foot pedal, or a 12-volt electric start conversion
 - Row-crop with dual, single or adjustable wide front and 12-38 or 13-38 rear tires, 70 Standard and 70 Hi-Crop, three rear treads, steel wheels
-- Factory power steering, two exhaust stacks, fenders, wheel weights, liquid ballast, front weights, live power shaft, remote cylinder, Heat-Houser
+- Factory power steering, six exhausts for every engine, fenders, wheel weights, liquid ballast, front weights, live power shaft, remote cylinder, Heat-Houser
 - Swinging drawbar, 800 or 801 three-point hitch, 540 rpm PTO, belt pulley you can engage yourself, No. 5 mower mount, cultivator, cotton and corn picker mounts, optional loader brackets
 - Working steering wheel, hand clutch, gear lever, hand throttle, brakes, gauges, lights
 - Paint: John Deere Green and Yellow, Industrial Yellow, Crusader schemes, or your own colours
@@ -49,12 +49,12 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Crusader accent colour:** Crusader red; John Deere Yellow; Black; White; John Deere Green
 - **Diesel starting (diesel engine only):** V-4 pony motor, starter on the lever (to early 1955); V-4 pony motor, foot pedal starter (1955 on); 12-volt electric start conversion
 - **Steering:** Manual steering; Factory power steering (from 1954)
-- **Exhaust:** Tall vertical stack (factory); Short side-outlet stack (clears a cotton-picker basket)
+- **Exhaust:** Tall vertical stack (factory); Short side-outlet stack (clears a cotton-picker basket); Tall vertical stack with rain cap, opens when the engine runs; Round muffler, polished stainless steel; Straight stack, 4 in chrome; Curved stack, 4 in chrome, blows to the right
 - **Air intake (diesel):** Standard; Raised stack with pre-cleaner
 - **Weights:** Rear wheel weights (2 x 150 lb); Liquid in the rear tires; Rear wheel weights and liquid in the tires
 - **Powr-Trol:** Breakaway couplers; Couplers and remote cylinder
 - **Power shaft:** Transmission-driven; Live, engine-driven
-- **Paint scheme:** Factory: John Deere Green with John Deere Yellow wheels; Factory: Industrial Yellow with black lettering (Deere industrial line); Crusader: white with red crosses; Crusader: white with black crosses; Crusader: white with blue crosses; Crusader: white with gold crosses; Crusader: cream with red crosses; Crusader: black with red crosses; Crusader, own colours (Main, Rim and Accent pickers); Own colours (Main and Rim colour pickers)
+- **Paint scheme:** Factory: John Deere Green with John Deere Yellow wheels; Factory: Industrial Yellow with black lettering (Deere industrial line); Crusader; Crusader, your own colors; Custom colors
 
 ## Keys
 
@@ -69,6 +69,10 @@ You can change them in the game's controls menu.
 Nothing else.
 
 ## Version history
+
+Changelog 1.4.2.0:
+- Four more exhausts: tall stack with a rain cap that opens when the engine runs, polished stainless muffler, straight chrome stack, curved chrome stack
+- The short stack now also fits the diesel, before it changed nothing there
 
 Changelog 1.4.1.1:
 - Diesel: coolant pipe from the pony motor to the block rebuilt from photos
@@ -134,4 +138,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_JohnDeere70.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `7bba71651697e0fed557c0a2c423c8d6dac528103dfaaf3711b23be7f20a7e11`
+Checksum (SHA-256): `27f87df2688ed9946ba4369b1386ccea9ab9f1dd51520f49cf80229a12f4c5a0`

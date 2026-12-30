@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Gameplay and shop systems](../README.md)
 
-### [Download WC_FS25_BackwoodsPonyStart.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsPonyStart.zip) (116 KB)
+### [Download WC_FS25_BackwoodsPonyStart.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-19/WC_FS25_BackwoodsPonyStart.zip) (117 KB)
 
-Version 1.4.0.2, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.4.0.3, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 <img src="img/icon.jpg" width="400" alt="Backwoods Pony Start">
 
@@ -45,6 +45,10 @@ You can change them in the game's controls menu.
 Nothing else.
 
 ## Version history
+
+Changelog 1.4.0.3:
+- With the game's automatic engine start the screen no longer asks for the pony controls, also for players on a server
+- The key now reads "Turn on pony controls", and the long lines fit
 
 Changelog 1.4.0.2:
 - The start panel looks like the game's own HUD: same colors, transparency, lettering, key boxes and size setting
@@ -129,4 +133,4 @@ This mod has no model of its own.
 
 Put `WC_FS25_BackwoodsPonyStart.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `b3cee59208afecc0035b14b47e4bd3855ed80164fd6c87d9f3ffd14e4f1247d6`
+Checksum (SHA-256): `23b5396128562e3ee6682abb57e6b9210746f6b26b07dfb0f46c5c3e84abb0d6`

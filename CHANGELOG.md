@@ -1,5 +1,22 @@
 # Changelog
 
+## fs25-beta-19, 2026-12-30
+
+Big Chowboy's Iron & Oil and Iron & Oil Mechanic have a big update. Generators, starters, thermostats, water pumps, breaker points, diesel injectors and injection pumps now wear out, and with Mechanic you can fix each one by hand at the machine. The carburetor comes all the way apart on a folding work bench beside the machine. In multiplayer everyone sees the same open jobs and can do every repair. The oil and water gauges now look like the game's own display. Pony Start no longer asks for the pony controls when the game's automatic engine start is on. Update all three together.
+
+- Updated: [Iron & Oil](fs25/gameplay/BackwoodsIronOil/README.md) 1.13.0.1
+- Updated: [Iron & Oil Mechanic](fs25/gameplay/BackwoodsIronOilMechanic/README.md) 1.14.0.0
+- Updated: [Backwoods Pony Start](fs25/gameplay/BackwoodsPonyStart/README.md) 1.4.0.3
+
+## fs25-beta-18, 2026-12-30
+
+The John Deere 70, 820 and 830 and the Farmall 100, 130 and Cub now have the simpler paint menu too: factory colors, Crusader, Crusader in your own colors, or custom colors. In the Crusader skin they carry a sword on the hood. The 820 and 830 can have a 3-point hitch as an add-on, for category 1 and 2 tools. The 70 gets four more exhausts, and the Exhaust menu now works on the diesel too. In the shop the 70 is under medium tractors, the 820 and 830 under large ones. Tractors you already own keep their paint.
+
+- Updated: [McCormick Farmall 100 And 130 (1954-58)](fs25/tractors/FarmallOffsetSeries/README.md) 1.3.0.6
+- Updated: [John Deere 70 (1953-56)](fs25/tractors/JohnDeere70/README.md) 1.4.2.3
+- Updated: [John Deere 820](fs25/tractors/JohnDeere820/README.md) 1.5.0.2
+- Updated: [John Deere 830](fs25/tractors/JohnDeere830/README.md) 1.5.0.2
+
 ## fs25-beta-17, 2026-12-30
 
 The John Deere 420, 50, 520 and 530 have a simpler paint menu: factory colors, Crusader, Crusader in your own colors, or custom colors. In the Crusader skin they now carry a sword on the hood. The 50, 520 and 530 also get four more exhausts, a repaired top link on the 3-point hitch, and a new place in the shop under medium tractors. Tractors you already own keep their paint.

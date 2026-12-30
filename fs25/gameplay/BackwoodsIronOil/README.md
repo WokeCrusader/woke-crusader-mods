@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Gameplay and shop systems](../README.md)
 
-### [Download WC_FS25_BackwoodsIronOil.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsIronOil.zip) (68 MB)
+### [Download WC_FS25_BackwoodsIronOil.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-19/WC_FS25_BackwoodsIronOil.zip) (68 MB)
 
-Version 1.10.1.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.13.0.1, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Backwoods Workbench, front left](img/workbench_big.jpg)
 
@@ -21,7 +21,7 @@ Your machines wear, age and break, and you fix them yourself.
 - Three presets: Easy, Realistic and Masochist, and every setting can be changed in the menu.
 - Repairs run on the clock. The add-on Iron & Oil Mechanic lets you do them with your own hands.
 
-Engine data so far: Diamond T 201 with a Hercules engine. Allis-Chalmers WD and WD45, Massey Ferguson 65, John Deere 40 to 830, Farmall Cub to 450 and the M family, Caterpillar Sixty and Waterloo Boy with every engine. Every other machine that burns fuel gets an engine worked out from its own data. Implements can be looked over and repaired at the workbench.
+Engine data so far: Diamond T 201 with a Hercules engine. Allis-Chalmers WD and WD45, Massey Ferguson 65, John Deere 40 to 830, Farmall Cub to 450 and the M family, Caterpillar Sixty and Waterloo Boy with every engine, and the Woke Crusader tractors, crawlers, combines and construction machines. Every other machine that burns fuel gets an engine worked out from its own data. Implements can be looked over and repaired at the workbench.
 Don't run it together with Backwoods Breakdowns. This mod replaces it.
 
 Console (host or single player): ioTest, ioInfo, ioPreset, ioSet, ioPart, ioTemp, ioRecord, ioHit, ioFast, ioMonths, ioPeak, ioClock, ioRim, ioItem, ioLoad, ioBreak, ioMenu
@@ -70,6 +70,37 @@ You can change them in the game's controls menu.
 Nothing else.
 
 ## Version history
+
+Changelog 1.13.0.1:
+- The oil and water gauges on the screen look like the game's own display: same background, colors, letters and HUD size
+- Engine data for the Woke Crusader tractors, crawlers, combines, forklifts and construction machines, and road data for their trucks and cars (scripts/IronOilWokeCrusader.lua)
+
+Changelog 1.13.0.0:
+- Multiplayer: players who joined see every open job, the drained oil and the parts that are off, like the host does
+- The line for the inspection key only shows beside a machine
+- After draining the oil you can fill it at the hood again, and every other job there stays in reach
+- A part to fit or an empty battery no longer hides the jobs at the hood, the key for the next job goes past it
+- The Shelf page lists what is off a machine, and the start page of the workbench opens on servers again
+- One unfinished job by hand no longer holds up the others. Several can lie open, only a wheel and the carburetor not at the same time, and the workbench works beside them
+- Only what the engine needs keeps it from starting. The driver reads which jobs are still open, and one button on the Repairs page puts everything back together, away from the bench too
+- Generators wear out and their belts go slack. The battery goes down while the engine runs until somebody looks after it
+- Starters wear with every start. A worn one asks for a good battery in the cold, a dead one only clicks
+- An empty battery can go on the charger as often as you like
+- Thermostats stick: open, and the engine never gets warm, or shut, and it cooks. Water pumps wear out and leak
+- Breaker points on gasoline engines up to 1974: the gap closes as they wear, and a bad condenser burns them
+- Diesel injectors: a bad one misses, smokes and burns fuel, and air in the lines keeps the engine from starting
+- Injection pumps: water in the fuel ruins them, late timing smokes, early timing knocks. A diesel tune-up is valves and fuel filter now
+- With Iron & Oil Mechanic, all of these are done by hand at the machine
+
+Changelog 1.12.0.0:
+- Every machine with a starter has a battery that gets old and grows a crust on its posts, and needs jump leads or a new one
+- Fuel filters plug up and water settles in the bowl. Both cost power until somebody looks after them
+- With Iron & Oil Mechanic both jobs are done by hand at the machine
+
+Changelog 1.11.0.0:
+- Parts that Iron & Oil Mechanic can open are marked on the engine picture. Click one and the repair opens
+- With Iron & Oil Mechanic, hand tools count when they are in your tool box or in a cabinet near the machine
+- The oil of the John Deere 730 diesel and the coolant of the 1948 Hudson 262 have their own figures
 
 Changelog 1.10.1.0:
 - Pictures of the engine for 14 more engines, and service points that match the newest versions of the tractors and trucks
@@ -199,4 +230,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_BackwoodsIronOil.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `402da6db03d21e7b4557407dd1d998be67342c4e6b95db9bf1e60806b9e82c3b`
+Checksum (SHA-256): `e3ded341cbb1a9fea0db9f130732aa6eca8d49eec4ea39cf72ac6cfc32216f43`
