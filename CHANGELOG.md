@@ -1,5 +1,12 @@
 # Changelog
 
+## fs25-beta-36, 2026-12-31
+
+Skydiving is new: parachutes, 1950s birdman wings and a modern wingsuit, with a skydiving stand at the civil airport on the Bolivar map. Two jump planes come with it, the Cessna 180 and the Douglas C-47 with a static line and jump lights. You can fly up and jump alone. Riding along while somebody else flies needs a multiplayer game, and jumping with two players has not been tested yet.
+
+- New: [Jump Planes (Cessna 180 and Douglas C-47)](fs25/planes-and-military/JumpPlanes/README.md) 0.0.18.0
+- New: [Skydiving (parachutes and wingsuits)](fs25/planes-and-military/Skydiving/README.md) 0.0.18.0
+
 ## fs25-beta-34, 2026-12-31
 
 The Amish farms and buildings are rebuilt with much more detail and solid walls. The freight house and the stock pens in town and the hog houses got a small repair. The headlights of the Peterbilt 351 light the road and stay on when you switch to high beam.

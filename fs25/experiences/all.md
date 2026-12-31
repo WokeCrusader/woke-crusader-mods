@@ -4,7 +4,7 @@
 
 Every mod on this site.
 
-404 mods, 10.5 GB.
+406 mods, 10.5 GB.
 
 ## Get them all
 
@@ -28,7 +28,7 @@ curl -fsSL https://raw.githubusercontent.com/WokeCrusader/woke-crusader-mods/mai
 
 If it doesn't find your mods folder on Linux or macOS, add the folder at the end, in quotes.
 
-**Just the links:** [all 404 URLs as plain text](all-urls.txt)
+**Just the links:** [all 406 URLs as plain text](all-urls.txt)
 
 ## Tractors
 
@@ -488,6 +488,8 @@ If it doesn't find your mods folder on Linux or macOS, add the folder at the end
 - [Base Armory & Ammunition](../planes-and-military/Armory/README.md)
 - [Browning .50 Cal M2 Remodeled](../planes-and-military/MaDeuce/README.md)
 - [Douglas B-26B Invader (1950s bomber with turrets)](../planes-and-military/B26Invader/README.md)
+- [Jump Planes (Cessna 180 and Douglas C-47)](../planes-and-military/JumpPlanes/README.md)
+- [Skydiving (parachutes and wingsuits)](../planes-and-military/Skydiving/README.md)
 
 ## Gameplay and shop systems
 

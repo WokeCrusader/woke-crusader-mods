@@ -2,15 +2,15 @@
 
 [Woke Crusader Mods](../README.md)
 
-The **Woke Crusader Mod Pack** by wokewok and Big Chowboy: 404 mods of old American farm machines, buildings and the 1955 Bolivar, Missouri map. **This is a beta.** Expect rough edges, back up your savegames, and [tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues) what breaks.
+The **Woke Crusader Mod Pack** by wokewok and Big Chowboy: 406 mods of old American farm machines, buildings and the 1955 Bolivar, Missouri map. **This is a beta.** Expect rough edges, back up your savegames, and [tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues) what breaks.
 
 ## Recommended lists
 
 | Experience | What you get | Mods | Size |
 | --- | --- | --- | --- |
-| [**1950s farm**](experiences/1950s.md) | The full 1950s Missouri farm on the Bolivar map, with only the machines of that time. | 400 | 8.2 GB |
-| [**1980s farm**](experiences/1980s.md) | A 1980s farm: the newer trucks, plus the older machines that were still at work then. Any map. | 395 | 10.1 GB |
-| [**Everything**](experiences/all.md) | Every mod on this site. | 404 | 10.5 GB |
+| [**1950s farm**](experiences/1950s.md) | The full 1950s Missouri farm on the Bolivar map, with only the machines of that time. | 402 | 8.3 GB |
+| [**1980s farm**](experiences/1980s.md) | A 1980s farm: the newer trucks, plus the older machines that were still at work then. Any map. | 397 | 10.1 GB |
+| [**Everything**](experiences/all.md) | Every mod on this site. | 406 | 10.5 GB |
 
 Each list has a short way to download everything in it, and a plain list of all the links.
 
@@ -39,7 +39,7 @@ Each list has a short way to download everything in it, and a plain list of all 
 | <a href="mills-and-markets/README.md"><img src="mills-and-markets/BackwoodsMoonshine/img/copperStill_small.jpg" width="140" alt=""></a> | [**Mills, markets and production**](mills-and-markets/README.md) | 7 |
 | <a href="supplies/README.md"><img src="supplies/FarmSupplies/img/seedCornPioneer_small.jpg" width="140" alt=""></a> | [**Seed, feed and supplies**](supplies/README.md) | 1 |
 | <a href="maps-and-towns/README.md"><img src="maps-and-towns/Bolivar1955/img/preview.jpg" width="140" alt=""></a> | [**Maps, towns and people**](maps-and-towns/README.md) | 12 |
-| <a href="planes-and-military/README.md"><img src="planes-and-military/Armory/img/fs50Armory_small.jpg" width="140" alt=""></a> | [**Planes, tanks and armory**](planes-and-military/README.md) | 6 |
+| <a href="planes-and-military/README.md"><img src="planes-and-military/Armory/img/fs50Armory_small.jpg" width="140" alt=""></a> | [**Planes, tanks and armory**](planes-and-military/README.md) | 8 |
 | <a href="gameplay/README.md"><img src="gameplay/BackwoodsChopShop/img/shop50s_small.jpg" width="140" alt=""></a> | [**Gameplay and shop systems**](gameplay/README.md) | 11 |
 
 ## Install
@@ -58,7 +58,7 @@ Each list has a short way to download everything in it, and a plain list of all 
 
 ## Credits
 
-- **wokewok** made 353 mods
+- **wokewok** made 355 mods
 - **Big Chowboy** made 29 mods
 - **Together** they made 22 mods
 

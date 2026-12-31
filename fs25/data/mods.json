@@ -12574,6 +12574,52 @@
    }
   },
   {
+   "name": "WC_FS25_JumpPlanes",
+   "title": "Jump Planes (Cessna 180 and Douglas C-47)",
+   "version": "0.0.18.0",
+   "home": "Mid-50s",
+   "carries": true,
+   "by": "wokewok",
+   "file": "WC_FS25_JumpPlanes.zip",
+   "size": 20468725,
+   "sha256": "6f2ad9a8bc22a85b4edd7814cd03ac27f391c88afdf28edd3660973b10ffba15",
+   "needs": [],
+   "note": "",
+   "was": [
+    "FS25_50sJumpPlanes",
+    "WC_FS25_50sJumpPlanes"
+   ],
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-36/WC_FS25_JumpPlanes.zip",
+   "category": "planes-and-military",
+   "page": "fs25/planes-and-military/JumpPlanes",
+   "release": "fs25-beta-36",
+   "updated": "2026-12-31",
+   "experiences": [
+    "1950s",
+    "1980s",
+    "all"
+   ],
+   "i3d": "closed",
+   "specs": {
+    "Cessna 180 jump plane": {
+     "Price": "13,000",
+     "Power": "225 to 230 hp",
+     "Top speed": "265 km/h (165 mph)",
+     "Capacity": "227 l",
+     "Weight": "720 kg (1,587 lb)",
+     "Size": "8 x 11 m"
+    },
+    "Douglas C-47 Skytrain jump plane": {
+     "Price": "95,000",
+     "Power": "2400 to 2700 hp",
+     "Top speed": "260 km/h (162 mph)",
+     "Capacity": "3,040 l",
+     "Weight": "8,000 kg (17,637 lb)",
+     "Size": "20.2 x 29.2 m"
+    }
+   }
+  },
+  {
    "name": "WC_FS25_Kenworth521",
    "title": "Kenworth 521 tractor (1955)",
    "version": "0.1.1.5",
@@ -15579,6 +15625,48 @@
      "Capacity": "49 l",
      "Weight": "1,639 kg (3,613 lb)",
      "Size": "3.6 x 2 m"
+    }
+   }
+  },
+  {
+   "name": "WC_FS25_Skydiving",
+   "title": "Skydiving (parachutes and wingsuits)",
+   "version": "0.0.18.0",
+   "home": "Mid-50s",
+   "carries": true,
+   "by": "wokewok",
+   "file": "WC_FS25_Skydiving.zip",
+   "size": 13307754,
+   "sha256": "90baf5ac84ad98c8563448b3ec788df05587713cf34740f158824798354b2865",
+   "needs": [],
+   "note": "",
+   "was": [
+    "FS25_50sSkydiving",
+    "WC_FS25_50sSkydiving"
+   ],
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-36/WC_FS25_Skydiving.zip",
+   "category": "planes-and-military",
+   "page": "fs25/planes-and-military/Skydiving",
+   "release": "fs25-beta-36",
+   "updated": "2026-12-31",
+   "experiences": [
+    "1950s",
+    "1980s",
+    "all"
+   ],
+   "i3d": "closed",
+   "specs": {
+    "Parachute": {
+     "Price": "180"
+    },
+    "Birdman wings 1955 + parachute": {
+     "Price": "260"
+    },
+    "Modern wingsuit + parachute": {
+     "Price": "1,900"
+    },
+    "Skydiving stand": {
+     "Price": "900"
     }
    }
   },
