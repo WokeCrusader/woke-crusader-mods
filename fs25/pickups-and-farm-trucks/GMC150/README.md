@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_GMC150.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_GMC150.zip) (9.6 MB)
+### [Download WC_FS25_GMC150.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_GMC150.zip) (9.6 MB)
 
-Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![GMC Blue Chip 150 3/4 ton (1955-57), front left](img/gmc150_big.jpg)
 
@@ -47,7 +47,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns
 - **Rear window:** Standard rear window; Panoramic wrap-around rear window (Custom Cab)
-- **Paint scheme (factory, Crusader, own colours):** 37 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme (factory, Crusader, own colours):** 35 choices
 - **Bumper guards / rear bumper:** None; Bumper guards; Chrome rear bumper; Bumper guards + chrome rear bumper
 - **Tachometer:** No tachometer (GMC plate); Tachometer (dealer option)
 
@@ -78,4 +79,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_GMC150.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `e9f47822f1611b8f9aaa9b24b1c9e8908f4e36927792f3a13d29e99e50b11387`
+Checksum (SHA-256): `6d466e4a623a494b46d9c59605cf6a6fc96125bb8a9dcb5ee7d518a938c3a865`

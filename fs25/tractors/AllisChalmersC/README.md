@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_AllisChalmersC.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AllisChalmersC.zip) (11 MB)
+### [Download WC_FS25_AllisChalmersC.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_AllisChalmersC.zip) (11 MB)
 
-Version 1.0.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.0.1.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Allis-Chalmers Model C, front left](img/allisChalmersC_big.jpg)
 
@@ -47,7 +47,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Wheels and tires:** C-1949 narrow dual front (4.00-15), 9-24 rear; C-1949 narrow dual front (4.00-15), 10-24 rear; C-1949 single front (6.00-12), 9-24 rear; C-1949 steel wheels, spade lugs; C-1949 adjustable wide front (5.00-15), 9-24 rear
 - **Electrical system:** 6 volt generator (original); 12 volt alternator conversion
 - **Seat:** Padded cushion and padded back; Padded cushion, no back; Steel pan seat on spring bar
-- **Paint scheme:** Factory; Crusader: white, red crosses; Crusader: white, black crosses; Crusader: white, blue crosses; Crusader: white, gold crosses; Crusader: cream, red crosses; Crusader: black, red crosses
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Factory; Crusader; Crusader, your own colors; Custom colors
 - **Ballast:** No ballast; Engine side weights (2 x 90 lb); Cast front wheel weights (2 x 50 lb); B-style cast rear wheel weights, 1 per wheel (2 x 150 lb); B-style cast rear wheel weights, 2 per wheel (4 x 150 lb); Full: Engine side weights (2 x 90 lb), Cast front wheel weights (2 x 50 lb), rear wheel weights 2 per wheel
 - **Radio:** No radio; Add-on farm radio on the left fender (AM)
 - **Hitch:** PTO with 8 x 5-1/2 in belt pulley; No PTO, cover plate
@@ -68,4 +69,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_AllisChalmersC.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `1bca4cc6cab6b730626b4069830e1cb960aeea7dc446300146026be0883999de`
+Checksum (SHA-256): `ffc0211d810634ea0ec8a819bbf1c86fac0c10b8f316872fb61c6e87d34c726f`

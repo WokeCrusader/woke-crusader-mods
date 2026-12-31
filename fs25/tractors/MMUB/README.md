@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_MMUB.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_MMUB.zip) (7.3 MB)
+### [Download WC_FS25_MMUB.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_MMUB.zip) (7.3 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Minneapolis-Moline UB, front left](img/mmUB_big.jpg)
 
@@ -13,7 +13,7 @@ Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 | | |
 | --- | --- |
 | Price | 9,600 |
-| Power | 51 to 55 hp |
+| Power | 47 to 51 hp |
 | Top speed | 24 km/h (15 mph) |
 | Capacity | 76 l |
 | Weight | 2,750 kg (6,063 lb) |
@@ -35,7 +35,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Seat:** Steel pan seat; Cushion seat with back
 - **Belt pulley:** None; Belt pulley
 - **Radio:** None; 6-volt tractor radio
-- **Paint scheme:** Own colours (use the colour pickers); Factory: Prairie Gold, red wheels and grille trim; Prairie Gold with gold wheels; Crusader: white, red crosses; Crusader: white, red crosses, Prairie Gold grille; Crusader, own colours (pickers), red crosses
+- **Paint scheme:** Custom colors; Factory: Prairie Gold, red wheels and grille trim; Prairie Gold with gold wheels; Crusader; Crusader, your own colors
 - **Front loader:** Loader brackets (maker's loader); Farmhand F-10 loader brackets
 - **Front weights:** None; Front slab weights, 350 lb
 - **Rear wheel weights:** None; M-M UT-518 ring weights, about 180 lb per wheel
@@ -58,4 +58,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MMUB.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `bcfcf4ae70e8d01a35512d9690d858a1dcd428bf04a1e29e3ba093b9af430fd5`
+Checksum (SHA-256): `652e7c739448a13a841548975681ae20fa4725e6f7cb8ea30dcaaebbdaf8a00b`

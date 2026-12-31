@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_DodgeC3_ThreeQuarterTon.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_DodgeC3_ThreeQuarterTon.zip) (7.3 MB)
+### [Download WC_FS25_DodgeC3_ThreeQuarterTon.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_DodgeC3_ThreeQuarterTon.zip) (7.3 MB)
 
-Version 0.1.1.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Dodge C-3 3/4 ton (116 in), front left](img/dodgeC_three116_big.jpg)
 
@@ -45,7 +45,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Tailgate sticker (right):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood ornament / add-on:** Chrome ram ornament (stock); None; Steer horns; Ram ornament + steer horns
-- **Paint scheme:** 29 choices
+- **Paint scheme:** 26 choices
 - **Rear window:** Standard rear window; Custom Regal wrap-around rear window
 - **Outside mirrors:** Left mirror (stock); Left and right mirrors
 - **Spare tire:** Side-mount spare (left); Spare under the frame
@@ -77,4 +77,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_DodgeC3_ThreeQuarterTon.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `998581a88bf52d42fc3284e0fb7dc3a1da8ba0a5e953946d077c28261da1f659`
+Checksum (SHA-256): `707cc0a7ae96fdf580536b8dafa439844e3145bbacf2c9e2cba0ead609d275a4`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_Ford_Panel.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Ford_Panel.zip) (8.5 MB)
+### [Download WC_FS25_Ford_Panel.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_Ford_Panel.zip) (8.5 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford F-100 8-ft Panel (1955), front left](img/fordF100Panel_big.jpg)
 
@@ -57,7 +57,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear door sticker (right):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns
-- **Paint scheme:** 23 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** 21 choices
 - **Two-tone roof colour:** 22 choices
 - **Outside mirrors:** Driver side; Both sides
 - **Business lettering:** None; Bolivar Hardware (sign-painted sides); Polk County Feed & Seed (sign-painted sides); Sac River Dairy (sign-painted sides); Ozark Electric Service (sign-painted sides); Main Street Bakery (sign-painted sides); Prairie Plumbing & Heating (sign-painted sides); Hometown Florist (sign-painted sides); Valley Radio & TV (sign-painted sides)
@@ -90,4 +91,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Ford_Panel.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `4b91277599875b121afde8a12990c4aeb7c56d5b47fbaf6e3ded4574782e3585`
+Checksum (SHA-256): `78700f3ca86d3152503512c7b9b1c86e55df8b4a972f19d8f620a352fa3f97ac`

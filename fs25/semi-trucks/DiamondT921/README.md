@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_DiamondT921.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_DiamondT921.zip) (14 MB)
+### [Download WC_FS25_DiamondT921.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_DiamondT921.zip) (14 MB)
 
-Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Diamond T 921 tractor (1955), front left](img/diamondT921_big.jpg)
 
@@ -20,8 +20,6 @@ Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 | Size | 6.45 x 2.4 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -41,7 +39,7 @@ The pictures show our newest build. The download can be a little older until tha
 - **Two-tone roof color:** Diamond T Cream; White (non-factory); Diamond T Red; Armour Yellow; Diamond Yellow; Milori Green; Light Blue; Black; Primer Gray (shop)
 - **Crusader cross color:** Crusader red; Black; Royal blue; Gold
 - **Rim color:** Diamond T Red; Diamond T Cream; Black; White
-- **Paint scheme:** 18 choices
+- **Paint scheme:** 16 choices
 - **Grille:** Chrome grille bars, aluminium surround (stock); Painted grille bars
 - **Front bumper:** Chrome channel bumper; Painted channel bumper
 - **Radio:** Factory AM tube radio; No radio (blank plate); Under-dash aftermarket radio
@@ -84,4 +82,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_DiamondT921.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `00f6856320ee7bac6bdf7fdbc29bdd9a85e777b8e2138b17d8295f098db74c40`
+Checksum (SHA-256): `dcb9b6dabdb75b653c59f42818c1bf5a3e330d2acb28b90426a4015773f0a4db`

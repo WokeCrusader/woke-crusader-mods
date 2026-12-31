@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_Chevrolet_Corvette.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Chevrolet_Corvette.zip) (7.4 MB)
+### [Download WC_FS25_Chevrolet_Corvette.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_Chevrolet_Corvette.zip) (7.4 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Chevrolet Corvette (1953-55), front left](img/corvetteC1_big.jpg)
 
@@ -53,7 +53,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Sticker, tail right:** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Wheel covers:** Factory full wheel covers with simulated knock-off spinner; Wire-look wheel covers (accessory); No covers (painted wheels)
 - **Trailer hitch:** No hitch; Rear ball hitch (bolted under the tail)
-- **Paint scheme (factory colours by year, Crusader, own colours):** Own colours (use the colour pickers); 1953 factory: Polo White, sportsman red interior, black top; 1954 factory: Polo White, sportsman red interior, tan / beige top; 1954 factory: Pennant Blue, beige interior, tan / beige top; 1954 factory: Sportsman Red, sportsman red interior, tan / beige top; 1954 factory: Black, sportsman red interior, tan / beige top; 1955 factory: Polo White, sportsman red interior, white top; 1955 factory: Pennant Blue, dark beige interior, tan / beige top; 1955 factory: Corvette Copper, dark beige interior, white top; 1955 factory: Gypsy Red, light beige interior, white top; 1955 factory: Harvest Gold, yellow interior, dark green top; Crusader: Polo White, red crosses on the doors, belt stripe and hood sword; Crusader: Black, red crosses on the doors, belt stripe and hood sword; Crusader marks over your own colours
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme (factory colours by year, Crusader, own colours):** Custom colors; 1953 factory: Polo White, sportsman red interior, black top; 1954 factory: Polo White, sportsman red interior, tan / beige top; 1954 factory: Pennant Blue, beige interior, tan / beige top; 1954 factory: Sportsman Red, sportsman red interior, tan / beige top; 1954 factory: Black, sportsman red interior, tan / beige top; 1955 factory: Polo White, sportsman red interior, white top; 1955 factory: Pennant Blue, dark beige interior, tan / beige top; 1955 factory: Corvette Copper, dark beige interior, white top; 1955 factory: Gypsy Red, light beige interior, white top; 1955 factory: Harvest Gold, yellow interior, dark green top; Crusader; Crusader, your own colors
 
 ## Keys
 
@@ -82,4 +83,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Chevrolet_Corvette.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `9887d0e098028584a2236bf2926824bae9d279957301a76916aa4b484c25db1f`
+Checksum (SHA-256): `1e24b019c57a5be50fd5d0591bd8883181e4ce31581d9c974d10ea61d3f65d14`

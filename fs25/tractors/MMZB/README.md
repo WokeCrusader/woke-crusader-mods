@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_MMZB.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_MMZB.zip) (7.2 MB)
+### [Download WC_FS25_MMZB.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_MMZB.zip) (7.2 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Minneapolis-Moline ZB, front left](img/mmZB_big.jpg)
 
@@ -35,7 +35,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Seat:** Steel pan seat; Cushion seat with back
 - **Belt pulley:** None; Belt pulley
 - **Radio:** None; 6-volt tractor radio
-- **Paint scheme:** Own colours (use the colour pickers); Factory: Prairie Gold, red wheels and grille trim; Prairie Gold with gold wheels; Crusader: white, red crosses; Crusader: white, red crosses, Prairie Gold grille; Crusader, own colours (pickers), red crosses
+- **Paint scheme:** Custom colors; Factory: Prairie Gold, red wheels and grille trim; Prairie Gold with gold wheels; Crusader; Crusader, your own colors
 - **Front loader:** Loader brackets (maker's loader); Farmhand F-10 loader brackets
 - **Front weights:** None; Front slab weights, 350 lb
 - **Rear wheel weights:** None; M-M UT-518 ring weights, about 180 lb per wheel
@@ -58,4 +58,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MMZB.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `39105d51c0b006c6bad60fa3e47a2138189e6dd5b82e02f9d8d232801199809d`
+Checksum (SHA-256): `61af95dbe99b7162cf7bd333a98e4939f1a529272c85c0dd882cade1ca74a6b2`

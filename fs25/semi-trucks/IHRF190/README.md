@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_IHRF190.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_IHRF190.zip) (14 MB)
+### [Download WC_FS25_IHRF190.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_IHRF190.zip) (14 MB)
 
-Version 0.2.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![International Harvester RF-190 tandem tractor (1953-55), front left](img/ihRF190_big.jpg)
 
@@ -20,8 +20,6 @@ Version 0.2.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 | Size | 5.95 x 2.4 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -41,7 +39,7 @@ The pictures show our newest build. The download can be a little older until tha
 - **Two-tone roof color:** 17 choices
 - **Crusader cross color:** Crusader red; Black; Royal blue; Gold
 - **Rim color:** IH red (stock: frame and wheels red, IH spec sheet); Ivory; Black; White
-- **Paint scheme:** 21 choices
+- **Paint scheme:** 19 choices
 - **Grille:** Painted grille bars (stock); Chrome grille bars
 - **Front bumper:** Painted channel bumper (stock); Chrome bumper
 - **Radio:** Factory AM tube radio; No radio (blank plate); Under-dash aftermarket radio
@@ -84,4 +82,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_IHRF190.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `c3fa3b7eb79feb649acf485ef294c3587c9d2cb8d77382d6d87a5617c9607411`
+Checksum (SHA-256): `9676c89c5e8314f73e1c18043c5c1e74f3a0bfbc6e12a376a184fbe236d19f55`

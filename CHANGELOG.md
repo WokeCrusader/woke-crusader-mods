@@ -1,5 +1,77 @@
 # Changelog
 
+## fs25-beta-31, 2026-12-31
+
+Headlights on more tractors, trucks and cars light the road and stay on when you switch to high beam. The same mods get the simpler paint menu: Crusader, Crusader in your own main and cross colors, stock, and custom colors. A machine you already own keeps its old paint. Horsepower is corrected on several tractors, mostly to the Nebraska test figures, so a heavy plow may now need a stronger tractor. The Farmall 300 and 350 with LP gas show their number clear of the LP-GAS plate. The GMC 350 has a lit license plate, repaired turn signals and a cross on both sides of the grain door.
+
+- Updated: [Airstream Flying Cloud 22 (1955)](fs25/cars-and-motorbikes/AirstreamFlyingCloud/README.md) 0.1.0.7
+- Updated: [Allis-Chalmers Model B (1949)](fs25/tractors/AllisChalmersB/README.md) 1.0.1.2
+- Updated: [Allis-Chalmers Model C (1949)](fs25/tractors/AllisChalmersC/README.md) 1.0.1.2
+- Updated: [Allis-Chalmers Model G (1948-55)](fs25/tractors/AllisChalmersG/README.md) 1.0.1.2
+- Updated: [Allis-Chalmers Model U (1929-52)](fs25/tractors/AllisChalmersU/README.md) 1.0.1.2
+- Updated: [Allis-Chalmers Model WF (1938-51)](fs25/tractors/AllisChalmersWF/README.md) 1.0.1.2
+- Updated: [Horse & Buggy (1950s Old Order, Bolivar)](fs25/maps-and-towns/AmishBuggy/README.md) 0.1.0.2
+- Updated: [Boat trailer with 17 ft runabout (1950s)](fs25/cars-and-motorbikes/BoatTrailer/README.md) 0.1.0.7
+- Updated: [Car hauler / equipment trailer (1950s)](fs25/trailers/CarHauler/README.md) 0.1.0.7
+- Updated: [Case 400](fs25/tractors/Case400/README.md) 0.1.1.3
+- Updated: [Case SC](fs25/tractors/CaseSC/README.md) 0.1.1.3
+- Updated: [Caterpillar No. 12 Motor Grader (1947-59)](fs25/construction/CaterpillarNo12/README.md) 0.1.1.4
+- Updated: [Chevrolet Corvette 1953-55](fs25/cars-and-motorbikes/Chevrolet_Corvette/README.md) 0.1.1.3
+- Updated: [Diamond T 921 tractor (1955)](fs25/semi-trucks/DiamondT921/README.md) 0.1.1.4
+- Updated: [Diamond T 921-D tandem tractor (1955)](fs25/semi-trucks/DiamondT921D/README.md) 0.1.1.4
+- Updated: [Divco Model U milk truck (1955)](fs25/pickups-and-farm-trucks/Divco_MilkTruck/README.md) 0.1.1.3
+- Updated: [Dodge B-Series Pickup 1/2-ton (B-1-B)](fs25/pickups-and-farm-trucks/DodgeB1B/README.md) 0.2.1.4
+- Updated: [Dodge B-Series Pickup 3/4-ton (B-1-C)](fs25/pickups-and-farm-trucks/DodgeB1C/README.md) 0.2.1.4
+- Updated: [Dodge B-Series Pickup 1-ton dually (B-1-D)](fs25/pickups-and-farm-trucks/DodgeB1D/README.md) 0.2.1.4
+- Updated: [Dodge B-Series 1-ton 9-ft Stake (B-1-D, D-126)](fs25/pickups-and-farm-trucks/DodgeB1DStake/README.md) 0.2.1.4
+- Updated: [Dodge C-3 1/2 ton (108 in)](fs25/pickups-and-farm-trucks/DodgeC3_HalfTon108/README.md) 0.1.1.5
+- Updated: [Dodge C-3 1/2 ton (116 in)](fs25/pickups-and-farm-trucks/DodgeC3_HalfTon116/README.md) 0.1.1.5
+- Updated: [Dodge C-3 1 ton (126 in)](fs25/pickups-and-farm-trucks/DodgeC3_OneTon/README.md) 0.1.1.5
+- Updated: [Dodge C-3 3/4 ton (116 in)](fs25/pickups-and-farm-trucks/DodgeC3_ThreeQuarterTon/README.md) 0.1.1.5
+- Updated: [McCormick Farmall Hundred Series (1954-58)](fs25/tractors/FarmallHundredSeries/README.md) 1.2.0.13
+- Updated: [Flatbed Semi-Trailer (1950s)](fs25/trailers/FlatbedTrailer/README.md) 0.1.0.5
+- Updated: [Flxible Clipper motorhome (1948)](fs25/cars-and-motorbikes/FlxibleClipper/README.md) 0.1.1.3
+- Updated: [Ford Tudor sedan - Deluxe / Custom (1949-51)](fs25/cars-and-motorbikes/Ford49Tudor/README.md) 0.1.1.4
+- Updated: [Ford Fordor sedan - Mainline / Customline / Fairlane (1955)](fs25/cars-and-motorbikes/Ford55Sedan/README.md) 0.1.1.4
+- Updated: [Ford Country Sedan 4-door station wagon (1955)](fs25/cars-and-motorbikes/Ford55Wagon/README.md) 0.1.1.4
+- Updated: [Ford F-800 Big Job tractor (1953-56)](fs25/semi-trucks/FordF800Tractor/README.md) 0.2.1.4
+- Updated: [Ford T-800 Big Job tandem tractor (1954-56)](fs25/semi-trucks/FordT800Tractor/README.md) 0.2.1.4
+- Updated: [Ford F-100 Panel (1955)](fs25/cars-and-motorbikes/Ford_Panel/README.md) 0.1.1.3
+- Updated: [Heil 5,000 gal petroleum transport](fs25/trailers/FuelTankTrailer/README.md) 0.1.0.4
+- Updated: [GMC Blue Chip 100 1/2 ton (1955-57)](fs25/pickups-and-farm-trucks/GMC100/README.md) 0.1.1.4
+- Updated: [GMC Blue Chip 150 3/4 ton (1955-57)](fs25/pickups-and-farm-trucks/GMC150/README.md) 0.1.1.4
+- Updated: [GMC Blue Chip 250 1 ton (1955-57)](fs25/pickups-and-farm-trucks/GMC250/README.md) 0.1.1.4
+- Updated: [GMC 350 Grain Truck (1955-57)](fs25/pickups-and-farm-trucks/GMC350/README.md) 0.1.2.9
+- Updated: [GMC 350 Stake / Platform Truck (1955-57)](fs25/pickups-and-farm-trucks/GMC350Stake/README.md) 0.1.2.9
+- Updated: [Gleaner Baldwin Model A Two-Row Corn Head (40 in rows)](fs25/grain-and-cotton-harvest/GleanerCornHead2R/README.md) 0.1.0.4
+- Updated: [Gleaner Baldwin Model A Combine (1951-63)](fs25/grain-and-cotton-harvest/GleanerModelA/README.md) 0.1.0.4
+- Updated: [24 ft End-Dump Grain Trailer](fs25/trailers/GrainTrailer24/README.md) 0.2.0.3
+- Updated: [28 ft End-Dump Grain Trailer](fs25/trailers/GrainTrailer28/README.md) 0.2.0.3
+- Updated: [International R-190 tractor (1953-55)](fs25/semi-trucks/IHR190/README.md) 0.2.1.4
+- Updated: [International RF-190 tandem tractor (1953-55)](fs25/semi-trucks/IHRF190/README.md) 0.2.1.4
+- Updated: [Kenworth 521 tractor (1955)](fs25/semi-trucks/Kenworth521/README.md) 0.1.1.4
+- Updated: [Kenworth 523 tandem tractor (1955)](fs25/semi-trucks/Kenworth523/README.md) 0.1.1.4
+- Updated: [28 ft Livestock Trailer](fs25/trailers/LivestockTrailer28/README.md) 0.2.0.3
+- Updated: [32 ft Possum-Belly Livestock Trailer](fs25/trailers/LivestockTrailer32/README.md) 0.2.0.3
+- Updated: [Lowboy Semi-Trailer 25 Ton (1950s)](fs25/trailers/LowboyTrailer/README.md) 0.1.0.5
+- Updated: [Minneapolis-Moline UB](fs25/tractors/MMUB/README.md) 0.1.1.3
+- Updated: [Minneapolis-Moline ZB](fs25/tractors/MMZB/README.md) 0.1.1.3
+- Updated: [Mack B-61 tractor (1953-66)](fs25/semi-trucks/MackB61/README.md) 0.1.1.4
+- Updated: [Mack B-61ST tandem tractor (1953-66)](fs25/semi-trucks/MackB61ST/README.md) 0.1.1.4
+- Updated: [Heil insulated milk transport](fs25/trailers/MilkTankTrailer/README.md) 0.1.0.4
+- Updated: [Peterbilt 281 tractor (1955)](fs25/semi-trucks/Peterbilt281/README.md) 0.1.1.4
+- Updated: [Peterbilt 351 tandem tractor (1955)](fs25/semi-trucks/Peterbilt351Tandem/README.md) 0.1.1.4
+- Updated: [Pickup-box trailer (Chevrolet 3100 box)](fs25/trailers/PickupBoxTrailer/README.md) 0.1.0.7
+- Updated: [Plymouth Plaza / Savoy / Belvedere 4-door sedan (1955)](fs25/cars-and-motorbikes/Plymouth55Sedan/README.md) 0.1.1.4
+- Updated: [Plymouth Suburban 4-door wagon (1955)](fs25/cars-and-motorbikes/Plymouth55Wagon/README.md) 0.1.1.4
+- Updated: [Pole Log Trailer (1950s)](fs25/trailers/PoleTrailer/README.md) 0.1.0.5
+- Updated: [Shasta 1500 (1955)](fs25/cars-and-motorbikes/Shasta1500/README.md) 0.1.0.7
+- Updated: [Fruehauf semi-trailer with Gar Wood side-dump body](fs25/trailers/SideDumpTrailer/README.md) 0.1.0.4
+- Updated: [Spartan Manor 33 (1955)](fs25/cars-and-motorbikes/SpartanManor/README.md) 0.1.0.7
+- Updated: [Teardrop trailer (homebuilt, 1950s)](fs25/cars-and-motorbikes/TeardropTrailer/README.md) 0.1.0.7
+- Updated: [White 3000 Super Power tilt-cab tractor, 3022 (1955)](fs25/semi-trucks/White3022/README.md) 0.1.1.4
+- Updated: [White 3000 Super Power tilt-cab tandem tractor, 3022-TD (1955)](fs25/semi-trucks/White3022TD/README.md) 0.1.1.4
+
 ## fs25-beta-29, 2026-12-31
 
 The farm buildings, the airfield and the town are rebuilt with much more detail and solid walls. The animal buildings have proper rooms and floors. In the Armory a gunshot no longer repeats forever, the flare gun works, guns sit right in the hand, and the M2 machine guns can be picked up from their tables. New is a requisition desk in the Air Force hangar, where you buy warplanes.

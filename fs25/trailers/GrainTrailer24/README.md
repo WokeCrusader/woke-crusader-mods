@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_GrainTrailer24.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_GrainTrailer24.zip) (9.5 MB)
+### [Download WC_FS25_GrainTrailer24.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_GrainTrailer24.zip) (9.5 MB)
 
-Version 0.2.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Cornbelt Trailer Works 24 ft End-Dump Grain Trailer, front left](img/grain24_big.jpg)
 
@@ -37,7 +37,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Crusader cross colour:** Crusader red; Navy blue; Black; Gold
 - **Floor:** Oak floor; Steel floor
 - **Sides:** Oak boards on steel stakes; All-steel sides
-- **Paint scheme:** 22 choices
+- **Paint scheme:** 20 choices
 - **Maker lettering:** Maker's nameplates; Nameplates + Cornbelt script on the headboard; Nameplates + script on the headboard and sides
 - **Endgate sticker (left):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Endgate sticker (right):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
@@ -60,4 +60,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_GrainTrailer24.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `657ca3e9e70332918fee7b8fe75ef347a8da809bd315da5acdaefe29198d3038`
+Checksum (SHA-256): `98e8edede7718851bf20a68ae30cf0edcd9da71e40275a45c84112f2c1c73303`

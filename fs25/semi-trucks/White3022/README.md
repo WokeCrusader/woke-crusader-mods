@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_White3022.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_White3022.zip) (16 MB)
+### [Download WC_FS25_White3022.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_White3022.zip) (16 MB)
 
-Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![White 3000 Super Power tilt-cab tractor, 3022 (1955), front left](img/whiteW3022_big.jpg)
 
@@ -40,7 +40,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Two-tone roof color:** Fleet: Cream; White (Crusader white); White red; White gray; Fleet: Omaha Orange; Fleet: Dark Green; Fleet: Swift Blue (dark blue); Fleet: School Bus Chrome Yellow; Fleet: Black; Fleet: Maroon; Primer Gray (shop)
 - **Crusader cross and sword color:** Crusader red; Black; Royal blue; Gold
 - **Rim color:** Ivory; Black; Body red; White
-- **Paint scheme:** 21 choices
+- **Paint scheme:** 18 choices
 - **Front bumper:** Painted channel bumper (stock); Chrome bumper
 - **Radio:** Factory AM tube radio; No radio (blank plate); Under-dash aftermarket radio
 - **Speakers:** Dash speaker (stock); Added kick-panel speakers; Kick speakers + behind-seat subwoofer box (modern add-on)
@@ -82,4 +82,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_White3022.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `ca88d01136842d7ee59b74af05c675f64a96549759ec423049f8ec8288adaf4d`
+Checksum (SHA-256): `af007d155dd74ee69978a254d7a7769fb46cc729aceee6072b5a152a804fc4ee`

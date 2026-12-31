@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_Plymouth55Sedan.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_Plymouth55Sedan.zip) (6.3 MB)
+### [Download WC_FS25_Plymouth55Sedan.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_Plymouth55Sedan.zip) (6.4 MB)
 
-Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Plymouth Plaza / Savoy / Belvedere 4-door sedan (1955), front left](img/plymouth55Sedan_big.jpg)
 
@@ -42,7 +42,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Sticker, rear left:** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Sticker, rear right:** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
-- **Paint scheme (1955 Plymouth colours, Crusader, own colours):** 33 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme (1955 Plymouth colours, Crusader, own colours):** 30 choices
 - **Two-tone style:** Two-tone style A: upper colour on the roof; Two-tone style B: Belvedere Color Sweep (roof + sweep panel on the sides)
 
 ## Keys
@@ -72,4 +73,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Plymouth55Sedan.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `2e00bc8b73f6fc63539556abcd8c8b8656e092c2a716a139a313037c03a9e26b`
+Checksum (SHA-256): `10df9fc771bb266223be5f23220da24ab4888e3c736d7c7fd5d4e8232c49cdb5`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_FlatbedTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_FlatbedTrailer.zip) (12 MB)
+### [Download WC_FS25_FlatbedTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_FlatbedTrailer.zip) (12 MB)
 
-Version 0.1.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Prairie Trailer Co. Flatbed Semi-Trailer (1950s), front left](img/fs50Flatbed_big.jpg)
 
@@ -33,7 +33,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Main color:** Ford Vermilion (1953-56, N); Ford Raven Black (1953-56, A); Ford Meadow Green (1954-56, U); Ford Sheridan Blue (1953-54, B); Ford Goldenrod Yellow (1954-55, V); Ford Snowshoe White (1955, E); Ford Colonial White (1956, E); Caterpillar Hi-Way Yellow (1931-79); Lowboy orange (Rogers Bros. standard); Army Olive Drab, FS 595 24087; Crusader red; Red oxide primer (shop); Primer grey (shop)
 - **Rim color:** Ford Vermilion (1953-56, N); Ford Raven Black (1953-56, A); Ford Meadow Green (1954-56, U); Ford Sheridan Blue (1953-54, B); Ford Goldenrod Yellow (1954-55, V); Ford Snowshoe White (1955, E); Ford Colonial White (1956, E); Caterpillar Hi-Way Yellow (1931-79); Lowboy orange (Rogers Bros. standard); Army Olive Drab, FS 595 24087; Crusader red; Red oxide primer (shop); Primer grey (shop)
 - **Crusader cross colour:** Crusader red; Navy blue; Black; Gold
-- **Paint scheme:** Ford fleet: Vermilion, Snowshoe White wheels; Ford fleet: Raven Black, Vermilion wheels; Ford fleet: Meadow Green, Snowshoe White wheels; Ford fleet: Sheridan Blue, Snowshoe White wheels; Ford fleet: Goldenrod Yellow, Raven Black wheels; Contractor: Caterpillar Hi-Way Yellow, black wheels; Heavy haul: lowboy orange, black wheels (Rogers Bros. standard); Heavy haul: black, Vermilion wheels; Army: Olive Drab FS 595 24087 (M127 / M172A1); Crusader: white, red crosses and sword; Crusader: Colonial White, red crosses and sword; Crusader: Raven Black, red crosses and sword; Crusader, own colours (crosses in the cross colour picker); Own colours (use the pickers)
+- **Paint scheme:** Ford fleet: Vermilion, Snowshoe White wheels; Ford fleet: Raven Black, Vermilion wheels; Ford fleet: Meadow Green, Snowshoe White wheels; Ford fleet: Sheridan Blue, Snowshoe White wheels; Ford fleet: Goldenrod Yellow, Raven Black wheels; Contractor: Caterpillar Hi-Way Yellow, black wheels; Heavy haul: lowboy orange, black wheels (Rogers Bros. standard); Heavy haul: black, Vermilion wheels; Army: Olive Drab FS 595 24087 (M127 / M172A1); Crusader; Crusader, your own colors; Custom colors
 - **Deck length:** 32 ft deck; 28 ft deck; 35 ft deck
 - **Deck:** Oak planks; Douglas fir planks
 - **Stake racks:** No stake racks (pockets only); 48 in oak stake racks
@@ -59,4 +59,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FlatbedTrailer.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `2b6caa361fe8a9be863cd4fc478c45dcfdcb8d2eca5597f73b817f8606edaa1e`
+Checksum (SHA-256): `7a3e6b1fd2b76bdd1f30cf4c0fe6422c8c094e17e75d0d528481b11a433d1c10`

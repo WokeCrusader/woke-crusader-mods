@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_Peterbilt351Tandem.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_Peterbilt351Tandem.zip) (19 MB)
+### [Download WC_FS25_Peterbilt351Tandem.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_Peterbilt351Tandem.zip) (19 MB)
 
-Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Peterbilt 351 tandem tractor (1955), front left](img/peterbilt351_big.jpg)
 
@@ -22,8 +22,6 @@ Woke Crusader
 | Size | 7.55 x 2.4 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -44,7 +42,7 @@ The pictures show our newest build. The download can be a little older until tha
 - **Second color (two-tone, cab top / fenders):** Black; Peterbilt Red; Fleet Blue; Construction Orange; Dark Green; White; Primer Gray (shop)
 - **Crusader cross and sword color:** Crusader red; Black; Royal blue; Gold
 - **Rim color:** Peterbilt Red; Fleet Blue; Construction Orange; Dark Green; White; Black; Primer Gray (shop)
-- **Paint scheme:** 16 choices
+- **Paint scheme:** Peterbilt two-tone: Peterbilt Red, black fenders (1954 351 photo); Peterbilt two-tone: White, Dark Green fenders (1960 281 photo); Peterbilt two-tone: Fleet Blue, white cab top (281 line-up photo); Peterbilt two-tone: Construction Orange, white cab top (1966 281 original); Peterbilt: Peterbilt Red; Peterbilt: Fleet Blue; Peterbilt: Construction Orange; Peterbilt: White; Crusader; Crusader, your own colors; Custom colors; Own colours, two-tone: second colour on hood and fenders; Own colours, two-tone: second colour on the roof
 - **Grille:** Chrome shell, horizontal bars (stock); Chrome shell, grille screen (1954 351 photo); Painted shell and bars; Chrome shell, painted bars
 - **Front bumper:** Flush channel bumper, painted (stock); Flush bumper, chrome; Extended bumper (6 in), painted; Extended bumper (6 in), chrome
 - **Radio:** Factory AM tube radio; No radio (blank plate); Under-dash aftermarket radio
@@ -87,4 +85,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Peterbilt351Tandem.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `e12f75d8b56c290ea64b75cd3fa1cee8938adcbabd9ccf615d2007090e2c538b`
+Checksum (SHA-256): `8833af6ef8753b82ff16ed9d82f14b922fc3632d40d646b7312355fb1ed22503`

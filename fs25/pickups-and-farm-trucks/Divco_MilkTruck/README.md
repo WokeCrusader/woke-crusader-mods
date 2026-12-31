@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_Divco_MilkTruck.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Divco_MilkTruck.zip) (7.3 MB)
+### [Download WC_FS25_Divco_MilkTruck.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_Divco_MilkTruck.zip) (7.3 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Divco Model U milk truck (1955), front left](img/divcoU_big.jpg)
 
@@ -56,7 +56,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Hood add-on:** None; Steer horns
 - **Outside mirrors:** Driver side; Both sides
 - **Hand crank:** In its hole over the front bumper; Put away (starter only)
-- **Paint scheme / livery:** 20 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme / livery:** 18 choices
 - **Rear door plate:** CAUTION - FREQUENT STOPS plate; No plate
 
 ## Keys
@@ -86,4 +87,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Divco_MilkTruck.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `56b49180f0e9b7547e4cb3817f5308f78f75d648b82dc126901f08e4e3b15ec2`
+Checksum (SHA-256): `dd33a6ca5e17abbe3f5df5fbf0132668fc633d4d7e4d643759d9fa9550be54bd`

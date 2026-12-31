@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_Case400.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Case400.zip) (7.2 MB)
+### [Download WC_FS25_Case400.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_Case400.zip) (7.2 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![J.I. Case Case 400, front left](img/case400_big.jpg)
 
@@ -13,7 +13,7 @@ Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 | | |
 | --- | --- |
 | Price | 9,900 |
-| Power | 50 to 53 hp |
+| Power | 49 to 54 hp |
 | Top speed | 24 km/h (15 mph) |
 | Capacity | 76 l |
 | Weight | 2,600 kg (5,732 lb) |
@@ -35,7 +35,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Seat:** Steel pan seat; Cushion seat with back
 - **Belt pulley:** None; Belt pulley
 - **Radio:** None; 6-volt tractor radio
-- **Paint scheme:** Own colours (use the colour pickers); Factory 1955-57: Desert Sunset sheet metal, Flambeau Red; Factory to 1955: all Flambeau Red; Crusader: white, red crosses; Crusader: Desert Sunset, Flambeau Red crosses; Crusader, own colours (pickers), red crosses
+- **Paint scheme:** Custom colors; Factory 1955-57: Desert Sunset sheet metal, Flambeau Red; Factory to 1955: all Flambeau Red; Crusader; Crusader, your own colors
 - **Front loader:** Loader brackets (maker's loader); Farmhand F-10 loader brackets
 - **Front weights:** None; Front slab weights, 350 lb
 - **Rear wheel weights:** None; Case DC/SC dished weights, 150 lb per wheel
@@ -57,4 +57,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Case400.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `4a3580bc3d7b74623fb34f946a3ace0d51c442cadbf9c483b7ad8371d053b72f`
+Checksum (SHA-256): `02d4a8b6d9e5dbc664c932e04de9f34e7d8da57b14ec56e1ea744b7dd11f28a7`

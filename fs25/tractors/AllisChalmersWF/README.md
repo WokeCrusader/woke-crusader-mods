@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_AllisChalmersWF.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AllisChalmersWF.zip) (15 MB)
+### [Download WC_FS25_AllisChalmersWF.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_AllisChalmersWF.zip) (14 MB)
 
-Version 1.0.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.0.1.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Allis-Chalmers Model WF, front left](img/allisChalmersWF_big.jpg)
 
@@ -48,7 +48,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Electrical system:** 6 volt generator (original); 12 volt alternator conversion
 - **Seat:** Steel pan seat on coil spring; Pan seat with cushion pad
 - **Crusader accent colour:** Crusader red; Persian Orange (No. 1); Black; White
-- **Paint scheme:** Factory: Persian Orange (No. 1), 1929-1960; Factory late style: Persian Orange No. 2 with Cream wheels (late-1950s dealer update); Crusader: white with red crosses; Crusader: white with black crosses; Crusader: white with blue crosses; Crusader: white with gold crosses; Crusader: cream with red crosses; Crusader: black with red crosses; Crusader, own colours (Main, Rim and Accent pickers); Own colours (Main and Rim colour pickers)
+- **Paint scheme:** Factory: Persian Orange (No. 1), 1929-1960; Factory late style: Persian Orange No. 2 with Cream wheels (late-1950s dealer update); Crusader; Crusader, your own colors; Custom colors
 - **Ballast:** No ballast; Front bolster weights (3 x 100 lb, estimate); Front donut wheel weights (2 x 93 lb); WD-style cast rear wheel weights, 1 per wheel (2 x 135 lb); WD-style cast rear wheel weights, 2 per wheel (4 x 135 lb); Full: Front bolster weights (3 x 100 lb, estimate), Front donut wheel weights (2 x 93 lb), rear wheel weights 2 per wheel
 - **Radio:** No radio; Add-on tractor radio, fender mounted, whip antenna
 - **Hitch:** PTO with 8 x 5-1/2 in belt pulley; No PTO, cover plate
@@ -69,4 +69,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_AllisChalmersWF.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `ddc6a8effb398d9b4887248aa8b6431fd3c1c4d51b3cc81bd733d5bd7f069bab`
+Checksum (SHA-256): `564dd1b51742174f145de29e7f535633da8218489da7ab0047779d84d359b8de`

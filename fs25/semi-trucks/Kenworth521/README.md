@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_Kenworth521.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_Kenworth521.zip) (13 MB)
+### [Download WC_FS25_Kenworth521.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_Kenworth521.zip) (13 MB)
 
-Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Kenworth 521 tractor (1955), front left](img/kenworth521_big.jpg)
 
@@ -40,7 +40,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Second color (two-tone, cab top / fenders):** Cream; Kenworth Red; Maroon; Bright Orange; Silver; White; Black; Primer Gray (shop)
 - **Crusader cross and sword color:** Crusader red; Black; Royal blue; Gold
 - **Rim color:** Kenworth Red; Maroon; Bright Orange; Cream; Silver; White; Black; Primer Gray (shop)
-- **Paint scheme:** 18 choices
+- **Paint scheme:** 15 choices
 - **Grille:** Chrome shell, horizontal bars (stock); Chrome shell, vertical bars; Painted shell and bars; Chrome shell, painted bars
 - **Front bumper:** Flush channel bumper, painted (stock); Flush bumper, chrome; Extended bumper (6 in), painted; Extended bumper (6 in), chrome
 - **Radio:** Factory AM tube radio; No radio (blank plate); Under-dash aftermarket radio
@@ -83,4 +83,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Kenworth521.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `5cfe470b6845464d10dc7e6e10be1b0623fb8332f11164d9f6aad1b494bbd7bd`
+Checksum (SHA-256): `db1e010bb5d445ee7fe6a1f216bc9b8ea84d8a9416e6fe7b439115c456e2c738`

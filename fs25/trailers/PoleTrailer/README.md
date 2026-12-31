@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_PoleTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_PoleTrailer.zip) (9.5 MB)
+### [Download WC_FS25_PoleTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_PoleTrailer.zip) (9.5 MB)
 
-Version 0.1.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Prairie Trailer Co. Pole Log Trailer (1950s), front left](img/fs50PoleTrailer_big.jpg)
 
@@ -32,7 +32,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Main color:** Ford Vermilion (1953-56, N); Ford Raven Black (1953-56, A); Ford Meadow Green (1954-56, U); Ford Sheridan Blue (1953-54, B); Ford Goldenrod Yellow (1954-55, V); Ford Snowshoe White (1955, E); Ford Colonial White (1956, E); Caterpillar Hi-Way Yellow (1931-79); Lowboy orange (Rogers Bros. standard); Army Olive Drab, FS 595 24087; Crusader red; Red oxide primer (shop); Primer grey (shop)
 - **Rim color:** Ford Vermilion (1953-56, N); Ford Raven Black (1953-56, A); Ford Meadow Green (1954-56, U); Ford Sheridan Blue (1953-54, B); Ford Goldenrod Yellow (1954-55, V); Ford Snowshoe White (1955, E); Ford Colonial White (1956, E); Caterpillar Hi-Way Yellow (1931-79); Lowboy orange (Rogers Bros. standard); Army Olive Drab, FS 595 24087; Crusader red; Red oxide primer (shop); Primer grey (shop)
 - **Crusader cross colour:** Crusader red; Navy blue; Black; Gold
-- **Paint scheme:** Ford fleet: Vermilion, Snowshoe White wheels; Ford fleet: Raven Black, Vermilion wheels; Ford fleet: Meadow Green, Snowshoe White wheels; Ford fleet: Sheridan Blue, Snowshoe White wheels; Ford fleet: Goldenrod Yellow, Raven Black wheels; Contractor: Caterpillar Hi-Way Yellow, black wheels; Heavy haul: lowboy orange, black wheels (Rogers Bros. standard); Heavy haul: black, Vermilion wheels; Army: Olive Drab FS 595 24087 (M127 / M172A1); Crusader: white, red crosses and sword; Crusader: Colonial White, red crosses and sword; Crusader: Raven Black, red crosses and sword; Crusader, own colours (crosses in the cross colour picker); Own colours (use the pickers)
+- **Paint scheme:** Ford fleet: Vermilion, Snowshoe White wheels; Ford fleet: Raven Black, Vermilion wheels; Ford fleet: Meadow Green, Snowshoe White wheels; Ford fleet: Sheridan Blue, Snowshoe White wheels; Ford fleet: Goldenrod Yellow, Raven Black wheels; Contractor: Caterpillar Hi-Way Yellow, black wheels; Heavy haul: lowboy orange, black wheels (Rogers Bros. standard); Heavy haul: black, Vermilion wheels; Army: Olive Drab FS 595 24087 (M127 / M172A1); Crusader; Crusader, your own colors; Custom colors
 - **Reach (pole) length:** 20 ft between bunks; 16 ft between bunks; 24 ft between bunks; 28 ft between bunks
 - **Bunks and stakes:** Steel bunks, 54 in stakes; Steel bunks, 30 in stakes; No bunks (bare frame for other bunks)
 - **Maker lettering:** Prairie Trailer Co. (Omaha) lettering; Big Four Trailer Works (Dallas) lettering; No lettering (serial plate only)
@@ -55,4 +55,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_PoleTrailer.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `f786f7a307239d76aa381212b5a6c6278fd121c122cf2ac89e1bb1fb57678da4`
+Checksum (SHA-256): `7c1563b49228d43db91c8d63a798735b666208c14ad20955c483fb011df7626a`

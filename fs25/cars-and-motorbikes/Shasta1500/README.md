@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_Shasta1500.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_Shasta1500.zip) (4.9 MB)
+### [Download WC_FS25_Shasta1500.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_Shasta1500.zip) (4.9 MB)
 
-Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.7, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Shasta 1500 (1955), front left](img/fs50Shasta1500_big.jpg)
 
@@ -32,7 +32,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rim color:** 21 choices
 - **Upholstery:** Jade frieze; Coral boucle; Charcoal tweed; Saddle tan; Turquoise vinyl; Red plaid (Crusader red)
 - **Crusader cross colour:** Crusader red; Navy blue; Black; Gold
-- **Paint scheme:** Own colours (use the pickers); 1955 two-tone: India Ivory / Regal Turquoise (612); 1955 two-tone: India Ivory / Coral (629); 1955 two-tone: Skyline Blue / India Ivory (602); 1955 two-tone: India Ivory / Sea Mist Green (605); 1955 two-tone: Sea Mist Green / Neptune Green (599); 1955 two-tone: India Ivory / Gypsy Red (617); 1955 two-tone: India Ivory / Harvest Gold (631); 1955 two-tone: Shoreline Beige / Autumn Bronze (606); 1955 two-tone: India Ivory / Onyx Black (608); 1955 two-tone: Glacier Blue / Skyline Blue (610); Crusader: white, red crosses, stripe and sword; Crusader: India Ivory, red crosses, stripe and sword; Crusader, own colours (cross colour picker)
+- **Paint scheme:** Custom colors; 1955 two-tone: India Ivory / Regal Turquoise (612); 1955 two-tone: India Ivory / Coral (629); 1955 two-tone: Skyline Blue / India Ivory (602); 1955 two-tone: India Ivory / Sea Mist Green (605); 1955 two-tone: Sea Mist Green / Neptune Green (599); 1955 two-tone: India Ivory / Gypsy Red (617); 1955 two-tone: India Ivory / Harvest Gold (631); 1955 two-tone: Shoreline Beige / Autumn Bronze (606); 1955 two-tone: India Ivory / Onyx Black (608); 1955 two-tone: Glacier Blue / Skyline Blue (610); Crusader; Crusader, your own colors
 - **Wheel covers:** Chrome dog-dish caps (factory); Hub caps (truck wheels); Full chrome moon discs
 - **Tyres:** Blackwall 6.70-15; Whitewall 6.70-15
 - **Bumper sticker:** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
@@ -63,4 +63,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Shasta1500.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `46ece685d02deb348c3b40b2239f18394d6a385edd985914f50bb9134ed1b92c`
+Checksum (SHA-256): `6538bc7063995e8ca3ade0368f065e0feb961975f0d39fda19a3ca5c3ccf2999`

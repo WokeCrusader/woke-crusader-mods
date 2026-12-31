@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_FlxibleClipper.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FlxibleClipper.zip) (7.3 MB)
+### [Download WC_FS25_FlxibleClipper.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_FlxibleClipper.zip) (7.3 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Flxible Clipper motorhome (1948), front left](img/flxibleClipperMH_big.jpg)
 
@@ -55,7 +55,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear quarter window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Roof rack / ladder:** Clean roof; Luggage rack; Luggage rack + rear ladder
 - **Steer horns:** None; Steer horns on the roof front
-- **Paint scheme:** 16 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Coach livery: cherry red / cream / silver roof; Coach livery: blue / cream / silver roof; Coach livery: green / cream / silver roof; Coach livery: desert tan / cream; Camper two-tone: turquoise / white; Camper two-tone: flamingo pink / white; Camper two-tone: sunshine yellow / white; Camper two-tone: coral / cream; Camper two-tone: green / cream; Camper: all ivory white; Crusader; Crusader, your own colors; Custom colors; Own colours (pickers), plain
 - **Destination sign:** PRIVATE; SEE AMERICA; VACATIONLAND; CHARTER; Blank (black blind)
 
 ## Keys
@@ -85,4 +86,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FlxibleClipper.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `16652f087749a41c056e2586f915412adfe455b978e6c9f59ce2cafda90d3e91`
+Checksum (SHA-256): `91b8167065fee671b2e9e2d6f5a93b37bf43f6ec489ee83bb4915f9e1c5ac754`

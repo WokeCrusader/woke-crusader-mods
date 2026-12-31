@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_FuelTankTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_FuelTankTrailer.zip) (8.1 MB)
+### [Download WC_FS25_FuelTankTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_FuelTankTrailer.zip) (8.0 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Heil 5,000 gal petroleum transport, front left](img/tft_tankFuel_big.jpg)
 
@@ -33,7 +33,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Main color:** 29 choices
 - **Rim color:** 29 choices
 - **Crusader cross colour:** White; Crusader red; Navy blue; Black; Gold
-- **Paint scheme:** 24 choices
+- **Paint scheme:** 22 choices
 - **Maker lettering:** Maker's nameplates; Nameplates + HEIL on the front head; Nameplates + HEIL on the front head and sides
 - **Weathering:** Weathered (rust runs, grime); Fresh from the shop
 - **Landing gear feet:** Dolly wheels (2 per leg); Sand shoes (soft ground)
@@ -54,4 +54,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FuelTankTrailer.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `d4342b450afc174207ae9cd8f882c03a76db96af3d0a5ad9423e937e81807413`
+Checksum (SHA-256): `ce54734b32ab9b742377036d0a1bfd79c3aa50dc4a6a0af8614b787fad95f6a1`

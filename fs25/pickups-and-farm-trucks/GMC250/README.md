@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_GMC250.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_GMC250.zip) (9.6 MB)
+### [Download WC_FS25_GMC250.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_GMC250.zip) (9.6 MB)
 
-Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![GMC Blue Chip 250 1 ton (1955-57), front left](img/gmc250_big.jpg)
 
@@ -48,7 +48,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns
 - **Rear window:** Standard rear window; Panoramic wrap-around rear window (Custom Cab)
-- **Paint scheme (factory, Crusader, own colours):** 37 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme (factory, Crusader, own colours):** 35 choices
 - **Bumper guards / rear bumper:** None; Bumper guards; Chrome rear bumper; Bumper guards + chrome rear bumper
 - **Tachometer:** No tachometer (GMC plate); Tachometer (dealer option)
 - **Body:** Pickup box (factory step-side); Stake body, 30 in oak racks (109 x 85 in floor); Platform with headboard (racks off); Bare flatbed platform (115.5 x 91.5 in)
@@ -80,4 +81,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_GMC250.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `32f68aae42fba8b5175ff3773b4f5703dddc4bb4124294d8831d7f550799cee4`
+Checksum (SHA-256): `80d669dccba8f2d8614c9c9d6a8f4dac251b2ca5fe42b775a96a087385890c10`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Grain, corn and cotton harvest](../README.md)
 
-### [Download WC_FS25_GleanerCornHead2R.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_GleanerCornHead2R.zip) (1.5 MB)
+### [Download WC_FS25_GleanerCornHead2R.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_GleanerCornHead2R.zip) (1.5 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Gleaner Baldwin Model A Two-Row Corn Head (40 in rows), front left](img/tfh_gleanerCornHead2R_big.jpg)
 
@@ -26,7 +26,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 ## Options in the shop
 
 - **Main color:** Gleaner Orange; Allis-Chalmers Persian Orange (1929-61); Allis-Chalmers Persian Orange No. 2 (1960-77); Red Oxide Primer; Galvanized Silver; Allis-Chalmers Cream; Crusader White; Crusader Red; Black
-- **Paint scheme:** Gleaner factory: galvanized sheet, red oxide frame, orange wheels; Allis-Chalmers Persian Orange No. 2 (AC-built Gleaner, 1960s); Crusader (white and red, crosses); Own colours (body follows the base colour)
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Gleaner factory: galvanized sheet, red oxide frame, orange wheels; Allis-Chalmers Persian Orange No. 2 (AC-built Gleaner, 1960s); Crusader; Custom colors; Crusader, your own colors
 
 ## Also needs
 
@@ -44,4 +45,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_GleanerCornHead2R.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `80ead65c6bf9d44721ca2f3b031eaf76cc21cfe1cbd0c935042d5793281482e3`
+Checksum (SHA-256): `fd160608540b644949173307df2b2ea2a6ca2dced4465d61426bde52018626ec`

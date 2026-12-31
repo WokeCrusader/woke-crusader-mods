@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_White3022TD.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_White3022TD.zip) (19 MB)
+### [Download WC_FS25_White3022TD.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_White3022TD.zip) (19 MB)
 
-Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![White 3000 Super Power tilt-cab tandem tractor, 3022-TD (1955), front left](img/whiteW3022TD_big.jpg)
 
@@ -40,7 +40,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Two-tone roof color:** Fleet: Cream; White (Crusader white); White red; White gray; Fleet: Omaha Orange; Fleet: Dark Green; Fleet: Swift Blue (dark blue); Fleet: School Bus Chrome Yellow; Fleet: Black; Fleet: Maroon; Primer Gray (shop)
 - **Crusader cross and sword color:** Crusader red; Black; Royal blue; Gold
 - **Rim color:** Ivory; Black; Body red; White
-- **Paint scheme:** 21 choices
+- **Paint scheme:** 18 choices
 - **Front bumper:** Painted channel bumper (stock); Chrome bumper
 - **Radio:** Factory AM tube radio; No radio (blank plate); Under-dash aftermarket radio
 - **Speakers:** Dash speaker (stock); Added kick-panel speakers; Kick speakers + behind-seat subwoofer box (modern add-on)
@@ -82,4 +82,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_White3022TD.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `e7898f7f04e34bcbe92265fdb1d0eb410d4b81be542f83ff7f35a1393076fdb9`
+Checksum (SHA-256): `5d4d32522b999e761773e365da43577d019c0603c361a94f962052c135ceda14`

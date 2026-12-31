@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_MackB61ST.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_MackB61ST.zip) (20 MB)
+### [Download WC_FS25_MackB61ST.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_MackB61ST.zip) (20 MB)
 
-Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Mack B-61ST tandem tractor (1953-66), front left](img/mackB61ST_big.jpg)
 
@@ -39,7 +39,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Second color (two-tone):** Black; Mack Red; Mack Green; Mack Yellow; Mack Blue; Mack Orange; Mack White; Primer Gray (shop)
 - **Crusader cross and sword color:** Crusader red; Black; Royal blue; Gold
 - **Rim color:** Mack Red; Mack Green; Mack Yellow; Mack Blue; Mack Orange; Mack White; Black; Primer Gray (shop)
-- **Paint scheme:** 18 choices
+- **Paint scheme:** 16 choices
 - **Grille:** Painted grille shell (stock); Chrome grille shell
 - **Front bumper:** Flush channel bumper, painted (stock); Flush bumper, chrome; Extended bumper (6 in), painted; Extended bumper (6 in), chrome
 - **Radio:** Factory AM tube radio; No radio (blank plate); Under-dash aftermarket radio
@@ -82,4 +82,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MackB61ST.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `f84df0cc7a39b20cc1a8c94af2a93848e05513161993acbce35317e7315039e9`
+Checksum (SHA-256): `7c490fc6ec48beb4a82b235b63d09a9f76d7b2fbf36da51e6716f501bda4cb24`

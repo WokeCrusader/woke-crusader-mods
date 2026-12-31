@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_DodgeB1DStake.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_DodgeB1DStake.zip) (7.9 MB)
+### [Download WC_FS25_DodgeB1DStake.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_DodgeB1DStake.zip) (7.9 MB)
 
-Version 0.2.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Dodge B-Series 1-ton 9-ft Stake (B-1-D, D-126), front left](img/dodgeE_big.jpg)
 
@@ -49,7 +49,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Grille paint:** Body color (stock); Contrast (grille color)
 - **Tires:** Blackwall; Whitewall
 - **Body:** Stake body (oak racks, steel stakes); Platform with headboard (racks off); Bare flatbed platform
-- **Paint scheme:** 24 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** 22 choices
 
 ## Keys
 
@@ -78,4 +79,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_DodgeB1DStake.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `ad27cce1aab69f0457dbb943c6c98241279bd923881a8904b3a5400abf796cc4`
+Checksum (SHA-256): `0b1bbbeb85c519d105165416224d08b8fb54933983f296461c6b31487b560868`

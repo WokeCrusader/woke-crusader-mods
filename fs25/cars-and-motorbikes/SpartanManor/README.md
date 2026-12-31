@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_SpartanManor.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_SpartanManor.zip) (6.3 MB)
+### [Download WC_FS25_SpartanManor.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_SpartanManor.zip) (6.3 MB)
 
-Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.7, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Spartan Manor 33 (1955), front left](img/fs50SpartanManor_big.jpg)
 
@@ -31,7 +31,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rim color:** 21 choices
 - **Upholstery:** Jade frieze; Coral boucle; Charcoal tweed; Saddle tan; Turquoise vinyl; Red plaid (Crusader red)
 - **Crusader cross colour:** Crusader red; Navy blue; Black; Gold
-- **Paint scheme:** Factory (no paint on the aluminium); Crusader: red crosses, belt stripe and sword painted on the aluminium; Crusader, own cross colour (cross colour picker)
+- **Paint scheme:** Factory (no paint on the aluminium); Crusader; Crusader, your own colors; Custom colors
 - **Wheel covers:** Hub caps (truck wheels) (factory); Chrome dog-dish caps; Full chrome moon discs
 - **Tyres:** Blackwall 7.50-15; Whitewall 7.50-15
 - **Bumper sticker:** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
@@ -62,4 +62,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_SpartanManor.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `2e65a9dcee21ed9856a3b579d6018ad07db94b5b3bcaa6e2ca3b89c7dd867922`
+Checksum (SHA-256): `9fb53c1ef1945a338727fad6c861c382e3d66144b4b17ac4f55d06b1f64fbd60`

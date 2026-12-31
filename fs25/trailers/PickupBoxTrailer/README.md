@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_PickupBoxTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_PickupBoxTrailer.zip) (2.7 MB)
+### [Download WC_FS25_PickupBoxTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_PickupBoxTrailer.zip) (2.7 MB)
 
-Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.7, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Prairie Trailer Co. Pickup-box trailer (Chevrolet 3100 box), front left](img/fs50PickupBoxTrailer_big.jpg)
 
@@ -31,7 +31,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Box colour:** 23 choices
 - **Rim color:** 22 choices
 - **Crusader cross colour:** Crusader red; Navy blue; Black; Gold
-- **Paint scheme:** Own colours (use the pickers); Crusader: white, red crosses, stripe and sword; Crusader: India Ivory, red crosses, stripe and sword; Crusader, own colours (cross colour picker)
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
 - **Wheel covers:** Hub caps (truck wheels) (factory); Chrome dog-dish caps; Full chrome moon discs
 - **Tyres:** Blackwall 6.00-16; Whitewall 6.00-16
 - **Bumper sticker:** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
@@ -62,4 +62,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_PickupBoxTrailer.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `f39f2c7f622c169acbf73126e38e6bb9b597ead092f1829eefb0afa1527cc7fb`
+Checksum (SHA-256): `ac3e1b4dc1ed6f8a9d6a4f138be9d7deffdf45e0079b19069bdb7e9a14f510cf`

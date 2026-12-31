@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_AirstreamFlyingCloud.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_AirstreamFlyingCloud.zip) (6.2 MB)
+### [Download WC_FS25_AirstreamFlyingCloud.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_AirstreamFlyingCloud.zip) (6.2 MB)
 
-Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.7, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Airstream Flying Cloud 22 (1955), front left](img/fs50AirstreamFlyingCloud_big.jpg)
 
@@ -32,7 +32,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Upholstery:** Jade frieze; Coral boucle; Charcoal tweed; Saddle tan; Turquoise vinyl; Red plaid (Crusader red)
 - **Propane tank colour:** 17 choices
 - **Crusader cross colour:** Crusader red; Navy blue; Black; Gold
-- **Paint scheme:** Factory (no paint on the aluminium); Crusader: red crosses, belt stripe and sword painted on the aluminium; Crusader, own cross colour (cross colour picker)
+- **Paint scheme:** Factory (no paint on the aluminium); Crusader; Crusader, your own colors; Custom colors
 - **Wheel covers:** Hub caps (factory, truck wheels); Chrome dog-dish caps; Full chrome moon discs
 - **Tyres:** Blackwall 7.00-15 6-ply; Whitewall 7.00-15
 - **Bumper sticker:** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
@@ -63,4 +63,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_AirstreamFlyingCloud.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `0aa7d17cecda0339ba56497c371aff6ac82232bc26e0c2cd089cc0a36697f305`
+Checksum (SHA-256): `14900264eb6eff981acd0d4a655dbe24ad1fe8013f049c3e3c82d7160d79aa53`

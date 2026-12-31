@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_LivestockTrailer28.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_LivestockTrailer28.zip) (9.3 MB)
+### [Download WC_FS25_LivestockTrailer28.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_LivestockTrailer28.zip) (9.3 MB)
 
-Version 0.2.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Cornbelt Trailer Works 28 ft Livestock Trailer, front left](img/stock28_big.jpg)
 
@@ -33,7 +33,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Crusader cross colour:** Crusader red; Navy blue; Black; Gold
 - **Floor:** Oak floor; Steel floor with cleats
 - **Side slats:** Natural oak slats; Painted slats (body colour); Aluminium slats
-- **Paint scheme:** 22 choices
+- **Paint scheme:** 20 choices
 - **Maker lettering:** Maker's nameplates; Nameplates + Cornbelt script on the front; Nameplates, front script + LIVESTOCK on the rear
 - **Rear door sticker (left):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Rear door sticker (right):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
@@ -57,4 +57,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_LivestockTrailer28.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `049c3bc4f8754625915ea312d83f6704818e30b5fcb45d1d77b08a51a3afa28c`
+Checksum (SHA-256): `6ec9c045698457af872bc17980fcee9ccbd25f571351d827098dcd3d82e8d016`

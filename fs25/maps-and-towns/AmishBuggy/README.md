@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Maps, towns and people](../README.md)
 
-### [Download WC_FS25_AmishBuggy.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AmishBuggy.zip) (13 MB)
+### [Download WC_FS25_AmishBuggy.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_AmishBuggy.zip) (13 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Black-top buggy (one horse), front left](img/amishBuggy_big.jpg)
 
@@ -38,7 +38,9 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 **Black-top buggy (one horse)**
 
-- **Paint scheme:** Plain black; Crusader
+- **Main color:** Black; White; Gray; Dark blue; Maroon; Yellow
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Plain black; Crusader; Crusader, your own colors; Custom colors
 
 ## Also needs
 
@@ -56,4 +58,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_AmishBuggy.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `a236720cd191ec0209e21cac58adb203b92afe0f48b938aef84f818814f76680`
+Checksum (SHA-256): `295eed7fdc2783789755acb603bd2d9101a3b73b9dc690b6fae88e9de445c3cb`

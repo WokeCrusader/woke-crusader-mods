@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_DodgeC3_OneTon.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_DodgeC3_OneTon.zip) (8.1 MB)
+### [Download WC_FS25_DodgeC3_OneTon.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_DodgeC3_OneTon.zip) (8.1 MB)
 
-Version 0.1.1.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Dodge C-3 1 ton (126 in), front left](img/dodgeC_one126_big.jpg)
 
@@ -47,7 +47,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Tailgate sticker (right):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood ornament / add-on:** Chrome ram ornament (stock); None; Steer horns; Ram ornament + steer horns
-- **Paint scheme:** 29 choices
+- **Paint scheme:** 26 choices
 - **Rear window:** Standard rear window; Custom Regal wrap-around rear window
 - **Outside mirrors:** Left mirror (stock); Left and right mirrors
 - **Spare tire:** Side-mount spare (left); Spare under the frame
@@ -80,4 +80,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_DodgeC3_OneTon.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `53cf2e64103120aedc1323c2f51d251015d4d5f1339a5ec9fde9ec0fa8d5ab18`
+Checksum (SHA-256): `7029021b435415bc656019e528ac44055814562645b7b80906af3c5982f9fbdf`

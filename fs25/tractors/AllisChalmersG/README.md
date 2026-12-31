@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_AllisChalmersG.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2/WC_FS25_AllisChalmersG.zip) (14 MB)
+### [Download WC_FS25_AllisChalmersG.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_AllisChalmersG.zip) (14 MB)
 
-Version 1.0.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.0.1.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Allis-Chalmers Model G, front left](img/allisChalmersG_big.jpg)
 
@@ -34,8 +34,6 @@ Features:
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Allis-Chalmers Model G, rear right](img/allisChalmersG_rear_big.jpg)
@@ -48,7 +46,7 @@ The pictures show our newest build. The download can be a little older until tha
 - **Electrical system:** 6 volt generator (original); 12 volt alternator conversion
 - **Seat:** Steel pan seat on spring bar; Pan seat with cushion pad
 - **Crusader accent colour:** Crusader red; Persian Orange (No. 1); Black; White
-- **Paint scheme:** Factory: Persian Orange (No. 1), 1929-1960; Factory late style: Persian Orange No. 2 with Cream wheels (late-1950s dealer update); Crusader: white with red crosses; Crusader: white with black crosses; Crusader: white with blue crosses; Crusader: white with gold crosses; Crusader: cream with red crosses; Crusader: black with red crosses; Crusader, own colours (Main, Rim and Accent pickers); Own colours (Main and Rim colour pickers)
+- **Paint scheme:** Factory: Persian Orange (No. 1), 1929-1960; Factory late style: Persian Orange No. 2 with Cream wheels (late-1950s dealer update); Crusader; Crusader, your own colors; Custom colors
 - **Ballast:** No ballast; Front donut wheel weights (2 x 40 lb, estimate); B-style cast rear wheel weights (G size, estimate), 1 per wheel (2 x 125 lb); B-style cast rear wheel weights (G size, estimate), 2 per wheel (4 x 125 lb); Full: Front donut wheel weights (2 x 40 lb, estimate), rear wheel weights 2 per wheel
 - **Lift:** Hand lift lever; Hydraulic lift (pump on the belt pulley)
 - **Radio:** None; 6-volt tractor radio (fender mount)
@@ -71,4 +69,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_AllisChalmersG.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `9788b9b4493e0ff5dd468d8f6ec9b7c7052fc8dc730976628c7d1dba91b3c447`
+Checksum (SHA-256): `4def196fa8c8042cc469c39c9bb5f69eca2b821800c9e1ccd895f91a959155b8`
