@@ -1,5 +1,15 @@
 # Changelog
 
+## fs25-beta-27, 2026-12-31
+
+Big Chowboy's Iron & Oil 1.14 and Iron & Oil Mechanic 1.15 belong together: update both, and everyone in a multiplayer game needs the same versions. New are fuel injection repairs, a rolling tool cart beside the machine, a menu page that starts every repair by hand, and filling exactly the oil or coolant that is missing. Plane engines keep their oil pressure in the air, so they no longer seize after a few minutes. In the warbirds, the crop dusters and the B-26, a plane you leave in the air glides down and lands by itself. They also have the simpler paint menu, and the B-26 folds its wheels in flight.
+
+- Updated: [Douglas B-26B Invader (1950s bomber with turrets)](fs25/planes-and-military/B26Invader/README.md) 0.1.0.4
+- Updated: [Iron & Oil](fs25/gameplay/BackwoodsIronOil/README.md) 1.14.0.0
+- Updated: [Iron & Oil Mechanic](fs25/gameplay/BackwoodsIronOilMechanic/README.md) 1.15.0.0
+- Updated: [1950s Crop Dusters](fs25/planes-and-military/CropDusters/README.md) 0.1.0.4
+- Updated: [1950s US Warbirds](fs25/planes-and-military/Warbirds/README.md) 0.1.0.4
+
 ## fs25-beta-26, 2026-12-30
 
 The Farmall 200, 230, 300, 350, 400 and 450, the Farmall M and the Silver King now have the simpler paint menu: stock colors, Crusader, Crusader in your own colors, or custom colors. The Farmalls have the Crusader sword on their hoods. The headlights of these tractors now light the road and stay on when you switch to high beam. The Allis-Chalmers CA in automatic now shifts down to a gear that pulls when its clutch keeps slipping under a heavy tool. Machines you already own from this update keep their paint, also when you change something else on them in the workshop.

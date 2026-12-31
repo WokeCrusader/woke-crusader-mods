@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Planes, tanks and armory](../README.md)
 
-### [Download WC_FS25_CropDusters.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-11/WC_FS25_CropDusters.zip) (18 MB)
+### [Download WC_FS25_CropDusters.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-27/WC_FS25_CropDusters.zip) (18 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Stearman 75 Duster, front left](img/stearmanDuster_big.jpg)
 
@@ -51,7 +51,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Fuselage and tail colour:** Chrome Yellow (Navy N2S / Army trainer wings); True Blue (Army trainer fuselage); Aluminum dope (Army trainer after 1942); Piper Cub J-3 Yellow (Randolph F-6285); Lock Haven Yellow (Randolph M-9521); Black (Cub lightning stripe); White; Cream; Red; Orange; Dark Green
 - **Wing colour:** Chrome Yellow (Navy N2S / Army trainer wings); True Blue (Army trainer fuselage); Aluminum dope (Army trainer after 1942); Piper Cub J-3 Yellow (Randolph F-6285); Lock Haven Yellow (Randolph M-9521); Black (Cub lightning stripe); White; Cream; Red; Orange; Dark Green
 - **Trim colour:** Chrome Yellow (Navy N2S / Army trainer wings); True Blue (Army trainer fuselage); Aluminum dope (Army trainer after 1942); Piper Cub J-3 Yellow (Randolph F-6285); Lock Haven Yellow (Randolph M-9521); Black (Cub lightning stripe); White; Cream; Red; Orange; Dark Green
-- **Paint scheme:** Own colours (pickers below); Army PT-17: True Blue fuselage, Chrome Yellow wings; Navy N2S: Chrome Yellow overall; Army 1942-45: Aluminum dope overall; Crusader: white with red crosses; Crusader crosses, own colours (pickers below)
+- **Paint scheme:** Custom colors; Army PT-17: True Blue fuselage, Chrome Yellow wings; Navy N2S: Chrome Yellow overall; Army 1942-45: Aluminum dope overall; Crusader; Crusader, your own colors
 
 **Piper PA-18A Super Cub**
 
@@ -60,7 +60,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Fuselage and tail colour:** Chrome Yellow (Navy N2S / Army trainer wings); True Blue (Army trainer fuselage); Aluminum dope (Army trainer after 1942); Piper Cub J-3 Yellow (Randolph F-6285); Lock Haven Yellow (Randolph M-9521); Black (Cub lightning stripe); White; Cream; Red; Orange; Dark Green
 - **Wing colour:** Chrome Yellow (Navy N2S / Army trainer wings); True Blue (Army trainer fuselage); Aluminum dope (Army trainer after 1942); Piper Cub J-3 Yellow (Randolph F-6285); Lock Haven Yellow (Randolph M-9521); Black (Cub lightning stripe); White; Cream; Red; Orange; Dark Green
 - **Trim colour:** Chrome Yellow (Navy N2S / Army trainer wings); True Blue (Army trainer fuselage); Aluminum dope (Army trainer after 1942); Piper Cub J-3 Yellow (Randolph F-6285); Lock Haven Yellow (Randolph M-9521); Black (Cub lightning stripe); White; Cream; Red; Orange; Dark Green
-- **Paint scheme:** Own colours (pickers below); Piper: Cub J-3 Yellow, black stripe; Piper: Lock Haven Yellow, black stripe; Crusader: white with red crosses; Crusader crosses, own colours (pickers below)
+- **Paint scheme:** Custom colors; Piper: Cub J-3 Yellow, black stripe; Piper: Lock Haven Yellow, black stripe; Crusader; Crusader, your own colors
 
 **Grumman G-164 Ag-Cat**
 
@@ -69,7 +69,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Fuselage and tail colour:** Bare aluminium, weathered grey (N332Y, NASM); Chrome Yellow (Navy N2S / Army trainer wings); True Blue (Army trainer fuselage); Aluminum dope (Army trainer after 1942); Piper Cub J-3 Yellow (Randolph F-6285); Lock Haven Yellow (Randolph M-9521); Black (Cub lightning stripe); White; Cream; Red; Orange; Dark Green
 - **Wing colour:** Bare aluminium, weathered grey (N332Y, NASM); Chrome Yellow (Navy N2S / Army trainer wings); True Blue (Army trainer fuselage); Aluminum dope (Army trainer after 1942); Piper Cub J-3 Yellow (Randolph F-6285); Lock Haven Yellow (Randolph M-9521); Black (Cub lightning stripe); White; Cream; Red; Orange; Dark Green
 - **Trim colour:** Chrome Yellow (Navy N2S / Army trainer wings); True Blue (Army trainer fuselage); Aluminum dope (Army trainer after 1942); Piper Cub J-3 Yellow (Randolph F-6285); Lock Haven Yellow (Randolph M-9521); Black (Cub lightning stripe); White; Cream; Red; Orange; Dark Green
-- **Paint scheme:** Own colours (pickers below); All Chrome Yellow (operator repaint); Crusader: white with red crosses; Crusader crosses, own colours (pickers below)
+- **Paint scheme:** Custom colors; All Chrome Yellow (operator repaint); Crusader; Crusader, your own colors
 
 ## Keys
 
@@ -100,4 +100,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_CropDusters.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `67ec4ed1684418baee342c1480c17d2764c9a86b6680af506a1cd12f05c58a30`
+Checksum (SHA-256): `47e12e631e53a0dfa772e47054740abc15d78690316c9716a761ba447c49e024`

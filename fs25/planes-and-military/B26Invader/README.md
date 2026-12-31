@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Planes, tanks and armory](../README.md)
 
-### [Download WC_FS25_B26Invader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_B26Invader.zip) (9.6 MB)
+### [Download WC_FS25_B26Invader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-27/WC_FS25_B26Invader.zip) (9.7 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 <img src="img/douglasB26B_small.jpg" width="400" alt="Douglas B-26B Invader (1950s bomber with turrets)">
 
@@ -40,7 +40,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 ## Options in the shop
 
 - **Paint colour:** 15 choices
-- **Paint scheme:** Own colour (picker); USAF 1950s: natural metal; USAF Korea, night intruder: black with red markings; USAAF 1944-45: Olive Drab; Crusader: white with red crosses; Crusader crosses, own colour (picker)
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; USAF 1950s: natural metal; USAF Korea, night intruder: black with red markings; USAAF 1944-45: Olive Drab; Crusader; Crusader, your own colors
 
 ## Keys
 
@@ -72,4 +73,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_B26Invader.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `3d4baf020614500ed2e8cc03ba96ff6d5c5fc60272970e2bebf99aea19a4db29`
+Checksum (SHA-256): `c2b47bbdcf7fe4af1af3a3873358a1be63ed6603153ae50e7a56210a6ab3a1bd`

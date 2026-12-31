@@ -32,15 +32,15 @@ https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_Armory.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_AsplundhChipper.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AuctionBarn.zip
-https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_B26Invader.zip
+https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-27/WC_FS25_B26Invader.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsAirBrakes.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsChopShop.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsDrift.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsEraPricing.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsFuels.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsHandCrank.zip
-https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-19/WC_FS25_BackwoodsIronOil.zip
-https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-19/WC_FS25_BackwoodsIronOilMechanic.zip
+https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-27/WC_FS25_BackwoodsIronOil.zip
+https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-27/WC_FS25_BackwoodsIronOilMechanic.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-20/WC_FS25_BackwoodsKenworth.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BackwoodsMoonshine.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-23/WC_FS25_BackwoodsOldBlue.zip
@@ -106,7 +106,7 @@ https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-2
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_ClarkCarloader.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CornCrib.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_CottonTrailer.zip
-https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-11/WC_FS25_CropDusters.zip
+https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-27/WC_FS25_CropDusters.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_CushmanEagle.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_CushmanTruckster.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_DairyBarn.zip
@@ -389,7 +389,7 @@ https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_VWType2Panel.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_VegPlanter.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_ViconRakeTedder.zip
-https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_Warbirds.zip
+https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-27/WC_FS25_Warbirds.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Wardrobe.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_WaterWagon.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-23/WC_FS25_WaterlooBoy.zip

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Gameplay and shop systems](../README.md)
 
-### [Download WC_FS25_BackwoodsIronOilMechanic.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-19/WC_FS25_BackwoodsIronOilMechanic.zip) (90 MB)
+### [Download WC_FS25_BackwoodsIronOilMechanic.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-27/WC_FS25_BackwoodsIronOilMechanic.zip) (107 MB)
 
-Version 1.14.0.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.15.0.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 <img src="img/kennedy297.jpg" width="400" alt="Iron &amp; Oil Mechanic">
 
@@ -18,7 +18,7 @@ The hands-on add-on for Iron & Oil. The clock no longer does the work for you, y
 - Old tractors with a sediment bowl have a fuel valve. Leave it open and the needle may start to leak, drain the tank and put gas in the oil. Nobody tells you, unless you play on Easy.
 - Works with mouse and keyboard or a controller. Its settings are on the settings page of Iron & Oil.
 
-Needs Iron & Oil 1.5.0.0 or newer. Jobs without a screen of their own still run on the clock.
+Phase 2. Needs Iron & Oil 1.5.0.0 or newer. Jobs without a screen of their own still run on the clock.
 
 ## In the shop
 
@@ -46,6 +46,22 @@ You can change them in the game's controls menu.
 Nothing else.
 
 ## Version history
+
+Changelog 1.15.0.0:
+- A rolling tool cart stands beside the machine for every repair. It holds the tools, the new parts and what came off. One key takes the view over to it and back, nothing moves by itself
+- Cart and work bench only open where there is free, level floor, clear of the machine, open doors, other machines, walls and trees
+- Trucks: every repair is seen from where nothing stands in front of it, and loose things in the way, such as the air cleaner, are set aside while you work
+- Fill exactly what is missing: oil, coolant, gear oil and brake fluid by 1, 1/2, 1/4 or 1/10 quart
+- With Iron & Oil 1.14.0.0 every repair starts from its menu too, and the key for the repair in front of you stands on the screen
+- The machine's own radiator cap and drain cock come off while ours are used
+- Of two spots nearly in line the nearer one is picked, not the one behind the engine
+- Trucks with their own wheel data: the real number of lug nuts on the real circle, front wheels too, both wheels of a dual axle one after the other, and tubeless tires with the pressure from the door sticker
+- Three more carburetors of their own: the four-barrel Holley 4180C, the one-barrel Carter YF and the two-barrel Motorcraft 2150, down to jets, check balls and diaphragms
+- Gasoline fuel injection: find the clogged injector, let the pressure out, rail off, clean or replace it. Fuel pressure regulator with a gauge, and the fuel filter on the frame
+- Diesel injectors under the valve cover, with the copper washer and the cylinder that has to be dry before you crank it
+- The Power Stroke's electric pump bleeds the new fuel filter: turn the key on until it runs quiet
+- Spark plugs under coils, and both batteries of a diesel
+- Flat panel air filters
 
 Changelog 1.14.0.0:
 - The work bench never lands in the tractor any more: a folding one stands beside the machine, clear of walls and of other machines. With a work bench of yours nearby you carry the carburetor over to it and back in your hands
@@ -203,4 +219,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_BackwoodsIronOilMechanic.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `f0d746547715538f52dfb1099030e87f67c3eacc311e6dc9607c0533309813c5`
+Checksum (SHA-256): `9831de84c7c32600196343c023a8de37c22550eb77d3fa342114b18fd3d64081`

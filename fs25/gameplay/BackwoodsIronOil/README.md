@@ -2,13 +2,13 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Gameplay and shop systems](../README.md)
 
-### [Download WC_FS25_BackwoodsIronOil.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-19/WC_FS25_BackwoodsIronOil.zip) (68 MB)
+### [Download WC_FS25_BackwoodsIronOil.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-27/WC_FS25_BackwoodsIronOil.zip) (68 MB)
 
-Version 1.13.0.1, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.14.0.0, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Backwoods Workbench, front left](img/workbench_big.jpg)
 
-Your machines wear, age and break, and you fix them yourself.
+Phase 2. Your machines wear, age and break, and you fix them yourself.
 
 - Every engine part has its own life, age and history. Oil, belts, hoses and seals get old even when the machine only stands.
 - Lugging, over-revving, driving it cold or hot, and crashing do real damage. Normal field work does not.
@@ -70,6 +70,20 @@ You can change them in the game's controls menu.
 Nothing else.
 
 ## Version history
+
+Changelog 1.14.0.0:
+- Gasoline engines with fuel injection: injectors that clog, seals that leak and a pressure regulator, with jobs, parts and breakdowns of their own
+- Ford 5.4, 6.8 and 6.0 known by name. The Power Stroke has no injection pump any more, its injectors make the pressure
+- Holley four barrel, Motorcraft two barrel and Carter carburetors on the Ford engines that had them
+- Diesel trucks with two batteries: a bad one pulls the good one down
+- Trucks lose air in all their tires, pick up nails, and of two tires on one hub the other one carries on
+- Phase 2: a page behind the button on the settings page says which versions run and what each one brought
+- Beside a machine the inspection key stands on the screen itself, with the name of the machine it opens. It can be switched off
+- New page By hand: every job of Iron & Oil Mechanic on this machine starts from the menu, without walking to the part
+- Planes: the engine speed no longer comes from the wheels, so an engine in the air keeps its oil pressure and its bearings
+- Oil and coolant are counted by the tenth, so a machine takes exactly what is missing and an open can keeps the rest
+- A player who leaves the server no longer keeps a machine tied up for a minute, and a short break in the line no longer costs a repair
+- Engine pictures for the Hudson trucks, the Mack 711 and the Waterloo Boy, and figures for the Continental F-162
 
 Changelog 1.13.0.1:
 - The oil and water gauges on the screen look like the game's own display: same background, colors, letters and HUD size
@@ -230,4 +244,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_BackwoodsIronOil.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `e3ded341cbb1a9fea0db9f130732aa6eca8d49eec4ea39cf72ac6cfc32216f43`
+Checksum (SHA-256): `4f6b4eb543b88b2b3b4b74c60711a912fa6a7d865951465b172b0da19947bd91`
