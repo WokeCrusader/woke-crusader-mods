@@ -1,5 +1,23 @@
 # Changelog
 
+## fs25-beta-28, 2026-12-31
+
+Small repairs on trucks and tractors. The front turn signals of the International grain, stake and log trucks and the Ford F-800 work trucks now blink, bulb and lens together. The 1955 Chevrolet sedan and taxi carry the Crusader cross on the trunk lid too. The Silver King's headlights have their chrome reflector on the right side. The red lamps of the Massey Ferguson 65 are no longer too bright, and a stray shadow on its side panels is gone.
+
+- Updated: [Chevrolet 150 / 210 / Bel Air 4-door sedan (1955)](fs25/cars-and-motorbikes/Chevrolet55Sedan/README.md) 0.1.1.5
+- Updated: [Chevrolet 210 taxicab (1955)](fs25/cars-and-motorbikes/Chevrolet55Taxi/README.md) 0.1.1.5
+- Updated: [Chevrolet 210 Townsman 4-door wagon (1955)](fs25/cars-and-motorbikes/Chevrolet55Wagon/README.md) 0.1.1.5
+- Updated: [Ford F-800 Big Job grain truck (1953-56)](fs25/pickups-and-farm-trucks/FordF800Grain/README.md) 0.1.1.4
+- Updated: [Ford F-800 Big Job log truck (1953-56)](fs25/pickups-and-farm-trucks/FordF800Log/README.md) 0.1.1.4
+- Updated: [Ford F-800 Big Job stake and platform truck (1953-56)](fs25/pickups-and-farm-trucks/FordF800Platform/README.md) 0.1.1.4
+- Updated: [Ford F-800 Big Job snowplow and sander (1953-56)](fs25/pickups-and-farm-trucks/FordF800Plow/README.md) 0.1.1.4
+- Updated: [Ford F-800 Big Job lime and fertilizer spreader (1953-56)](fs25/pickups-and-farm-trucks/FordF800Spreader/README.md) 0.1.1.4
+- Updated: [International R-160 Grain Truck](fs25/pickups-and-farm-trucks/IHGrainTruck/README.md) 0.2.1.7
+- Updated: [International R-160 Log Truck](fs25/pickups-and-farm-trucks/IHLogTruck/README.md) 0.2.1.7
+- Updated: [International R-160 Stake / Platform Truck](fs25/pickups-and-farm-trucks/IHStakeTruck/README.md) 0.2.1.7
+- Updated: [Massey Ferguson 65](fs25/tractors/MasseyFerguson65/README.md) 1.0.2.6
+- Updated: [Silver King](fs25/tractors/SilverKing/README.md) 1.2.0.4
+
 ## fs25-beta-27, 2026-12-31
 
 Big Chowboy's Iron & Oil 1.14 and Iron & Oil Mechanic 1.15 belong together: update both, and everyone in a multiplayer game needs the same versions. New are fuel injection repairs, a rolling tool cart beside the machine, a menu page that starts every repair by hand, and filling exactly the oil or coolant that is missing. Plane engines keep their oil pressure in the air, so they no longer seize after a few minutes. In the warbirds, the crop dusters and the B-26, a plane you leave in the air glides down and lands by itself. They also have the simpler paint menu, and the B-26 folds its wheels in flight.

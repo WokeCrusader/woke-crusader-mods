@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_SilverKing.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-26/WC_FS25_SilverKing.zip) (18 MB)
+### [Download WC_FS25_SilverKing.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-28/WC_FS25_SilverKing.zip) (18 MB)
 
-Version 1.2.0.3, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.2.0.4, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Silver King 349 Row Crop (1949), front left](img/silverKingRowCrop_big.jpg)
 
@@ -71,4 +71,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_SilverKing.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `ca792e9a7b470e4b601f8306f65f3bc1994bea00da8bf0b1ed7a2a5407689667`
+Checksum (SHA-256): `2b29e6c1cec33a2aa02a1d5f9d309a19b6c74987f3bc825ec760bf4fb056e317`

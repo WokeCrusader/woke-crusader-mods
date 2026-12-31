@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_FordF800Plow.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-24/WC_FS25_FordF800Plow.zip) (13 MB)
+### [Download WC_FS25_FordF800Plow.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-28/WC_FS25_FordF800Plow.zip) (13 MB)
 
-Version 0.1.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford F-800 Big Job snowplow and sander (1953-56), front left](img/fordF800Plow_big.jpg)
 
@@ -81,4 +81,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FordF800Plow.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `77cb6addbae9f4b5fca8317e7bcd2f425d34d3c0f12676063eb78bc1d2b47d0d`
+Checksum (SHA-256): `41fd3c79e044ae79e284258a6e37c2ba44d476e7546757c0a682c380f8a66304`

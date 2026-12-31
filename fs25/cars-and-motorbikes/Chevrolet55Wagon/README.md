@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_Chevrolet55Wagon.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-23/WC_FS25_Chevrolet55Wagon.zip) (7.7 MB)
+### [Download WC_FS25_Chevrolet55Wagon.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-28/WC_FS25_Chevrolet55Wagon.zip) (7.7 MB)
 
-Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Chevrolet 210 Townsman 4-door wagon (1955), front left](img/chevy55Wagon_big.jpg)
 
@@ -71,4 +71,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Chevrolet55Wagon.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `fe9ba58f3b01e6f6ddc71e0360fdf720d51fce084b759e03084831dc59a40886`
+Checksum (SHA-256): `a4b6463edba3205d79bb84df4683f5d3d5b42e2b8de13aa37ca449e69c297f39`

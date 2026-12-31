@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_Chevrolet55Sedan.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-23/WC_FS25_Chevrolet55Sedan.zip) (8.3 MB)
+### [Download WC_FS25_Chevrolet55Sedan.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-28/WC_FS25_Chevrolet55Sedan.zip) (8.4 MB)
 
-Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Chevrolet 150 / 210 / Bel Air 4-door sedan (1955), front left](img/chevy55Sedan_big.jpg)
 
@@ -73,4 +73,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Chevrolet55Sedan.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `db05774696b28ccf6d1606d4822d081f4b135671f0f8c2cf017b0605a99201b0`
+Checksum (SHA-256): `6d4d6bf9015f7e6dd317d47275a8966580719f9cfe4097b912f16a5af452b49b`
