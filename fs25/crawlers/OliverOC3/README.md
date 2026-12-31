@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Crawler tractors](../README.md)
 
-### [Download WC_FS25_OliverOC3.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_OliverOC3.zip) (4.9 MB)
+### [Download WC_FS25_OliverOC3.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_OliverOC3.zip) (5.0 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Oliver OC-3, front left](img/oliverOC3_big.jpg)
 
@@ -19,8 +19,8 @@ Options: 31 / 42 / 60 / 68 in gauge, fixed or swinging drawbar with or without r
 | | |
 | --- | --- |
 | Price | 4,800 |
-| Power | 22 hp |
-| Engine | Hercules gasoline 2.2 L, 22 hp |
+| Power | 27 hp |
+| Engine | Hercules gasoline 2.2 L, 27 hp |
 | Top speed | 9 km/h (6 mph) |
 | Capacity | 45 l |
 | Weight | 1,571 kg (3,463 lb) |
@@ -40,7 +40,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Seat:** Steel pan seat with backrest; Steel pan seat
 - **Sunshade:** None; Steel sunshade canopy
 - **Crusader accent colour:** Crusader red; Persian Orange; Black; White
-- **Paint scheme:** Factory: Oliver green, red trim (farm); Factory: Oliver Highway Yellow (industrial); Crusader (white with red crosses); Crusader, own colours (Main colour sets the white); Own colours (use the colour pickers)
+- **Paint scheme:** Factory: Oliver green, red trim (farm); Factory: Oliver Highway Yellow (industrial); Crusader; Crusader, your own colors; Custom colors
 - **Exhaust:** Straight stack; Muffler with rain cap
 - **Crankcase guard:** None; Heavy crankcase guard
 - **Engine side panels:** Open engine sides; Louvred side panels
@@ -62,4 +62,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_OliverOC3.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `9f9268e51d6e0f7abf61522a54d4aa1474295200f4f5d53eca56ff864121728d`
+Checksum (SHA-256): `c95de75c09c64f7326a157d7aaca6f9ad6fa7fc50859967211536bf4ce6f5c9a`

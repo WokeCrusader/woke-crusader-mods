@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Crawler tractors](../README.md)
 
-### [Download WC_FS25_CaterpillarD2.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CaterpillarD2.zip) (9.6 MB)
+### [Download WC_FS25_CaterpillarD2.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_CaterpillarD2.zip) (9.6 MB)
 
-Version 0.2.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.1.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Caterpillar D2, front left](img/catD2_big.jpg)
 
@@ -57,7 +57,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Exhaust:** Straight stack; Muffler with rain cap
 - **Crusader accent colour:** Crusader red; Hi-Way Yellow; Black; White
 - **Orchard equipment:** Standard; Orchard: full track fenders, front bumper bar
-- **Paint scheme:** Caterpillar Hi-Way Yellow, black lettering (factory 1931 on); U.S. Army Olive Drab (military contract); Crusader (white with red crosses); Crusader, own colours (Main colour sets the white); Own colours (Main colour picker sets the paint)
+- **Paint scheme:** Caterpillar Hi-Way Yellow, black lettering (factory 1931 on); U.S. Army Olive Drab (military contract); Crusader; Crusader, your own colors; Custom colors
 - **Hitch:** Fixed drawbar; Swinging drawbar; Hydraulic toolbar (3-point implements) and fixed drawbar
 - **Engine:** D311 diesel 3.6 L, 38 hp (5U early); D311 diesel 4.1 L, 42 hp (5U from 1953)
 - **Rear winch:** None (drawbar only); Hyster D2 towing / logging winch, four-roller fairlead
@@ -73,7 +73,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Track spring:** Spring guard (5U); Exposed coil spring
 - **Exhaust:** Straight stack; Muffler with rain cap
 - **Crusader accent colour:** Crusader red; Hi-Way Yellow; Black; White
-- **Paint scheme:** Caterpillar Hi-Way Yellow, black lettering (factory 1931 on); U.S. Army Olive Drab (military contract); Crusader (white with red crosses); Crusader, own colours (Main colour sets the white); Own colours (Main colour picker sets the paint)
+- **Paint scheme:** Caterpillar Hi-Way Yellow, black lettering (factory 1931 on); U.S. Army Olive Drab (military contract); Crusader; Crusader, your own colors; Custom colors
 - **Hitch:** Fixed drawbar; Swinging drawbar
 - **Engine:** D311 diesel 3.6 L, 38 hp (5U early); D311 diesel 4.1 L, 42 hp (5U from 1953)
 - **Dozer blade:** Cat straight bulldozer, 7 ft 3 in x 27 in; Cat angledozer, 8 ft x 24 in (angles 25 deg each way)
@@ -103,4 +103,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_CaterpillarD2.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `d2486f496e5f7dbef37ae3330f70a093f27868995c4a83ec68c8da389cc9abb2`
+Checksum (SHA-256): `a991ca9362e2bfa5e2d36abee4817b39ca8f9665094630c265f1dc22d15f3246`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_Ford501.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Ford501.zip) (9.2 MB)
+### [Download WC_FS25_Ford501.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_Ford501.zip) (9.2 MB)
 
-Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford 501 Offset Workmaster (541), front left](img/ford501_big.jpg)
 
@@ -33,7 +33,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Hood top:** Red (factory); White top (541 style)
 - **Exhaust:** Vertical stack; Under-slung muffler (factory)
 - **Seat:** Pan seat; Cushion seat with back
-- **Paint scheme:** Factory 1957-62: Ford Red/Orange, Ford Medium Gray grille, fenders and wheels; Crusader: white and red; Crusader, own colours; Own colours (use the colour pickers)
+- **Paint scheme:** Factory 1957-62: Ford Red/Orange, Ford Medium Gray grille, fenders and wheels; Crusader; Crusader, your own colors; Custom colors
 - **Front bumper:** None; Grille guard, chrome; Grille guard, red
 - **Rear fenders:** Standard; Round row-crop fenders
 - **Grille and fender colour:** Ford light grey; Ford Red/Orange (1958-62); White; Black
@@ -59,4 +59,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Ford501.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `087e106f82b6311de02748623c0eba6b730a27a3408fade7fe449228697d88d2`
+Checksum (SHA-256): `aa748407b0dbef5903805e9ab1ea6c579df9e151513f4823e92d124542867278`

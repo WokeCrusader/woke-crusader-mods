@@ -899,23 +899,23 @@
   {
    "name": "WC_FS25_AllisChalmersHD10",
    "title": "Allis-Chalmers HD-10 (1940-50)",
-   "version": "0.1.1.0",
+   "version": "0.1.1.3",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_AllisChalmersHD10.zip",
-   "size": 9537757,
-   "sha256": "f3fa6cf0df0c93ab08d3c46b156eba3185ac7ee76c877d6ceb9e9a2af2c3e1c2",
+   "size": 9538825,
+   "sha256": "372e6d76fcf8512b1b76158938acce02fd05c77fac6eeebb15fe9bd10302a2e6",
    "needs": [],
    "note": "",
    "was": [
     "FS25_AllisChalmersHD10"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AllisChalmersHD10.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_AllisChalmersHD10.zip",
    "category": "crawlers",
    "page": "fs25/crawlers/AllisChalmersHD10",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -925,8 +925,8 @@
    "specs": {
     "Allis-Chalmers HD-10": {
      "Price": "38,500",
-     "Power": "86 hp",
-     "Engine": "GM 4-71 diesel 4.7 L, 86 hp",
+     "Power": "99 hp",
+     "Engine": "GM 4-71 diesel 4.7 L, 99 hp",
      "Top speed": "15 km/h (9 mph)",
      "Capacity": "167 l",
      "Weight": "9,552 kg (21,059 lb)",
@@ -937,23 +937,23 @@
   {
    "name": "WC_FS25_AllisChalmersHD19",
    "title": "Allis-Chalmers HD-19 (1947-50)",
-   "version": "0.1.1.0",
+   "version": "0.1.1.3",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_AllisChalmersHD19.zip",
-   "size": 10710033,
-   "sha256": "b38750646e08807090572d5ad9a66ff8e3dd3b99b21423cb52691fdfee73d8b6",
+   "size": 10714600,
+   "sha256": "7e8f6a82d75e97921c7c94776b29c69339ca33d5532bb7235ac6d92bf9331e57",
    "needs": [],
    "note": "",
    "was": [
     "FS25_AllisChalmersHD19"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AllisChalmersHD19.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_AllisChalmersHD19.zip",
    "category": "crawlers",
    "page": "fs25/crawlers/AllisChalmersHD19",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -975,23 +975,23 @@
   {
    "name": "WC_FS25_AllisChalmersHD5",
    "title": "Allis-Chalmers HD-5 (1946-55)",
-   "version": "0.1.1.0",
+   "version": "0.1.1.3",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_AllisChalmersHD5.zip",
-   "size": 7152267,
-   "sha256": "d37576a99c5a3c25f1aa8281507cb3fbb0f6503d48b6b8f0c18d4e152010560e",
+   "size": 7152988,
+   "sha256": "7c2f096a89f89fbf99e4364df4e7db9b7fcbeae9034ec1eb5d0711d1bdabf7ee",
    "needs": [],
    "note": "",
    "was": [
     "FS25_AllisChalmersHD5"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AllisChalmersHD5.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_AllisChalmersHD5.zip",
    "category": "crawlers",
    "page": "fs25/crawlers/AllisChalmersHD5",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -1001,8 +1001,8 @@
    "specs": {
     "Allis-Chalmers HD-5": {
      "Price": "16,500",
-     "Power": "43 hp",
-     "Engine": "GM 2-71 diesel 2.3 L, 43 hp",
+     "Power": "48 hp",
+     "Engine": "GM 2-71 diesel 2.3 L, 48 hp",
      "Top speed": "9 km/h (6 mph)",
      "Capacity": "140 l",
      "Weight": "4,583 kg (10,104 lb)",
@@ -1013,23 +1013,23 @@
   {
    "name": "WC_FS25_AllisChalmersHD7",
    "title": "Allis-Chalmers HD-7 (1940-50)",
-   "version": "0.1.1.0",
+   "version": "0.1.1.3",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_AllisChalmersHD7.zip",
-   "size": 9406100,
-   "sha256": "06ec330ad26e2f9427b02c44f33fb034d0504a5557424c5fc58887df599ac512",
+   "size": 9407653,
+   "sha256": "beeff98350654796bfefb34f6f3f5745bf7cfa70322bc14b32e55cb4c961a739",
    "needs": [],
    "note": "",
    "was": [
     "FS25_AllisChalmersHD7"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AllisChalmersHD7.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_AllisChalmersHD7.zip",
    "category": "crawlers",
    "page": "fs25/crawlers/AllisChalmersHD7",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -1039,8 +1039,8 @@
    "specs": {
     "Allis-Chalmers HD-7": {
      "Price": "24,500",
-     "Power": "57 hp",
-     "Engine": "GM 3-71 diesel 3.5 L, 57 hp",
+     "Power": "69 hp",
+     "Engine": "GM 3-71 diesel 3.5 L, 69 hp",
      "Top speed": "11 km/h (7 mph)",
      "Capacity": "117 l",
      "Weight": "6,170 kg (13,603 lb)",
@@ -3731,13 +3731,13 @@
   {
    "name": "WC_FS25_CaterpillarD2",
    "title": "Caterpillar D2 (1947-57)",
-   "version": "0.2.1.0",
+   "version": "0.2.1.2",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_CaterpillarD2.zip",
-   "size": 9624523,
-   "sha256": "d2486f496e5f7dbef37ae3330f70a093f27868995c4a83ec68c8da389cc9abb2",
+   "size": 9626868,
+   "sha256": "a991ca9362e2bfa5e2d36abee4817b39ca8f9665094630c265f1dc22d15f3246",
    "needs": [
     "WC_FS25_Earth"
    ],
@@ -3745,11 +3745,11 @@
    "was": [
     "FS25_CaterpillarD2"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CaterpillarD2.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_CaterpillarD2.zip",
    "category": "crawlers",
    "page": "fs25/crawlers/CaterpillarD2",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -3778,13 +3778,13 @@
   {
    "name": "WC_FS25_CaterpillarD4",
    "title": "Caterpillar D4 (1947-59)",
-   "version": "0.1.1.0",
+   "version": "0.1.1.2",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_CaterpillarD4.zip",
-   "size": 12900328,
-   "sha256": "38b45ce0253d9836c52d76985ec983520445c30c6f428ee0102ce7a4fa270f92",
+   "size": 12902147,
+   "sha256": "64aefe3a4a02710a62341c45e8ef40f1060a16b232b68d179efb1c0c01c7b961",
    "needs": [
     "WC_FS25_Earth"
    ],
@@ -3792,11 +3792,11 @@
    "was": [
     "FS25_CaterpillarD4"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CaterpillarD4.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_CaterpillarD4.zip",
    "category": "crawlers",
    "page": "fs25/crawlers/CaterpillarD4",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -3825,13 +3825,13 @@
   {
    "name": "WC_FS25_CaterpillarD6",
    "title": "Caterpillar D6 (1947-59)",
-   "version": "0.1.1.0",
+   "version": "0.1.1.2",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_CaterpillarD6.zip",
-   "size": 11166124,
-   "sha256": "f45d88ca43b2f978a224b573e01186241f0a811deb1c97655a577d63d39e7184",
+   "size": 11174870,
+   "sha256": "6c9cf91e38141e5d1f04b015e65667763cda2d830c6c433d90693415c685b1ab",
    "needs": [
     "WC_FS25_Earth"
    ],
@@ -3839,11 +3839,11 @@
    "was": [
     "FS25_CaterpillarD6"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CaterpillarD6.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_CaterpillarD6.zip",
    "category": "crawlers",
    "page": "fs25/crawlers/CaterpillarD6",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -3872,13 +3872,13 @@
   {
    "name": "WC_FS25_CaterpillarD7",
    "title": "Caterpillar D7 (1944-55)",
-   "version": "0.1.1.0",
+   "version": "0.1.1.2",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_CaterpillarD7.zip",
-   "size": 12513314,
-   "sha256": "6709ccf88fbf8b7ef04fe2186bd6dc066a9cc92f42c42f964173bb38280d58b4",
+   "size": 12516837,
+   "sha256": "110fd86ede353b1d7b110b0367633ae3b7f961a6d598dc88a74d63cb02e8b299",
    "needs": [
     "WC_FS25_Earth"
    ],
@@ -3886,11 +3886,11 @@
    "was": [
     "FS25_CaterpillarD7"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CaterpillarD7.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_CaterpillarD7.zip",
    "category": "crawlers",
    "page": "fs25/crawlers/CaterpillarD7",
-   "release": "fs25-beta-10",
-   "updated": "2026-12-29",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -3921,13 +3921,13 @@
   {
    "name": "WC_FS25_CaterpillarD8",
    "title": "Caterpillar D8 (1945-55)",
-   "version": "0.1.1.0",
+   "version": "0.1.1.2",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_CaterpillarD8.zip",
-   "size": 11474309,
-   "sha256": "709f767b6a2be4b245ce747e7c24c3743eab5c2a586717de830ce26f2c37947b",
+   "size": 11484661,
+   "sha256": "c1d7b9163773cdc0f1e6d9fe48b396be07a627e9eb2bb74b4ad3b14166ecc1da",
    "needs": [
     "WC_FS25_Earth"
    ],
@@ -3935,11 +3935,11 @@
    "was": [
     "FS25_CaterpillarD8"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CaterpillarD8.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_CaterpillarD8.zip",
    "category": "crawlers",
    "page": "fs25/crawlers/CaterpillarD8",
-   "release": "fs25-beta-10",
-   "updated": "2026-12-29",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -3968,13 +3968,13 @@
   {
    "name": "WC_FS25_CaterpillarD9",
    "title": "Caterpillar D9D (1955)",
-   "version": "0.1.1.0",
+   "version": "0.1.1.3",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_CaterpillarD9.zip",
-   "size": 12193955,
-   "sha256": "647028c62c696b8be4f9a1331e7645dbeff904e29e92ed5eb708e04ff2ceb012",
+   "size": 12196144,
+   "sha256": "2485ed34d601000f19c91dd39b3fec1e176dd944b754589e2405ff8647448fce",
    "needs": [
     "WC_FS25_Earth"
    ],
@@ -3982,11 +3982,11 @@
    "was": [
     "FS25_CaterpillarD9"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CaterpillarD9.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_CaterpillarD9.zip",
    "category": "crawlers",
    "page": "fs25/crawlers/CaterpillarD9",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -6672,24 +6672,24 @@
   {
    "name": "WC_FS25_Ford501",
    "title": "Ford 501 Offset Workmaster (541)",
-   "version": "0.1.1.1",
+   "version": "0.1.1.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_Ford501.zip",
-   "size": 9216078,
-   "sha256": "087e106f82b6311de02748623c0eba6b730a27a3408fade7fe449228697d88d2",
+   "size": 9216300,
+   "sha256": "aa748407b0dbef5903805e9ab1ea6c579df9e151513f4823e92d124542867278",
    "needs": [],
    "note": "",
    "was": [
     "FS25_FordWorkmasterPowermaster",
     "WC_FS25_FordWorkmasterPowermaster"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Ford501.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_Ford501.zip",
    "category": "tractors",
    "page": "fs25/tractors/Ford501",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -6824,24 +6824,24 @@
   {
    "name": "WC_FS25_Ford601",
    "title": "Ford 601 Workmaster (641 / 651 / 661)",
-   "version": "0.1.1.1",
+   "version": "0.1.1.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_Ford601.zip",
-   "size": 10208255,
-   "sha256": "3f33a4ee2eef99ff91130a6ec045f57182efb3ba9afe22882d244eb5206145c1",
+   "size": 10208464,
+   "sha256": "bb7e421fde12f5ad0f11ab02625fd049a0eba59e597bf02dab85564bad9faf8c",
    "needs": [],
    "note": "",
    "was": [
     "FS25_FordWorkmasterPowermaster",
     "WC_FS25_FordWorkmasterPowermaster"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Ford601.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_Ford601.zip",
    "category": "tractors",
    "page": "fs25/tractors/Ford601",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -6938,24 +6938,24 @@
   {
    "name": "WC_FS25_Ford801",
    "title": "Ford 801 Powermaster (841 / 851 / 861)",
-   "version": "0.1.1.1",
+   "version": "0.1.1.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_Ford801.zip",
-   "size": 10103772,
-   "sha256": "009d0b290f7284130725f7e8bb6ae43656f97a69efbda641a4a92af8044c7e1f",
+   "size": 10103965,
+   "sha256": "4d4e7f3d1f09ad6274d7055d69b0d12e24eb2316bfda0b919e8f68d4c005388e",
    "needs": [],
    "note": "",
    "was": [
     "FS25_FordWorkmasterPowermaster",
     "WC_FS25_FordWorkmasterPowermaster"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Ford801.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_Ford801.zip",
    "category": "tractors",
    "page": "fs25/tractors/Ford801",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -7060,24 +7060,24 @@
   {
    "name": "WC_FS25_Ford8N",
    "title": "Ford 8N",
-   "version": "0.1.1.2",
+   "version": "0.1.1.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_Ford8N.zip",
-   "size": 9398551,
-   "sha256": "4d826b96cd753b0196c4c0dedf44f0401e059dac7ae89cc8ae5614721c2b4bcf",
+   "size": 9398789,
+   "sha256": "af2d3634797238cf5c6f6f2afc4537c6cb47c426de905d99d70e35a5b87d8ef2",
    "needs": [],
    "note": "",
    "was": [
     "FS25_FordTractors",
     "WC_FS25_FordTractors"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_Ford8N.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_Ford8N.zip",
    "category": "tractors",
    "page": "fs25/tractors/Ford8N",
-   "release": "fs25-beta-13",
-   "updated": "2026-12-29",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -7087,7 +7087,7 @@
    "specs": {
     "Ford 8N": {
      "Price": "4,800",
-     "Power": "25 to 52 hp",
+     "Power": "22 to 52 hp",
      "Top speed": "20 km/h (12 mph)",
      "Capacity": "38 l",
      "Weight": "1,232 kg (2,716 lb)",
@@ -7364,24 +7364,24 @@
   {
    "name": "WC_FS25_FordNAA",
    "title": "Ford NAA Golden Jubilee",
-   "version": "0.1.1.2",
+   "version": "0.1.1.5",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_FordNAA.zip",
-   "size": 9744209,
-   "sha256": "a5fd1889df808e782a0bbb9760ff9611a1a03ac4c192d02fc1b7a210bab2e4cf",
+   "size": 9744412,
+   "sha256": "03ec3d6fa7d1c2f99a400a5ee2db2a6f2884ade866c7750554d59b909dfb95e9",
    "needs": [],
    "note": "",
    "was": [
     "FS25_FordTractors",
     "WC_FS25_FordTractors"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_FordNAA.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_FordNAA.zip",
    "category": "tractors",
    "page": "fs25/tractors/FordNAA",
-   "release": "fs25-beta-13",
-   "updated": "2026-12-29",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -10366,23 +10366,23 @@
   {
    "name": "WC_FS25_InternationalTD14A",
    "title": "International Harvester TD-14A (1949-55)",
-   "version": "0.1.1.0",
+   "version": "0.1.1.3",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_InternationalTD14A.zip",
-   "size": 7683742,
-   "sha256": "1ba0cab9d0a793031bb28e1c70a60440b19f17211f6b7c0a769d02de7b1b0f5d",
+   "size": 7685796,
+   "sha256": "a242927744f86bec88e8f73b31e8e331af4a6e9225cbac44073ea8abfa1796b0",
    "needs": [],
    "note": "",
    "was": [
     "FS25_InternationalTD14A"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_InternationalTD14A.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_InternationalTD14A.zip",
    "category": "crawlers",
    "page": "fs25/crawlers/InternationalTD14A",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -10404,23 +10404,23 @@
   {
    "name": "WC_FS25_InternationalTD6",
    "title": "International Harvester TD-6 (1940-56)",
-   "version": "0.1.1.0",
+   "version": "0.1.1.3",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_InternationalTD6.zip",
-   "size": 9387558,
-   "sha256": "4a19297273eca0bd4b3797a8e808cd6680d13b9085b6b3e1f2ef44fee022ac90",
+   "size": 9388449,
+   "sha256": "4f994a155dd5539f10014b8aaf214a943ab77e97e690795865b67528e22f5a0f",
    "needs": [],
    "note": "",
    "was": [
     "FS25_InternationalTD6"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_InternationalTD6.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_InternationalTD6.zip",
    "category": "crawlers",
    "page": "fs25/crawlers/InternationalTD6",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -10442,23 +10442,23 @@
   {
    "name": "WC_FS25_InternationalTD9",
    "title": "International Harvester TD-9 (1940-56)",
-   "version": "0.1.1.0",
+   "version": "0.1.1.3",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_InternationalTD9.zip",
-   "size": 7355108,
-   "sha256": "f2f303aec8f46e35c34adf73cee7a0458bf210867c87237b40f02217fde327f1",
+   "size": 7356863,
+   "sha256": "5c8fbae248c0ceaf1383bbddee0cc6140ce56edf06a6bc349d7c20d3aba62ec0",
    "needs": [],
    "note": "",
    "was": [
     "FS25_InternationalTD9"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_InternationalTD9.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_InternationalTD9.zip",
    "category": "crawlers",
    "page": "fs25/crawlers/InternationalTD9",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -10468,8 +10468,8 @@
    "specs": {
     "International Harvester TD-9": {
      "Price": "13,500",
-     "Power": "46 hp",
-     "Engine": "IH diesel 5.5 L, 46 hp",
+     "Power": "47 hp",
+     "Engine": "IH diesel 5.5 L, 47 hp",
      "Top speed": "10 km/h (6 mph)",
      "Capacity": "117 l",
      "Weight": "4,719 kg (10,404 lb)",
@@ -14479,23 +14479,23 @@
   {
    "name": "WC_FS25_OliverOC3",
    "title": "Oliver OC-3 (1951-57)",
-   "version": "0.1.1.0",
+   "version": "0.1.1.3",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_OliverOC3.zip",
-   "size": 4949610,
-   "sha256": "9f9268e51d6e0f7abf61522a54d4aa1474295200f4f5d53eca56ff864121728d",
+   "size": 4951093,
+   "sha256": "c95de75c09c64f7326a157d7aaca6f9ad6fa7fc50859967211536bf4ce6f5c9a",
    "needs": [],
    "note": "",
    "was": [
     "FS25_OliverOC3"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_OliverOC3.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_OliverOC3.zip",
    "category": "crawlers",
    "page": "fs25/crawlers/OliverOC3",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -14505,8 +14505,8 @@
    "specs": {
     "Oliver OC-3": {
      "Price": "4,800",
-     "Power": "22 hp",
-     "Engine": "Hercules gasoline 2.2 L, 22 hp",
+     "Power": "27 hp",
+     "Engine": "Hercules gasoline 2.2 L, 27 hp",
      "Top speed": "9 km/h (6 mph)",
      "Capacity": "45 l",
      "Weight": "1,571 kg (3,463 lb)",
@@ -14517,23 +14517,23 @@
   {
    "name": "WC_FS25_OliverOC6",
    "title": "Oliver OC-6 (1953-60)",
-   "version": "0.1.1.0",
+   "version": "0.1.1.3",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_OliverOC6.zip",
-   "size": 9418764,
-   "sha256": "efba331f663ca157d3d23aa3e82bdc55047e62acb1762feaee52398e334e16d6",
+   "size": 9422830,
+   "sha256": "ea828fc4c888c95ac0a01199821c8b2460f86d6f85031d7a0974651922abb060",
    "needs": [],
    "note": "",
    "was": [
     "FS25_OliverOC6"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_OliverOC6.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_OliverOC6.zip",
    "category": "crawlers",
    "page": "fs25/crawlers/OliverOC6",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -14555,24 +14555,24 @@
   {
    "name": "WC_FS25_OliverSuper77",
    "title": "Oliver Super 77",
-   "version": "0.1.1.0",
+   "version": "0.1.1.3",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_OliverSuper77.zip",
-   "size": 6778469,
-   "sha256": "6609888235a7c6983503714ca946054ddea64c2285f06ce35e8a29592196ff72",
+   "size": 6786080,
+   "sha256": "2ec40f8f6bd1ad80d18b559854a9ff9f3c32a77dfcdaf0e3c43666f419fcc914",
    "needs": [],
    "note": "",
    "was": [
     "FS25_Oliver50s",
     "WC_FS25_Oliver50s"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_OliverSuper77.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_OliverSuper77.zip",
    "category": "tractors",
    "page": "fs25/tractors/OliverSuper77",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -14582,7 +14582,7 @@
    "specs": {
     "Oliver Super 77": {
      "Price": "9,400",
-     "Power": "46 to 49 hp",
+     "Power": "44 to 45 hp",
      "Top speed": "19 km/h (12 mph)",
      "Capacity": "62 l",
      "Weight": "2,344 kg (5,168 lb)",
@@ -14593,24 +14593,24 @@
   {
    "name": "WC_FS25_OliverSuper88",
    "title": "Oliver Super 88",
-   "version": "0.1.1.0",
+   "version": "0.1.1.3",
    "home": "Mid-50s",
    "carries": true,
    "by": "wokewok",
    "file": "WC_FS25_OliverSuper88.zip",
-   "size": 6791213,
-   "sha256": "cae26b69febf9695761751eaf789cb0f37c1093262d94ad95fe2b8b19ad4802f",
+   "size": 6797676,
+   "sha256": "675bb763b7bd7ceef939e13737c44c9aaac930e1b6798755b524b45587eb5a87",
    "needs": [],
    "note": "",
    "was": [
     "FS25_Oliver50s",
     "WC_FS25_Oliver50s"
    ],
-   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_OliverSuper88.zip",
+   "url": "https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_OliverSuper88.zip",
    "category": "tractors",
    "page": "fs25/tractors/OliverSuper88",
-   "release": "fs25-beta-1",
-   "updated": "2026-12-28",
+   "release": "fs25-beta-32",
+   "updated": "2026-12-31",
    "experiences": [
     "1950s",
     "1980s",
@@ -14620,7 +14620,7 @@
    "specs": {
     "Oliver Super 88": {
      "Price": "10,900",
-     "Power": "56 to 58 hp",
+     "Power": "55 to 56 hp",
      "Top speed": "20 km/h (12 mph)",
      "Capacity": "76 l",
      "Weight": "2,449 kg (5,399 lb)",

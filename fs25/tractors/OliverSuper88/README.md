@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_OliverSuper88.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_OliverSuper88.zip) (6.8 MB)
+### [Download WC_FS25_OliverSuper88.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_OliverSuper88.zip) (6.8 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Oliver Super 88, front left](img/oliverSuper88_big.jpg)
 
@@ -13,7 +13,7 @@ Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 | | |
 | --- | --- |
 | Price | 10,900 |
-| Power | 56 to 58 hp |
+| Power | 55 to 56 hp |
 | Top speed | 20 km/h (12 mph) |
 | Capacity | 76 l |
 | Weight | 2,449 kg (5,399 lb) |
@@ -35,7 +35,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Seat:** Steel pan seat; Cushion seat with back
 - **Belt pulley:** None; Belt pulley
 - **Radio:** None; 6-volt tractor radio
-- **Paint scheme:** Own colours (use the colour pickers); Factory 1954-56: Oliver green, red wheels, yellow grille; Factory: Oliver green with green wheels, yellow grille; Late: Meadow Green, Clover White wheels and grille; Crusader: white, red crosses; Crusader: brand colours, Clover White grille, red crosses; Crusader, own colours (pickers), red crosses
+- **Paint scheme:** Custom colors; Factory 1954-56: Oliver green, red wheels, yellow grille; Factory: Oliver green with green wheels, yellow grille; Late: Meadow Green, Clover White wheels and grille; Crusader; Crusader, your own colors
 - **Front loader:** Loader brackets (maker's loader); Farmhand F-10 loader brackets
 - **Front weights:** None; Oliver front stack 101027A + 3x 101028A
 - **Rear wheel weights:** None; Oliver cast drum weights, about 260 lb per wheel
@@ -58,4 +58,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_OliverSuper88.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `cae26b69febf9695761751eaf789cb0f37c1093262d94ad95fe2b8b19ad4802f`
+Checksum (SHA-256): `675bb763b7bd7ceef939e13737c44c9aaac930e1b6798755b524b45587eb5a87`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Crawler tractors](../README.md)
 
-### [Download WC_FS25_AllisChalmersHD10.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AllisChalmersHD10.zip) (9.5 MB)
+### [Download WC_FS25_AllisChalmersHD10.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_AllisChalmersHD10.zip) (9.5 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Allis-Chalmers HD-10, front left](img/acHD10_big.jpg)
 
@@ -19,8 +19,8 @@ Options: 62 or 74 in gauge, 18 / 20 / 22 in shoes, fixed or swinging drawbar wit
 | | |
 | --- | --- |
 | Price | 38,500 |
-| Power | 86 hp |
-| Engine | GM 4-71 diesel 4.7 L, 86 hp |
+| Power | 99 hp |
+| Engine | GM 4-71 diesel 4.7 L, 99 hp |
 | Top speed | 15 km/h (9 mph) |
 | Capacity | 167 l |
 | Weight | 9,552 kg (21,059 lb) |
@@ -40,7 +40,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Seat:** Cushion and backrest; Cushion only
 - **Sunshade:** None; Steel sunshade canopy
 - **Crusader accent colour:** Crusader red; Persian Orange; Black; White
-- **Paint scheme:** Factory: Allis-Chalmers Persian Orange; U.S. Army: Olive Drab, lusterless; Crusader (white with red crosses); Crusader, own colours (Main colour sets the white); Own colours (use the colour pickers)
+- **Paint scheme:** Factory: Allis-Chalmers Persian Orange; U.S. Army: Olive Drab, lusterless; Crusader; Crusader, your own colors; Custom colors
 - **Exhaust:** Straight stack; Muffler with rain cap
 - **Crankcase guard:** None; Heavy crankcase guard
 - **Radiator grille:** Horizontal louvers; Woven wire screen (civilian)
@@ -62,4 +62,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_AllisChalmersHD10.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `f3fa6cf0df0c93ab08d3c46b156eba3185ac7ee76c877d6ceb9e9a2af2c3e1c2`
+Checksum (SHA-256): `372e6d76fcf8512b1b76158938acce02fd05c77fac6eeebb15fe9bd10302a2e6`

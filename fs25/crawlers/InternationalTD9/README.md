@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Crawler tractors](../README.md)
 
-### [Download WC_FS25_InternationalTD9.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_InternationalTD9.zip) (7.4 MB)
+### [Download WC_FS25_InternationalTD9.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_InternationalTD9.zip) (7.4 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![International Harvester TD-9, front left](img/ihTD9_big.jpg)
 
@@ -19,8 +19,8 @@ Options: 13 / 16 in shoes, fixed or swinging drawbar with or without rear PTO, c
 | | |
 | --- | --- |
 | Price | 13,500 |
-| Power | 46 hp |
-| Engine | IH diesel 5.5 L, 46 hp |
+| Power | 47 hp |
+| Engine | IH diesel 5.5 L, 47 hp |
 | Top speed | 10 km/h (6 mph) |
 | Capacity | 117 l |
 | Weight | 4,719 kg (10,404 lb) |
@@ -40,7 +40,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Seat:** Cushion and backrest; Cushion only
 - **Sunshade:** None; Steel sunshade canopy
 - **Crusader accent colour:** Crusader red; Persian Orange; Black; White
-- **Paint scheme:** Factory: International Harvester Red; Industrial Yellow (Federal Yellow, TD-6 Series 61 from 1956); Crusader (white with red crosses); Crusader, own colours (Main colour sets the white); Own colours (use the colour pickers)
+- **Paint scheme:** Factory: International Harvester Red; Industrial Yellow (Federal Yellow, TD-6 Series 61 from 1956); Crusader; Crusader, your own colors; Custom colors
 - **Exhaust:** Straight stack; Muffler with rain cap
 - **Crankcase guard:** None; Heavy crankcase guard
 - **Engine side panels:** Open engine sides; Louvred side panels
@@ -70,4 +70,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_InternationalTD9.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `f2f303aec8f46e35c34adf73cee7a0458bf210867c87237b40f02217fde327f1`
+Checksum (SHA-256): `5c8fbae248c0ceaf1383bbddee0cc6140ce56edf06a6bc349d7c20d3aba62ec0`

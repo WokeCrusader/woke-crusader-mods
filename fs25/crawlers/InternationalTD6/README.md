@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Crawler tractors](../README.md)
 
-### [Download WC_FS25_InternationalTD6.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_InternationalTD6.zip) (9.4 MB)
+### [Download WC_FS25_InternationalTD6.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_InternationalTD6.zip) (9.4 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![International Harvester TD-6, front left](img/ihTD6_big.jpg)
 
@@ -40,7 +40,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Seat:** Cushion and backrest; Cushion only
 - **Sunshade:** None; Steel sunshade canopy
 - **Crusader accent colour:** Crusader red; Persian Orange; Black; White
-- **Paint scheme:** Factory: International Harvester Red; Industrial Yellow (Federal Yellow, TD-6 Series 61 from 1956); Crusader (white with red crosses); Crusader, own colours (Main colour sets the white); Own colours (use the colour pickers)
+- **Paint scheme:** Factory: International Harvester Red; Industrial Yellow (Federal Yellow, TD-6 Series 61 from 1956); Crusader; Crusader, your own colors; Custom colors
 - **Exhaust:** Straight stack; Muffler with rain cap
 - **Crankcase guard:** None; Heavy crankcase guard
 - **Engine side panels:** Open engine sides; Louvred side panels
@@ -70,4 +70,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_InternationalTD6.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `4a19297273eca0bd4b3797a8e808cd6680d13b9085b6b3e1f2ef44fee022ac90`
+Checksum (SHA-256): `4f994a155dd5539f10014b8aaf214a943ab77e97e690795865b67528e22f5a0f`

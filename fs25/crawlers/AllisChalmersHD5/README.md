@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Crawler tractors](../README.md)
 
-### [Download WC_FS25_AllisChalmersHD5.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_AllisChalmersHD5.zip) (7.2 MB)
+### [Download WC_FS25_AllisChalmersHD5.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_AllisChalmersHD5.zip) (7.2 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Allis-Chalmers HD-5, front left](img/acHD5_big.jpg)
 
@@ -19,8 +19,8 @@ Options: 44 or 60 in gauge, 13 / 16 in shoes, fixed or swinging drawbar with or 
 | | |
 | --- | --- |
 | Price | 16,500 |
-| Power | 43 hp |
-| Engine | GM 2-71 diesel 2.3 L, 43 hp |
+| Power | 48 hp |
+| Engine | GM 2-71 diesel 2.3 L, 48 hp |
 | Top speed | 9 km/h (6 mph) |
 | Capacity | 140 l |
 | Weight | 4,583 kg (10,104 lb) |
@@ -40,7 +40,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Seat:** Cushion and backrest; Cushion only
 - **Sunshade:** None; Steel sunshade canopy
 - **Crusader accent colour:** Crusader red; Persian Orange; Black; White
-- **Paint scheme:** Factory: Allis-Chalmers Persian Orange; Crusader (white with red crosses); Crusader, own colours (Main colour sets the white); Own colours (use the colour pickers)
+- **Paint scheme:** Factory: Allis-Chalmers Persian Orange; Crusader; Crusader, your own colors; Custom colors
 - **Exhaust:** Straight stack; Muffler with rain cap
 - **Crankcase guard:** None; Heavy crankcase guard
 - **Hitch:** Fixed drawbar; Fixed drawbar + rear power take-off; Swinging drawbar; Swinging drawbar + rear power take-off
@@ -61,4 +61,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_AllisChalmersHD5.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `d37576a99c5a3c25f1aa8281507cb3fbb0f6503d48b6b8f0c18d4e152010560e`
+Checksum (SHA-256): `7c2f096a89f89fbf99e4364df4e7db9b7fcbeae9034ec1eb5d0711d1bdabf7ee`

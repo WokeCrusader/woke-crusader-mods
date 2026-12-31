@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_Ford8N.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_Ford8N.zip) (9.4 MB)
+### [Download WC_FS25_Ford8N.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_Ford8N.zip) (9.4 MB)
 
-Version 0.1.1.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford 8N, front left](img/ford8N_big.jpg)
 
@@ -13,7 +13,7 @@ Version 0.1.1.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 | | |
 | --- | --- |
 | Price | 4,800 |
-| Power | 25 to 52 hp |
+| Power | 22 to 52 hp |
 | Top speed | 20 km/h (12 mph) |
 | Capacity | 38 l |
 | Weight | 1,232 kg (2,716 lb) |
@@ -33,7 +33,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Production year:** 1948-50: front distributor; 1950-52: side distributor + Proofmeter
 - **Exhaust:** Under-slung muffler (factory); Vertical stack
 - **Seat:** Pan seat; Cushion seat with back
-- **Paint scheme:** Factory 1948-52: Ford Medium Gray, Ford Red castings; Factory 1939-47 (9N/2N look): Ford Dark Gray; Crusader: white and red; Crusader, own colours; Own colours (use the colour pickers)
+- **Paint scheme:** Factory 1948-52: Ford Medium Gray, Ford Red castings; Factory 1939-47 (9N/2N look): Ford Dark Gray; Crusader; Crusader, your own colors; Custom colors
 - **Front bumper:** None; Tube bumper
 - **Rear wheel weights:** Ford pie weights: 6 x 30 lb per wheel; Ford pie weights: 12 x 45 lb per wheel
 - **Radio:** No radio; Add-on farm radio on the fender
@@ -59,4 +59,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Ford8N.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `4d826b96cd753b0196c4c0dedf44f0401e059dac7ae89cc8ae5614721c2b4bcf`
+Checksum (SHA-256): `af2d3634797238cf5c6f6f2afc4537c6cb47c426de905d99d70e35a5b87d8ef2`

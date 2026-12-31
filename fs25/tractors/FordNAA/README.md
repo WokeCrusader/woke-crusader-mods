@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_FordNAA.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_FordNAA.zip) (9.7 MB)
+### [Download WC_FS25_FordNAA.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_FordNAA.zip) (9.7 MB)
 
-Version 0.1.1.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford NAA Golden Jubilee, front left](img/fordNAA_big.jpg)
 
@@ -34,7 +34,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Hood medallion:** 1953: Golden Jubilee medallion; 1954: Ford crest medallion
 - **Exhaust:** Under-slung muffler (factory); Vertical stack
 - **Seat:** Pan seat; Cushion seat with back
-- **Paint scheme:** Factory 1953-54: Ford Medium Gray, Ford Red castings; Crusader: white and red; Crusader, own colours; Own colours (use the colour pickers)
+- **Paint scheme:** Factory 1953-54: Ford Medium Gray, Ford Red castings; Crusader; Crusader, your own colors; Custom colors
 - **Front bumper:** None; Tube bumper
 - **Rear wheel weights:** Ford pie weights: 6 x 30 lb per wheel; Ford pie weights: 12 x 45 lb per wheel
 - **Radio:** No radio; Add-on farm radio on the fender
@@ -59,4 +59,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FordNAA.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `a5fd1889df808e782a0bbb9760ff9611a1a03ac4c192d02fc1b7a210bab2e4cf`
+Checksum (SHA-256): `03ec3d6fa7d1c2f99a400a5ee2db2a6f2884ade866c7750554d59b909dfb95e9`

@@ -1,5 +1,32 @@
 # Changelog
 
+## fs25-beta-32, 2026-12-31
+
+Headlights on the crawlers, the Olivers and more Ford tractors light the road and stay on when you switch to high beam. The same mods get the simpler paint menu: Crusader, Crusader in your own main and cross colors, stock, and custom colors. A machine you already own keeps its old paint. Horsepower is corrected on many of these tractors, mostly to the Nebraska test figures. The Fords pull less than before and most crawlers a bit more, so a plow that was fine may now be too heavy for a Ford.
+
+- Updated: [Allis-Chalmers HD-10 (1940-50)](fs25/crawlers/AllisChalmersHD10/README.md) 0.1.1.3
+- Updated: [Allis-Chalmers HD-19 (1947-50)](fs25/crawlers/AllisChalmersHD19/README.md) 0.1.1.3
+- Updated: [Allis-Chalmers HD-5 (1946-55)](fs25/crawlers/AllisChalmersHD5/README.md) 0.1.1.3
+- Updated: [Allis-Chalmers HD-7 (1940-50)](fs25/crawlers/AllisChalmersHD7/README.md) 0.1.1.3
+- Updated: [Caterpillar D2 (1947-57)](fs25/crawlers/CaterpillarD2/README.md) 0.2.1.2
+- Updated: [Caterpillar D4 (1947-59)](fs25/crawlers/CaterpillarD4/README.md) 0.1.1.2
+- Updated: [Caterpillar D6 (1947-59)](fs25/crawlers/CaterpillarD6/README.md) 0.1.1.2
+- Updated: [Caterpillar D7 (1944-55)](fs25/crawlers/CaterpillarD7/README.md) 0.1.1.2
+- Updated: [Caterpillar D8 (1945-55)](fs25/crawlers/CaterpillarD8/README.md) 0.1.1.2
+- Updated: [Caterpillar D9D (1955)](fs25/crawlers/CaterpillarD9/README.md) 0.1.1.3
+- Updated: [Ford 501 Offset Workmaster (541)](fs25/tractors/Ford501/README.md) 0.1.1.5
+- Updated: [Ford 601 Workmaster (641 / 651 / 661)](fs25/tractors/Ford601/README.md) 0.1.1.5
+- Updated: [Ford 801 Powermaster (841 / 851 / 861)](fs25/tractors/Ford801/README.md) 0.1.1.5
+- Updated: [Ford 8N](fs25/tractors/Ford8N/README.md) 0.1.1.5
+- Updated: [Ford NAA Golden Jubilee](fs25/tractors/FordNAA/README.md) 0.1.1.5
+- Updated: [International Harvester TD-14A (1949-55)](fs25/crawlers/InternationalTD14A/README.md) 0.1.1.3
+- Updated: [International Harvester TD-6 (1940-56)](fs25/crawlers/InternationalTD6/README.md) 0.1.1.3
+- Updated: [International Harvester TD-9 (1940-56)](fs25/crawlers/InternationalTD9/README.md) 0.1.1.3
+- Updated: [Oliver OC-3 (1951-57)](fs25/crawlers/OliverOC3/README.md) 0.1.1.3
+- Updated: [Oliver OC-6 (1953-60)](fs25/crawlers/OliverOC6/README.md) 0.1.1.3
+- Updated: [Oliver Super 77](fs25/tractors/OliverSuper77/README.md) 0.1.1.3
+- Updated: [Oliver Super 88](fs25/tractors/OliverSuper88/README.md) 0.1.1.3
+
 ## fs25-beta-31, 2026-12-31
 
 Headlights on more tractors, trucks and cars light the road and stay on when you switch to high beam. The same mods get the simpler paint menu: Crusader, Crusader in your own main and cross colors, stock, and custom colors. A machine you already own keeps its old paint. Horsepower is corrected on several tractors, mostly to the Nebraska test figures, so a heavy plow may now need a stronger tractor. The Farmall 300 and 350 with LP gas show their number clear of the LP-GAS plate. The GMC 350 has a lit license plate, repaired turn signals and a cross on both sides of the grain door.
