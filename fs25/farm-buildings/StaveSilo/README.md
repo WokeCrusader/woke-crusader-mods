@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Farm buildings](../README.md)
 
-### [Download WC_FS25_StaveSilo.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_StaveSilo.zip) (4.5 MB)
+### [Download WC_FS25_StaveSilo.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_StaveSilo.zip) (4.5 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Concrete stave silo 12 x 35 ft, front left](img/staveSilo12x35_big.jpg)
 
@@ -50,4 +50,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_StaveSilo.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `95b259a15bdf00cd20459f6de13d7086ab878a9f8484e08546e860390f915d92`
+Checksum (SHA-256): `e6a460949cfec4e672f5935b89b255482e064d81cd4b8a83c4d894c4e98a3513`

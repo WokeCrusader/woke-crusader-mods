@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Planes, tanks and armory](../README.md)
 
-### [Download WC_FS25_Armory.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_Armory.zip) (29 MB)
+### [Download WC_FS25_Armory.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_Armory.zip) (35 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Base armory (100 x 200 ft), front left](img/fs50Armory_big.jpg)
 
@@ -25,6 +25,7 @@ Left mouse fire, right mouse aim, B fire selector, R reload / restock.
 | --- | --- | --- | --- | --- | --- |
 | <a href="img/fs50Armory_big.jpg"><img src="img/fs50Armory_small.jpg" width="140" alt=""></a> | Base armory (100 x 200 ft) | 95,000 |  |  |  |
 | <a href="img/fs50AircraftDelivery_big.jpg"><img src="img/fs50AircraftDelivery_small.jpg" width="140" alt=""></a> | Aircraft delivery point | 2,500 |  |  |  |
+| <a href="img/fs50HangarDesk.jpg"><img src="img/fs50HangarDesk.jpg" width="140" alt=""></a> | Aircraft requisition desk | 450 |  |  |  |
 | <a href="img/ammo50Pallet_big.jpg"><img src="img/ammo50Pallet_small.jpg" width="140" alt=""></a> | Cal. .50 ammunition, pallet of 72 M2A1 cans (7,200 rds) | 11,380 | 7,200 l | 25 kg (55 lb) | 1.22 x 1.02 m |
 | <a href="img/ammo3006Pallet_big.jpg"><img src="img/ammo3006Pallet_small.jpg" width="140" alt=""></a> | Cal. .30-06 ammunition (Garand clips, BAR), pallet of 24 crates (23,040 rds) | 9,717 | 23,040 l | 25 kg (55 lb) | 1.22 x 1.02 m |
 | <a href="img/ammoCarbinePallet_big.jpg"><img src="img/ammoCarbinePallet_small.jpg" width="140" alt=""></a> | Cal. .30 Carbine ammunition, pallet of 24 crates (48,000 rds, est.) | 15,160 | 48,000 l | 25 kg (55 lb) | 1.22 x 1.02 m |
@@ -56,10 +57,6 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ![Cal. .30 Carbine ammunition, pallet of 24 crates (48,000 rds, est.), rear right](img/ammoCarbinePallet_rear_big.jpg)
 
-![Cal. .45 ACP ammunition (M1911, Thompson), pallet of 48 crates (48,000 rds, est.), front left](img/ammo45Pallet_big.jpg)
-
-![Cal. .45 ACP ammunition (M1911, Thompson), pallet of 48 crates (48,000 rds, est.), rear right](img/ammo45Pallet_rear_big.jpg)
-
 ## Options in the shop
 
 - **Wall colour:** Galvanized; Olive drab; Cream; Gray
@@ -89,4 +86,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Armory.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `8fef0d742bf1e96d902524a4be508c010b99da6a4bd8986058eabd699de3f477`
+Checksum (SHA-256): `bcf117eeaac0d28aa6a1e025f783d9dd5bcb764017508ad284efbb96bf926a2a`

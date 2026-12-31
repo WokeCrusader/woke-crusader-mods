@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Farm buildings](../README.md)
 
-### [Download WC_FS25_Farmstead2.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Farmstead2.zip) (2.8 MB)
+### [Download WC_FS25_Farmstead2.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_Farmstead2.zip) (2.8 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Farm entrance with gate, front left](img/farmGate_big.jpg)
 
@@ -48,4 +48,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Farmstead2.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `54bd7503ba0d8f3d659eddd5a7c287cfd58e93914ecb1087f969c97930eaa597`
+Checksum (SHA-256): `52dd2f397f645a32fa2612ff0e68a4eda8804224f5f94dc1728777a68d0e7924`

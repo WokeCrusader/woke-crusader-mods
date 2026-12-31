@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Farm buildings](../README.md)
 
-### [Download WC_FS25_Wincharger.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Wincharger.zip) (5.7 MB)
+### [Download WC_FS25_Wincharger.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_Wincharger.zip) (5.7 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Wincharger Corporation Wincharger 32 volt, four blades, front left](img/wincharger32_big.jpg)
 
@@ -52,4 +52,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Wincharger.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `31da156d012957ac71e339cd755bfe32b463e47a5709705c3952cb78ff018f98`
+Checksum (SHA-256): `e52816c8b0d85d27f739419a2afe5984a795413a289e68d0ce7dda19d0bdc004`

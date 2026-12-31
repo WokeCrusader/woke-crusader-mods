@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Farm buildings](../README.md)
 
-### [Download WC_FS25_SheepShed.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_SheepShed.zip) (4.9 MB)
+### [Download WC_FS25_SheepShed.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_SheepShed.zip) (6.0 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Open-front sheep shed 24 x 32 ft (20 sheep), front left](img/sheepShed32_big.jpg)
 
@@ -50,4 +50,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_SheepShed.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `e78a6ec5a0a36e6a066f06e1e32ad5bea730e831809d2f7a152405a566ebfa23`
+Checksum (SHA-256): `e9c32bfecddeff1697be5765fab53961b1487368c3f0f8efb6dd4b5cadb23d54`

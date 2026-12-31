@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Farm buildings](../README.md)
 
-### [Download WC_FS25_MachineBarn.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_MachineBarn.zip) (8.8 MB)
+### [Download WC_FS25_MachineBarn.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_MachineBarn.zip) (11 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Machinery barn 40 x 80 ft, front left](img/machineBarn40x80_big.jpg)
 
@@ -50,4 +50,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MachineBarn.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `b5fcfb5b9117f6e4101d25d909f6071252cc2f9fb0ff928ecf677cf5d6b19eac`
+Checksum (SHA-256): `ee986432cb8c7ff26a91fd6077dadab3ac2872cd79e56019ac727008bf55c91a`

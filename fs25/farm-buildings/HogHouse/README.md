@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Farm buildings](../README.md)
 
-### [Download WC_FS25_HogHouse.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_HogHouse.zip) (6.6 MB)
+### [Download WC_FS25_HogHouse.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_HogHouse.zip) (7.7 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Central hog house 24 x 40 ft (30 pigs), front left](img/hogHouse40_big.jpg)
 
@@ -50,4 +50,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_HogHouse.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `60dc0f8a42e13eac2cd2582faafc2e15eef3cce3f4120e9b91b291618b57d6a9`
+Checksum (SHA-256): `50d6f0267131028044a6442b2244dbb61f68bc318a8b11a2a0905bb70ceac780`

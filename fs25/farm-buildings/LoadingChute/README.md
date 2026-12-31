@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Farm buildings](../README.md)
 
-### [Download WC_FS25_LoadingChute.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_LoadingChute.zip) (1.2 MB)
+### [Download WC_FS25_LoadingChute.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_LoadingChute.zip) (1.2 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Wooden cattle loading chute, front left](img/loadingChute_big.jpg)
 
@@ -34,4 +34,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_LoadingChute.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `87259c55167fd5a601da45f743a4cec9988a2c4d87bf2542a9417c5fdd91a64c`
+Checksum (SHA-256): `f2ac29b9c9047b052a2acee291dffa21ed2d72adc423ccffd45c038233cecb27`

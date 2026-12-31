@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Farm buildings](../README.md)
 
-### [Download WC_FS25_Harvestore.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Harvestore.zip) (4.3 MB)
+### [Download WC_FS25_Harvestore.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_Harvestore.zip) (4.3 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Harvestore 17 x 40 ft (early), front left](img/harvestore17x40_big.jpg)
 
@@ -47,4 +47,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Harvestore.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `d1671d72a9da75ae6db15899331304b60b6700695ea5f9c35993ea4992cda982`
+Checksum (SHA-256): `29d129f9ac2311e276547652908df893c0732e895c14e6660cf4e5f4399482a5`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Farm buildings](../README.md)
 
-### [Download WC_FS25_Beehives.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Beehives.zip) (2.8 MB)
+### [Download WC_FS25_Beehives.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_Beehives.zip) (2.8 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Langstroth bee hives, stand of three, front left](img/beehiveRow3_big.jpg)
 
@@ -45,4 +45,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Beehives.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `29f038e7ab2e38974259c7f844b850210a68a831c588679668a255ab6af15f8e`
+Checksum (SHA-256): `3ea31a0a28454efd6cc134517cc826586f03bded8b66822318876bcd8c37f9e2`

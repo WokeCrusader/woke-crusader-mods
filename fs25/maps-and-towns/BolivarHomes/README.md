@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Maps, towns and people](../README.md)
 
-### [Download WC_FS25_BolivarHomes.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BolivarHomes.zip) (12 MB)
+### [Download WC_FS25_BolivarHomes.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_BolivarHomes.zip) (14 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [Everything](../../experiences/all.md).
 
 ![Craftsman bungalow (town), front left](img/craftsmanBungalow_big.jpg)
 
@@ -51,4 +51,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_BolivarHomes.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `b01e02f317bffb7d7635b5ad2751f3f123c97295110f686a3d19dce619169b4c`
+Checksum (SHA-256): `a9b2d973a4cd4c2f9c261a998dda5c10bf26f5d9472cd71d89d8337ecc502da2`

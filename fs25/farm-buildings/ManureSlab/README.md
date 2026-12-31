@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Farm buildings](../README.md)
 
-### [Download WC_FS25_ManureSlab.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_ManureSlab.zip) (2.1 MB)
+### [Download WC_FS25_ManureSlab.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_ManureSlab.zip) (2.1 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Manure slab with walls 30 x 40 ft, front left](img/manureSlab30x40_big.jpg)
 
@@ -41,4 +41,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_ManureSlab.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `0ecb2817b86a07fabc14dd81d5f37e29fb0e636ce7b9f513d57d1ece2cdc8e1e`
+Checksum (SHA-256): `dde4545d8a849572acca5e6ac714f7de323a38043367447c2b33c9f996ac304e`

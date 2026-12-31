@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Mills, markets and production](../README.md)
 
-### [Download WC_FS25_FeedMill.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_FeedMill.zip) (6.3 MB)
+### [Download WC_FS25_FeedMill.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_FeedMill.zip) (8.0 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Country feed mill, front left](img/feedMill_big.jpg)
 
@@ -49,4 +49,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FeedMill.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `f61248ade5ef9763293608c801df91a6b8f1d4d3597c4517b093032a9652ec20`
+Checksum (SHA-256): `2882d8f31746750a5f132e20dba9479acadc60007e6f2a6b40293be0cdc043b2`

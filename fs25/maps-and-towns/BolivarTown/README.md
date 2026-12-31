@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Maps, towns and people](../README.md)
 
-### [Download WC_FS25_BolivarTown.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BolivarTown.zip) (84 MB)
+### [Download WC_FS25_BolivarTown.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_BolivarTown.zip) (91 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [Everything](../../experiences/all.md).
 
 ![City Bakery, front left](img/cityBakery_big.jpg)
 
@@ -131,4 +131,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_BolivarTown.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `362ae6bd615cda8cbd294e858c898fb1f801615faa49718d8a869b352d203778`
+Checksum (SHA-256): `892c4fe1c66a580784370926a8a27d7d989a5598789f8a915b55186d8e865a7f`

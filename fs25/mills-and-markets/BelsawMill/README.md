@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Mills, markets and production](../README.md)
 
-### [Download WC_FS25_BelsawMill.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BelsawMill.zip) (5.1 MB)
+### [Download WC_FS25_BelsawMill.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_BelsawMill.zip) (5.1 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Belsaw Machinery Co. Belsaw M-14 sawmill, front left](img/belsawMill_big.jpg)
 
@@ -46,4 +46,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_BelsawMill.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `cd21ae1372a4fb7f310b1726cc5070f14993e7706683639374f3a9ea28eb480f`
+Checksum (SHA-256): `c6b666d6d15a172a07e17369ff3950544dfab7a9fc2598272aa0f0c47bf7b6a2`

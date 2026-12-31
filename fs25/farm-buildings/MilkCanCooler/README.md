@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Farm buildings](../README.md)
 
-### [Download WC_FS25_MilkCanCooler.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_MilkCanCooler.zip) (3.0 MB)
+### [Download WC_FS25_MilkCanCooler.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_MilkCanCooler.zip) (3.0 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Milk can cooler (6 can), front left](img/milkCanCooler_big.jpg)
 
@@ -45,4 +45,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MilkCanCooler.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `aaafa4fc26d347b3b003c39f679d81a674f7e1fbbc9646548681fdedf029b36c`
+Checksum (SHA-256): `c280839835c4c02cd71db8c29374ecd452a9fa3a9c54fcedbc19ddd84070ef20`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Mills, markets and production](../README.md)
 
-### [Download WC_FS25_GrainElevatorTin.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_GrainElevatorTin.zip) (7.4 MB)
+### [Download WC_FS25_GrainElevatorTin.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_GrainElevatorTin.zip) (9.0 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Country grain elevator (tin-clad), front left](img/grainElevatorTin_big.jpg)
 
@@ -39,4 +39,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_GrainElevatorTin.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `a288100b27d6307373b577d4f9a4a1bf39f7aec19f06de3701c6059f92ac2199`
+Checksum (SHA-256): `a7a88222a35270a066fc07d27923bb9060493fd1fb8fe422d481e4af637aca0a`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Farm buildings](../README.md)
 
-### [Download WC_FS25_SqueezeChute.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_SqueezeChute.zip) (1.7 MB)
+### [Download WC_FS25_SqueezeChute.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_SqueezeChute.zip) (1.7 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Cattle squeeze chute with alley, front left](img/squeezeChute_big.jpg)
 
@@ -38,4 +38,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_SqueezeChute.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `5fa8671c14cc5478ac73777be40d68bf30006faf651ab1dd49ad5f1bd1d2d9bf`
+Checksum (SHA-256): `7b72521b88e9d5f440146be2956a80b509ce5ea6d7b2136a5106e5ebd15bf004`

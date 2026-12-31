@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Farm buildings](../README.md)
 
-### [Download WC_FS25_BunkerSiloConcrete.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BunkerSiloConcrete.zip) (1.6 MB)
+### [Download WC_FS25_BunkerSiloConcrete.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_BunkerSiloConcrete.zip) (1.6 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Concrete bunker silo 24 x 60 ft, front left](img/bunkerSiloConcrete24x60_big.jpg)
 
@@ -41,4 +41,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_BunkerSiloConcrete.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `78d0754cb7e5ae59bfaf8acef2b92809c2ef92e830439b44145d65c04b62e031`
+Checksum (SHA-256): `e179939a6244382cf8b160a3547e7e3c3a4c0d1c8c0a39476f1d3d72cde8809e`

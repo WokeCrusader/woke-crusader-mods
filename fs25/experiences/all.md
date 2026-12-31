@@ -4,7 +4,7 @@
 
 Every mod on this site.
 
-404 mods, 10.4 GB.
+404 mods, 10.5 GB.
 
 ## Get them all
 

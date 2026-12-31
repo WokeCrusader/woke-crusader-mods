@@ -1,5 +1,49 @@
 # Changelog
 
+## fs25-beta-29, 2026-12-31
+
+The farm buildings, the airfield and the town are rebuilt with much more detail and solid walls. The animal buildings have proper rooms and floors. In the Armory a gunshot no longer repeats forever, the flare gun works, guns sit right in the hand, and the M2 machine guns can be picked up from their tables. New is a requisition desk in the Air Force hangar, where you buy warplanes.
+
+- Updated: [1950s Municipal Airport](fs25/maps-and-towns/Airport/README.md) 0.2.0.0
+- Updated: [Base Armory & Ammunition](fs25/planes-and-military/Armory/README.md) 0.2.0.3
+- Updated: [Livestock auction barn](fs25/mills-and-markets/AuctionBarn/README.md) 0.2.0.2
+- Updated: [Langstroth bee hives, stand of three (+1 more)](fs25/farm-buildings/Beehives/README.md) 0.2.0.2
+- Updated: [Belsaw M-14 sawmill (+1 more)](fs25/mills-and-markets/BelsawMill/README.md) 0.2.0.2
+- Updated: [1950s Bolivar Town Homes](fs25/maps-and-towns/BolivarHomes/README.md) 0.2.0.0
+- Updated: [1950s Bolivar Town Buildings](fs25/maps-and-towns/BolivarTown/README.md) 0.2.0.1
+- Updated: [Concrete bunker silo](fs25/farm-buildings/BunkerSiloConcrete/README.md) 0.2.0.2
+- Updated: [Plank bunker silo](fs25/farm-buildings/BunkerSiloWood/README.md) 0.2.0.2
+- Updated: [Double corn crib with granary](fs25/farm-buildings/CornCrib/README.md) 0.2.0.2
+- Updated: [Gambrel dairy barn 36 x 100 ft (40 cows) (+2 more)](fs25/farm-buildings/DairyBarn/README.md) 0.2.0.2
+- Updated: [Clipper fanning mill](fs25/farm-buildings/FanningMill/README.md) 0.2.0.2
+- Updated: [Barbed wire fence (+2 more)](fs25/farm-buildings/FarmFences/README.md) 0.2.0.2
+- Updated: [Overhead fuel tank](fs25/farm-buildings/FarmFuelTank/README.md) 0.2.0.2
+- Updated: [Foursquare farmhouse](fs25/farm-buildings/FarmhouseFoursquare/README.md) 0.2.0.2
+- Updated: [Foursquare farmhouse with sun porch](fs25/farm-buildings/FarmhouseSunFoursquare/README.md) 0.2.0.2
+- Updated: [1950s Farmstead II](fs25/farm-buildings/Farmstead2/README.md) 0.2.0.0
+- Updated: [Country feed mill (+1 more)](fs25/mills-and-markets/FeedMill/README.md) 0.2.0.2
+- Updated: [Country grain elevator (tin-clad)](fs25/mills-and-markets/GrainElevatorTin/README.md) 0.2.0.2
+- Updated: [Country grain elevator (wood)](fs25/mills-and-markets/GrainElevatorWood/README.md) 0.2.0.2
+- Updated: [Harvestore 17 x 40 ft (early) (+3 more)](fs25/farm-buildings/Harvestore/README.md) 0.2.0.2
+- Updated: [Hit-and-miss engine with buzz saw (+1 more)](fs25/farm-buildings/HitMissEngines/README.md) 0.2.0.2
+- Updated: [Central hog house 24 x 40 ft (30 pigs) (+2 more)](fs25/farm-buildings/HogHouse/README.md) 0.2.0.2
+- Updated: [Horse barn 36 x 36 ft (3 box stalls a side) (+2 more)](fs25/farm-buildings/HorseBarn/README.md) 0.2.0.2
+- Updated: [Jacobs wind electric plant 110 V 3000 W (+1 more)](fs25/farm-buildings/JacobsWindPlant/README.md) 0.2.0.2
+- Updated: [Shed-roof laying house](fs25/farm-buildings/LayingHouse/README.md) 0.2.0.2
+- Updated: [Wooden cattle loading chute](fs25/farm-buildings/LoadingChute/README.md) 0.2.0.2
+- Updated: [Machinery barn](fs25/farm-buildings/MachineBarn/README.md) 0.2.0.2
+- Updated: [Manure slab with walls](fs25/farm-buildings/ManureSlab/README.md) 0.2.0.2
+- Updated: [Milk can cooler (6 can) (+1 more)](fs25/farm-buildings/MilkCanCooler/README.md) 0.2.0.2
+- Updated: [Pole machine shed](fs25/farm-buildings/PoleShed/README.md) 0.2.0.2
+- Updated: [Quonset](fs25/farm-buildings/Quonset/README.md) 0.2.0.2
+- Updated: [Open-front sheep shed 24 x 32 ft (20 sheep) (+2 more)](fs25/farm-buildings/SheepShed/README.md) 0.2.0.2
+- Updated: [Cattle squeeze chute with alley](fs25/farm-buildings/SqueezeChute/README.md) 0.2.0.2
+- Updated: [Concrete stave silo](fs25/farm-buildings/StaveSilo/README.md) 0.2.0.2
+- Updated: [Round steel bin 14 ft, 3 rings (1,000 bu) (+3 more)](fs25/farm-buildings/SteelBin/README.md) 0.2.0.2
+- Updated: [Wincharger 32 volt, four blades (+1 more)](fs25/farm-buildings/Wincharger/README.md) 0.2.0.2
+- Updated: [Steel windmill, 10 ft wheel on 33 ft tower (+2 more)](fs25/farm-buildings/Windmill/README.md) 0.2.0.2
+- Updated: [REA yard light pole](fs25/farm-buildings/YardLights/README.md) 0.2.0.2
+
 ## fs25-beta-28, 2026-12-31
 
 Small repairs on trucks and tractors. The front turn signals of the International grain, stake and log trucks and the Ford F-800 work trucks now blink, bulb and lens together. The 1955 Chevrolet sedan and taxi carry the Crusader cross on the trunk lid too. The Silver King's headlights have their chrome reflector on the right side. The red lamps of the Massey Ferguson 65 are no longer too bright, and a stray shadow on its side panels is gone.

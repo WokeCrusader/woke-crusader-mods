@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Farm buildings](../README.md)
 
-### [Download WC_FS25_JacobsWindPlant.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JacobsWindPlant.zip) (4.3 MB)
+### [Download WC_FS25_JacobsWindPlant.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_JacobsWindPlant.zip) (4.3 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Jacobs Wind Electric Co. Jacobs wind electric plant 110 V 3000 W, front left](img/jacobsWindPlant110_big.jpg)
 
@@ -47,4 +47,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_JacobsWindPlant.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `f26ab264a0eb6ae56c184fce3d23443168f157be33cb0ff6a796262ce73c6206`
+Checksum (SHA-256): `662ea219cdd79f8511c1cec58710f881bec244e69b4ce4d39ad730ebca4b69c2`
