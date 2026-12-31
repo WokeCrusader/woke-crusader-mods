@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_WillysJeepTruck.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_WillysJeepTruck.zip) (7.5 MB)
+### [Download WC_FS25_WillysJeepTruck.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_WillysJeepTruck.zip) (7.5 MB)
 
-Version 0.1.2.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.2.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Willys Jeep Truck 4x4 Pickup (1955), front left](img/willysJeepTruck_big.jpg)
 
@@ -41,7 +41,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Tailgate sticker (right):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
 - **Hood add-on:** None; Steer horns
-- **Paint scheme:** 30 choices
+- **Paint scheme:** 27 choices
 - **Two-tone roof colour:** 28 choices
 - **Outside mirrors:** Driver side; Both sides
 
@@ -72,4 +72,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_WillysJeepTruck.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `6866128eff394745e15415b74ae34647c8695ceff6923e621d836f82fd1c1b35`
+Checksum (SHA-256): `599781888da298fb975b41595f0a49f37192e6dbdb4ec7f440b0d862393e381b`

@@ -1,5 +1,48 @@
 # Changelog
 
+## fs25-beta-35, 2026-12-31
+
+Headlights on the motorbikes, the Willys CJ-3B, the John Deere harvesters, the Case 320 and the self-propelled root crop machines light the road and stay on when you switch to high beam. The same mods get the simpler paint menu, and a machine you already own keeps its old paint. The Ford F-800 trucks and the GMC 350 have repaired turn signals. The tanks got small repairs.
+
+- Updated: [Ward two-row bean picker (Farmall 200)](fs25/beets-potatoes-and-vegetables/BeanPicker/README.md) 0.1.0.6
+- Updated: [Side-Mounted Cane Harvester (MF Australia 1957 patent)](fs25/beets-potatoes-and-vegetables/CaneHarvester/README.md) 0.1.0.6
+- Updated: [Cane Planting Wagon (hand-drop crew)](fs25/beets-potatoes-and-vegetables/CanePlantingWagon/README.md) 0.1.0.6
+- Updated: [Louisiana Cane Wagon](fs25/beets-potatoes-and-vegetables/CaneWagon/README.md) 0.1.0.6
+- Updated: [Case 320 Backhoe Loader (1957)](fs25/construction/Case320/README.md) 0.3.4.15
+- Updated: [Cushman Eagle (1950s)](fs25/cars-and-motorbikes/CushmanEagle/README.md) 0.1.1.6
+- Updated: [Cushman Truckster 780 (1950s)](fs25/cars-and-motorbikes/CushmanTruckster/README.md) 0.1.1.6
+- Updated: [Ford F-800 Big Job grain truck (1953-56)](fs25/pickups-and-farm-trucks/FordF800Grain/README.md) 0.1.1.5
+- Updated: [Ford F-800 Big Job log truck (1953-56)](fs25/pickups-and-farm-trucks/FordF800Log/README.md) 0.1.1.5
+- Updated: [Ford F-800 Big Job stake and platform truck (1953-56)](fs25/pickups-and-farm-trucks/FordF800Platform/README.md) 0.1.1.5
+- Updated: [Ford F-800 Big Job snowplow and sander (1953-56)](fs25/pickups-and-farm-trucks/FordF800Plow/README.md) 0.1.1.5
+- Updated: [Ford F-800 Big Job lime and fertilizer spreader (1953-56)](fs25/pickups-and-farm-trucks/FordF800Spreader/README.md) 0.1.1.5
+- Updated: [GMC 350 Grain Truck (1955-57)](fs25/pickups-and-farm-trucks/GMC350/README.md) 0.1.2.10
+- Updated: [GMC 350 Stake / Platform Truck (1955-57)](fs25/pickups-and-farm-trucks/GMC350Stake/README.md) 0.1.2.10
+- Updated: [Chisholm-Ryder Grape Harvester (late-50s research, early-60s production)](fs25/beets-potatoes-and-vegetables/GrapeHarvester/README.md) 0.1.0.6
+- Updated: [Harley-Davidson Hydra-Glide FL (1949-54)](fs25/cars-and-motorbikes/HarleyHydraGlide/README.md) 0.1.1.6
+- Updated: [Harley-Davidson Servi-Car GE (1950s)](fs25/cars-and-motorbikes/HarleyServiCar/README.md) 0.1.1.6
+- Updated: [International Stationary Beet Loader](fs25/beets-potatoes-and-vegetables/IHRootCropLoader/README.md) 0.1.0.6
+- Updated: [Idaho Two-Row Bulk Potato Harvester (+1 more)](fs25/beets-potatoes-and-vegetables/IdahoHarvesters/README.md) 0.1.0.6
+- Updated: [Indian Chief Roadmaster (1950-53)](fs25/cars-and-motorbikes/IndianChief/README.md) 0.1.1.6
+- Updated: [John Deere No. 200 Beet Harvester](fs25/beets-potatoes-and-vegetables/JD200BeetLifter/README.md) 0.1.0.6
+- Updated: [John Deere No. 55 Self-Propelled Combine (+4 more)](fs25/grain-and-cotton-harvest/JD55Combine/README.md) 0.1.0.4
+- Updated: [John Deere No. 12-A Combine](fs25/grain-and-cotton-harvest/JDCombine12A/README.md) 0.1.0.4
+- Updated: [John Deere No. 200 Corn Picker (+1 more)](fs25/grain-and-cotton-harvest/JDCornPicker/README.md) 0.1.0.4
+- Updated: [John Deere No. 22 Cotton Picker](fs25/grain-and-cotton-harvest/JDCottonPicker/README.md) 0.1.0.4
+- Updated: [Marbeet 1-Row Pull Beet Harvester](fs25/beets-potatoes-and-vegetables/Marbeet1Row/README.md) 0.1.0.6
+- Updated: [Marbeet 2-Row Beet Harvester](fs25/beets-potatoes-and-vegetables/Marbeet2Row/README.md) 0.1.0.6
+- Updated: [McCormick-Deering Two-Row Potato Planter](fs25/beets-potatoes-and-vegetables/McDPlanter/README.md) 0.1.0.6
+- Updated: [McCormick-Deering Two-Row Potato Planter (fertilizer attachment)](fs25/beets-potatoes-and-vegetables/McDPlanterFert/README.md) 0.1.0.6
+- Updated: [Orchard Catching Frame](fs25/beets-potatoes-and-vegetables/OliveCatcher/README.md) 0.1.0.6
+- Updated: [Olson Roto-Beater (+1 more)](fs25/beets-potatoes-and-vegetables/OlsonRotoBeater/README.md) 0.1.0.6
+- Updated: [Chisholm-Ryder Mobile Pea Harvester](fs25/beets-potatoes-and-vegetables/PeaHarvester/README.md) 0.1.0.6
+- Updated: [Spinach Cutter-Loader (period-styled: McCormick hay loader + 6 ft cutter bar)](fs25/beets-potatoes-and-vegetables/SpinachLoader/README.md) 0.1.0.6
+- Updated: [1950s Tanks: M48A1 Patton and M4A3E8 Sherman](fs25/planes-and-military/Tanks/README.md) 0.1.0.5
+- Updated: [Single-Row Top-Lifter (1953 patent pattern)](fs25/beets-potatoes-and-vegetables/Toplifter/README.md) 0.1.0.6
+- Updated: [McCormick Vegetable Planter Units (Cub-474 type)](fs25/beets-potatoes-and-vegetables/VegPlanter/README.md) 0.1.0.6
+- Updated: [Willys CJ-3B Universal Jeep (1953-58)](fs25/pickups-and-farm-trucks/WillysCJ3B/README.md) 0.1.2.5
+- Updated: [Willys Jeep Truck 4x4 Pickup (1955)](fs25/pickups-and-farm-trucks/WillysJeepTruck/README.md) 0.1.2.5
+
 ## fs25-beta-36, 2026-12-31
 
 Skydiving is new: parachutes, 1950s birdman wings and a modern wingsuit, with a skydiving stand at the civil airport on the Bolivar map. Two jump planes come with it, the Cessna 180 and the Douglas C-47 with a static line and jump lights. You can fly up and jump alone. Riding along while somebody else flies needs a multiplayer game, and jumping with two players has not been tested yet.

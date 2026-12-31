@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_CushmanEagle.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_CushmanEagle.zip) (5.0 MB)
+### [Download WC_FS25_CushmanEagle.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_CushmanEagle.zip) (5.0 MB)
 
-Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Cushman Eagle (1950s), front left](img/cushmanEagle_big.jpg)
 
@@ -33,7 +33,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Leather colour:** White; Black; Saddle tan; Oxblood
 - **Crusader accent colour:** Crusader red; Black; Royal blue; Gold
 - **Rim color:** Black; Huntsman Red; Cascade Blue; Starmist White; Silver; Cream
-- **Paint scheme:** Own colours (Main colour picker); 1957 Huntsman Red; 1957 Cascade Blue; 1957 Starmist White; 1957 Black; Crusader (white with red crosses); Crusader, own colours (pickers); Crusader: white crosses over your own colors
+- **Paint scheme:** Custom colors; 1957 Huntsman Red; 1957 Cascade Blue; 1957 Starmist White; 1957 Black; Crusader; Crusader, your own colors
 - **Seat:** Sprung saddle; Saddle + buddy seat
 - **Saddlebags:** None; Studded saddlebags with fringe
 - **Windshield:** None; Windshield
@@ -58,4 +58,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_CushmanEagle.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `42b44b9157505e30fe4027a2c982743f52e6406d52b7b4cb086279eeecc67716`
+Checksum (SHA-256): `29a5228b909a0663577ba7582c8ca3f89ad583e26d7c03e9c3c741f21ca88d5f`

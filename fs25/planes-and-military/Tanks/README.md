@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Planes, tanks and armory](../README.md)
 
-### [Download WC_FS25_Tanks.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Tanks.zip) (7.3 MB)
+### [Download WC_FS25_Tanks.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_Tanks.zip) (13 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 <img src="img/m48a1_small.jpg" width="400" alt="1950s Tanks: M48A1 Patton and M4A3E8 Sherman">
 
@@ -35,14 +35,14 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 - **Main color:** Lusterless Olive Drab (FS 34087); Olive Drab No. 9; Forest green; Desert sand; White; Black
 - **Crusader accent colour:** Crusader red; Black; White
-- **Paint scheme:** U.S. Army: Lusterless Olive Drab (FS 595 34087, from 1956); U.S. Army: Olive Drab No. 9 (WWII / Korea); Crusader (white with red crosses); Crusader, own colours (Main colour sets the white); Own colours (use the colour pickers)
+- **Paint scheme:** U.S. Army: Lusterless Olive Drab (FS 595 34087, from 1956); U.S. Army: Olive Drab No. 9 (WWII / Korea); Crusader; Crusader, your own colors; Custom colors
 - **Markings:** Army markings (white stars, U.S. ARMY, registration); No markings
 
 **U.S. Army M4A3E8 Sherman 'Easy Eight' (HVSS, 76 mm)**
 
 - **Main color:** Lusterless Olive Drab (FS 34087); Olive Drab No. 9; Forest green; Desert sand; White; Black
 - **Crusader accent colour:** Crusader red; Black; White
-- **Paint scheme:** U.S. Army: Olive Drab No. 9 (WWII / Korea); U.S. Army: Lusterless Olive Drab (FS 595 34087, from 1956); Crusader (white with red crosses); Crusader, own colours (Main colour sets the white); Own colours (use the colour pickers)
+- **Paint scheme:** U.S. Army: Olive Drab No. 9 (WWII / Korea); U.S. Army: Lusterless Olive Drab (FS 595 34087, from 1956); Crusader; Crusader, your own colors; Custom colors
 - **Markings:** Army markings (white stars, U.S. ARMY, registration); No markings
 
 ## Keys
@@ -72,4 +72,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Tanks.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `4470f5e97365262786fc9509dd06d96883bb613870809f5fe7337e60fe443ebf`
+Checksum (SHA-256): `015fc4cf14977d39cd83603c0cdebf287969a4a0ed1de09e8e674bb040371060`

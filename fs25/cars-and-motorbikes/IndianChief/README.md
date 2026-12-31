@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_IndianChief.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_IndianChief.zip) (7.9 MB)
+### [Download WC_FS25_IndianChief.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_IndianChief.zip) (7.9 MB)
 
-Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Indian Chief Roadmaster (1950-53), front left](img/indianChief_big.jpg)
 
@@ -33,7 +33,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Leather colour:** Black; Saddle tan; Oxblood; White
 - **Crusader accent colour:** Crusader red; Black; Royal blue; Gold
 - **Rim color:** Indian Red; Deluxe Black; Seafoam Blue; Prairie Green; Sunshine Yellow; Pimpernel Scarlet; Medium Blue; Green; Light Green; Yellow; Cream; White
-- **Paint scheme:** 20 choices
+- **Paint scheme:** 19 choices
 - **Seat:** Solo saddle; Solo saddle with fringe; Buddy seat (two-up)
 - **Saddlebags:** None; Plain leather saddlebags; Studded saddlebags with fringe
 - **Windshield:** None; Windshield
@@ -60,4 +60,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_IndianChief.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `123d1c8415360330bf52e7d4d29d12580e47381fbbbc1101e54827883c6f9a3e`
+Checksum (SHA-256): `ffcb3bf50bd16e61bd75d2f72a078f692903ea494b242135f5e4175df4daec1e`

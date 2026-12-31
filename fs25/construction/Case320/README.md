@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Construction and earthmoving](../README.md)
 
-### [Download WC_FS25_Case320.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_Case320.zip) (3.6 MB)
+### [Download WC_FS25_Case320.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_Case320.zip) (3.5 MB)
 
-Version 0.3.4.10, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.3.4.15, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![J.I. Case Case 320 Backhoe Loader, front left](img/case320_big.jpg)
 
@@ -40,7 +40,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Wheel colour:** Case industrial yellow; Case Flambeau Red; Case Desert Sunset; White; Black
 - **Crusader accent colour:** Crusader red; Black
 - **Lamps:** Two front lamps + rear work lamp; No lamps
-- **Paint scheme:** Case industrial yellow, Flambeau Red wheels; Case Desert Sunset over Flambeau Red (1955-57 tractor colours); Crusader (white with red crosses); Crusader, own colours; Own colours (pickers below)
+- **Paint scheme:** Case industrial yellow, Flambeau Red wheels; Case Desert Sunset over Flambeau Red (1955-57 tractor colours); Crusader; Crusader, your own colors; Custom colors
 
 ## Also needs
 
@@ -58,4 +58,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Case320.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `fe8cef37e4145c67b09090a41d4e9a6c51262d445f4c2e127a253fc2d33fdf8d`
+Checksum (SHA-256): `3c7ee04949f214509a5b32e0c0d86eb5b8a31d2eba8b3611bee3a9bd5c950a43`

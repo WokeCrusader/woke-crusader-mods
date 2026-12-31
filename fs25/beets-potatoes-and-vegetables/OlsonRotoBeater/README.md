@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Beets, potatoes, vegetables, cane and fruit](../README.md)
 
-### [Download WC_FS25_OlsonRotoBeater.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_OlsonRotoBeater.zip) (5.6 MB)
+### [Download WC_FS25_OlsonRotoBeater.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_OlsonRotoBeater.zip) (6.5 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Olson Roto-Beater, front left](img/rotobeater_big.jpg)
 
@@ -21,8 +21,6 @@ In this mod: Olson Roto-Beater, Olson Roto-Beater (engine drive).
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Olson Roto-Beater, rear right](img/rotobeater_rear_big.jpg)
@@ -35,7 +33,9 @@ The pictures show our newest build. The download can be a little older until tha
 
 **Olson Roto-Beater**
 
-- **Main color:** Dark worn steel (colour unknown; sheets galvanized); Light gray (as photographed)
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
+- **Main color:** Dark worn steel (colour unknown; sheets galvanized); Light gray (as photographed); Crusader white; Crusader red
 
 ## Also needs
 
@@ -53,4 +53,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_OlsonRotoBeater.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `6e60077ab32eb24cb89ebbb7058e75591fed010961dba2e182f44f57c76de238`
+Checksum (SHA-256): `317cac8095232e67542e565ac3a30cb5be18a9336379e423c3612a203935a6b4`

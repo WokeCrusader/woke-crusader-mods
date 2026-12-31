@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Beets, potatoes, vegetables, cane and fruit](../README.md)
 
-### [Download WC_FS25_IHRootCropLoader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_IHRootCropLoader.zip) (7.8 MB)
+### [Download WC_FS25_IHRootCropLoader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_IHRootCropLoader.zip) (7.9 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![International Harvester International Stationary Beet Loader, front left](img/ihLoader_big.jpg)
 
@@ -22,15 +22,15 @@ Trailers tip sugar beets, red beets, potatoes or carrots into the bin; the drag-
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![International Harvester International Stationary Beet Loader, rear right](img/ihLoader_rear_big.jpg)
 
 ## Options in the shop
 
-- **Main color:** International Red; Faded red
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
+- **Main color:** International Red; Faded red; Crusader white; Crusader red
 
 ## Also needs
 
@@ -48,4 +48,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_IHRootCropLoader.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `d1fbb3bb42e7ed27f3b0a2170b83972c39ede5cae14e034664a576721e133bd1`
+Checksum (SHA-256): `644b4e982d22b881f9db6a9c8e5c26e517a18fee5936e2c84aa69b8fa0a54b95`

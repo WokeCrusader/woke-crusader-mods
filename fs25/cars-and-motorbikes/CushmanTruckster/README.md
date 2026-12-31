@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_CushmanTruckster.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_CushmanTruckster.zip) (5.7 MB)
+### [Download WC_FS25_CushmanTruckster.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_CushmanTruckster.zip) (5.7 MB)
 
-Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Cushman Truckster 780 (1950s), front left](img/cushmanTruckster_big.jpg)
 
@@ -32,7 +32,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Leather colour:** Black; Saddle tan; Oxblood; White
 - **Crusader accent colour:** Crusader red; Black; Royal blue; Gold
 - **Rim color:** Black; Huntsman Red; Cascade Blue; Starmist White; Silver; Cream; Utility grey-green; Safety orange
-- **Paint scheme:** Own colours (Main colour picker); 1957 Cushman Huntsman Red; 1957 Cushman Cascade Blue; 1957 Cushman Starmist White; 1957 Cushman Black; Utility grey-green (as on a surviving 1956 780); Crusader (white with red crosses); Crusader, own colours (pickers)
+- **Paint scheme:** Custom colors; 1957 Cushman Huntsman Red; 1957 Cushman Cascade Blue; 1957 Cushman Starmist White; 1957 Cushman Black; Utility grey-green (as on a surviving 1956 780); Crusader; Crusader, your own colors
 - **Stake racks:** Steel stake racks; Wooden stake racks; No racks
 - **Spare wheel:** None; Spare wheel on the bed side
 - **Bed lettering:** Plain bed; TRUCKSTER lettering
@@ -55,4 +55,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_CushmanTruckster.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `73f13d95313253048a081c702f0301082274c285d992c96df79344f4c0b745ff`
+Checksum (SHA-256): `4d1ec8485dfdfa0c488cb9831f58a51bd71d8f3d16d82b083aa21100de50726d`

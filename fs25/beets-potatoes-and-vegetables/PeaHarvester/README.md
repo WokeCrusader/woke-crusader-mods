@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Beets, potatoes, vegetables, cane and fruit](../README.md)
 
-### [Download WC_FS25_PeaHarvester.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_PeaHarvester.zip) (7.9 MB)
+### [Download WC_FS25_PeaHarvester.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_PeaHarvester.zip) (8.1 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Chisholm-Ryder Mobile Pea Harvester, front left](img/peaHarvester_big.jpg)
 
@@ -23,15 +23,15 @@ Harvests peas in one pass: a sickle cuts the vines, a rake conveyor lifts them t
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Chisholm-Ryder Mobile Pea Harvester, rear right](img/peaHarvester_rear_big.jpg)
 
 ## Options in the shop
 
-- **Main color:** Dark worn steel (colour unknown; sheets galvanized); Machine gray (factory colour unknown); Green (as on later Chisholm-Ryder machines; name unknown); Implement red; Implement yellow
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
+- **Main color:** Dark worn steel (colour unknown; sheets galvanized); Machine gray (factory colour unknown); Green (as on later Chisholm-Ryder machines; name unknown); Implement red; Implement yellow; Crusader white; Crusader red
 
 ## Also needs
 
@@ -49,4 +49,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_PeaHarvester.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `126b2fc818073206a9ccbfecf3a691ccf268b10be2377124cf2593485c650539`
+Checksum (SHA-256): `4c145f2650aef25adad1e626ed268d0b365c77da2c283070ad8f6caf29d5d6a5`

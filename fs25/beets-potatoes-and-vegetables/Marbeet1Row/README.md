@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Beets, potatoes, vegetables, cane and fruit](../README.md)
 
-### [Download WC_FS25_Marbeet1Row.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Marbeet1Row.zip) (7.7 MB)
+### [Download WC_FS25_Marbeet1Row.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_Marbeet1Row.zip) (8.0 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Marbeet 1-Row Pull Beet Harvester, front left](img/marbeet1Row_big.jpg)
 
@@ -19,11 +19,9 @@ Harvests one row of sugar beet or red beet: pulled on the tractor's right, the s
 | Working width | 0.51 m (1.7 ft) |
 | Capacity | 900 l |
 | Weight | 1,350 kg (2,976 lb) |
-| Size | 6.22 x -1.91 m |
+| Size | 6.22 x 4.4 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -31,7 +29,9 @@ The pictures show our newest build. The download can be a little older until tha
 
 ## Options in the shop
 
-- **Main color:** Marbeet red (as filmed 1953; factory name not found); Faded red
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
+- **Main color:** Marbeet red (as filmed 1953; factory name not found); Faded red; Crusader white; Crusader red
 
 ## Also needs
 
@@ -49,4 +49,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Marbeet1Row.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `51e1bd97aa1744fbd74dbe5a42a0d7b9a2185571900194a3f9eb996521aa3789`
+Checksum (SHA-256): `6601068065ed751fd10b33774290324211aa5731b727dcab584772abae0fd6f8`

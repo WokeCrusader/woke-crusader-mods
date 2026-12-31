@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Grain, corn and cotton harvest](../README.md)
 
-### [Download WC_FS25_JD55Combine.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JD55Combine.zip) (9.5 MB)
+### [Download WC_FS25_JD55Combine.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_JD55Combine.zip) (13 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere No. 55 Self-Propelled Combine, front left](img/jd55Combine_big.jpg)
 
@@ -21,8 +21,6 @@ In this mod: No. 55 Self-Propelled Combine, No. 10 Two-Row Corn Attachment, No. 
 | <a href="img/jd55Platform14_big.jpg"><img src="img/jd55Platform14_small.jpg" width="140" alt=""></a> | Johndeere No. 55 Grain Platform 14 ft | 1,650 |  |  | 4.27 m (14.0 ft) |  | 660 kg (1,455 lb) | 2.05 x 4.67 m |
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
-
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
 
 ## More pictures
 
@@ -51,10 +49,14 @@ The pictures show our newest build. The download can be a little older until tha
 - **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
 - **Rim color:** John Deere Yellow; John Deere Green; Crusader Red; Crusader White; Black
 - **Tires / tracks:** 13-26 drive tires (standard from 1948); 9-24 drive tires (1947); 55R rice tires; 55RC half-tracks
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
 - **Lights:** Front and tail lamps; No lamps
 
 **Johndeere No. 10 Two-Row Corn Attachment**
 
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
 - **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
 
 ## Also needs
@@ -73,4 +75,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_JD55Combine.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `5775b8a32fa45995d648e0551592c43252ea347555d5126e60d9481dacae57b4`
+Checksum (SHA-256): `212d7d0277c56bde83ffea32dd3f30c6e28aebd0f5efe8677fa4287a2de47d01`

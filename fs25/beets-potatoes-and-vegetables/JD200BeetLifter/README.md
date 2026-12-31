@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Beets, potatoes, vegetables, cane and fruit](../README.md)
 
-### [Download WC_FS25_JD200BeetLifter.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JD200BeetLifter.zip) (8.5 MB)
+### [Download WC_FS25_JD200BeetLifter.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_JD200BeetLifter.zip) (8.6 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere John Deere No. 200 Beet Harvester, front left](img/jd200_big.jpg)
 
@@ -23,15 +23,15 @@ Tops and harvests two rows of sugar beet or red beet (20 or 22 in rows): pulled 
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Johndeere John Deere No. 200 Beet Harvester, rear right](img/jd200_rear_big.jpg)
 
 ## Options in the shop
 
-- **Main color:** John Deere Green; John Deere Green, sun-faded
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
+- **Main color:** John Deere Green; John Deere Green, sun-faded; Crusader white; Crusader red
 
 ## Also needs
 
@@ -49,4 +49,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_JD200BeetLifter.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `3bf365f5fecaf8091ce6dd39225c4efa0941cb46a9967b90c3effd8801b871c8`
+Checksum (SHA-256): `42d5f655a0b6560ad53008b75bca68459cb7599ba63ef683192d86fa9c3a8144`

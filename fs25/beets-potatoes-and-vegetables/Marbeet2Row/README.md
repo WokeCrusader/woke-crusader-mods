@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Beets, potatoes, vegetables, cane and fruit](../README.md)
 
-### [Download WC_FS25_Marbeet2Row.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Marbeet2Row.zip) (9.3 MB)
+### [Download WC_FS25_Marbeet2Row.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_Marbeet2Row.zip) (9.6 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Marbeet 2-Row Beet Harvester, front left](img/marbeet2Row_big.jpg)
 
@@ -23,15 +23,15 @@ Lifts sugar beets and red beets with two spiked wheels, tops them and elevates t
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Marbeet 2-Row Beet Harvester, rear right](img/marbeet2Row_rear_big.jpg)
 
 ## Options in the shop
 
-- **Main color:** Marbeet red (as filmed 1953; factory name not found); Faded red
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
+- **Main color:** Marbeet red (as filmed 1953; factory name not found); Faded red; Crusader white; Crusader red
 
 ## Also needs
 
@@ -49,4 +49,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Marbeet2Row.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `d9646c03a48981ea3a774b87c88e434ee39a19bfb95bc64ee19be7b06b04750e`
+Checksum (SHA-256): `4d586a1a81202fa63219e5790e67280b399c55d5b792767beeeda1ead884333e`

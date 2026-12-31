@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Beets, potatoes, vegetables, cane and fruit](../README.md)
 
-### [Download WC_FS25_CaneHarvester.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_CaneHarvester.zip) (6.6 MB)
+### [Download WC_FS25_CaneHarvester.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_CaneHarvester.zip) (6.9 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Masseyferguson Side-Mounted Cane Harvester (MF Australia 1957 patent), front left](img/caneHarvester_big.jpg)
 
@@ -23,8 +23,6 @@ Harvests one row of sugar cane: a spinning top cutter trims the tops, two serrat
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Masseyferguson Side-Mounted Cane Harvester (MF Australia 1957 patent), rear right](img/caneHarvester_rear_big.jpg)
@@ -32,7 +30,9 @@ The pictures show our newest build. The download can be a little older until tha
 ## Options in the shop
 
 - **Cover shields:** Fitted; Removed (as drawn in the patent)
-- **Main color:** MF Red (M-1041); Ferguson Gray (M-1001); Flint Metallic Gray (M-1025)
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
+- **Main color:** MF Red (M-1041); Ferguson Gray (M-1001); Flint Metallic Gray (M-1025); Crusader white; Crusader red
 
 ## Also needs
 
@@ -50,4 +50,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_CaneHarvester.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `1451d3015a8614efefedba34ef75f293c45fd1830c009870e2861e1ae4bea9d3`
+Checksum (SHA-256): `d99f6c344156d51f24cbe010f6c491eda0d00bfa0bcb8b217a9a7617cceb2114`

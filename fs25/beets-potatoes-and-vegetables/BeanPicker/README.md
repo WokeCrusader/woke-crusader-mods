@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Beets, potatoes, vegetables, cane and fruit](../README.md)
 
-### [Download WC_FS25_BeanPicker.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BeanPicker.zip) (7.8 MB)
+### [Download WC_FS25_BeanPicker.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_BeanPicker.zip) (8.3 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ward Canning Co. Ward two-row bean picker (Farmall 200), front left](img/beanPicker_big.jpg)
 
@@ -23,22 +23,21 @@ Picks two 36 in rows of snap beans: gathering points and chains lift the vines, 
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Ward Canning Co. Ward two-row bean picker (Farmall 200), rear right](img/beanPicker_rear_big.jpg)
 
 ## Options in the shop
 
-- **Main color:** IH Red; Faded IH Red; Demonstrator white; Industrial yellow; Black
+- **Main color:** IH Red; Faded IH Red; Demonstrator white; Industrial yellow; Black; Crusader white; Crusader red
 - **Rim color:** IH Red; IH Cream; Demonstrator white; Black
 - **Grille and panel colour:** IH White; IH Cream; IH Red; Demonstrator white
 - **Rear wheel centres:** Spoked centre; Pressed disc
 - **Rear fenders:** None; Flat-top fenders
 - **Seat:** Pan seat; Cushion seat
 - **Belt pulley:** None; 11 in belt pulley
-- **Paint scheme:** Own colours (use the colour pickers); Factory: all Harvester Red (1954-56); Dealer two-tone: Harvester Red, IH White grille; Harvester Red, aged cream grille (as found today); White demonstrator style (1950 promotion), red wheels; Crusader: IH White, Harvester Red crosses; Crusader: Harvester Red, IH White crosses; Crusader: IH White, black crosses, red wheels; Crusader, own colours (pickers), red crosses
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Factory: all Harvester Red (1954-56); Dealer two-tone: Harvester Red, IH White grille; Harvester Red, aged cream grille (as found today); White demonstrator style (1950 promotion), red wheels; Crusader; Crusader, your own colors
 - **Front weights:** IH frame weights, short (2 x 116 lb); IH frame weights, long (2 x 137 lb)
 - **Wheels and tires:** Tricycle, dual front wheels; Single front wheel 9.00-10
 - **Engine:** IH C-123 gasoline; IH C-123 distillate
@@ -60,4 +59,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_BeanPicker.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `166fd3fa95d53bd7f75e4f36877f7a5cdddd3c852c0225d6cf4c8b32dc04bce5`
+Checksum (SHA-256): `28991457796ec4df7f15455fad16640f4889807dd0337f283f05f32be603fe1a`

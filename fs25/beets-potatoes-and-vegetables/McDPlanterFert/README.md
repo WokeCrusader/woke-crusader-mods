@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Beets, potatoes, vegetables, cane and fruit](../README.md)
 
-### [Download WC_FS25_McDPlanterFert.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_McDPlanterFert.zip) (5.4 MB)
+### [Download WC_FS25_McDPlanterFert.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_McDPlanterFert.zip) (5.8 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![McCormick-Deering Two-Row Potato Planter (fertilizer attachment), front left](img/mcdPlanterFert_big.jpg)
 
@@ -23,8 +23,6 @@ Plants two 36 in rows of seed potatoes and drills fertilizer beside them from th
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![McCormick-Deering Two-Row Potato Planter (fertilizer attachment), rear right](img/mcdPlanterFert_rear_big.jpg)
@@ -32,7 +30,9 @@ The pictures show our newest build. The download can be a little older until tha
 ## Options in the shop
 
 - **Coulters:** None; Single disk coulters
-- **Main color:** International Red; McCormick-Deering blue-gray, red wheels era (before the change to International Red); Faded red
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
+- **Main color:** International Red; McCormick-Deering blue-gray, red wheels era (before the change to International Red); Faded red; Crusader white; Crusader red
 
 ## Also needs
 
@@ -50,4 +50,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_McDPlanterFert.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `7624c87f8f61dda8742f8bbd95a50c33870ad902d4b60134969be8bd624ab55e`
+Checksum (SHA-256): `7a632f0e8972b5e797eade100e73ab6facfe09809225ab6b7177a343eb81fd5f`

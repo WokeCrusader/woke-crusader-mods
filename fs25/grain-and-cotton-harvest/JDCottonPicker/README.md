@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Grain, corn and cotton harvest](../README.md)
 
-### [Download WC_FS25_JDCottonPicker.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_JDCottonPicker.zip) (6.1 MB)
+### [Download WC_FS25_JDCottonPicker.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_JDCottonPicker.zip) (7.7 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere No. 22 Cotton Picker, front left](img/jdCottonPicker22_big.jpg)
 
@@ -21,8 +21,6 @@ In this mod: No. 22 Cotton Picker, No. 22 Cotton Picker (2-row).
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Johndeere No. 22 Cotton Picker, rear right](img/jdCottonPicker22_rear_big.jpg)
@@ -35,6 +33,8 @@ The pictures show our newest build. The download can be a little older until tha
 
 **Johndeere No. 22 Cotton Picker**
 
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
 - **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
 - **Picking unit colour:** John Deere Yellow; John Deere Green; Crusader Red; Crusader White; Black
 
@@ -54,4 +54,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_JDCottonPicker.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `eafc4d5f230ac4230c2aad238143cca0eb4899f7fdbb8213e9ebf04ca7682d3b`
+Checksum (SHA-256): `56c6c56e83052f406f05f4a57740403de8f16c21abcbddb536942463b1703aa3`

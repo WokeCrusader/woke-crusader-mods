@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Beets, potatoes, vegetables, cane and fruit](../README.md)
 
-### [Download WC_FS25_VegPlanter.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_VegPlanter.zip) (5.5 MB)
+### [Download WC_FS25_VegPlanter.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_VegPlanter.zip) (5.5 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![McCormick-Deering McCormick Vegetable Planter Units (Cub-474 type), front left](img/vegPlanter_big.jpg)
 
@@ -23,8 +23,6 @@ Plants carrots, parsnips, red beet and spinach: each unit has a seed can over a 
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![McCormick-Deering McCormick Vegetable Planter Units (Cub-474 type), rear right](img/vegPlanter_rear_big.jpg)
@@ -32,7 +30,9 @@ The pictures show our newest build. The download can be a little older until tha
 ## Options in the shop
 
 - **Planter units:** 4 units (18 in rows); 2 units (18 in rows)
-- **Main color:** International Red; McCormick-Deering blue-gray, red wheels era (before the change to International Red); Faded red
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
+- **Main color:** International Red; McCormick-Deering blue-gray, red wheels era (before the change to International Red); Faded red; Crusader white; Crusader red
 
 ## Also needs
 
@@ -50,4 +50,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_VegPlanter.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `37ee8a07598174f1d330839011d08b46b8a2111728ba5bcec807feb9ae66b712`
+Checksum (SHA-256): `d775a8bf83c407193a8a64affaba3713c9f000a2fb1c65a6c4fbb919b445eb2c`

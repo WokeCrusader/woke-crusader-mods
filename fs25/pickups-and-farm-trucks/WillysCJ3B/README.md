@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_WillysCJ3B.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-12/WC_FS25_WillysCJ3B.zip) (6.3 MB)
+### [Download WC_FS25_WillysCJ3B.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_WillysCJ3B.zip) (6.3 MB)
 
-Version 0.1.2.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.2.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Willys CJ-3B Universal Jeep (1953-58), front left](img/willysCJ3B_big.jpg)
 
@@ -40,7 +40,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Tailgate sticker (left):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Tailgate sticker (right):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Hood add-on:** None; Steer horns
-- **Paint scheme:** 34 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** 31 choices
 
 ## Keys
 
@@ -69,4 +70,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_WillysCJ3B.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `fe338aed8661535f5f79265355a86bb8128b33afe5dcfb6354f0d4ce41804e99`
+Checksum (SHA-256): `13a59591da214b957490d0125e622fc0f9cc175c79d6fe08ff73d82bc82959f0`

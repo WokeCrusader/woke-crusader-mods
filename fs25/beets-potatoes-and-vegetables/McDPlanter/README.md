@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Beets, potatoes, vegetables, cane and fruit](../README.md)
 
-### [Download WC_FS25_McDPlanter.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_McDPlanter.zip) (5.4 MB)
+### [Download WC_FS25_McDPlanter.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_McDPlanter.zip) (5.8 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![McCormick-Deering Two-Row Potato Planter, front left](img/mcdPlanter_big.jpg)
 
@@ -23,8 +23,6 @@ Plants two 36 in rows of seed potatoes: picker wheels take single seed pieces fr
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![McCormick-Deering Two-Row Potato Planter, rear right](img/mcdPlanter_rear_big.jpg)
@@ -32,7 +30,9 @@ The pictures show our newest build. The download can be a little older until tha
 ## Options in the shop
 
 - **Coulters:** None; Single disk coulters
-- **Main color:** International Red; McCormick-Deering blue-gray, red wheels era (before the change to International Red); Faded red
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
+- **Main color:** International Red; McCormick-Deering blue-gray, red wheels era (before the change to International Red); Faded red; Crusader white; Crusader red
 
 ## Also needs
 
@@ -50,4 +50,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_McDPlanter.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `c497966f407d0e64213d6ade38314a9df5d997e8a7d70392dc28967431357704`
+Checksum (SHA-256): `5d2bb3443104018b6d1d227682a206cda07a73bd78be0e50b684f559ad7d4b20`

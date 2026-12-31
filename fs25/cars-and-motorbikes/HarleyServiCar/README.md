@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_HarleyServiCar.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_HarleyServiCar.zip) (7.6 MB)
+### [Download WC_FS25_HarleyServiCar.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_HarleyServiCar.zip) (7.6 MB)
 
-Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Harley-Davidson Servi-Car GE (1950s), front left](img/hdServiCar_big.jpg)
 
@@ -61,4 +61,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_HarleyServiCar.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `8a470a3fe094a0fbf10cb8d093ee50bcd3cbe0b8982630499d4652207c286c9a`
+Checksum (SHA-256): `f6008573d5d9e81667830c7648abb3bc52bcc98c88fb8957ac7110150c56cec1`
