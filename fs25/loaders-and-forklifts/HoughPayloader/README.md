@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_HoughPayloader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_HoughPayloader.zip) (4.2 MB)
+### [Download WC_FS25_HoughPayloader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_HoughPayloader.zip) (4.2 MB)
 
-Version 0.9.4.10, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.9.4.16, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Hough HA Payloader (1947-55), front left](img/houghHA_big.jpg)
 
@@ -33,14 +33,16 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 - **Main color:** Hough Buff; Army Olive Drab; International Harvester Red; Allis-Chalmers Persian Orange; John Deere Green; White
 - **Rim color:** Body colour; Black; White; Red
-- **Paint scheme:** Hough Buff; US Army Lusterless Olive Drab No. 319; Custom colours (use the colour pickers); Crusader (white and red); Crusader, own colours
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Hough Buff; US Army Lusterless Olive Drab No. 319; Custom colors; Crusader; Crusader, your own colors
 - **Sun canopy:** None; Pipe-frame sun canopy
 - **Lights:** None; Headlamps and tail lamp
 
 **Hough HA 42 in bucket (10.5 cu ft)**
 
-- **Main color:** Allis-Chalmers Persian Orange; International Harvester Red; John Deere Green; John Deere Yellow; Hi-Way Yellow; Gray; Black; White
-- **Paint scheme:** Hough Buff; Allis-Chalmers Persian Orange; International Harvester Farmall Red; John Deere Green; Caterpillar Hi-Way Yellow; Custom colours (use the colour pickers); Crusader (white and red); Crusader, own colours
+- **Main color:** Hough Buff; International Harvester Red; John Deere Green; John Deere Yellow; Hi-Way Yellow; Gray; Black; White; Allis-Chalmers Persian Orange
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Hough Buff; Allis-Chalmers Persian Orange; International Harvester Farmall Red; John Deere Green; Caterpillar Hi-Way Yellow; Custom colors; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -58,4 +60,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_HoughPayloader.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `2da6622e19c96b08bfca6d72d4f9423c48c8d9352c41a9ee19b7c74290afe618`
+Checksum (SHA-256): `489240550f9fac5eab5887a84639c4b65b2473db06f35054129efee5b2a39fa4`

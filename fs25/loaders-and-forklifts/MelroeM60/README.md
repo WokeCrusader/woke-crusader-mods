@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_MelroeM60.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_MelroeM60.zip) (3.4 MB)
+### [Download WC_FS25_MelroeM60.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_MelroeM60.zip) (3.4 MB)
 
-Version 0.9.4.10, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.9.4.16, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Melroe M-60 self-propelled loader (1958), front left](img/melroeM60_big.jpg)
 
@@ -35,12 +35,14 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Main color:** Melroe red; Implement yellow; White; International Harvester Red; Allis-Chalmers Persian Orange; John Deere Green
 - **Boom colour:** Melroe red; Implement yellow; White; Black
 - **Rim color:** Melroe red; Implement yellow; Black; White
-- **Paint scheme:** Melroe red (M-60); Farmhand red and implement yellow (M200, 1959); Custom colours (use the colour pickers); Crusader (white and red); Crusader, own colours
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Melroe red (M-60); Farmhand red and implement yellow (M200, 1959); Custom colors; Crusader; Crusader, your own colors
 
 **Melroe M-60 44 in bucket**
 
-- **Main color:** Allis-Chalmers Persian Orange; International Harvester Red; John Deere Green; John Deere Yellow; Hi-Way Yellow; Gray; Black; White
-- **Paint scheme:** Melroe red (M-60); Allis-Chalmers Persian Orange; International Harvester Farmall Red; John Deere Green; Caterpillar Hi-Way Yellow; Custom colours (use the colour pickers); Crusader (white and red); Crusader, own colours
+- **Main color:** Melroe red (M-60); International Harvester Red; John Deere Green; John Deere Yellow; Hi-Way Yellow; Gray; Black; White; Allis-Chalmers Persian Orange
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Melroe red (M-60); Allis-Chalmers Persian Orange; International Harvester Farmall Red; John Deere Green; Caterpillar Hi-Way Yellow; Custom colors; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -58,4 +60,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MelroeM60.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `e25c753d80514fe0603a2e6102b812258413e0f71e831ba8cfe5c0bdeee9f984`
+Checksum (SHA-256): `3da4c2f9cd3397d4d4452eae183ecf81cd6bde80a35eae4110003d7e7076fb1c`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_MasseyHarris44.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_MasseyHarris44.zip) (8.5 MB)
+### [Download WC_FS25_MasseyHarris44.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_MasseyHarris44.zip) (8.5 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Massey-Harris 44 Special, front left](img/masseyHarris44_big.jpg)
 
@@ -33,7 +33,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Fenders:** None; Rear fenders
 - **Seat:** Pan seat; Cushion seat
 - **Belt pulley:** None; 13.5 in belt pulley (970 rpm)
-- **Paint scheme:** Factory: Massey-Harris Red (M-1017), Straw Yellow wheels (M-1020); Own colours (use the colour pickers); Industrial: Industrial Yellow (M-1023), red wheels; Crusader: white and red; Crusader: Massey-Harris Red with white crosses; Crusader: white with black crosses; Crusader, own colours with white crosses
+- **Paint scheme:** Factory: Massey-Harris Red (M-1017), Straw Yellow wheels (M-1020); Custom colors; Industrial: Industrial Yellow (M-1023), red wheels; Crusader; Crusader, your own colors
 - **Rear wheel weights:** None; One 145 lb weight per wheel; Two 145 lb weights per wheel
 - **Radio:** None; 6 V tractor radio (add-on)
 - **Front end:** Tricycle, dual 5.50-16 front; Tricycle, single front wheel; Adjustable wide front axle
@@ -56,4 +56,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MasseyHarris44.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `a29d7bf68e4ebc0d028e12ef8b905b58c92164427a722eb0498020562c7125d3`
+Checksum (SHA-256): `71d5c1cb647935a3a721174ddeef2b9774ac37e876b994846b9632f2a43448ce`

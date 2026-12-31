@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Construction and earthmoving](../README.md)
 
-### [Download WC_FS25_GalionT5G.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_GalionT5G.zip) (3.0 MB)
+### [Download WC_FS25_GalionT5G.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_GalionT5G.zip) (3.0 MB)
 
-Version 0.3.2.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.3.2.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Galion T5G Tandem Roller (5-8 ton), front left](img/galionT5G_big.jpg)
 
@@ -41,7 +41,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Sun canopy:** None; Canvas sun canopy
 - **Crusader accent colour:** Crusader red; Black
 - **Canopy canvas:** Khaki duck; White duck
-- **Paint scheme:** U.S. Army olive drab (TM 5-1185 machine, with registration); Highway yellow (road department); Highway grey (road department); Crusader (white with red crosses); Crusader, own colours (Main colour sets the white); Own colours (Main colour picker sets the paint)
+- **Paint scheme:** U.S. Army olive drab (TM 5-1185 machine, with registration); Highway yellow (road department); Highway grey (road department); Crusader; Crusader, your own colors; Custom colors
 
 ## Also needs
 
@@ -59,4 +59,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_GalionT5G.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `7ed494612ad5268536e794ecedb9137295bddcb07e468ff24dff2ca0aefee545`
+Checksum (SHA-256): `b08f43a4a1f91a18ba6c3680c5bd3b8a22a00d326dd21611e05523c3cfb23ba8`

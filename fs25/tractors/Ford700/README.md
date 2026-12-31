@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_Ford700.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Ford700.zip) (9.7 MB)
+### [Download WC_FS25_Ford700.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_Ford700.zip) (9.7 MB)
 
-Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford 700 Series row-crop (740), front left](img/ford700_big.jpg)
 
@@ -13,7 +13,7 @@ Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 | | |
 | --- | --- |
 | Price | 8,000 |
-| Power | 28 to 31 hp |
+| Power | 28 to 32 hp |
 | Top speed | 22 km/h (14 mph) |
 | Capacity | 42 l |
 | Weight | 1,537 kg (3,389 lb) |
@@ -33,7 +33,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Model figures on the grille housing:** None; Fitted
 - **Exhaust:** Vertical stack; Under-slung muffler (factory)
 - **Seat:** Pan seat; Cushion seat with back
-- **Paint scheme:** Factory 1955-57: Ford Medium Gray, Ford Red castings; Dealer repaint: Ford White, Ford Red castings; Crusader: white and red; Crusader, own colours; Own colours (use the colour pickers)
+- **Paint scheme:** Factory 1955-57: Ford Medium Gray, Ford Red castings; Dealer repaint: Ford White, Ford Red castings; Crusader; Crusader, your own colors; Custom colors
 - **Front bumper:** None; Grille guard, chrome; Grille guard, red
 - **Rear fenders:** Round row-crop fenders; Standard
 - **Rear wheel weights:** Ford pie weights: 6 x 30 lb per wheel; Ford pie weights: 12 x 45 lb per wheel
@@ -59,4 +59,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Ford700.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `b7695d8f969eb5c33df2d613c1661ccd82a4496ef13099eaf8e38b5de39e6374`
+Checksum (SHA-256): `c975838f19b03c90e98295c6c3a14a4ad794aa58d193a8f5f2c32888f2ce55ba`

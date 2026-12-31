@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_FarmWagons.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_FarmWagons.zip) (9.2 MB)
+### [Download WC_FS25_FarmWagons.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_FarmWagons.zip) (9.2 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Farm Flat Rack Wagon 7 x 14 ft, front left](img/farmFlatWagon14_big.jpg)
 
@@ -50,20 +50,23 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 - **Main color:** Implement Red (dealer gear); International Harvester Red (repaint); John Deere Green (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Oliver Meadow Green (repaint); Minneapolis-Moline Prairie Gold (repaint); Case Flambeau Red (repaint); Crusader White; Black
 - **Rim color:** Implement Red (dealer gear); Crusader White; John Deere Yellow; Black
-- **Paint scheme:** Own colors (color menus); Crusader
+- **Crusader second color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
 
 **Stake-Side Rack Wagon 7 x 14 ft**
 
 - **Main color:** Implement Red (dealer gear); International Harvester Red (repaint); John Deere Green (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Oliver Meadow Green (repaint); Minneapolis-Moline Prairie Gold (repaint); Case Flambeau Red (repaint); Crusader White; Black
 - **Rim color:** Implement Red (dealer gear); Crusader White; John Deere Yellow; Black
-- **Paint scheme:** Own colours (use the pickers); Dealer gear: implement red, barn-red box; Crusader: natural wood with red crosses; Crusader: red crosses, white gear
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Dealer gear: implement red, barn-red box; Crusader; Crusader, your own colors
 
 **Wooden Triple-Box Wagon, 70 bu**
 
 - **Main color:** Implement Red (dealer gear); International Harvester Red (repaint); John Deere Green (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Oliver Meadow Green (repaint); Minneapolis-Moline Prairie Gold (repaint); Case Flambeau Red (repaint); Crusader White; Black
 - **Rim color:** Implement Red (dealer gear); Crusader White; John Deere Yellow; Black
 - **Box color:** Barn Red; Wagon-Box Green; International Harvester Red (repaint); John Deere Green (repaint); Allis-Chalmers Persian Orange (repaint); Gray; Crusader White
-- **Paint scheme:** Own colours (use the pickers); Dealer gear: implement red, barn-red box; Implement red gear, wagon-box green; Crusader: white with red crosses; Crusader: red crosses, white gear
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Dealer gear: implement red, barn-red box; Implement red gear, wagon-box green; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -81,4 +84,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FarmWagons.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `48675dcfd77a4a11274153ea52e240c26118d80e712b70fbbc3512118fc0329b`
+Checksum (SHA-256): `d58a27e280e20e1c5cc270e85de431f009b1a318159493fd64fad7fbef1307d9`

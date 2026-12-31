@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Grain, corn and cotton harvest](../README.md)
 
-### [Download WC_FS25_MH90Combine.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_MH90Combine.zip) (16 MB)
+### [Download WC_FS25_MH90Combine.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_MH90Combine.zip) (16 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Massey-Harris 90 Special Self-Propelled Combine, front left](img/mh90Combine_big.jpg)
 
@@ -44,12 +44,14 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Tires / tracks:** 12.75-24 drive tires (factory); Narrow drive tires; Rice / mud tires; Half-tracks
 - **Lights:** Front and tail lamps; No lamps
 - **Main color:** Massey-Harris Red (M-1017); Massey-Harris Red, sun-faded; Industrial Yellow (M-1023); Crusader white
-- **Paint scheme:** Factory: Massey-Harris Red (M-1017), Straw Yellow wheels (M-1020); Crusader: white and red; Crusader: Massey-Harris Red with white crosses; Crusader, own colours with white crosses
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Factory: Massey-Harris Red (M-1017), Straw Yellow wheels (M-1020); Crusader; Crusader, your own colors; Custom colors
 - **Rim color:** Straw Yellow (M-1020); Massey-Harris Red (M-1017)
 
 **Massey-Harris 90 Grain Platform 10 ft**
 
-- **Paint scheme:** Own colours (use the colour pickers); Crusader: white and red
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
 - **Main color:** Massey-Harris Red (M-1017); Massey-Harris Red, sun-faded; Industrial Yellow (M-1023); Crusader white
 
 ## Also needs
@@ -68,4 +70,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MH90Combine.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `464ce36b14acf9a8eef264ea84de9be8ab0129a0af73551a38b86f12a0715e9e`
+Checksum (SHA-256): `0bc0006c1833cd28391a5081979b257d3ce5be75b92a668baf9efac2a8ab7cb8`

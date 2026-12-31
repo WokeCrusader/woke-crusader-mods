@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_MasseyHarrisPony.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_MasseyHarrisPony.zip) (7.8 MB)
+### [Download WC_FS25_MasseyHarrisPony.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_MasseyHarrisPony.zip) (7.8 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Massey-Harris Pony, front left](img/masseyHarrisPony_big.jpg)
 
@@ -34,7 +34,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Fenders:** None; Rear fenders
 - **Seat:** Pan seat; Cushion seat
 - **Belt pulley:** None; 13.5 in belt pulley (970 rpm)
-- **Paint scheme:** Factory: Massey-Harris Red (M-1017), Straw Yellow wheels (M-1020); Own colours (use the colour pickers); Industrial: Industrial Yellow (M-1023), red wheels; Crusader: white and red; Crusader: Massey-Harris Red with white crosses; Crusader: white with black crosses; Crusader, own colours with white crosses
+- **Paint scheme:** Factory: Massey-Harris Red (M-1017), Straw Yellow wheels (M-1020); Custom colors; Industrial: Industrial Yellow (M-1023), red wheels; Crusader; Crusader, your own colors
 - **Rear wheel weights:** None; One weight per wheel (est. 75 lb); Two weights per wheel (est. 150 lb)
 - **Radio:** None; 6 V tractor radio (add-on)
 - **Hitch:** Swinging drawbar; Hydraulic lift with 3-point (factory option)
@@ -55,4 +55,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MasseyHarrisPony.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `a9dc0b750cbe4e90b07ce3ef3c4b1da8aa82ff450ebc6f20db4949ccad150856`
+Checksum (SHA-256): `7dd007624b6feb25b5b7122245b7f47c9ff185f554e6e3ea42677f94ca1eca43`

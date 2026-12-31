@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_FergusonTO30.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_FergusonTO30.zip) (9.3 MB)
+### [Download WC_FS25_FergusonTO30.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_FergusonTO30.zip) (9.3 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ferguson TO-30, front left](img/fergusonTO30_big.jpg)
 
@@ -13,7 +13,7 @@ Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 | | |
 | --- | --- |
 | Price | 4,500 |
-| Power | 28 to 30 hp |
+| Power | 27 to 29 hp |
 | Top speed | 18 km/h (11 mph) |
 | Capacity | 38 l |
 | Weight | 1,270 kg (2,800 lb) |
@@ -29,10 +29,10 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 - **Sheet metal colour:** Ferguson Light Gray (M-1011); Ferguson Gray (M-1001); Bamboo Beige (M-1027); MF Red (M-1041); Industrial Yellow (M-1023); White
 - **Castings colour:** Metallic Green (M-1013); Flint Metallic Gray (M-1025); Ferguson Gray (M-1001); Industrial Yellow (M-1023); Black
-- **Rim color:** Silver Mist Gray (M-1037); Ferguson Light Gray (M-1011); Bamboo Beige (M-1027); MF Red (M-1041); White; Black
+- **Rim color:** Ferguson Gray (M-1001); Ferguson Light Gray (M-1011); Bamboo Beige (M-1027); MF Red (M-1041); White; Black; Silver Mist Gray (M-1037)
 - **Exhaust:** Under-slung muffler (factory); Vertical stack
 - **Seat:** Deluxe cushion seat with back; Pan seat
-- **Paint scheme:** Factory: Ferguson Gray (M-1001) all over; Crusader: white and red; Crusader, own colours; Own colours (use the colour pickers)
+- **Paint scheme:** Factory: Ferguson Gray (M-1001) all over; Crusader; Crusader, your own colors; Custom colors
 - **Grille guard:** None; Tube grille guard
 - **Fender lamps:** Tail lamp + plough lamp; None
 - **Rear wheel weights:** None; One pair per wheel (est. 90 lb each wheel); Two pairs per wheel (est. 180 lb each wheel)
@@ -59,4 +59,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FergusonTO30.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `ef6a92fd065526569377a3619c28131f3f335c2774200edd533619adc1e43098`
+Checksum (SHA-256): `d6e0e1a9b8e3a85af9c1a70cebd808c6f60044470a1ce08f911e90a08f32549d`

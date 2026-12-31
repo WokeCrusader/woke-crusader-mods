@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_VWType2Panel.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_VWType2Panel.zip) (10 MB)
+### [Download WC_FS25_VWType2Panel.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_VWType2Panel.zip) (10 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Volkswagen Type 2 Panel Van (T1 split, 1950s), front left](img/vwType2Panel_big.jpg)
 
@@ -41,7 +41,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Engine lid sticker (left):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Engine lid sticker (right):** None; Christian cross; In God We Trust; Jesus Saves; John 3:16; Pray for Peace; Go to Church This Sunday; God Bless America; 48-star flag; I Like Ike; Ike & Dick; Madly for Adlai; 4-H Club Member
 - **Rear window decal:** None; Cross window decal; 48-star flag; In God We Trust; Jesus Saves; John 3:16
-- **Paint scheme:** 15 choices
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Own colours, two-tone (upper colour picker above the belt and the nose V); Crusader; Crusader, your own colors; Factory 1954-55: L 31 Dove Blue (Kombi / Panel); Factory 1954-55: L 21 Pearl Grey (Kombi / Panel); Factory 1954-55: L 28 Grey (Kombi / Panel); Factory 1954-55: L 62 Ivory (Kombi / Panel); Factory 1954-55: L 221 Stone Grey (Microbus); Factory 1954-55: Primer (code 29 / 49); Factory 1954-55 Microbus two-tone: L 75 Light Beige / L 76 Brown Beige upper; Factory 1954-55 Microbus two-tone: L 22 Medium Grey / L 23 Silver Grey upper; Factory 1954-55 Microbus Deluxe two-tone: L 53 Sealing Wax Red / L 73 Chestnut Brown upper
 - **Business lettering:** None; Bolivar Hardware (sign-painted sides); Polk County Feed & Seed (sign-painted sides); Sac River Dairy (sign-painted sides); Ozark Electric Service (sign-painted sides); Main Street Bakery (sign-painted sides); Prairie Plumbing & Heating (sign-painted sides); Hometown Florist (sign-painted sides); Valley Radio & TV (sign-painted sides)
 
 ## Keys
@@ -72,4 +73,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_VWType2Panel.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `b582ec4385159b08a6e96ae29738ed62d2bf7fc24313f7d2515a3d38f24bea40`
+Checksum (SHA-256): `1340f1a058610acdf582a016db77e87b0ea0475574b8681b9e520df6560b111f`

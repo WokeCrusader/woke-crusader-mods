@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_Ford800.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Ford800.zip) (9.9 MB)
+### [Download WC_FS25_Ford800.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_Ford800.zip) (9.9 MB)
 
-Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford 800 Series (840 / 850 / 860), front left](img/ford800_big.jpg)
 
@@ -33,7 +33,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Model figures on the grille housing:** None; Fitted
 - **Exhaust:** Vertical stack; Under-slung muffler (factory)
 - **Seat:** Pan seat; Cushion seat with back
-- **Paint scheme:** Factory 1955-57: Ford Medium Gray, Ford Red castings; Dealer repaint: Ford White, Ford Red castings; Crusader: white and red; Crusader, own colours; Own colours (use the colour pickers)
+- **Paint scheme:** Factory 1955-57: Ford Medium Gray, Ford Red castings; Dealer repaint: Ford White, Ford Red castings; Crusader; Crusader, your own colors; Custom colors
 - **Front bumper:** None; Grille guard, chrome; Grille guard, red
 - **Rear fenders:** Standard; Grove (orchard) fenders
 - **Rear wheel weights:** Ford pie weights: 6 x 30 lb per wheel; Ford pie weights: 12 x 45 lb per wheel
@@ -60,4 +60,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Ford800.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `d91dfdcf9a245d3d507bc2bddffa7234ae4df781fc06e4a94e6ad95bf6a86447`
+Checksum (SHA-256): `75359d31739e91a93f67d39d790951b80dbdecfeb33399ebfe7b1d89d4e52f1d`

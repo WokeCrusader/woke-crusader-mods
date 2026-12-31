@@ -1,5 +1,55 @@
 # Changelog
 
+## fs25-beta-33, 2026-12-31
+
+Headlights on more machines light the road and stay on when you switch to high beam. The same mods get the simpler paint menu, and a machine you already own keeps its old paint. The big trucks and the car trailers have repaired turn signals. On the Caterpillar DW10 and DW20 the driver's hands hold the wheel, you can hire a worker, and a drawbar pulls trailing plows and discs. Horsepower is corrected on the Ford 600 to 900 tractors and others, so a plow that was fine may now be too heavy.
+
+- Updated: [Airstream Flying Cloud 22 (1955)](fs25/cars-and-motorbikes/AirstreamFlyingCloud/README.md) 0.1.0.8
+- Updated: [Boat trailer with 17 ft runabout (1950s)](fs25/cars-and-motorbikes/BoatTrailer/README.md) 0.1.0.8
+- Updated: [Bucyrus-Erie 22-B Crawler Excavator (1950s)](fs25/construction/BucyrusErie22B/README.md) 0.4.3.15
+- Updated: [Car hauler / equipment trailer (1950s)](fs25/trailers/CarHauler/README.md) 0.1.0.8
+- Updated: [Caterpillar DW10 Wheel Tractor (1947-54)](fs25/tractors/CaterpillarDW10/README.md) 0.1.1.5
+- Updated: [Caterpillar DW20 Wheel Tractor (1951-55)](fs25/tractors/CaterpillarDW20/README.md) 0.1.1.6
+- Updated: [Caterpillar No. 6 Shovel - Traxcavator (1953-55)](fs25/construction/CaterpillarNo6/README.md) 0.1.1.3
+- Updated: [Clark Carloader (1952)](fs25/loaders-and-forklifts/ClarkCarloader/README.md) 0.9.4.16
+- Updated: [Diamond T 921 tractor (1955)](fs25/semi-trucks/DiamondT921/README.md) 0.1.1.5
+- Updated: [Diamond T 921-D tandem tractor (1955)](fs25/semi-trucks/DiamondT921D/README.md) 0.1.1.5
+- Updated: [1950s Farm Wagons: flat, stake-side, hay basket and wooden box](fs25/trailers/FarmWagons/README.md) 0.1.0.2
+- Updated: [Ferguson TO-30](fs25/tractors/FergusonTO30/README.md) 0.1.1.5
+- Updated: [Ferguson TO-35](fs25/tractors/FergusonTO35/README.md) 0.1.1.5
+- Updated: [Ford 600 Series (640 / 650 / 660)](fs25/tractors/Ford600/README.md) 0.1.1.4
+- Updated: [Ford 700 Series row-crop (740)](fs25/tractors/Ford700/README.md) 0.1.1.4
+- Updated: [Ford 800 Series (840 / 850 / 860)](fs25/tractors/Ford800/README.md) 0.1.1.4
+- Updated: [Ford 900 Series row-crop (940 / 950 / 960)](fs25/tractors/Ford900/README.md) 0.1.1.4
+- Updated: [Galion T5G Tandem Roller (1950s)](fs25/construction/GalionT5G/README.md) 0.3.2.5
+- Updated: [Hough HA Payloader (1947-55) (+1 more)](fs25/loaders-and-forklifts/HoughPayloader/README.md) 0.9.4.16
+- Updated: [Hyster 40 pneumatic-tyre lift truck (late 1940s-50s)](fs25/loaders-and-forklifts/Hyster40/README.md) 0.9.4.16
+- Updated: [International R-190 tractor (1953-55)](fs25/semi-trucks/IHR190/README.md) 0.2.1.6
+- Updated: [International RF-190 tandem tractor (1953-55)](fs25/semi-trucks/IHRF190/README.md) 0.2.1.6
+- Updated: [Kenworth 521 tractor (1955)](fs25/semi-trucks/Kenworth521/README.md) 0.1.1.5
+- Updated: [Kenworth 523 tandem tractor (1955)](fs25/semi-trucks/Kenworth523/README.md) 0.1.1.5
+- Updated: [Massey-Harris 90 Special Self-Propelled Combine (+3 more)](fs25/grain-and-cotton-harvest/MH90Combine/README.md) 0.1.1.5
+- Updated: [Massey-Harris Clipper](fs25/grain-and-cotton-harvest/MHClipperCombine/README.md) 0.1.1.5
+- Updated: [Mack B-61 tractor (1953-66)](fs25/semi-trucks/MackB61/README.md) 0.1.1.5
+- Updated: [Mack B-61ST tandem tractor (1953-66)](fs25/semi-trucks/MackB61ST/README.md) 0.1.1.5
+- Updated: [Massey-Harris 33](fs25/tractors/MasseyHarris33/README.md) 0.1.1.5
+- Updated: [Massey-Harris 44 Special](fs25/tractors/MasseyHarris44/README.md) 0.1.1.5
+- Updated: [Massey-Harris Pony](fs25/tractors/MasseyHarrisPony/README.md) 0.1.1.5
+- Updated: [Melroe M-60 self-propelled loader (1958) (+1 more)](fs25/loaders-and-forklifts/MelroeM60/README.md) 0.9.4.16
+- Updated: [Peterbilt 281 tractor (1955)](fs25/semi-trucks/Peterbilt281/README.md) 0.1.1.6
+- Updated: [Peterbilt 351 tandem tractor (1955)](fs25/semi-trucks/Peterbilt351Tandem/README.md) 0.1.1.6
+- Updated: [Pickup-box trailer (Chevrolet 3100 box)](fs25/trailers/PickupBoxTrailer/README.md) 0.1.0.8
+- Updated: [Shasta 1500 (1955)](fs25/cars-and-motorbikes/Shasta1500/README.md) 0.1.0.8
+- Updated: [Spartan Manor 33 (1955)](fs25/cars-and-motorbikes/SpartanManor/README.md) 0.1.0.8
+- Updated: [Super Six Champ Loader (+5 more)](fs25/loaders-and-forklifts/SuperSixLoaders/README.md) 0.1.1.5
+- Updated: [Teardrop trailer (homebuilt, 1950s)](fs25/cars-and-motorbikes/TeardropTrailer/README.md) 0.1.0.8
+- Updated: [Towmotor LT-40 (late 1940s)](fs25/loaders-and-forklifts/TowmotorLT40/README.md) 0.9.4.16
+- Updated: [Volkswagen Type 2 Kombi (T1 split, 1950s)](fs25/cars-and-motorbikes/VWType2Kombi/README.md) 0.1.1.3
+- Updated: [Volkswagen Type 2 Panel Van (T1 split, 1950s)](fs25/cars-and-motorbikes/VWType2Panel/README.md) 0.1.1.3
+- Updated: [White 3000 Super Power tilt-cab tractor, 3022 (1955)](fs25/semi-trucks/White3022/README.md) 0.1.1.5
+- Updated: [White 3000 Super Power tilt-cab tandem tractor, 3022-TD (1955)](fs25/semi-trucks/White3022TD/README.md) 0.1.1.5
+- Updated: [Loader pallet fork (+3 more)](fs25/loaders-and-forklifts/YardLoaderTools/README.md) 0.9.4.16
+
 ## fs25-beta-32, 2026-12-31
 
 Headlights on the crawlers, the Olivers and more Ford tractors light the road and stay on when you switch to high beam. The same mods get the simpler paint menu: Crusader, Crusader in your own main and cross colors, stock, and custom colors. A machine you already own keeps its old paint. Horsepower is corrected on many of these tractors, mostly to the Nebraska test figures. The Fords pull less than before and most crawlers a bit more, so a plow that was fine may now be too heavy for a Ford.

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_SuperSixLoaders.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_SuperSixLoaders.zip) (12 MB)
+### [Download WC_FS25_SuperSixLoaders.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_SuperSixLoaders.zip) (12 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Super Six Champ Loader, front left](img/ssLoaderChamp_big.jpg)
 
@@ -54,7 +54,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 **Super Six Champ Loader**
 
 - **Main color:** Super Six Red (factory; shade not named in sources); Massey-Harris Red M-1017 (match an MH tractor); Ferguson Gray M-1001 (match a TO-20 / TO-30); Ferguson Light Gray M-1011 (match a TO-35); Black
-- **Paint scheme:** Own colours (colour menu); Factory: Super Six Red; Crusader (white, red crosses and lettering)
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Factory: Super Six Red; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -72,4 +73,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_SuperSixLoaders.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `b0f00ce404240f97618e27a64729b238fadefdcd19e1ace1c57d279dcb7a4b88`
+Checksum (SHA-256): `029d9ca60ea6c0f66966a4e729e6eaa8fd511f683626d87e1ecd3da6568130f9`

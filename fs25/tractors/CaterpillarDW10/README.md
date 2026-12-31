@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_CaterpillarDW10.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_CaterpillarDW10.zip) (4.2 MB)
+### [Download WC_FS25_CaterpillarDW10.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_CaterpillarDW10.zip) (4.2 MB)
 
-Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Caterpillar DW10 Wheel Tractor, front left](img/catDW10_big.jpg)
 
@@ -42,7 +42,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Lighting:** No lights; Lighting set: 2 fender headlamps, tail lamp, generator
 - **No. 21 cable control unit:** Double drum, cable wound; Double drum, cable removed
 - **Crusader accent colour:** Crusader red; Hi-Way Yellow; Black; White
-- **Paint scheme:** Caterpillar Hi-Way Yellow, black lettering (factory 1931 on); U.S. Army Olive Drab (military contract); Crusader (white with red crosses); Crusader, own colours (Main colour sets the white); Own colours (Main colour picker sets the paint)
+- **Paint scheme:** Caterpillar Hi-Way Yellow, black lettering (factory 1931 on); U.S. Army Olive Drab (military contract); Crusader; Crusader, your own colors; Custom colors
 
 ## Keys
 
@@ -68,4 +68,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_CaterpillarDW10.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `3a48e8139e44d7756f8a5401a58814bcb064a6fe26b6af1fac23531ee9491952`
+Checksum (SHA-256): `c2b6f9111ad4213fa613f4d9816ec5b6040e2f897622798cda5732fdeb4481ef`

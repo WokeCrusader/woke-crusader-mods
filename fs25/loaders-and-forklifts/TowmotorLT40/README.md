@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_TowmotorLT40.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_TowmotorLT40.zip) (3.6 MB)
+### [Download WC_FS25_TowmotorLT40.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_TowmotorLT40.zip) (3.6 MB)
 
-Version 0.9.4.10, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.9.4.16, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Towmotor LT-40 (late 1940s), front left](img/towmotorLT40_big.jpg)
 
@@ -29,9 +29,10 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 ## Options in the shop
 
 - **Wheels:** Cushion 17x5-12.25 / 12x4-8; Pneumatic 6.50-10 / 5.00-8 (as the 400-P)
-- **Main color:** Clark Yellow; Clark Gray; Army Olive Drab; Navy Gray; Allis-Chalmers Persian Orange; International Harvester Red; John Deere Green; White
+- **Main color:** Clark Yellow; Clark Gray; Army Olive Drab; Navy Gray; Allis-Chalmers Persian Orange; Towmotor red; John Deere Green; White; International Harvester Red
 - **Rim color:** Body colour; Black; White; Red
-- **Paint scheme:** Towmotor red; Towmotor yellow; US Army Lusterless Olive Drab No. 319; Custom colours (use the colour pickers); Crusader (white and red); Crusader, own colours
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Towmotor red; Towmotor yellow; US Army Lusterless Olive Drab No. 319; Custom colors; Crusader; Crusader, your own colors
 - **Load backrest:** None; Load backrest extension
 - **Overhead guard:** None; Tubular overhead guard
 - **Lights:** Headlamps and tail lamp; None
@@ -52,4 +53,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_TowmotorLT40.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `2a5818157513379de6f1ac838d34f8c995a9f40fb055bdcaed35df151a797a23`
+Checksum (SHA-256): `0d78892bde81393b8b75de8091a6104423e9695ce242f341c52800dffdd009ad`

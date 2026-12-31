@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_PickupBoxTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_PickupBoxTrailer.zip) (2.7 MB)
+### [Download WC_FS25_PickupBoxTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_PickupBoxTrailer.zip) (2.7 MB)
 
-Version 0.1.0.7, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.8, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Prairie Trailer Co. Pickup-box trailer (Chevrolet 3100 box), front left](img/fs50PickupBoxTrailer_big.jpg)
 
@@ -62,4 +62,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_PickupBoxTrailer.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `ac3e1b4dc1ed6f8a9d6a4f138be9d7deffdf45e0079b19069bdb7e9a14f510cf`
+Checksum (SHA-256): `d28da603a68758f7b11f9021c19c28de5684bc8ae7d1af347c2d613a45deaff9`

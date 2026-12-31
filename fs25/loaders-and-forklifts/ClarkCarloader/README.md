@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_ClarkCarloader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_ClarkCarloader.zip) (3.7 MB)
+### [Download WC_FS25_ClarkCarloader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_ClarkCarloader.zip) (3.7 MB)
 
-Version 0.9.4.10, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.9.4.16, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Clark Carloader (1952), front left](img/clarkCarloader_big.jpg)
 
@@ -31,7 +31,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Wheels:** Cushion 21x7-15 / 15.5x6-10; Pneumatic 6.00-9 / 5.00-8
 - **Main color:** Clark Yellow; Clark Gray; Army Olive Drab; Navy Gray; Allis-Chalmers Persian Orange; International Harvester Red; John Deere Green; White
 - **Rim color:** Body colour; Black; White; Red
-- **Paint scheme:** Clark factory yellow (1949-52); Clark factory blue (late 1950s); US Army Lusterless Olive Drab No. 319; Custom colours (use the colour pickers); Crusader (white and red); Crusader, own colours
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Clark factory yellow (1949-52); Clark factory blue (late 1950s); US Army Lusterless Olive Drab No. 319; Custom colors; Crusader; Crusader, your own colors
 - **Load backrest:** None; Load backrest extension
 - **Overhead guard:** None; Tubular overhead guard
 - **Lights:** Headlamps and tail lamp; None
@@ -52,4 +53,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_ClarkCarloader.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `27df875b6a8d7b6d088ac37223b0dc015a835293b5e05e9ae9c18e45416bcc73`
+Checksum (SHA-256): `7adc2c0c109d971eeccba9474be955ae92184ae1ceb3031630539f2cb9208c2b`

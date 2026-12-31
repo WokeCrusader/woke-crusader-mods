@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_FergusonTO35.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_FergusonTO35.zip) (9.9 MB)
+### [Download WC_FS25_FergusonTO35.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_FergusonTO35.zip) (9.9 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ferguson TO-35, front left](img/fergusonTO35_big.jpg)
 
@@ -13,7 +13,7 @@ Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), 
 | | |
 | --- | --- |
 | Price | 5,200 |
-| Power | 37 hp |
+| Power | 33 hp |
 | Top speed | 23 km/h (14 mph) |
 | Capacity | 38 l |
 | Weight | 1,451 kg (3,199 lb) |
@@ -32,7 +32,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Rim color:** Silver Mist Gray (M-1037); Ferguson Light Gray (M-1011); Bamboo Beige (M-1027); MF Red (M-1041); White; Black
 - **Exhaust:** Under-slung muffler (factory); Vertical stack
 - **Seat:** Deluxe cushion seat with back; Pan seat
-- **Paint scheme:** Factory 1954-55: Ferguson Light Gray, Metallic Green castings; Factory early 1956: Bamboo Beige, Metallic Green castings; Factory 1956-57: Bamboo Beige, Flint Metallic Gray castings; Factory 1958-60: MF Red, Flint Metallic Gray, 35 Deluxe lettering; Industrial: Industrial Yellow (M-1023); Crusader: white and red; Crusader, own colours; Own colours (use the colour pickers)
+- **Paint scheme:** Factory 1954-55: Ferguson Light Gray, Metallic Green castings; Factory early 1956: Bamboo Beige, Metallic Green castings; Factory 1956-57: Bamboo Beige, Flint Metallic Gray castings; Factory 1958-60: MF Red, Flint Metallic Gray, 35 Deluxe lettering; Industrial: Industrial Yellow (M-1023); Crusader; Crusader, your own colors; Custom colors
 - **Grille guard:** None; Tube grille guard
 - **Fender lamps:** Tail lamp + plough lamp; None
 - **Rear wheel weights:** None; One pair per wheel (est. 90 lb each wheel); Two pairs per wheel (est. 180 lb each wheel)
@@ -59,4 +59,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FergusonTO35.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `b72d2428a3d0737c86d11ac5d5b5ed63ae1791cf944848abc515abe9c343302f`
+Checksum (SHA-256): `660369c0cd9765b1addc5f4e5b75fcc1108948c710784c80ce70e4d9fc929a67`

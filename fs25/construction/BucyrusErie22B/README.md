@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Construction and earthmoving](../README.md)
 
-### [Download WC_FS25_BucyrusErie22B.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_BucyrusErie22B.zip) (17 MB)
+### [Download WC_FS25_BucyrusErie22B.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_BucyrusErie22B.zip) (17 MB)
 
-Version 0.4.3.10, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.4.3.15, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Bucyrus-Erie 22-B Hoe (3/4 yd), front left](img/be22bHoe_big.jpg)
 
@@ -59,7 +59,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Boom and crawler colour:** Bucyrus-Erie cream; Bucyrus-Erie maroon; Bucyrus-Erie green; Olive drab; Highway yellow; White; Black
 - **Crusader accent colour:** Crusader red; Black
 - **Work lamps:** Two cab lamps; No lamps
-- **Paint scheme:** Bucyrus-Erie factory: cream, maroon, green; Bucyrus-Erie cream and maroon, grey boom; U.S. Army olive drab; Crusader (white with red crosses); Crusader, own colours; Own colours (pickers below)
+- **Paint scheme:** Bucyrus-Erie factory: cream, maroon, green; Bucyrus-Erie cream and maroon, grey boom; U.S. Army olive drab; Crusader; Crusader, your own colors; Custom colors
 
 ## Also needs
 
@@ -77,4 +77,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_BucyrusErie22B.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `b40a51468513f41ac22188319697ff4309a9255ee591c75251b755edc1318952`
+Checksum (SHA-256): `b1140898f27b6a9ecbb3eb6a1343996b6987ac43f2bc7e28d62b32f49fb11912`

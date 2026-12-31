@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Construction and earthmoving](../README.md)
 
-### [Download WC_FS25_CaterpillarNo6.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_CaterpillarNo6.zip) (8.1 MB)
+### [Download WC_FS25_CaterpillarNo6.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_CaterpillarNo6.zip) (8.1 MB)
 
-Version 0.1.1.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Caterpillar No. 6 Shovel (Traxcavator), front left](img/catNo6_big.jpg)
 
@@ -45,7 +45,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Track roller guards:** Full-length roller guards; None (rollers open)
 - **Exhaust:** Straight stack; Muffler with rain cap
 - **Crusader accent colour:** Crusader red; Hi-Way Yellow; Black; White
-- **Paint scheme:** Caterpillar Hi-Way Yellow, black lettering (factory 1931 on); U.S. Army Olive Drab (military contract); Crusader (white with red crosses); Crusader, own colours (Main colour sets the white); Own colours (Main colour picker sets the paint)
+- **Paint scheme:** Caterpillar Hi-Way Yellow, black lettering (factory 1931 on); U.S. Army Olive Drab (military contract); Crusader; Crusader, your own colors; Custom colors
 - **Engine:** D318 diesel, 66 hp at 1400 rpm (1953, 10A1-705); D318 diesel, 80 hp at 1800 rpm (10A706-1616)
 
 ## Keys
@@ -62,7 +62,7 @@ You can change them in the game's controls menu.
 
 ## Known issues
 
-None that we know of. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
+When it loads the Euclid dump truck, you can see dirt fall through the floor of the box. Nothing is lost. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
 
 ## Model files (i3d)
 
@@ -72,4 +72,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_CaterpillarNo6.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `df776c776e0a2729f8e84a1647126c8ff83314d7d87eed8b2067cc3e0a237976`
+Checksum (SHA-256): `ef03cd16518c173129a7e4d2073aaea3d31600d5ad024b9c9e3207d576e750b9`

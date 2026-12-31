@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_Peterbilt351Tandem.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_Peterbilt351Tandem.zip) (19 MB)
+### [Download WC_FS25_Peterbilt351Tandem.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_Peterbilt351Tandem.zip) (19 MB)
 
-Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Peterbilt 351 tandem tractor (1955), front left](img/peterbilt351_big.jpg)
 
@@ -85,4 +85,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Peterbilt351Tandem.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `8833af6ef8753b82ff16ed9d82f14b922fc3632d40d646b7312355fb1ed22503`
+Checksum (SHA-256): `7871720ad6ad4a2fa35cfbe720b32b6a3db6c17bc9a6d6e269681d273f6fe706`

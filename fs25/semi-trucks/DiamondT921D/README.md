@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_DiamondT921D.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_DiamondT921D.zip) (17 MB)
+### [Download WC_FS25_DiamondT921D.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_DiamondT921D.zip) (17 MB)
 
-Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Diamond T 921-D tandem tractor (1955), front left](img/diamondT921D_big.jpg)
 
@@ -82,4 +82,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_DiamondT921D.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `05250375f5f421fd23af96675eacc54dc622ff78537612fd108574a46703b360`
+Checksum (SHA-256): `e7c07a33778c8fa3702fbfb7c8af2d65de68348438b0ac725a1aaea864cd5622`

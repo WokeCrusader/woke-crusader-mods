@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_Ford600.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_Ford600.zip) (9.9 MB)
+### [Download WC_FS25_Ford600.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_Ford600.zip) (9.9 MB)
 
-Version 0.1.1.1, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford 600 Series (640 / 650 / 660), front left](img/ford600_big.jpg)
 
@@ -33,7 +33,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Model figures on the grille housing:** None; Fitted
 - **Exhaust:** Vertical stack; Under-slung muffler (factory)
 - **Seat:** Pan seat; Cushion seat with back
-- **Paint scheme:** Factory 1955-57: Ford Medium Gray, Ford Red castings; Dealer repaint: Ford White, Ford Red castings; Crusader: white and red; Crusader, own colours; Own colours (use the colour pickers)
+- **Paint scheme:** Factory 1955-57: Ford Medium Gray, Ford Red castings; Dealer repaint: Ford White, Ford Red castings; Crusader; Crusader, your own colors; Custom colors
 - **Front bumper:** None; Grille guard, chrome; Grille guard, red
 - **Rear fenders:** Standard; Grove (orchard) fenders
 - **Rear wheel weights:** Ford pie weights: 6 x 30 lb per wheel; Ford pie weights: 12 x 45 lb per wheel
@@ -60,4 +60,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Ford600.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `4021097f8ee8543458cb4017a646b5a6f982f3d2a1d0072f4cde9298469d83a1`
+Checksum (SHA-256): `3f95f37f93073072017bc6c65de7727ef193724571a59f765ed036dd13b74b11`
