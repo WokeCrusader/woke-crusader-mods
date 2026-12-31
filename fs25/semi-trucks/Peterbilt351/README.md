@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_Peterbilt351.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-23/WC_FS25_Peterbilt351.zip) (236 MB)
+### [Download WC_FS25_Peterbilt351.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-34/WC_FS25_Peterbilt351.zip) (236 MB)
 
-Version 2.1.5.6, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 2.1.5.8, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Peterbilt Model 351, front left](img/peterbilt351_big.jpg)
 
@@ -278,4 +278,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_Peterbilt351.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `b9aad93e34714a570d1dd1623f1d0b0e00006cc34f91892acb3acc2d81cac12a`
+Checksum (SHA-256): `3450c60e51bc7feb8cff6dfc238feb02e9d765265901532e10e3dcd4c48c791e`

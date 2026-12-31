@@ -1,5 +1,14 @@
 # Changelog
 
+## fs25-beta-34, 2026-12-31
+
+The Amish farms and buildings are rebuilt with much more detail and solid walls. The freight house and the stock pens in town and the hog houses got a small repair. The headlights of the Peterbilt 351 light the road and stay on when you switch to high beam.
+
+- Updated: [1950s Plain Settlements & Crossroads (Bolivar)](fs25/maps-and-towns/BolivarAmish/README.md) 0.2.0.3
+- Updated: [1950s Bolivar Town Buildings](fs25/maps-and-towns/BolivarTown/README.md) 0.2.0.3
+- Updated: [Central hog house 24 x 40 ft (30 pigs) (+2 more)](fs25/farm-buildings/HogHouse/README.md) 0.2.0.3
+- Updated: [Peterbilt 280 / 281 / 350 / 351](fs25/semi-trucks/Peterbilt351/README.md) 2.1.5.8
+
 ## fs25-beta-33, 2026-12-31
 
 Headlights on more machines light the road and stay on when you switch to high beam. The same mods get the simpler paint menu, and a machine you already own keeps its old paint. The big trucks and the car trailers have repaired turn signals. On the Caterpillar DW10 and DW20 the driver's hands hold the wheel, you can hire a worker, and a drawbar pulls trailing plows and discs. Horsepower is corrected on the Ford 600 to 900 tractors and others, so a plow that was fine may now be too heavy.

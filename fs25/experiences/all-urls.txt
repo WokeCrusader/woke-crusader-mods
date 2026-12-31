@@ -57,11 +57,11 @@ https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-7
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_BlackHawkSheller.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_BoatTrailer.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-16/WC_FS25_Bolivar1955.zip
-https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BolivarAmish.zip
+https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-34/WC_FS25_BolivarAmish.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BolivarEggs.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BolivarFolk.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_BolivarHomes.zip
-https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_BolivarTown.zip
+https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-34/WC_FS25_BolivarTown.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_BrillionPacker.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_BucyrusErie22B.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_BunkerSiloConcrete.zip
@@ -206,7 +206,7 @@ https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_HayRake.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_HideBaseItems_Mid50s.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_HitMissEngines.zip
-https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_HogHouse.zip
+https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-34/WC_FS25_HogHouse.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_HomeliteChainsaws.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_HoneyWagon.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-29/WC_FS25_HorseBarn.zip
@@ -353,7 +353,7 @@ https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_OntarioSowerM36.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_PeaHarvester.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_Peterbilt281.zip
-https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-23/WC_FS25_Peterbilt351.zip
+https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-34/WC_FS25_Peterbilt351.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_Peterbilt351Tandem.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_PickupBoxTrailer.zip
 https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_PlanetJr.zip

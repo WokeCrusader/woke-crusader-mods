@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Maps, towns and people](../README.md)
 
-### [Download WC_FS25_BolivarAmish.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_BolivarAmish.zip) (114 MB)
+### [Download WC_FS25_BolivarAmish.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-34/WC_FS25_BolivarAmish.zip) (120 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [Everything](../../experiences/all.md).
 
 ![Horse & Buggy at the Rail, front left](img/hitchedBuggy_big.jpg)
 
@@ -142,4 +142,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_BolivarAmish.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `c05673586c9085270ba21f3614e2ebaef0314d8fe7a1cb0483feec7146e9a453`
+Checksum (SHA-256): `43fbb1ccdd4a68916772ff6ef367bba1392f90b55a793f95f4ca486f880e7e8a`
