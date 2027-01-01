@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_MMUB.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_MMUB.zip) (7.3 MB)
+### [Download WC_FS25_MMUB.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-39/WC_FS25_MMUB.zip) (7.3 MB)
 
-Version 0.1.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Minneapolis-Moline UB, front left](img/mmUB_big.jpg)
 
@@ -58,4 +58,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MMUB.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `652e7c739448a13a841548975681ae20fa4725e6f7cb8ea30dcaaebbdaf8a00b`
+Checksum (SHA-256): `f38662f646cbbd7e931acde6b4f488e7a1678b66583fb8ba8c66b91eadc1bb90`

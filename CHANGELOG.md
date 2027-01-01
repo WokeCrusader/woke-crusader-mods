@@ -1,5 +1,23 @@
 # Changelog
 
+## fs25-beta-39, 2027-01-01
+
+GMC 350: grain now falls out of the tipped bed and the small grain door, instead of rising first. Chevrolet Task Force, Advance Design, Panel and Suburban: with the turn signal option, the tail lamps blink on every bed. The optional second tail lamp on the Task Force trucks is now a whole lamp. Tanks: a main gun shot kicks up a dust cloud under and ahead of the muzzle, and no longer along the hull. Farmall M: the rear light also lights the ground when the game's light setting is low. Oliver Super 77 and 88, Minneapolis-Moline UB and ZB, Case SC and 400: the lift arms and rods of the 3-point hitch move together with the lower links and stay joined, with or without a tool, and the top link reaches the pin of the tool.
+
+- Updated: [Case 400](fs25/tractors/Case400/README.md) 0.1.1.4
+- Updated: [Case SC](fs25/tractors/CaseSC/README.md) 0.1.1.4
+- Updated: [Chevrolet Advance Design Pickups (1947-55)](fs25/pickups-and-farm-trucks/Chevrolet_AdvanceDesign/README.md) 1.3.0.9
+- Updated: [Chevrolet Task Force Trucks (1955-57)](fs25/pickups-and-farm-trucks/Chevrolet_TaskForce/README.md) 1.3.0.8
+- Updated: [Chevrolet Suburban Carryall And Panel Delivery (1955-57)](fs25/cars-and-motorbikes/Chevrolet_Vans/README.md) 1.3.0.8
+- Updated: [GMC 350 Grain Truck (1955-57)](fs25/pickups-and-farm-trucks/GMC350/README.md) 0.1.2.12
+- Updated: [GMC 350 Stake / Platform Truck (1955-57)](fs25/pickups-and-farm-trucks/GMC350Stake/README.md) 0.1.2.12
+- Updated: [Minneapolis-Moline UB](fs25/tractors/MMUB/README.md) 0.1.1.4
+- Updated: [Minneapolis-Moline ZB](fs25/tractors/MMZB/README.md) 0.1.1.4
+- Updated: [McCormick Farmall M](fs25/tractors/McCormickFarmallM/README.md) 1.1.1.6
+- Updated: [Oliver Super 77](fs25/tractors/OliverSuper77/README.md) 0.1.1.4
+- Updated: [Oliver Super 88](fs25/tractors/OliverSuper88/README.md) 0.1.1.4
+- Updated: [1950s Tanks: M48A1 Patton and M4A3E8 Sherman](fs25/planes-and-military/Tanks/README.md) 0.1.0.7
+
 ## fs25-beta-38, 2027-01-01
 
 All nine Ford tractors (8N, NAA and the 500 to 900 series): the lift arms, lift rods and lower links of the 3-point hitch now move together and stay joined, with or without a tool. The top link stays on the tractor when you unhook. The hitch point for pulled tools and wagons sits lower, so the drive shaft has more room. The stake beds of the Ford F-100 and F-350 show their rear turn signals solid from every side.

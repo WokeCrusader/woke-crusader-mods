@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Planes, tanks and armory](../README.md)
 
-### [Download WC_FS25_Tanks.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_Tanks.zip) (13 MB)
+### [Download WC_FS25_Tanks.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-39/WC_FS25_Tanks.zip) (13 MB)
 
-Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.7, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 <img src="img/m48a1_small.jpg" width="400" alt="1950s Tanks: M48A1 Patton and M4A3E8 Sherman">
 
@@ -72,4 +72,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Tanks.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `015fc4cf14977d39cd83603c0cdebf287969a4a0ed1de09e8e674bb040371060`
+Checksum (SHA-256): `83644d5f69a8549bba7b05c5bd70c228eac5ae9f57389d2786438a73f0a4df57`

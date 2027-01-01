@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_Chevrolet_AdvanceDesign.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-22/WC_FS25_Chevrolet_AdvanceDesign.zip) (284 MB)
+### [Download WC_FS25_Chevrolet_AdvanceDesign.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-39/WC_FS25_Chevrolet_AdvanceDesign.zip) (285 MB)
 
-Version 1.3.0.8, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.3.0.9, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Chevrolet 3100 Half-Ton Pickup (1947-55), front left](img/chevroletAD3100_front_left.jpg)
 
@@ -268,4 +268,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_Chevrolet_AdvanceDesign.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `b1b6a9d2579fbdf5824c7ce113d06dbbd4a35afbf17c5113705cf597b5e1c213`
+Checksum (SHA-256): `7e62afe8e60c7028316fae5d1f6f3156e06bc8700807d7ecca66fa0f1b637a70`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_GMC350Stake.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_GMC350Stake.zip) (11 MB)
+### [Download WC_FS25_GMC350Stake.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-39/WC_FS25_GMC350Stake.zip) (11 MB)
 
-Version 0.1.2.10, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.2.12, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![GMC 350 Stake / Platform Truck (1955-57), front left](img/gmc350Stake_big.jpg)
 
@@ -78,4 +78,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_GMC350Stake.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `b89c257dac1bd785306e2e5695a3c490e2daeea4d67e3211e53d24fa9453a266`
+Checksum (SHA-256): `fa0c1d242cc102442de10f66cfd700ec432ffd51099ce08821bfe9eddd8af98d`
