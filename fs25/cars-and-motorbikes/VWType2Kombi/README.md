@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_VWType2Kombi.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_VWType2Kombi.zip) (11 MB)
+### [Download WC_FS25_VWType2Kombi.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-40/WC_FS25_VWType2Kombi.zip) (11 MB)
 
-Version 0.1.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Volkswagen Type 2 Kombi (T1 split, 1950s), front left](img/vwType2Kombi_big.jpg)
 
@@ -74,4 +74,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_VWType2Kombi.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `3e4c0923258e12998d0855858ea691cf6692966fe4f9d7b44a7eeec22a99d3c5`
+Checksum (SHA-256): `2e75029f7a186bc8c3101be17b9b7a1697e06dbfe8c476356c2174b0970ac9be`

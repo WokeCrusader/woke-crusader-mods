@@ -1,5 +1,32 @@
 # Changelog
 
+## fs25-beta-40, 2027-01-01
+
+Allis-Chalmers WD: a new version from Big Chowboy. Each engine shows its own parts, and the steering and drawbar choices are visible on the tractor. Mack B-61 dump truck, Peterbilt 280 to 351 and International grain truck: you now see the load fall when you tip the bed. Volkswagen bus and van: the people on the front bench sit lower, so their heads no longer stand above the windows. John Deere 320, 420 and 420W: the model number on the nose is clean. John Deere 50, 60, 70, 520 and 530, and 40 to 430: the rear light also lights the ground when the game's light setting is low. On the John Deere 40, 320 to 430W, 520 and 530, the side stripe and lettering follow the colors you pick with "Crusader, your own colors".
+
+- Updated: [Allis-Chalmers Model WD (1948-53)](fs25/tractors/AllisChalmersWD/README.md) 1.4.0.2
+- Updated: [International R-160 Grain Truck](fs25/pickups-and-farm-trucks/IHGrainTruck/README.md) 0.2.1.9
+- Updated: [International R-160 Log Truck](fs25/pickups-and-farm-trucks/IHLogTruck/README.md) 0.2.1.9
+- Updated: [International R-160 Stake / Platform Truck](fs25/pickups-and-farm-trucks/IHStakeTruck/README.md) 0.2.1.9
+- Updated: [John Deere 320 Standard (1956-58)](fs25/tractors/JohnDeere320/README.md) 1.2.1.11
+- Updated: [John Deere 330 Standard (1958-60)](fs25/tractors/JohnDeere330/README.md) 1.2.1.10
+- Updated: [John Deere 40 Standard (1953-55)](fs25/tractors/JohnDeere40/README.md) 1.2.1.10
+- Updated: [John Deere 420 Standard (1956-58)](fs25/tractors/JohnDeere420/README.md) 1.2.1.11
+- Updated: [John Deere 420W Row-Crop Utility (1956-58)](fs25/tractors/JohnDeere420W/README.md) 1.2.1.11
+- Updated: [John Deere 430 Standard (1958-60)](fs25/tractors/JohnDeere430/README.md) 1.2.1.10
+- Updated: [John Deere 430W Row-Crop Utility (1958-60)](fs25/tractors/JohnDeere430W/README.md) 1.2.1.10
+- Updated: [John Deere 50 (1952-56)](fs25/tractors/JohnDeere50/README.md) 1.3.0.4
+- Updated: [John Deere 520 (1956-58)](fs25/tractors/JohnDeere520/README.md) 1.3.0.4
+- Updated: [John Deere 530 (1958-60)](fs25/tractors/JohnDeere530/README.md) 1.3.0.4
+- Updated: [John Deere 60 (1952-56)](fs25/tractors/JohnDeere60/README.md) 1.3.0.4
+- Updated: [John Deere 70 (1953-56)](fs25/tractors/JohnDeere70/README.md) 1.4.2.4
+- Updated: [John Deere 820](fs25/tractors/JohnDeere820/README.md) 1.5.0.3
+- Updated: [John Deere 830](fs25/tractors/JohnDeere830/README.md) 1.5.0.3
+- Updated: [Mack B-61 Dump](fs25/semi-trucks/MackB61Dump/README.md) 1.1.1.8
+- Updated: [Peterbilt 280 / 281 / 350 / 351](fs25/semi-trucks/Peterbilt351/README.md) 2.1.5.9
+- Updated: [Volkswagen Type 2 Kombi (T1 split, 1950s)](fs25/cars-and-motorbikes/VWType2Kombi/README.md) 0.1.1.4
+- Updated: [Volkswagen Type 2 Panel Van (T1 split, 1950s)](fs25/cars-and-motorbikes/VWType2Panel/README.md) 0.1.1.4
+
 ## fs25-beta-39, 2027-01-01
 
 GMC 350: grain now falls out of the tipped bed and the small grain door, instead of rising first. Chevrolet Task Force, Advance Design, Panel and Suburban: with the turn signal option, the tail lamps blink on every bed. The optional second tail lamp on the Task Force trucks is now a whole lamp. Tanks: a main gun shot kicks up a dust cloud under and ahead of the muzzle, and no longer along the hull. Farmall M: the rear light also lights the ground when the game's light setting is low. Oliver Super 77 and 88, Minneapolis-Moline UB and ZB, Case SC and 400: the lift arms and rods of the 3-point hitch move together with the lower links and stay joined, with or without a tool, and the top link reaches the pin of the tool.

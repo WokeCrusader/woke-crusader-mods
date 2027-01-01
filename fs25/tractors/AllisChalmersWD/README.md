@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_AllisChalmersWD.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-24/WC_FS25_AllisChalmersWD.zip) (126 MB)
+### [Download WC_FS25_AllisChalmersWD.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-40/WC_FS25_AllisChalmersWD.zip) (128 MB)
 
-Version 1.3.0.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.4.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Allis-Chalmers Model WD / WD-45, front left](img/allisChalmersWD_big.jpg)
 
@@ -71,6 +71,20 @@ Nothing else.
 
 ## Version history
 
+Changelog 1.4.0.1:
+- Parts no longer run through each other: engine, steering shaft, lift cylinders, front casting and radiator hoses were gone through on the gasoline, LP gas and Diesel engines, and every shop option against them
+- The oil pressure gauge faces the driver
+- Oil bath air cleaner rebuilt after photos of real WD-45 tractors, gasoline and Diesel: body, cup, wire bail and yellow label
+- Oil filter, generator feet and starter housing corrected in size and place
+- Belt pulley drive, power steering, Char-Lynn steering, 12 volt alternator, Traction Booster gauge, parking brake and Snap-Coupler fitted clear of the parts beside them
+
+Changelog 1.4.0.0:
+- Carburetors rebuilt from measured photos: the small Marvel-Schebler on the WD and the larger one on the WD-45, each with its needles, choke, air hose, fuel line and the governor rod to its throttle
+- Engine block and head brought to their true width on the left side
+- Every part you work on with Iron & Oil Mechanic now sits where it belongs, comes off by itself and shows what is behind it, on the gasoline, LP gas and Diesel engines: filters, hoses, thermostat, water pump, injectors, battery in its box, drain cocks
+- Wheels come off their hubs with disc and nuts, tires come off their rims
+- Holds everything of version 1.3.0.3
+
 Changelog 1.3.0.1:
 - Now holds everything of version 1.0.1.0 too: hand crank, add-on radio, brighter lamps, gearbox tab, driver's feet on the pedals, driver who leans to far controls
 - The hand crank sits on the engine's jaw in the front casting; it is off with front suitcase weights, the live pump and on the Diesel
@@ -118,4 +132,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_AllisChalmersWD.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `58c8b00d5f2e05f22309fa98844b16af24525e2c5f9a7498a27f6d7bf0f1226e`
+Checksum (SHA-256): `987514b9f8af99d75f0d7c38cd422c88c75ca313a9529106f5d417515929ce9a`
