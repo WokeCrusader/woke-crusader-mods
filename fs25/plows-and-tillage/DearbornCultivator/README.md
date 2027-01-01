@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_DearbornCultivator.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_DearbornCultivator.zip) (2.5 MB)
+### [Download WC_FS25_DearbornCultivator.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-37/WC_FS25_DearbornCultivator.zip) (2.5 MB)
 
-Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.19, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford Dearborn 13-2 Two-Row Spring-Shank Cultivator, front left](img/dearbornCultivator_big.jpg)
 
@@ -27,7 +27,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 ## Options in the shop
 
 - **Ground tools:** Reversible double-point shovels; 12 in sweeps
-- **Paint scheme:** Factory 1947-57: Dearborn / Ford Red; Factory 1958-62: Ford Red/Orange; Crusader: white with red crosses; Crusader, own colours; Own colours (colour menus); Crusader: white crosses over your own colors
+- **Paint scheme:** Factory 1947-57: Dearborn / Ford Red; Factory 1958-62: Ford Red/Orange; Crusader; Crusader, your own colors; Own colours (colour menus); Custom colors
 - **Main color:** Ford Red (8N / Dearborn); Ford Red/Orange (1958-62); Ford Medium Gray; White; Green (John Deere style); Persian Orange (Allis-Chalmers style); Harvester Red; Black
 
 ## Also needs
@@ -46,4 +46,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_DearbornCultivator.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `9336eedac30f0ffc548f73a6ad5c74d0367a098539382a23e8fde8e6e47605e8`
+Checksum (SHA-256): `af0c20d6fb3255e8b9e29b00b69426b7fcfe2e47bd8ce435854a64c052695638`

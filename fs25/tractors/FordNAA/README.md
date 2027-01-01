@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_FordNAA.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-32/WC_FS25_FordNAA.zip) (9.7 MB)
+### [Download WC_FS25_FordNAA.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-37/WC_FS25_FordNAA.zip) (9.7 MB)
 
-Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford NAA Golden Jubilee, front left](img/fordNAA_big.jpg)
 
@@ -59,4 +59,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FordNAA.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `03ec3d6fa7d1c2f99a400a5ee2db2a6f2884ade866c7750554d59b909dfb95e9`
+Checksum (SHA-256): `4baa467d7a92b95ceb580323b05797f339df961574eecaa17f9ea205bcb5e604`

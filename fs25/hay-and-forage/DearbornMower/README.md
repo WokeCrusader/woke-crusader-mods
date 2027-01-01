@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Hay, straw and forage](../README.md)
 
-### [Download WC_FS25_DearbornMower.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-13/WC_FS25_DearbornMower.zip) (2.1 MB)
+### [Download WC_FS25_DearbornMower.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-37/WC_FS25_DearbornMower.zip) (2.1 MB)
 
-Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.19, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford Dearborn 14-16 Rear Sickle Mower, front left](img/dearbornMower_big.jpg)
 
@@ -26,7 +26,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ## Options in the shop
 
-- **Paint scheme:** Factory 1947-57: Dearborn / Ford Red; Factory 1958-62: Ford Red/Orange; Crusader: white with red crosses; Crusader, own colours; Own colours (colour menus); Crusader: white crosses over your own colors
+- **Paint scheme:** Factory 1947-57: Dearborn / Ford Red; Factory 1958-62: Ford Red/Orange; Crusader; Crusader, your own colors; Own colours (colour menus); Custom colors
 - **Main color:** Ford Red (8N / Dearborn); Ford Red/Orange (1958-62); Ford Medium Gray; White; Green (John Deere style); Persian Orange (Allis-Chalmers style); Harvester Red; Black
 - **Cutter bar:** 7 ft (14-16); 6 ft (14-15)
 
@@ -46,4 +46,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_DearbornMower.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `8de092151dd56450a18cc394ae0d4d9b224bcc40ca7ae70a54377236a0009efa`
+Checksum (SHA-256): `76d3f607ee17f310e8b41551ca8a458f337ccb75907908c5c48733cca5310213`
