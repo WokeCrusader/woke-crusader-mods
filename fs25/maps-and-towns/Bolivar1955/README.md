@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Maps, towns and people](../README.md)
 
-### [Download WC_FS25_Bolivar1955.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-16/WC_FS25_Bolivar1955.zip) (145 MB)
+### [Download WC_FS25_Bolivar1955.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-30/WC_FS25_Bolivar1955.zip) (146 MB)
 
-Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.8, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [Everything](../../experiences/all.md).
 
 ![Bolivar, Missouri 1955 (4x)](img/preview.jpg)
 
@@ -43,4 +43,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_Bolivar1955.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `6d6319ab1722719e03faa64487853c2c60e2ac300771ff2b9ce44a61ca8cb53c`
+Checksum (SHA-256): `f673772be7a9319194609d1003ad9877fd829f757c1301a699381832e7f56e19`

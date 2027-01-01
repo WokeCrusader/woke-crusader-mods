@@ -1,5 +1,11 @@
 # Changelog
 
+## fs25-beta-30, 2027-01-01
+
+A new version of the Bolivar map. Hills on the country roads are gentler, and 70 farm lanes have gravel. Some short steep streets in town are still there. Silage bales sell at the manure yard and cotton bales at the goods dock. Planes stay visible higher up. The first start with an older save takes about a minute longer, because the ground is changed once. Keep a copy of your save before you update.
+
+- Updated: [Bolivar, Missouri 1955 (4x)](fs25/maps-and-towns/Bolivar1955/README.md) 0.1.0.8
+
 ## fs25-beta-35, 2026-12-31
 
 Headlights on the motorbikes, the Willys CJ-3B, the John Deere harvesters, the Case 320 and the self-propelled root crop machines light the road and stay on when you switch to high beam. The same mods get the simpler paint menu, and a machine you already own keeps its old paint. The Ford F-800 trucks and the GMC 350 have repaired turn signals. The tanks got small repairs.
