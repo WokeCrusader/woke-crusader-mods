@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_Ford900.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-37/WC_FS25_Ford900.zip) (9.7 MB)
+### [Download WC_FS25_Ford900.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-38/WC_FS25_Ford900.zip) (9.7 MB)
 
-Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.7, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford 900 Series row-crop (940 / 950 / 960), front left](img/ford900_big.jpg)
 
@@ -60,4 +60,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Ford900.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `2171e06137f1174217db75d7587c5578cfe8652b5e81cc276562e3f6a40567e5`
+Checksum (SHA-256): `39592410ae75a85563f318f7852f7d051ee939e5a89b6d8549cb72771fed1ace`

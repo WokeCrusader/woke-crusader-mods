@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_Ford801.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-37/WC_FS25_Ford801.zip) (10 MB)
+### [Download WC_FS25_Ford801.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-38/WC_FS25_Ford801.zip) (10 MB)
 
-Version 0.1.1.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.8, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford 801 Powermaster (841 / 851 / 861), front left](img/ford801_big.jpg)
 
@@ -60,4 +60,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Ford801.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `81d06c9311fc5374f1db385dae0f752b104cda5b52670f9ae4bff6f596a64ced`
+Checksum (SHA-256): `a4254d2304520c89a38b8d39863ed28cb75355aa73781c8def0c53cd7cbb5bba`

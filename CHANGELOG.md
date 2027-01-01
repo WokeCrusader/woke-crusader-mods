@@ -1,5 +1,20 @@
 # Changelog
 
+## fs25-beta-38, 2027-01-01
+
+All nine Ford tractors (8N, NAA and the 500 to 900 series): the lift arms, lift rods and lower links of the 3-point hitch now move together and stay joined, with or without a tool. The top link stays on the tractor when you unhook. The hitch point for pulled tools and wagons sits lower, so the drive shaft has more room. The stake beds of the Ford F-100 and F-350 show their rear turn signals solid from every side.
+
+- Updated: [Ford 501 Offset Workmaster (541)](fs25/tractors/Ford501/README.md) 0.1.1.8
+- Updated: [Ford 600 Series (640 / 650 / 660)](fs25/tractors/Ford600/README.md) 0.1.1.7
+- Updated: [Ford 601 Workmaster (641 / 651 / 661)](fs25/tractors/Ford601/README.md) 0.1.1.8
+- Updated: [Ford 700 Series row-crop (740)](fs25/tractors/Ford700/README.md) 0.1.1.7
+- Updated: [Ford 800 Series (840 / 850 / 860)](fs25/tractors/Ford800/README.md) 0.1.1.7
+- Updated: [Ford 801 Powermaster (841 / 851 / 861)](fs25/tractors/Ford801/README.md) 0.1.1.8
+- Updated: [Ford 8N](fs25/tractors/Ford8N/README.md) 0.1.1.8
+- Updated: [Ford 900 Series row-crop (940 / 950 / 960)](fs25/tractors/Ford900/README.md) 0.1.1.7
+- Updated: [Ford NAA Golden Jubilee](fs25/tractors/FordNAA/README.md) 0.1.1.8
+- Updated: [Ford F-Series Trucks (1953-55)](fs25/pickups-and-farm-trucks/Ford_FSeries/README.md) 1.1.0.6
+
 ## fs25-beta-37, 2027-01-01
 
 All nine Ford tractors (8N, NAA and the 500 to 900 series) have a repaired 3-point hitch: the top link now reaches the pin of the tool. The Dearborn rear mower got the pin it was missing, so update the tractors and the Dearborn implements together. The Dearborn plow leaves no unplowed strips between passes, the front loader stops at the ground, and the Dearborn paint menu is simpler. An implement you already own keeps its paint.

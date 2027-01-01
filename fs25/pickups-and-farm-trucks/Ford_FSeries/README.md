@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_Ford_FSeries.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-20/WC_FS25_Ford_FSeries.zip) (383 MB)
+### [Download WC_FS25_Ford_FSeries.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-38/WC_FS25_Ford_FSeries.zip) (383 MB)
 
-Version 1.1.0.5, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.1.0.6, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford F-100 (1953-55), front left](img/fordF100_big.jpg)
 
@@ -261,4 +261,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_Ford_FSeries.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `acadd296d0b93be1fd549f60b4672ef3561f9417723d5f9a610477fb87676c66`
+Checksum (SHA-256): `b827cd7e1b06c647493ce1f2c3ad47f38ec31b2545a828e78edb5272c8538687`

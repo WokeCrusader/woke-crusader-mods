@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_Ford8N.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-37/WC_FS25_Ford8N.zip) (9.4 MB)
+### [Download WC_FS25_Ford8N.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-38/WC_FS25_Ford8N.zip) (9.4 MB)
 
-Version 0.1.1.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.8, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford 8N, front left](img/ford8N_big.jpg)
 
@@ -59,4 +59,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Ford8N.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `c7c39bca9db9dc7f6fb4c425355241a62705a0f382bb46494adf09026892d8b5`
+Checksum (SHA-256): `86dad294cd59714239888c485467e83fbad4d15168c19cec6b02f8e57749a2a5`
