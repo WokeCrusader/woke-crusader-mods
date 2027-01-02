@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_MilkTankTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_MilkTankTrailer.zip) (7.6 MB)
+### [Download WC_FS25_MilkTankTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_MilkTankTrailer.zip) (7.6 MB)
 
-Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.7, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Heil insulated milk transport, front left](img/tft_tankMilk_big.jpg)
 
@@ -56,4 +56,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MilkTankTrailer.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `2e83e39c7bb6626121792adac22c0b8dac43e9ca4c74b00b8e4638e2ca0f7a42`
+Checksum (SHA-256): `e3a51d40b447c5a4db44abecfa7a6065af4b48ccf6217bca87ddff563a7705c2`

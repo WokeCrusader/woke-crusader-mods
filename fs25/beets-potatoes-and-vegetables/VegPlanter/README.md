@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Beets, potatoes, vegetables, cane and fruit](../README.md)
 
-### [Download WC_FS25_VegPlanter.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_VegPlanter.zip) (5.5 MB)
+### [Download WC_FS25_VegPlanter.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_VegPlanter.zip) (5.5 MB)
 
-Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.13, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![McCormick-Deering McCormick Vegetable Planter Units (Cub-474 type), front left](img/vegPlanter_big.jpg)
 
@@ -50,4 +50,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_VegPlanter.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `d775a8bf83c407193a8a64affaba3713c9f000a2fb1c65a6c4fbb919b445eb2c`
+Checksum (SHA-256): `b0bede977af2f388f1593753f0a8b4ba8ef0adcc17cdd16a6ca1c32e834340af`

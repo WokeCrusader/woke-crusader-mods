@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Grain, corn and cotton harvest](../README.md)
 
-### [Download WC_FS25_MH90Combine.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_MH90Combine.zip) (16 MB)
+### [Download WC_FS25_MH90Combine.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_MH90Combine.zip) (16 MB)
 
-Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.13, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Massey-Harris 90 Special Self-Propelled Combine, front left](img/mh90Combine_big.jpg)
 
@@ -70,4 +70,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MH90Combine.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `0bc0006c1833cd28391a5081979b257d3ce5be75b92a668baf9efac2a8ab7cb8`
+Checksum (SHA-256): `9c93fcc40abef012ffb6e53c9258d7fecf90347e18116be5d6c664bc777f8337`

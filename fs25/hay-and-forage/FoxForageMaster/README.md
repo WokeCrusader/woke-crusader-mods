@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Hay, straw and forage](../README.md)
 
-### [Download WC_FS25_FoxForageMaster.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_FoxForageMaster.zip) (3.4 MB)
+### [Download WC_FS25_FoxForageMaster.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_FoxForageMaster.zip) (3.6 MB)
 
-Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.23, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![FOX Forage Master 54B (PTO), front left](img/foxForageMaster_big.jpg)
 
@@ -36,7 +36,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Harvesting unit:** Windrow pickup (54 in); One-row corn unit; 5 ft mower bar with reel
 - **Main color:** 28 choices
 - **Wheel and trim colour:** 18 choices
-- **Paint scheme:** Fox factory: red machine and wheels, aluminium spout; Own colours (uses the colour menus); Crusader
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Fox factory: red machine and wheels, aluminium spout; Custom colors; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -54,4 +55,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FoxForageMaster.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `a10e7c79082133abec98b6d6077d13afebebf807d838028bdf49f584d5011419`
+Checksum (SHA-256): `cf7f9fce05109115edcbdbfb563be36b9a0fbe69877e5a29dc4dbf97680c6464`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_FarmhandF10.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_FarmhandF10.zip) (6.4 MB)
+### [Download WC_FS25_FarmhandF10.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_FarmhandF10.zip) (6.4 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Farmhand F-10 Loader, front left](img/farmhandF10_big.jpg)
 
@@ -41,7 +41,13 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 **Farmhand F-10 Loader**
 
 - **Main color:** Farmhand Red; Oliver Green; Flambeau Red; Prairie Gold; Crusader White
-- **Paint scheme:** Own colours (colour menu); Farmhand Red; Dealer-painted to match: Oliver Green; Dealer-painted to match: Case Flambeau Red; Dealer-painted to match: M-M Prairie Gold; Crusader White
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Own colours (colour menu); Farmhand Red; Dealer-painted to match: Oliver Green; Dealer-painted to match: Case Flambeau Red; Dealer-painted to match: M-M Prairie Gold; Crusader; Crusader, your own colors; Custom colors
+
+**Farmhand Push-off Hay Fork**
+
+- **Main color:** Farmhand Red; Oliver Green; Flambeau Red; Prairie Gold; Crusader White
+- **Paint scheme:** Own colours (colour menu); Farmhand Red; Dealer-painted to match: Oliver Green; Dealer-painted to match: Case Flambeau Red; Dealer-painted to match: M-M Prairie Gold; Crusader; Crusader, your own colors; Custom colors
 
 ## Also needs
 
@@ -59,4 +65,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FarmhandF10.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `9c726dccd9618e9de5091cdeb058093493bb78187995c721f55f96d496253384`
+Checksum (SHA-256): `fcee967f8ce0cfb2c39c3ae0441eacb0810eadbefea62f36971eee588e6112f9`

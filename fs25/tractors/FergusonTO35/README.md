@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_FergusonTO35.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_FergusonTO35.zip) (9.9 MB)
+### [Download WC_FS25_FergusonTO35.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_FergusonTO35.zip) (9.9 MB)
 
-Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.13, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ferguson TO-35, front left](img/fergusonTO35_big.jpg)
 
@@ -59,4 +59,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FergusonTO35.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `660369c0cd9765b1addc5f4e5b75fcc1108948c710784c80ce70e4d9fc929a67`
+Checksum (SHA-256): `c0c0913bbb99d9cda6780a3ada7d79a176b9ce021c1385d08b1a362e729b1b4f`

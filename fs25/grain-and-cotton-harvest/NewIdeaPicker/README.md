@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Grain, corn and cotton harvest](../README.md)
 
-### [Download WC_FS25_NewIdeaPicker.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_NewIdeaPicker.zip) (5.4 MB)
+### [Download WC_FS25_NewIdeaPicker.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_NewIdeaPicker.zip) (5.7 MB)
 
-Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.23, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![New Idea No. 7 One-Row Corn Picker, front left](img/newIdeaPicker7_big.jpg)
 
@@ -35,7 +35,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 - **Main color:** 28 choices
 - **Wheel and trim colour:** 18 choices
-- **Paint scheme:** New Idea factory: green, orange hitch and wheels, aluminium points; Own colours (uses the colour menus); Crusader
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** New Idea factory: green, orange hitch and wheels, aluminium points; Custom colors; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -53,4 +54,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_NewIdeaPicker.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `9458f3e5dde466bff03e779805bc19d829125417694704541ef49b34deb50fd0`
+Checksum (SHA-256): `a03133f1e3558a23af9ffc75241fa09ef2f17a1381b284e138682ad79c24258a`

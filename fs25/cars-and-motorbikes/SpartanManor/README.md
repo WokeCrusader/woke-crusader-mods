@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_SpartanManor.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_SpartanManor.zip) (6.3 MB)
+### [Download WC_FS25_SpartanManor.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_SpartanManor.zip) (6.3 MB)
 
-Version 0.1.0.8, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.12, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Spartan Manor 33 (1955), front left](img/fs50SpartanManor_big.jpg)
 
@@ -62,4 +62,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_SpartanManor.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `98a435d358fff9dc7927af1ef4ed7d0c01804fd367fc237ad26a3b1d0db376f0`
+Checksum (SHA-256): `fe287da9ca9557bc9debbf68f67e6ed09fe99f784b12125c5b257bc1d86d51fe`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_TeardropTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_TeardropTrailer.zip) (3.1 MB)
+### [Download WC_FS25_TeardropTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_TeardropTrailer.zip) (3.1 MB)
 
-Version 0.1.0.8, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.12, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Teardrop trailer (homebuilt, 1950s), front left](img/fs50Teardrop_big.jpg)
 
@@ -63,4 +63,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_TeardropTrailer.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `8dfb2331ed2689c54abb3b089732463bb10b8bc7fbe67a6bdcc06612ce5dfc6c`
+Checksum (SHA-256): `9234cf8830811418696a8c1746a6fdd7c98e9f8ff00a166af5fb59e3e6090a6d`

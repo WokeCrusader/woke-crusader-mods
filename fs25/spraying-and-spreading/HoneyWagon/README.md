@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Spraying and spreading](../README.md)
 
-### [Download WC_FS25_HoneyWagon.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_HoneyWagon.zip) (2.3 MB)
+### [Download WC_FS25_HoneyWagon.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_HoneyWagon.zip) (2.4 MB)
 
-Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.23, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Honey Wagon 500 gal, front left](img/honeyWagon500_big.jpg)
 
@@ -36,7 +36,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Tank:** Steel; Wood (cypress)
 - **Main color:** 28 choices
 - **Wheel and trim colour:** 18 choices
-- **Paint scheme:** Farm shop: green tank, red wheels; Own colours (uses the colour menus); Crusader
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Farm shop: green tank, red wheels; Custom colors; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -54,4 +55,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_HoneyWagon.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `a0c07485ca093b8b75451ca887b699dd75107769f8153eba7961d1923722c1c0`
+Checksum (SHA-256): `0ba77d4071ef46bd5eeb6d83ce30b50b3cf6985503167231ec6748145a97fe59`

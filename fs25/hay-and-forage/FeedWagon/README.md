@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Hay, straw and forage](../README.md)
 
-### [Download WC_FS25_FeedWagon.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_FeedWagon.zip) (4.2 MB)
+### [Download WC_FS25_FeedWagon.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_FeedWagon.zip) (4.4 MB)
 
-Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.23, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Mixer-Feeder Wagon 10 ft, front left](img/feedWagon10_big.jpg)
 
@@ -35,7 +35,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 - **Main color:** 28 choices
 - **Wheel and trim colour:** 18 choices
-- **Paint scheme:** Farm shop: green tank, red wheels; Own colours (uses the colour menus); Crusader
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Farm shop: green tank, red wheels; Custom colors; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -53,4 +54,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FeedWagon.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `3985d7ba0a66d3564879baa78bac63d4738f8c975a8e3e82f331ff3c3cd77ec1`
+Checksum (SHA-256): `d0f10f499cddd98b5e4c9f2382941b6432ff7baace69a5400d881206b30dc29d`

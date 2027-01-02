@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_OliverLoader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_OliverLoader.zip) (5.2 MB)
+### [Download WC_FS25_OliverLoader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_OliverLoader.zip) (5.2 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Oliver Hydraulic Loader, front left](img/oliverLoader_big.jpg)
 
@@ -41,7 +41,13 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 **Oliver Hydraulic Loader**
 
 - **Main color:** Oliver Green; Meadow Green; Clover White; Oliver Red; Oliver Yellow; Industrial Yellow; Black; Crusader White
-- **Paint scheme:** Own colours (colour menu); Factory 1955: Oliver Green; Factory 1958 on: Meadow Green; Crusader White
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Own colours (colour menu); Factory 1955: Oliver Green; Factory 1958 on: Meadow Green; Crusader; Crusader, your own colors; Custom colors
+
+**Oliver Loader Manure Fork**
+
+- **Main color:** Oliver Green; Meadow Green; Clover White; Oliver Red; Oliver Yellow; Industrial Yellow; Black; Crusader White
+- **Paint scheme:** Own colours (colour menu); Factory 1955: Oliver Green; Factory 1958 on: Meadow Green; Crusader; Crusader, your own colors; Custom colors
 
 ## Also needs
 
@@ -59,4 +65,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_OliverLoader.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `be4ef6ce9438a65c4a221198f861288beb947f3275e45c18547d44ca7a44ce4f`
+Checksum (SHA-256): `4008c24830afe6d84701388a9d886a4fcebb50247d37c323cb4766b9598287de`

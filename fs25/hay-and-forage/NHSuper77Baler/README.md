@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Hay, straw and forage](../README.md)
 
-### [Download WC_FS25_NHSuper77Baler.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_NHSuper77Baler.zip) (3.0 MB)
+### [Download WC_FS25_NHSuper77Baler.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_NHSuper77Baler.zip) (3.2 MB)
 
-Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.23, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Newholland New Holland Super 77 P.T.O. Baler, front left](img/nhSuper77_big.jpg)
 
@@ -33,7 +33,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 - **Main color:** 28 choices
 - **Wheel and trim colour:** 18 choices
-- **Paint scheme:** New Holland factory: red, yellow wheels; Own colours (uses the colour menus); Crusader
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** New Holland factory: red, yellow wheels; Custom colors; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -51,4 +52,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_NHSuper77Baler.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `e166e3f3038e74cf63f61bc3e6f43b0ba293ccb55349e3833f62434c0edd38ae`
+Checksum (SHA-256): `2036457b44f99ec05923a77e98f0fe886bb3b5d910aff2738ba8312754c5f192`

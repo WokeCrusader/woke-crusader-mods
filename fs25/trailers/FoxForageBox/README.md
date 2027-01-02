@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_FoxForageBox.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_FoxForageBox.zip) (5.3 MB)
+### [Download WC_FS25_FoxForageBox.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_FoxForageBox.zip) (5.6 MB)
 
-Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.23, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Fox Self-Unloading Forage Box 14 ft (FOX unloader), front left](img/foxForageBox14_big.jpg)
 
@@ -35,7 +35,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 - **Main color:** 28 choices
 - **Wheel and trim colour:** 18 choices
-- **Paint scheme:** Fox factory: red steel and wheels, natural fir box; Own colours (uses the colour menus); Crusader
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Fox factory: red steel and wheels, natural fir box; Custom colors; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -53,4 +54,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FoxForageBox.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `a430f61e6d6994dc673da7ddb066b48dce5706f4e5ef3ba9dfa4a3c024f28599`
+Checksum (SHA-256): `54b77f8d3b7e7bc1b50f10312a23c77a0441e1ed440d5d07936da0b9c2f39de4`

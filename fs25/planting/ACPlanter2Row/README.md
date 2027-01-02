@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Planting and seeding](../README.md)
 
-### [Download WC_FS25_ACPlanter2Row.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_ACPlanter2Row.zip) (5.4 MB)
+### [Download WC_FS25_ACPlanter2Row.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_ACPlanter2Row.zip) (5.4 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.8, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Allis-Chalmers Rear-Mounted Drill Planter (2-row), front left](img/acPlanter2RowRear_big.jpg)
 
@@ -27,7 +27,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ## Options in the shop
 
-- **Paint scheme:** Own colors (color menus); Crusader
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
 - **Main color:** Allis-Chalmers Persian Orange (1929-61); Persian Orange, sun-faded; Allis-Chalmers Persian Orange No. 2 (1960-77); Allis-Chalmers Yellow (industrial); Allis-Chalmers Green (pre-1929); Allis-Chalmers Cream; Allis-Chalmers Black; Crusader White; Crusader Red
 
 ## Also needs
@@ -46,4 +47,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_ACPlanter2Row.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `8831c8cb01bf2dc655373ce3a0626f06fdce863bf7eddb014689d0df38ea2dc1`
+Checksum (SHA-256): `0c5b2678dda34233de75f21cfbf77f917a0b01a907b1348a291cfe0fdc83759f`

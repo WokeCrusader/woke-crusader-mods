@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_StoneBoat.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_StoneBoat.zip) (870 KB)
+### [Download WC_FS25_StoneBoat.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_StoneBoat.zip) (894 KB)
 
-Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.23, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Stone Boat, front left](img/stoneBoat_big.jpg)
 
@@ -42,4 +42,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_StoneBoat.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `35678fb1145897988f7741493fed315616dac5ef506e2243dfdbcbbfd994f1ad`
+Checksum (SHA-256): `5edd784846156dbf4e1283c62862f6d2d8ad203ec00c9b20bf0dc6ad9b4b6ac7`

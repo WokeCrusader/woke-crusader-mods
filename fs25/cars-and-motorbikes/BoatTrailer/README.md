@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_BoatTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_BoatTrailer.zip) (3.1 MB)
+### [Download WC_FS25_BoatTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_BoatTrailer.zip) (3.1 MB)
 
-Version 0.1.0.8, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.12, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Shoreline Boat trailer with 17 ft runabout (1950s), front left](img/fs50BoatTrailer_big.jpg)
 
@@ -63,4 +63,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_BoatTrailer.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `cd45eca0e820fb7df7b1c1c0ef1676efa3d3927275cb748c95f2888be9b73e6b`
+Checksum (SHA-256): `1076c4f56d87cfb0103e21347334c28f5c110c640374debcfc3c72b64629c39e`

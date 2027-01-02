@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Spraying and spreading](../README.md)
 
-### [Download WC_FS25_FriendSprayers.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_FriendSprayers.zip) (4.2 MB)
+### [Download WC_FS25_FriendSprayers.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_FriendSprayers.zip) (4.9 MB)
 
-Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.23, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Friend NT 200 Tractor Trailer Sprayer, front left](img/friendSprayerNT200_big.jpg)
 
@@ -43,7 +43,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Tank:** Wood (cypress); Steel
 - **Main color:** 28 choices
 - **Wheel and trim colour:** 18 choices
-- **Paint scheme:** Friend factory: Friend Red, red wheels; Own colours (uses the colour menus); Crusader
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Friend factory: Friend Red, red wheels; Custom colors; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -61,4 +62,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FriendSprayers.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `2ddbedf85edb1c06cbb19b26261d8d966bd66a72ad5d098f10988c17b2fe95f1`
+Checksum (SHA-256): `0e387bef628abd174de4dadcbe4864330015b7eda3bff977650833797c1ed146`

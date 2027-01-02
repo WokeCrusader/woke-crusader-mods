@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Beets, potatoes, vegetables, cane and fruit](../README.md)
 
-### [Download WC_FS25_OlsonRotoBeater.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_OlsonRotoBeater.zip) (6.5 MB)
+### [Download WC_FS25_OlsonRotoBeater.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_OlsonRotoBeater.zip) (6.5 MB)
 
-Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.13, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Olson Roto-Beater, front left](img/rotobeater_big.jpg)
 
@@ -53,4 +53,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_OlsonRotoBeater.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `317cac8095232e67542e565ac3a30cb5be18a9336379e423c3612a203935a6b4`
+Checksum (SHA-256): `ec9c9196ebc92e7f68e6623321a3d1ac7e2fd61061d1f6cc1b1559824b8d0d4c`

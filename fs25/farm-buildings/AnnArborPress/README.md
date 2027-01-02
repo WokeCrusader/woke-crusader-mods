@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Farm buildings](../README.md)
 
-### [Download WC_FS25_AnnArborPress.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_AnnArborPress.zip) (2.3 MB)
+### [Download WC_FS25_AnnArborPress.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_AnnArborPress.zip) (2.4 MB)
 
-Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.23, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ann Arbor Stationary Hay Press (display), front left](img/annArborPress_big.jpg)
 
@@ -36,4 +36,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_AnnArborPress.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `24f3ccd642ee549614621cc5fdadfdbce60767a5d6ba9e337587dc39d7321696`
+Checksum (SHA-256): `0239c1f86b772431814cc2983f11c7ea894345caedf5c1aca298baa7284b48f5`

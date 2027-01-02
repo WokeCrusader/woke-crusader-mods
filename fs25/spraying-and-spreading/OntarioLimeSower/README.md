@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Spraying and spreading](../README.md)
 
-### [Download WC_FS25_OntarioLimeSower.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_OntarioLimeSower.zip) (2.2 MB)
+### [Download WC_FS25_OntarioLimeSower.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_OntarioLimeSower.zip) (2.3 MB)
 
-Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.23, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ontario Style H Lime Sower 9x6, front left](img/ontarioLimeSower_9x6_big.jpg)
 
@@ -39,7 +39,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 **Ontario Style H Lime Sower 9x6**
 
 - **Main color:** 28 choices
-- **Paint scheme:** Ontario factory: Ontario Red; Own colours (uses the colour menus); Crusader
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Ontario factory: Ontario Red; Custom colors; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -57,4 +58,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_OntarioLimeSower.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `27c655f75c83d00d9eb8cbd638993864fc3ffb85143db441127f8f2399f6f080`
+Checksum (SHA-256): `8b4bb6307a1074a72c97071a39b6c26cca95b4068154b45e173a99c0d05da9b0`

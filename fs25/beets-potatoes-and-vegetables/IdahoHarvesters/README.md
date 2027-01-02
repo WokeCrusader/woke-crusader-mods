@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Beets, potatoes, vegetables, cane and fruit](../README.md)
 
-### [Download WC_FS25_IdahoHarvesters.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_IdahoHarvesters.zip) (11 MB)
+### [Download WC_FS25_IdahoHarvesters.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_IdahoHarvesters.zip) (11 MB)
 
-Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.13, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Farm-built Idaho Two-Row Bulk Potato Harvester, front left](img/idahoHarvester_big.jpg)
 
@@ -60,4 +60,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_IdahoHarvesters.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `71bc631ea028ac41960236ce0523771a539c785f8c302f6f3e7b9822c3f3bebe`
+Checksum (SHA-256): `56aeef0727491623f8e3dd7f5ccad5878a9a4ff1954021e9e6dbb8c156ec32b5`

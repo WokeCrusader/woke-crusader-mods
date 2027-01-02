@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_MasseyHarris44.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_MasseyHarris44.zip) (8.5 MB)
+### [Download WC_FS25_MasseyHarris44.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_MasseyHarris44.zip) (8.5 MB)
 
-Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.13, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Massey-Harris 44 Special, front left](img/masseyHarris44_big.jpg)
 
@@ -56,4 +56,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MasseyHarris44.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `71d5c1cb647935a3a721174ddeef2b9774ac37e876b994846b9632f2a43448ce`
+Checksum (SHA-256): `279b13081d3a21d75e289257e2ebe8c5c292240e5e5a76d2c43311e356ccedf4`

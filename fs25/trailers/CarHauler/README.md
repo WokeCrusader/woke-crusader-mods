@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_CarHauler.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_CarHauler.zip) (6.5 MB)
+### [Download WC_FS25_CarHauler.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_CarHauler.zip) (6.6 MB)
 
-Version 0.1.0.8, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.12, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Prairie Trailer Co. Car hauler / equipment trailer (1950s), front left](img/fs50CarHauler_big.jpg)
 
@@ -61,4 +61,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_CarHauler.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `b0d5ec79baa8e8614135d9e518ce13e4a8863a7372959d89714d07d362ab6302`
+Checksum (SHA-256): `78000c8f1c7154c02916ef28a4fa635d094e47afaf96221830917e35f892e532`

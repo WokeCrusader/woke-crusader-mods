@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_BushHog12.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_BushHog12.zip) (863 KB)
+### [Download WC_FS25_BushHog12.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_BushHog12.zip) (893 KB)
 
-Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.23, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Bush Hog Model 12 (5 ft), front left](img/bushHog12_big.jpg)
 
@@ -31,7 +31,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Wheels:** No tail wheel; Tail wheel
 - **Main color:** 28 choices
 - **Wheel and trim colour:** 18 choices
-- **Paint scheme:** Bush Hog: red deck, yellow lettering; Own colours (uses the colour menus); Crusader
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Bush Hog: red deck, yellow lettering; Custom colors; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -49,4 +50,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_BushHog12.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `c8078d3ba9c663595828f6cdc8ea3c8da155d5d95f93a5e804b4bafb62b2f5ed`
+Checksum (SHA-256): `ee6df0e207b9bd7851f0b03b27cdba9fdb59b82368991f369aad0435123109f8`

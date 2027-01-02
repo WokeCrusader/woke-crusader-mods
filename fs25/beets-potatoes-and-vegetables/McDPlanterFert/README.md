@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Beets, potatoes, vegetables, cane and fruit](../README.md)
 
-### [Download WC_FS25_McDPlanterFert.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_McDPlanterFert.zip) (5.8 MB)
+### [Download WC_FS25_McDPlanterFert.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_McDPlanterFert.zip) (5.8 MB)
 
-Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.13, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![McCormick-Deering Two-Row Potato Planter (fertilizer attachment), front left](img/mcdPlanterFert_big.jpg)
 
@@ -50,4 +50,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_McDPlanterFert.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `7a632f0e8972b5e797eade100e73ab6facfe09809225ab6b7177a343eb81fd5f`
+Checksum (SHA-256): `85e3c34c630c9e1021e26d6fca13474195a7852962e94da84c5dbba68ec71b99`

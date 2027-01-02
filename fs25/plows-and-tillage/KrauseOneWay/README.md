@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_KrauseOneWay.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_KrauseOneWay.zip) (2.3 MB)
+### [Download WC_FS25_KrauseOneWay.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_KrauseOneWay.zip) (2.4 MB)
 
-Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.23, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Krause One-Way Disc Plow 10 ft, front left](img/krauseOneWay10_big.jpg)
 
@@ -35,7 +35,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 - **Main color:** 28 choices
 - **Wheel and trim colour:** 18 choices
-- **Paint scheme:** Krause: red frame and wheels; Own colours (uses the colour menus); Crusader
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Krause: red frame and wheels; Custom colors; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -53,4 +54,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_KrauseOneWay.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `bf4415c55bac9dfa1399d89dd51776a23c664649c2d160415d461f403b67cfc9`
+Checksum (SHA-256): `c9519604549c9b9387259b4dc010fe6dc4532430091cf0e265549e96836363e1`

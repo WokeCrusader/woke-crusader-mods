@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Beets, potatoes, vegetables, cane and fruit](../README.md)
 
-### [Download WC_FS25_GrapeHarvester.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_GrapeHarvester.zip) (6.3 MB)
+### [Download WC_FS25_GrapeHarvester.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_GrapeHarvester.zip) (6.3 MB)
 
-Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.13, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Chisholm-Ryder Grape Harvester (late-50s research, early-60s production), front left](img/grapeHarvester_big.jpg)
 
@@ -49,4 +49,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_GrapeHarvester.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `e67774b81361fc3cf9a0ff3205d0787dc28c542797b4b31ea4796dffef92e690`
+Checksum (SHA-256): `3f1837cbb8c8d33337be51411c9e66e8b0daa52bc0740029a533b719c1d9e9ce`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Beets, potatoes, vegetables, cane and fruit](../README.md)
 
-### [Download WC_FS25_Marbeet2Row.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_Marbeet2Row.zip) (9.6 MB)
+### [Download WC_FS25_Marbeet2Row.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_Marbeet2Row.zip) (9.6 MB)
 
-Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.13, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Marbeet 2-Row Beet Harvester, front left](img/marbeet2Row_big.jpg)
 
@@ -49,4 +49,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Marbeet2Row.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `4d586a1a81202fa63219e5790e67280b399c55d5b792767beeeda1ead884333e`
+Checksum (SHA-256): `a888b62e530770f62ca6ccc019cf1d372ca6214890c1abab5d5a05289d5d4f94`

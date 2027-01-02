@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Beets, potatoes, vegetables, cane and fruit](../README.md)
 
-### [Download WC_FS25_CanePlantingWagon.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-35/WC_FS25_CanePlantingWagon.zip) (8.3 MB)
+### [Download WC_FS25_CanePlantingWagon.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_CanePlantingWagon.zip) (8.3 MB)
 
-Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.13, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Farm-built Cane Planting Wagon (hand-drop crew), front left](img/canePlantingWagon_big.jpg)
 
@@ -49,4 +49,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_CanePlantingWagon.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `c061ab03570c786aab8feef3fd9fadd02e0cb4bf9470e5b7f9435a36f1b396fd`
+Checksum (SHA-256): `6d42cb002933309f385efdbd0aaeec509e86f7373023b88a285e631bb32ab2c6`

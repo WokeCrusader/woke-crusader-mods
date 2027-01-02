@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_MilkCanTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_MilkCanTrailer.zip) (2.6 MB)
+### [Download WC_FS25_MilkCanTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_MilkCanTrailer.zip) (2.7 MB)
 
-Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.23, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Milk-Can Trailer, 16 cans, front left](img/milkCanTrailer16_big.jpg)
 
@@ -35,7 +35,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 - **Main color:** 28 choices
 - **Wheel and trim colour:** 18 choices
-- **Paint scheme:** Farm shop: green tank, red wheels; Own colours (uses the colour menus)
+- **Crusader second color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Farm shop: green tank, red wheels; Custom colors; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -53,4 +54,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MilkCanTrailer.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `9409faca6158ca1304f0aff75213c50c45310d098aae5ec92bd95d8314871672`
+Checksum (SHA-256): `1b2d783ce9f55798a5a940c76e43441b17ecf785fcff7c1e7624120e7226dbc3`

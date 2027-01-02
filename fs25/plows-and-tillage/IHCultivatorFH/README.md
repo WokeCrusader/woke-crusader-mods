@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_IHCultivatorFH.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_IHCultivatorFH.zip) (4.1 MB)
+### [Download WC_FS25_IHCultivatorFH.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_IHCultivatorFH.zip) (4.1 MB)
 
-Version 0.1.0.12, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.26, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![McCormick Fast-Hitch Tool-Bar Cultivator, front left](img/ihCultivatorFH_big.jpg)
 
@@ -28,7 +28,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 - **Rows:** 2 rows (40 in); 4 rows (40 in)
 - **Ground tools:** Reversible shovels; 9 in sweeps
-- **Paint scheme:** Own colours (colour menus); Factory 1937-57: all Harvester Red; Factory 1958-60: IH Red No. 201; McCormick-Deering Gray, Harvester Red wheels (pre-1937 style); 1950 white demonstrator style: IH White No. 901, red wheels; IH 2150 Red (1961 on, restorer red); Crusader
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Own colours (colour menus); Factory 1937-57: all Harvester Red; Factory 1958-60: IH Red No. 201; McCormick-Deering Gray, Harvester Red wheels (pre-1937 style); 1950 white demonstrator style: IH White No. 901, red wheels; IH 2150 Red (1961 on, restorer red); Crusader; Crusader, your own colors; Custom colors
 - **Main color:** Harvester Red (IH No. 50); IH Red No. 201 (1958); IH 2150 Red (1961 on); IH White No. 901; McCormick-Deering Gray; John Deere Green (repaint); Persian Orange (repaint); Ford Gray (repaint); Black; Crusader white; Crusader red
 - **Rim color:** Harvester Red (IH No. 50); IH Red No. 201 (1958); IH 2150 Red (1961 on); IH White No. 901; McCormick-Deering Gray; John Deere Green (repaint); Persian Orange (repaint); Ford Gray (repaint); Black
 
@@ -48,4 +49,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_IHCultivatorFH.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `a383e473977b379a98fc13eb687f2a1ddb7ae9d8e12973342ce7ff33e2cf96f2`
+Checksum (SHA-256): `0957a88ee0bd2408b2290810ee04e8284cb3f0cdeaa6fa210436941716a2b3f7`

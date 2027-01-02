@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_PortableElevator.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_PortableElevator.zip) (8.7 MB)
+### [Download WC_FS25_PortableElevator.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_PortableElevator.zip) (9.3 MB)
 
-Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.23, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Little Giant Portable Elevator 32 ft, front left](img/lgElevator32_big.jpg)
 
@@ -35,7 +35,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 - **Main color:** 28 choices
 - **Wheel and trim colour:** 18 choices
-- **Paint scheme:** Little Giant: red frame, galvanized trough, yellow wheels (assumed, unverified); Own colours (uses the colour menus)
+- **Crusader second color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Little Giant: red frame, galvanized trough, yellow wheels (assumed, unverified); Custom colors; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -53,4 +54,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_PortableElevator.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `aca0dadd480ca98b3631ca6beaa1452586829dfa94f47e90cc2eb2f4007225e5`
+Checksum (SHA-256): `841f127bfd4b5e6c12318c817c32e08dcc2220365f9027485efb71693e274431`

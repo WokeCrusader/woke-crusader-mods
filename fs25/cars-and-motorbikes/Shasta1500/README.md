@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_Shasta1500.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_Shasta1500.zip) (4.9 MB)
+### [Download WC_FS25_Shasta1500.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_Shasta1500.zip) (4.9 MB)
 
-Version 0.1.0.8, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.12, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Shasta 1500 (1955), front left](img/fs50Shasta1500_big.jpg)
 
@@ -63,4 +63,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_Shasta1500.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `8b71e90699b8806f8a23e33c712da30ace41a3009c68cb32a3dca6259f2d83ae`
+Checksum (SHA-256): `f057609d43301217059ec8cde50cc44370c4b26593995b23962510fad8d5f747`

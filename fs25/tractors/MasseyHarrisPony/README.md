@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_MasseyHarrisPony.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_MasseyHarrisPony.zip) (7.8 MB)
+### [Download WC_FS25_MasseyHarrisPony.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_MasseyHarrisPony.zip) (7.8 MB)
 
-Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.13, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Massey-Harris Pony, front left](img/masseyHarrisPony_big.jpg)
 
@@ -55,4 +55,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MasseyHarrisPony.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `7dd007624b6feb25b5b7122245b7f47c9ff185f554e6e3ea42677f94ca1eca43`
+Checksum (SHA-256): `f5b2670803d2f4a08e7035460ebe074d2cdd03d1d8254b0a01551f007a2ef37d`

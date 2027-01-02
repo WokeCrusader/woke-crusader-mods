@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_CaseLoader151.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-10/WC_FS25_CaseLoader151.zip) (4.9 MB)
+### [Download WC_FS25_CaseLoader151.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_CaseLoader151.zip) (4.9 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![J.I. Case Case No. 151 Loader, front left](img/caseLoader151_big.jpg)
 
@@ -41,7 +41,13 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 **J.I. Case Case No. 151 Loader**
 
 - **Main color:** Flambeau Red; Desert Sunset; Cream; Industrial Yellow; Black; Crusader White
-- **Paint scheme:** Own colours (colour menu); Factory to 1955: Flambeau Red; Factory 1955 on: Desert Sunset; Crusader White
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Own colours (colour menu); Factory to 1955: Flambeau Red; Factory 1955 on: Desert Sunset; Crusader; Crusader, your own colors; Custom colors
+
+**J.I. Case Case Loader Manure Fork**
+
+- **Main color:** Flambeau Red; Desert Sunset; Cream; Industrial Yellow; Black; Crusader White
+- **Paint scheme:** Own colours (colour menu); Factory to 1955: Flambeau Red; Factory 1955 on: Desert Sunset; Crusader; Crusader, your own colors; Custom colors
 
 ## Also needs
 
@@ -59,4 +65,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_CaseLoader151.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `aeba33ff94312b4f9f073a63115237f568e223fa73eca35b5275b9c696ca177c`
+Checksum (SHA-256): `5b0fcfa9f2ecdc4c0ee5febc4f42aeb7cc4beb353203d574c81bd8bfcc1aedbd`

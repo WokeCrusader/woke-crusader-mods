@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_DunhamCultiPacker10.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_DunhamCultiPacker10.zip) (1.4 MB)
+### [Download WC_FS25_DunhamCultiPacker10.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_DunhamCultiPacker10.zip) (1.4 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.9, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Dunham Culti-Packer, 10 ft double gang, front left](img/tfs_dunhamCultiPacker10_big.jpg)
 
@@ -22,17 +22,16 @@ Pull-type double-gang soil packer (The Dunham Company, Berea, Ohio): wedge-edge 
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Dunham Culti-Packer, 10 ft double gang, rear right](img/tfs_dunhamCultiPacker10_rear_big.jpg)
 
 ## Options in the shop
 
-- **Main color:** 33 choices
+- **Main color:** 35 choices
 - **Wheel and trim colour:** 25 choices
-- **Paint scheme:** Dunham: red frame, black wheels (assumed, unverified); Own colours (uses the colour menus)
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Dunham: red frame, black wheels (assumed, unverified); Custom colors; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -50,4 +49,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_DunhamCultiPacker10.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `8379583a27fdda47093a9f1ec0f393040baa5498d56eb49a68e9bd6ef2767ac9`
+Checksum (SHA-256): `f8136cb006e547fc0ae1c7c05f80f2d7edf40c58d1bb410563dcfa9ea7b63dc8`

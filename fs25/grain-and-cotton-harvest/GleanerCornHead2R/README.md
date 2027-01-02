@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Grain, corn and cotton harvest](../README.md)
 
-### [Download WC_FS25_GleanerCornHead2R.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_GleanerCornHead2R.zip) (1.5 MB)
+### [Download WC_FS25_GleanerCornHead2R.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_GleanerCornHead2R.zip) (1.5 MB)
 
-Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.7, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Gleaner Baldwin Model A Two-Row Corn Head (40 in rows), front left](img/tfh_gleanerCornHead2R_big.jpg)
 
@@ -45,4 +45,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_GleanerCornHead2R.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `62fe6651e336cc0b4ab183291a6409f37973fd6ddc93a22da4124bb49cd77a7b`
+Checksum (SHA-256): `40c960751a5593413a297e0b163e63122ddeec3366063d69a0e82753f5da7e90`

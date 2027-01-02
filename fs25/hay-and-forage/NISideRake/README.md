@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Hay, straw and forage](../README.md)
 
-### [Download WC_FS25_NISideRake.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_NISideRake.zip) (1.0 MB)
+### [Download WC_FS25_NISideRake.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_NISideRake.zip) (1.0 MB)
 
-Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.23, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![New Idea Side-Delivery Rake, front left](img/niSideRake_big.jpg)
 
@@ -28,7 +28,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 - **Main color:** 28 choices
 - **Wheel and trim colour:** 18 choices
-- **Paint scheme:** New Idea factory: orange frame, green reel, basket and wheels; Own colours (uses the colour menus); Crusader
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** New Idea factory: orange frame, green reel, basket and wheels; Custom colors; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -46,4 +47,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_NISideRake.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `f01c95ac3099d0eeddefbb9a45bdb7077e2cd853ead513502854bbf25d4ce2b6`
+Checksum (SHA-256): `cac0b03d96e7ceb84502c6a2f4fd26ef7fdc8770494733cdd67056372f79bc70`

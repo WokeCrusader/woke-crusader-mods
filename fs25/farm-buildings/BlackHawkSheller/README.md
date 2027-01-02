@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Farm buildings](../README.md)
 
-### [Download WC_FS25_BlackHawkSheller.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_BlackHawkSheller.zip) (2.3 MB)
+### [Download WC_FS25_BlackHawkSheller.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_BlackHawkSheller.zip) (2.4 MB)
 
-Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.23, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Black Hawk Corn Sheller (display), front left](img/blackHawkSheller_big.jpg)
 
@@ -36,4 +36,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_BlackHawkSheller.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `6b0294f8f8764ab8adb6bc903f750b293e75591b90af9b81ffd5d65665f6639f`
+Checksum (SHA-256): `cbae9a7ec7067b62b7eb4b5fc0c25e4cd8da29c8df79e15eee8db1979ff79bc2`

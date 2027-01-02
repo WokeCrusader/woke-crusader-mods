@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Hay, straw and forage](../README.md)
 
-### [Download WC_FS25_MeyerBaleLoader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_MeyerBaleLoader.zip) (3.9 MB)
+### [Download WC_FS25_MeyerBaleLoader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_MeyerBaleLoader.zip) (4.0 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.9, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Meyer Bale Loader, 6 ft 9 in deck, front left](img/tfs_meyerBaleLoader81_big.jpg)
 
@@ -21,8 +21,6 @@ In this mod: Meyer Bale Loader, 6 ft 9 in deck, Meyer Bale Loader, 11 ft deck.
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Meyer Bale Loader, 6 ft 9 in deck, rear right](img/tfs_meyerBaleLoader81_rear_big.jpg)
@@ -35,9 +33,10 @@ The pictures show our newest build. The download can be a little older until tha
 
 **Meyer Bale Loader, 6 ft 9 in deck**
 
-- **Main color:** 33 choices
+- **Main color:** 35 choices
 - **Wheel and trim colour:** 25 choices
-- **Paint scheme:** Meyer: red, aluminium wheel (assumed, unverified); Own colours (uses the colour menus)
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Meyer: red, aluminium wheel (assumed, unverified); Custom colors; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -55,4 +54,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MeyerBaleLoader.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `8db0d7edc43ab74c33541b031dbe6bd62377e8dd9542c8708d3ad61b95fa510c`
+Checksum (SHA-256): `f2fb13d1a97d7e6d75fe00656060042b2a6f80956ffa515688f30b8fd8346053`

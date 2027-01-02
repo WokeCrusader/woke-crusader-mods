@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_GehlForageBox.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-1/WC_FS25_GehlForageBox.zip) (5.1 MB)
+### [Download WC_FS25_GehlForageBox.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_GehlForageBox.zip) (5.1 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.9, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Gehl PTO Forage Box 14 ft, 4 ft sides, two beaters, front left](img/tfs_gehlForageBox14_big.jpg)
 
@@ -21,8 +21,6 @@ In this mod: Gehl PTO Forage Box 14 ft, 4 ft sides, two beaters, Gehl PTO Forage
 
 Prices are in the game's own currency, before the Era Pricing mod changes them.
 
-The pictures show our newest build. The download can be a little older until that build has passed its tests.
-
 ## More pictures
 
 ![Gehl PTO Forage Box 14 ft, 4 ft sides, two beaters, rear right](img/tfs_gehlForageBox14_rear_big.jpg)
@@ -35,9 +33,10 @@ The pictures show our newest build. The download can be a little older until tha
 
 **Gehl PTO Forage Box 14 ft, 4 ft sides, two beaters**
 
-- **Main color:** 33 choices
+- **Main color:** 35 choices
 - **Wheel and trim colour:** 25 choices
-- **Paint scheme:** Gehl: red box and wheels (assumed, unverified); Own colours (uses the colour menus)
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Gehl: red box and wheels (assumed, unverified); Custom colors; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -55,4 +54,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_GehlForageBox.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `bd424e30ff6972cd4e4617b95286e8404a164c2f225f126e0c280688482540e9`
+Checksum (SHA-256): `049857f576a5de9e1706701c2c11c71a6fbd355adb53ed8468ea7ce997d8471f`

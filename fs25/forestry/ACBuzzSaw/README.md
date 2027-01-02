@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Forestry](../README.md)
 
-### [Download WC_FS25_ACBuzzSaw.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_ACBuzzSaw.zip) (5.5 MB)
+### [Download WC_FS25_ACBuzzSaw.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_ACBuzzSaw.zip) (5.5 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.8, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Allis-Chalmers Buzz Saw (26 in), front left](img/acBuzzSaw_big.jpg)
 
@@ -28,7 +28,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 ## Options in the shop
 
-- **Paint scheme:** Own colors (color menus); Crusader
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
 - **Main color:** Allis-Chalmers Persian Orange (1929-61); Persian Orange, sun-faded; Allis-Chalmers Persian Orange No. 2 (1960-77); Allis-Chalmers Yellow (industrial); Allis-Chalmers Green (pre-1929); Allis-Chalmers Cream; Allis-Chalmers Black; Crusader White; Crusader Red
 
 ## Also needs
@@ -47,4 +48,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_ACBuzzSaw.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `0f2817d031dfefad5fa62da9cfbe355e8a6de31bb7c19d2433f216cb6fa65246`
+Checksum (SHA-256): `c5008df2be513f249440f235d4903f956a439d4608a295fbf892cd0e56092010`

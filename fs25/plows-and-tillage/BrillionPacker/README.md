@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_BrillionPacker.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_BrillionPacker.zip) (2.9 MB)
+### [Download WC_FS25_BrillionPacker.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_BrillionPacker.zip) (3.1 MB)
 
-Version 0.1.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.23, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Brillion Cultipacker 8 ft, front left](img/brillionPacker8_big.jpg)
 
@@ -34,7 +34,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 **Brillion Cultipacker 8 ft**
 
 - **Main color:** 28 choices
-- **Paint scheme:** Brillion: red frame, natural cast rings; Own colours (uses the colour menus); Crusader
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Brillion: red frame, natural cast rings; Custom colors; Crusader; Crusader, your own colors
 
 ## Also needs
 
@@ -52,4 +53,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_BrillionPacker.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `c64806bbc5ea1f44605bdf2d807684f16933e8854ed3d1aa7675a55ba12f3add`
+Checksum (SHA-256): `58f627f4ccb2a6cc1b08ae895c2bd0f812ea86fd8fb655a933a171cd7dfa4808`

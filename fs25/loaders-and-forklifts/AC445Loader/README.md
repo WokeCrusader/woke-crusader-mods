@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_AC445Loader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_AC445Loader.zip) (1.9 MB)
+### [Download WC_FS25_AC445Loader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-42/WC_FS25_AC445Loader.zip) (1.9 MB)
 
-Version 0.1.0.0, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.8, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Allis-Chalmers 445 Loader, front left](img/ac445Loader_big.jpg)
 
@@ -39,12 +39,14 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 **Allis-Chalmers 445 Loader**
 
 - **Bucket control:** Hydraulic bucket cylinders (445); Mechanical trip bucket (early WD loader)
-- **Paint scheme:** Own colors (color menus); Crusader
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
 - **Main color:** Allis-Chalmers Persian Orange (1929-61); Persian Orange, sun-faded; Allis-Chalmers Persian Orange No. 2 (1960-77); Allis-Chalmers Yellow (industrial); Allis-Chalmers Green (pre-1929); Allis-Chalmers Cream; Allis-Chalmers Black; Crusader White; Crusader Red
 
 **Allis-Chalmers 7 ft Loader Bucket**
 
-- **Paint scheme:** Own colors (color menus); Crusader
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
 - **Main color:** Allis-Chalmers Persian Orange (1929-61); Persian Orange, sun-faded; Allis-Chalmers Persian Orange No. 2 (1960-77); Allis-Chalmers Yellow (industrial); Allis-Chalmers Green (pre-1929); Allis-Chalmers Cream; Allis-Chalmers Black; Crusader White; Crusader Red
 
 ## Also needs
@@ -63,4 +65,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_AC445Loader.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `f79a815af42c0ea56e011a758080bc911a9eb65716e47390db2592a947c328a4`
+Checksum (SHA-256): `c7cadb894a0354f7b83546d4c194b8a1004b1a0c8ac4e97ec32f5cd4c30197ac`
