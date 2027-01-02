@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Cars, vans and motorbikes](../README.md)
 
-### [Download WC_FS25_Chevrolet_Vans.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-39/WC_FS25_Chevrolet_Vans.zip) (98 MB)
+### [Download WC_FS25_Chevrolet_Vans.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_Chevrolet_Vans.zip) (98 MB)
 
-Version 1.3.0.8, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.3.0.9, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Chevrolet 3100 Suburban Carryall (1955-57), front left](img/chevy55Suburban_big.jpg)
 
@@ -176,4 +176,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_Chevrolet_Vans.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `378226f5bac2ec355bf68e1e62b099b26c615795d29adfe19025225b6cb30eca`
+Checksum (SHA-256): `a4c675562780a1cf8330e2a78a4109a550d8dedc3e262cb2f88a5b41c66d6f03`

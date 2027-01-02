@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Construction and earthmoving](../README.md)
 
-### [Download WC_FS25_EuclidR15.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-5/WC_FS25_EuclidR15.zip) (8.3 MB)
+### [Download WC_FS25_EuclidR15.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_EuclidR15.zip) (8.3 MB)
 
-Version 0.1.3.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.3.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Euclid 15-ton Rear Dump (R-15), front left](img/euclidR15_big.jpg)
 
@@ -38,7 +38,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Main color:** Hi-Lite Green; Armington Green; Faded Hi-Lite Green; Red oxide primer; White; Black
 - **Body:** Standard rock body (parallel sides); Quarry body (extra stiffeners, floor liners)
 - **Crusader accent colour:** Crusader red; Black; Armington Green
-- **Paint scheme:** Euclid Hi-Lite Green (factory, 1955 on); Euclid Armington Green (factory, to 1955); Crusader (white with red crosses); Crusader, own colours (Main colour sets the white); Own colours (Main colour picker sets the paint)
+- **Paint scheme:** Euclid Hi-Lite Green (factory, 1955 on); Euclid Armington Green (factory, to 1955); Crusader; Crusader, your own colors; Custom colors
 - **Engine:** GM Detroit Diesel 6-71, two-stroke, 170 hp; Cummins six-cylinder diesel, 170 hp; Rolls-Royce C6NFL (export), 184 hp at 2100 rpm
 
 ## Also needs
@@ -57,4 +57,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_EuclidR15.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `64b09eba727ff9e595faeccbd15b57fe36ee856b8529873db8c93c6e13273bfe`
+Checksum (SHA-256): `3f0c9739bb4220747a64ca84b33ddb8eb129a0f143efc7957ccb7ba6c0df0323`

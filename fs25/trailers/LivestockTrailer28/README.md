@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_LivestockTrailer28.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_LivestockTrailer28.zip) (9.3 MB)
+### [Download WC_FS25_LivestockTrailer28.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_LivestockTrailer28.zip) (9.3 MB)
 
-Version 0.2.0.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Cornbelt Trailer Works 28 ft Livestock Trailer, front left](img/stock28_big.jpg)
 
@@ -57,4 +57,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_LivestockTrailer28.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `6ec9c045698457af872bc17980fcee9ccbd25f571351d827098dcd3d82e8d016`
+Checksum (SHA-256): `21e5e08aab852054c94cd8e4d67aa2f8b4a8545da19936cb726bf2fce227beda`

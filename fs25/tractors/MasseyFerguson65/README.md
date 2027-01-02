@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_MasseyFerguson65.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-28/WC_FS25_MasseyFerguson65.zip) (127 MB)
+### [Download WC_FS25_MasseyFerguson65.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_MasseyFerguson65.zip) (127 MB)
 
-Version 1.0.2.6, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.0.2.8, by Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Masseyferguson 65 High-Arch, front left](img/masseyFerguson65HighArch_big.jpg)
 
@@ -165,4 +165,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_MasseyFerguson65.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `80c6e184c0f5e78becb8a1168a8e49e33ef2e0f3881492cd4d652df1c4fde377`
+Checksum (SHA-256): `07dbd5e0b2d2fe11b72ee79ee75b1eff50f5c4266b7823d88dc2cde6a2605194`

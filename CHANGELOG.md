@@ -1,5 +1,49 @@
 # Changelog
 
+## fs25-beta-41, 2027-01-02
+
+Loads fall where they should on the Ford F-800, Chevrolet 6400, Kenworth, Euclid R-15, Cat No. 6 Shovel, Gleaner A combine, grain and side dump trailers, farm wagons, and the buckets and forks of the Hough, Melroe, John Deere 45, Dearborn and Massey Ferguson 65 loaders. The Cat No. 6 now fills the Euclid without dirt falling through its floor. The Euclid's tail lamps no longer glare. Chevrolet 6400: with the turn signal option, the tail lamps blink on every bed. Farmall 200, 230 and 300 to 450: with the 3-point hitch, the lift arms move together with the lower links and the top link points at the tool. The Farmall 200 and 230 get a drawbar for wagons on that hitch. The rear light of the 300 to 450 also lights the ground when the game's light setting is low. Dearborn mower: the front legs fold clear of the ground when it is lowered. Allis-Chalmers WD: the driver's right leg no longer shows through the fender. Chevrolet pickups and vans: fewer false warnings in the log. New pictures for the John Deere 420, 50 and 60, the Allis-Chalmers WD and the International R-190 and RF-190.
+
+- Updated: [Allis-Chalmers Model WD (1948-53)](fs25/tractors/AllisChalmersWD/README.md) 1.4.0.3
+- Updated: [Kenworth W900 T800 Pack](fs25/semi-trucks/BackwoodsKenworth/README.md) 1.2.0.8
+- Updated: [Caterpillar No. 6 Shovel - Traxcavator (1953-55)](fs25/construction/CaterpillarNo6/README.md) 0.1.1.5
+- Updated: [Chevrolet 6400 Grain Truck (1955-57)](fs25/pickups-and-farm-trucks/Chevrolet_6400Grain/README.md) 1.3.0.10
+- Updated: [Chevrolet Advance Design Pickups (1947-55)](fs25/pickups-and-farm-trucks/Chevrolet_AdvanceDesign/README.md) 1.3.0.10
+- Updated: [Chevrolet Task Force Trucks (1955-57)](fs25/pickups-and-farm-trucks/Chevrolet_TaskForce/README.md) 1.3.0.9
+- Updated: [Chevrolet Suburban Carryall And Panel Delivery (1955-57)](fs25/cars-and-motorbikes/Chevrolet_Vans/README.md) 1.3.0.9
+- Updated: [Clark Carloader (1952)](fs25/loaders-and-forklifts/ClarkCarloader/README.md) 0.9.4.18
+- Updated: [Dearborn 19-5 Rear Blade (6 ft)](fs25/plows-and-tillage/DearbornBlade/README.md) 0.1.0.21
+- Updated: [Dearborn 13-2 Two-Row Spring-Shank Cultivator](fs25/plows-and-tillage/DearbornCultivator/README.md) 0.1.0.21
+- Updated: [Dearborn 11-61 Tandem Disc Harrow (7 ft)](fs25/plows-and-tillage/DearbornDisc/README.md) 0.1.0.21
+- Updated: [Dearborn 19-61 Heavy Duty Loader (+2 more)](fs25/loaders-and-forklifts/DearbornLoader/README.md) 0.1.0.21
+- Updated: [Dearborn 14-16 Rear Sickle Mower](fs25/hay-and-forage/DearbornMower/README.md) 0.1.0.21
+- Updated: [Dearborn 10-158 2-Bottom Plow](fs25/plows-and-tillage/DearbornPlow/README.md) 0.1.0.21
+- Updated: [Euclid 15-ton Rear Dump (1950s)](fs25/construction/EuclidR15/README.md) 0.1.3.6
+- Updated: [1950s Farm Wagons: flat, stake-side, hay basket and wooden box](fs25/trailers/FarmWagons/README.md) 0.1.0.4
+- Updated: [McCormick Farmall Hundred Series (1954-58)](fs25/tractors/FarmallHundredSeries/README.md) 1.2.0.15
+- Updated: [McCormick Farmall 200 And 230 (1954-58)](fs25/tractors/FarmallSmallSeries/README.md) 1.2.0.11
+- Updated: [Ford F-800 Big Job grain truck (1953-56)](fs25/pickups-and-farm-trucks/FordF800Grain/README.md) 0.1.1.7
+- Updated: [Ford F-800 Big Job stake and platform truck (1953-56)](fs25/pickups-and-farm-trucks/FordF800Platform/README.md) 0.1.1.7
+- Updated: [Ford F-800 Big Job lime and fertilizer spreader (1953-56)](fs25/pickups-and-farm-trucks/FordF800Spreader/README.md) 0.1.1.7
+- Updated: [Heil 5,000 gal petroleum transport](fs25/trailers/FuelTankTrailer/README.md) 0.1.0.6
+- Updated: [Gleaner Baldwin Model A Two-Row Corn Head (40 in rows)](fs25/grain-and-cotton-harvest/GleanerCornHead2R/README.md) 0.1.0.6
+- Updated: [Gleaner Baldwin Model A Combine (1951-63)](fs25/grain-and-cotton-harvest/GleanerModelA/README.md) 0.1.0.7
+- Updated: [24 ft End-Dump Grain Trailer](fs25/trailers/GrainTrailer24/README.md) 0.2.0.5
+- Updated: [28 ft End-Dump Grain Trailer](fs25/trailers/GrainTrailer28/README.md) 0.2.0.5
+- Updated: [Hough HA Payloader (1947-55) (+1 more)](fs25/loaders-and-forklifts/HoughPayloader/README.md) 0.9.4.18
+- Updated: [Hyster 40 pneumatic-tyre lift truck (late 1940s-50s)](fs25/loaders-and-forklifts/Hyster40/README.md) 0.9.4.18
+- Updated: [John Deere No. 45 Loader (+4 more)](fs25/loaders-and-forklifts/JD45Loader/README.md) 0.1.0.8
+- Updated: [John Deere Model FB 12x7 Grain Drill (+5 more)](fs25/planting/JDFBGrainDrill/README.md) 0.1.0.8
+- Updated: [John Deere Model L Spreader (75 bu) (+1 more)](fs25/spraying-and-spreading/JDSpreader/README.md) 0.1.0.8
+- Updated: [28 ft Livestock Trailer](fs25/trailers/LivestockTrailer28/README.md) 0.2.0.5
+- Updated: [32 ft Possum-Belly Livestock Trailer](fs25/trailers/LivestockTrailer32/README.md) 0.2.0.5
+- Updated: [Massey Ferguson 65](fs25/tractors/MasseyFerguson65/README.md) 1.0.2.8
+- Updated: [Melroe M-60 self-propelled loader (1958) (+1 more)](fs25/loaders-and-forklifts/MelroeM60/README.md) 0.9.4.18
+- Updated: [Heil insulated milk transport](fs25/trailers/MilkTankTrailer/README.md) 0.1.0.6
+- Updated: [Fruehauf semi-trailer with Gar Wood side-dump body](fs25/trailers/SideDumpTrailer/README.md) 0.1.0.6
+- Updated: [Towmotor LT-40 (late 1940s)](fs25/loaders-and-forklifts/TowmotorLT40/README.md) 0.9.4.18
+- Updated: [Loader pallet fork (+3 more)](fs25/loaders-and-forklifts/YardLoaderTools/README.md) 0.9.4.18
+
 ## fs25-beta-40, 2027-01-01
 
 Allis-Chalmers WD: a new version from Big Chowboy. Each engine shows its own parts, and the steering and drawbar choices are visible on the tractor. Mack B-61 dump truck, Peterbilt 280 to 351 and International grain truck: you now see the load fall when you tip the bed. Volkswagen bus and van: the people on the front bench sit lower, so their heads no longer stand above the windows. John Deere 320, 420 and 420W: the model number on the nose is clean. John Deere 50, 60, 70, 520 and 530, and 40 to 430: the rear light also lights the ground when the game's light setting is low. On the John Deere 40, 320 to 430W, 520 and 530, the side stripe and lettering follow the colors you pick with "Crusader, your own colors".

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Construction and earthmoving](../README.md)
 
-### [Download WC_FS25_CaterpillarNo6.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_CaterpillarNo6.zip) (8.1 MB)
+### [Download WC_FS25_CaterpillarNo6.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_CaterpillarNo6.zip) (8.1 MB)
 
-Version 0.1.1.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.1.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Caterpillar No. 6 Shovel (Traxcavator), front left](img/catNo6_big.jpg)
 
@@ -62,7 +62,7 @@ You can change them in the game's controls menu.
 
 ## Known issues
 
-When it loads the Euclid dump truck, you can see dirt fall through the floor of the box. Nothing is lost. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
+None that we know of. Found one? [Tell us](https://github.com/WokeCrusader/woke-crusader-mods/issues).
 
 ## Model files (i3d)
 
@@ -72,4 +72,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_CaterpillarNo6.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `ef03cd16518c173129a7e4d2073aaea3d31600d5ad024b9c9e3207d576e750b9`
+Checksum (SHA-256): `664d12afe00a7d19bf388313bfca00871ab511914c31a6d407866f2c63cc94c8`

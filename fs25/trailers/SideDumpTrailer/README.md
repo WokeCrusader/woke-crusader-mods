@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_SideDumpTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_SideDumpTrailer.zip) (7.7 MB)
+### [Download WC_FS25_SideDumpTrailer.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_SideDumpTrailer.zip) (7.7 MB)
 
-Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.6, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Fruehauf semi-trailer with Gar Wood side-dump body, front left](img/tft_sideDump_big.jpg)
 
@@ -55,4 +55,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_SideDumpTrailer.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `a9af1a3946d339980db4542e6cc8015bcc3b02275f33c8c2ad1b0b541c949134`
+Checksum (SHA-256): `3779986f35fb58d0eb9c3bc508ce13d448920c87b749a8ed53cd8dce42369a2c`

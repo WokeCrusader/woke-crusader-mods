@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_Chevrolet_6400Grain.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-21/WC_FS25_Chevrolet_6400Grain.zip) (156 MB)
+### [Download WC_FS25_Chevrolet_6400Grain.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_Chevrolet_6400Grain.zip) (156 MB)
 
-Version 1.3.0.7, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.3.0.10, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Chevrolet 6400 Grain Truck (1955-57), front left](img/chevy6400_big.jpg)
 
@@ -190,4 +190,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_Chevrolet_6400Grain.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `7a65c2c1de8e87e356d9d74bab197aa74f603f7967d5989010de901ffa959e09`
+Checksum (SHA-256): `bbf53f65c8288bc33d6ca1faf9a683e858c39d8a3d3622a520f50b720460407e`

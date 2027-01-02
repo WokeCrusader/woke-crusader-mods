@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_DearbornBlade.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-37/WC_FS25_DearbornBlade.zip) (1.3 MB)
+### [Download WC_FS25_DearbornBlade.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_DearbornBlade.zip) (1.3 MB)
 
-Version 0.1.0.19, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.21, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford Dearborn 19-5 Rear Blade (6 ft), front left](img/dearbornBlade_big.jpg)
 
@@ -28,7 +28,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 ## Options in the shop
 
 - **End plates:** Open ends; Bolt-on end plates
-- **Paint scheme:** Factory 1947-57: Dearborn / Ford Red; Factory 1958-62: Ford Red/Orange; Crusader; Crusader, your own colors; Own colours (colour menus); Custom colors
+- **Paint scheme:** Factory 1947-57: Dearborn / Ford Red; Factory 1958-62: Ford Red/Orange; Crusader; Crusader, your own colors; Own colors (color menus); Custom colors
 - **Main color:** Ford Red (8N / Dearborn); Ford Red/Orange (1958-62); Ford Medium Gray; White; Green (John Deere style); Persian Orange (Allis-Chalmers style); Harvester Red; Black
 
 ## Also needs
@@ -47,4 +47,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_DearbornBlade.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `f94bdf5fb2925c39bac606bad3c28980c3c685752e2a86a9eeccc8278246fddd`
+Checksum (SHA-256): `56b35ecacfcf9168a5bef1cdc301a2c7a8dc4819e67526343471433fe75e8678`

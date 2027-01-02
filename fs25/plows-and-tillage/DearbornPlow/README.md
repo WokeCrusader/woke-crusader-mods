@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Plows and tillage](../README.md)
 
-### [Download WC_FS25_DearbornPlow.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-37/WC_FS25_DearbornPlow.zip) (4.6 MB)
+### [Download WC_FS25_DearbornPlow.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_DearbornPlow.zip) (4.6 MB)
 
-Version 0.1.0.19, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.21, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Ford Dearborn 10-158 2-Bottom Plow, front left](img/dearbornPlow_big.jpg)
 
@@ -28,7 +28,7 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 - **Bottoms:** 2 x 14 in (10-158 / 10-1); 2 x 12 in (8N size)
 - **Coulters:** None (rolling landside only, as sold); 15 in plain rolling coulters; 15 in notched rolling coulters
-- **Paint scheme:** Factory 1947-57: Dearborn / Ford Red; Factory 1958-62: Ford Red/Orange; Crusader; Crusader, your own colors; Own colours (colour menus); Custom colors
+- **Paint scheme:** Factory 1947-57: Dearborn / Ford Red; Factory 1958-62: Ford Red/Orange; Crusader; Crusader, your own colors; Own colors (color menus); Custom colors
 - **Main color:** Ford Red (8N / Dearborn); Ford Red/Orange (1958-62); Ford Medium Gray; White; Green (John Deere style); Persian Orange (Allis-Chalmers style); Harvester Red; Black
 
 ## Also needs
@@ -47,4 +47,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_DearbornPlow.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `77a104b5ee25f24b3b4d1d6d690493855623d1827759b44100809785ce0f2630`
+Checksum (SHA-256): `040f97c13eaba28d75c2233509df07c12c4bc8d977a480480c9fa4597124f987`

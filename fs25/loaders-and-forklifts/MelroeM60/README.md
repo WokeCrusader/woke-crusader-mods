@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_MelroeM60.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_MelroeM60.zip) (3.4 MB)
+### [Download WC_FS25_MelroeM60.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_MelroeM60.zip) (3.4 MB)
 
-Version 0.9.4.16, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.9.4.18, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Melroe M-60 self-propelled loader (1958), front left](img/melroeM60_big.jpg)
 
@@ -60,4 +60,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_MelroeM60.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `3da4c2f9cd3397d4d4452eae183ecf81cd6bde80a35eae4110003d7e7076fb1c`
+Checksum (SHA-256): `d1a93d0d09756087be147ab536d7b89db8e342a28ef924a4b76a7908b16a8229`

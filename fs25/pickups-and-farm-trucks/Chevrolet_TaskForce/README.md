@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Pickups and farm trucks](../README.md)
 
-### [Download WC_FS25_Chevrolet_TaskForce.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-39/WC_FS25_Chevrolet_TaskForce.zip) (327 MB)
+### [Download WC_FS25_Chevrolet_TaskForce.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_Chevrolet_TaskForce.zip) (327 MB)
 
-Version 1.3.0.8, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.3.0.9, by wokewok & Big Chowboy. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Chevrolet 3100 1/2 ton (1955-57), front left](img/chevy3100_big.jpg)
 
@@ -356,4 +356,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_Chevrolet_TaskForce.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `b5692be753224c6c923486535e36851733b728ff50404d9ef4cab36149c0670d`
+Checksum (SHA-256): `c4bd791f8ff605eee7a7680a3c3fcad876c747ff257705242d24ae4dbe1ae7da`

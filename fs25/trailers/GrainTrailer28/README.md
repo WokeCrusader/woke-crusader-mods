@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_GrainTrailer28.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_GrainTrailer28.zip) (9.6 MB)
+### [Download WC_FS25_GrainTrailer28.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_GrainTrailer28.zip) (9.6 MB)
 
-Version 0.2.0.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.2.0.5, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Cornbelt Trailer Works 28 ft End-Dump Grain Trailer, front left](img/grain28_big.jpg)
 
@@ -60,4 +60,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_GrainTrailer28.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `6ce43762ec8a9e18bd02dfe115dc1dd32ba40227314b68efe72d7b445d4a6eb9`
+Checksum (SHA-256): `554311b5c6c821ec27e627f8d22d49369b25fba139e6cbd9b2cb97a0871c748a`

@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Tractors](../README.md)
 
-### [Download WC_FS25_AllisChalmersWD.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-40/WC_FS25_AllisChalmersWD.zip) (128 MB)
+### [Download WC_FS25_AllisChalmersWD.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_AllisChalmersWD.zip) (128 MB)
 
-Version 1.4.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.4.0.3, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Allis-Chalmers Model WD / WD-45, front left](img/allisChalmersWD_big.jpg)
 
@@ -132,4 +132,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_AllisChalmersWD.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `987514b9f8af99d75f0d7c38cd422c88c75ca313a9529106f5d417515929ce9a`
+Checksum (SHA-256): `6e00bbfd1ae9c3040d198198434eb36bfb3c2a6a5b0432e1856ab346c375c268`

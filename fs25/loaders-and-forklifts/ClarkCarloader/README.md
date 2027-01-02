@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_ClarkCarloader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_ClarkCarloader.zip) (3.7 MB)
+### [Download WC_FS25_ClarkCarloader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_ClarkCarloader.zip) (3.7 MB)
 
-Version 0.9.4.16, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.9.4.18, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Clark Carloader (1952), front left](img/clarkCarloader_big.jpg)
 
@@ -53,4 +53,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_ClarkCarloader.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `7adc2c0c109d971eeccba9474be955ae92184ae1ceb3031630539f2cb9208c2b`
+Checksum (SHA-256): `42863173a8cbb0f4d048e48b7a5fcce26210d5bbe9882d222bb5cad0d70b0cb4`

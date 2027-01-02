@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Planting and seeding](../README.md)
 
-### [Download WC_FS25_JDFBGrainDrill.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_JDFBGrainDrill.zip) (14 MB)
+### [Download WC_FS25_JDFBGrainDrill.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_JDFBGrainDrill.zip) (14 MB)
 
-Version 0.1.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.8, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere Model FB 12x7 Grain Drill, front left](img/jdFB12x7_big.jpg)
 
@@ -58,7 +58,8 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 - **Furrow openers:** Single disc; Double disc; Hoe (shoe)
 - **Grass-seed box:** None; Grass-seed attachment
 - **Box finish (factory):** John Deere Green box, John Deere Green lids; John Deere Green box, John Deere Yellow lids (lids follow the wheel colour); Galvanized box and lids, John Deere Green ends
-- **Paint scheme:** Own colors (color menus); Crusader
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
 - **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
 - **Rim color:** John Deere Yellow; John Deere Green; Crusader Red; Crusader White; Black
 
@@ -78,4 +79,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_JDFBGrainDrill.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `19609f7d33b7f79c52f6ec622d0e08e54615ddfa47b914d918fdcfda06824728`
+Checksum (SHA-256): `dc2a965dc0c10fcc8836af3ac5e5ac64dd732f21fe0fc45e4a92ac535fd21511`

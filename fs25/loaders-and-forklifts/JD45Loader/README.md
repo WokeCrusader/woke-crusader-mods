@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Loaders and forklifts](../README.md)
 
-### [Download WC_FS25_JD45Loader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-8/WC_FS25_JD45Loader.zip) (5.0 MB)
+### [Download WC_FS25_JD45Loader.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_JD45Loader.zip) (5.0 MB)
 
-Version 0.1.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.8, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Johndeere John Deere 60 in Loader Bucket, front left](img/jd45Bucket_big.jpg)
 
@@ -48,13 +48,20 @@ Prices are in the game's own currency, before the Era Pricing mod changes them.
 
 **Johndeere John Deere 60 in Loader Bucket**
 
-- **Paint scheme:** Own colors (color menus); Crusader
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
 - **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
 
 **Johndeere John Deere No. 45 Loader**
 
 - **Bucket control:** Rope trip (standard); Hydraulic bucket cylinders
-- **Paint scheme:** Own colors (color menus); Crusader
+- **Crusader cross color:** Crusader red; White; Black; Blue; Gold
+- **Paint scheme:** Custom colors; Crusader; Crusader, your own colors; Stock colors
+- **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
+
+**Johndeere John Deere Loader Pallet Fork**
+
+- **Paint scheme:** Custom colors; Crusader; Stock colors; Crusader, your own colors
 - **Main color:** John Deere Green; John Deere Yellow; John Deere Industrial Yellow (1956+); International Harvester Red (repaint); Allis-Chalmers Persian Orange (repaint); Ford Gray (repaint); Crusader White; Crusader Red; Black
 
 ## Also needs
@@ -73,4 +80,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_JD45Loader.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `3021934ca9708bfc8d267e8560586ea0f3f7d2398f0bc331d07139bb1363a59b`
+Checksum (SHA-256): `7a59b14aaaef470fb103668a14d6160982808ef7b90a20c33a24d2fe2315e8a2`

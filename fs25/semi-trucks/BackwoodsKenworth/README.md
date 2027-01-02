@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Semi trucks](../README.md)
 
-### [Download WC_FS25_BackwoodsKenworth.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-20/WC_FS25_BackwoodsKenworth.zip) (557 MB)
+### [Download WC_FS25_BackwoodsKenworth.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_BackwoodsKenworth.zip) (557 MB)
 
-Version 1.2.0.7, by Big Chowboy. Part of: [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 1.2.0.8, by Big Chowboy. Part of: [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Kenworth W900B / W900L, front left](img/w900b_big.jpg)
 
@@ -285,4 +285,4 @@ The zip holds the i3d with its shapes in closed `.i3d.shapes` files.
 
 Put `WC_FS25_BackwoodsKenworth.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `97086371b3df9090740e001cbe56d0d2526006fc31e7ef73fac6bc40606a8b59`
+Checksum (SHA-256): `ec82968d7359cbba7c93e5661050934c93006b0c37fc77e8b6ff7ba701619911`

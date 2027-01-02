@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Grain, corn and cotton harvest](../README.md)
 
-### [Download WC_FS25_GleanerModelA.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-31/WC_FS25_GleanerModelA.zip) (9.8 MB)
+### [Download WC_FS25_GleanerModelA.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_GleanerModelA.zip) (9.8 MB)
 
-Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.7, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Gleaner Baldwin Model A Self-Propelled Combine, front left](img/gleanerA_big.jpg)
 
@@ -80,4 +80,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_GleanerModelA.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `80dde374d04e123d94aa0944941430f6fc122743077ad7f338fd5a06d6109808`
+Checksum (SHA-256): `6bc0b10bf2177f877f5b5b0235f5a960f618a859359d8d78e9250f5a6ef41ad8`

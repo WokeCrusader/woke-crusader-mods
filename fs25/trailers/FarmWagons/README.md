@@ -2,9 +2,9 @@
 
 [Woke Crusader Mods](../../../README.md) / [Farming Simulator 25](../../README.md) / [Trailers and wagons](../README.md)
 
-### [Download WC_FS25_FarmWagons.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-33/WC_FS25_FarmWagons.zip) (9.2 MB)
+### [Download WC_FS25_FarmWagons.zip](https://github.com/WokeCrusader/woke-crusader-mods/releases/download/fs25-beta-41/WC_FS25_FarmWagons.zip) (9.2 MB)
 
-Version 0.1.0.2, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
+Version 0.1.0.4, by wokewok. Part of: [1950s farm](../../experiences/1950s.md), [1980s farm](../../experiences/1980s.md), [Everything](../../experiences/all.md).
 
 ![Farm Flat Rack Wagon 7 x 14 ft, front left](img/farmFlatWagon14_big.jpg)
 
@@ -84,4 +84,4 @@ The zip holds the open i3d files. Unzip a copy outside your mods folder and open
 
 Put `WC_FS25_FarmWagons.zip` in your mods folder without unzipping it. [How to install](../../README.md#install)
 
-Checksum (SHA-256): `d58a27e280e20e1c5cc270e85de431f009b1a318159493fd64fad7fbef1307d9`
+Checksum (SHA-256): `45a6633eac38d0423c5ce7cea7f908c500de15a8a291486300c17db6dd5f5761`
